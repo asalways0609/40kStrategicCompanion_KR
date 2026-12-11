@@ -58,12 +58,73 @@
       0%, 100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.85); border-color: rgba(56, 189, 248, 0.8); }
       50% { box-shadow: 0 0 10px 3px rgba(56, 189, 248, 0.65); background-color: rgba(56, 189, 248, 0.35); }
     }
+    @property --glow-angle {
+      syntax: '<angle>';
+      initial-value: 0deg;
+      inherits: false;
+    }
+    .card-glow-border {
+      border: 3px solid transparent !important;
+      background-image: linear-gradient(rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.95)), conic-gradient(from var(--glow-angle), rgba(245,158,11,0.2) 0deg, #f59e0b 40deg, #fde047 85deg, #ffffff 105deg, #fde047 125deg, #f59e0b 165deg, rgba(245,158,11,0.2) 220deg, rgba(56,189,248,0.35) 290deg, rgba(245,158,11,0.2) 360deg) !important;
+      background-origin: border-box !important;
+      background-clip: padding-box, border-box !important;
+      animation: cardGlowSpin 1.2s linear infinite !important;
+      box-shadow: 0 0 18px 2px rgba(245, 158, 11, 0.48), inset 0 0 10px rgba(251, 191, 36, 0.16);
+    }
+    .card-glow-emerald {
+      border: 3px solid transparent !important;
+      background-image: linear-gradient(rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.95)), conic-gradient(from var(--glow-angle), rgba(16,185,129,0.2) 0deg, #10b981 40deg, #6ee7b7 85deg, #ffffff 105deg, #6ee7b7 125deg, #10b981 165deg, rgba(16,185,129,0.2) 220deg, rgba(56,189,248,0.35) 290deg, rgba(16,185,129,0.2) 360deg) !important;
+      background-origin: border-box !important;
+      background-clip: padding-box, border-box !important;
+      animation: cardGlowSpin 1.2s linear infinite !important;
+      box-shadow: 0 0 18px 2px rgba(16, 185, 129, 0.48), inset 0 0 10px rgba(52, 211, 153, 0.16);
+    }
+    @keyframes cardGlowSpin {
+      to { --glow-angle: 360deg; }
+    }
+    .card-soft-blink {
+      animation: cardSoftBlink 1.25s infinite ease-in-out !important;
+    }
+    @keyframes cardSoftBlink {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.25);
+        background-color: rgba(245, 158, 11, 0.08);
+        border-color: rgba(251, 191, 36, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 11px 2px rgba(245, 158, 11, 0.35);
+        background-color: rgba(245, 158, 11, 0.22);
+        border-color: rgba(253, 224, 71, 0.78);
+      }
+    }
     .bs-bar-blink {
       animation: bsBarBlink 0.85s infinite ease-in-out !important;
     }
     @keyframes bsBarBlink {
       0%, 100% { background-color: #334155; box-shadow: inset 0 0 0 1px rgba(251, 191, 36, 0.4); }
       50% { background-color: #fbbf24; box-shadow: 0 0 12px rgba(251, 191, 36, 0.95); }
+    }
+    @keyframes unitSlideInLeft {
+      from { opacity: 0.35; transform: translateX(42px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes unitSlideInRight {
+      from { opacity: 0.35; transform: translateX(-42px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .unit-slide-next {
+      animation: unitSlideInLeft 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .unit-slide-prev {
+      animation: unitSlideInRight 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes ddMarqueePingPong {
+      0%, 15% { transform: translateX(0); }
+      85%, 100% { transform: translateX(var(--marquee-dist, 0px)); }
+    }
+    .dd-marquee-active {
+      animation: ddMarqueePingPong var(--marquee-dur, 4.5s) ease-in-out infinite alternate;
+      will-change: transform;
     }
     .mission-raw {
       white-space: pre-line;
@@ -157,8 +218,12 @@
     <div id="part-C" class="hidden space-y-4"></div>
   </main>
 
-  <!-- BOTTOM-RIGHT FLOATING BUTTON: Next Phase / Next Round -->
-  <div id="floating-phase-widget" class="hidden fixed bottom-4 right-4 z-30">
+  <!-- BOTTOM-RIGHT FLOATING BUTTONS: Complete/Next Unit + Next Phase -->
+  <div id="floating-phase-widget" class="hidden fixed bottom-4 right-4 z-30 flex flex-col items-end gap-2">
+    <button onclick="completeAndNextUnit()" id="floating-complete-unit-btn" class="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs shadow-xl border border-emerald-300/70 transition transform hover:scale-105">
+      <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+      <span>완료/다음 유닛</span>
+    </button>
     <button onclick="nextPhase()" id="floating-next-phase-btn" class="flex items-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-extrabold text-xs sm:text-sm shadow-2xl border border-amber-300 transition transform hover:scale-105">
       <span id="floating-next-phase-label">다음 페이즈</span>
       <i data-lucide="arrow-right-circle" class="w-4 h-4"></i>
@@ -448,8 +513,8 @@ const FACTIONS = {
       {
         ko: "전투 교리 (Combat Doctrines)",
         en: "Combat Doctrines",
-        summary: "지휘 페이즈 시작 시 3종 교리 중 1개 선택(각 전투당 1회): 전진+돌격 / 전진+사격 / 후퇴+사격·돌격",
-        desc: "자신의 지휘 페이즈 시작 시, 아군 ADEPTUS ASTARTES 유닛 전체에 다음 지휘 페이즈 시작까지 적용할 전투 교리 1개를 선택할 수 있습니다. 각 교리는 전투당 1회만 선택 가능하며(예외 규칙이 없는 한), 유닛은 한 번에 1개의 교리만 적용받습니다.\n• 데바스테이터 교리 (Devastator Doctrine): 전진(Advance)한 턴에도 원거리 무기 [기동 사격]처럼 사격 가능.\n• 택티컬 교리 (Tactical Doctrine): 후퇴(Fall Back)한 턴에도 사격 및 돌격 선언 가능.\n• 강습 교리 (Assault Doctrine): 전진(Advance)한 턴에도 돌격 선언 가능.",
+        summary: "지휘 페이즈 시작 시 3종 교리 중 1개 선택(각 전투당 1회): 급속 이동+사격 / 후퇴+사격·돌격 / 급속 이동+돌격",
+        desc: "자신의 지휘 페이즈 시작 시, 아군 ADEPTUS ASTARTES 유닛 전체에 다음 지휘 페이즈 시작까지 적용할 전투 교리 1개를 선택할 수 있습니다. 각 교리는 전투당 1회만 선택 가능하며(예외 규칙이 없는 한), 유닛은 한 번에 1개의 교리만 적용받습니다.\n• 파괴자 (Devastator) 교리: 급속 이동(Advance)한 턴에도 원거리 무기 사격 가능.\n• 전술 (Tactical) 교리: 후퇴(Fall Back)한 턴에도 사격 및 돌격 선언 가능.\n• 강습 (Assault) 교리: 급속 이동(Advance)한 턴에도 돌격 선언 가능.",
         enDesc: "At the start of your Command phase, you can select one Combat Doctrine to be active for your army until the start of your next Command phase. You cannot select a Combat Doctrine you have already selected this battle (unless stated otherwise), and a unit can only benefit from one Combat Doctrine at a time:\n• Devastator Doctrine: Eligible to shoot in a turn in which it Advanced.\n• Tactical Doctrine: Eligible to shoot and declare a charge in a turn in which it Fell Back.\n• Assault Doctrine: Eligible to declare a charge in a turn in which it Advanced."
       },
       {
@@ -470,17 +535,17 @@ const FACTIONS = {
     detachments: {
       gladius: {
         id: "gladius", ko: "Gladius Task Force", en: "Gladius Task Force", recommendedFDs: ["take_and_hold", "priority_assets"],
-        ruleKo: "코덱스 규율 (Codex Discipline)", ruleSummary: "전투 교리(강습·데바·택티컬) 유연성 강화 및 1CP 적응형 전략 시너지", ruleDesc: "아군 ADEPTUS ASTARTES 유닛이 3대 전투 교리(강습/데바스테이터/택티컬)의 기동 및 교전 보너스를 유연하게 활용합니다.\n• 전진 후 사격(데바), 후퇴 후 사격·돌격(택티컬), 전진 후 돌격(강습)을 상황에 맞춰 운용하며, 스트라타젬·인핸스먼트로 개별 유닛에 추가 교리를 부여할 수 있습니다.", ruleEnDesc: "CODEX DISCIPLINE: Friendly ADEPTUS ASTARTES units gain enhanced flexibility across all three Combat Doctrines (Devastator, Tactical, Assault), with stratagems and enhancements enabling individual units to activate additional Doctrines.",
+        ruleKo: "코덱스 규율 (Codex Discipline)", ruleSummary: "전투 교리(파괴자·전술·강습) 유연성 강화 및 1CP 적응형 전략 시너지", ruleDesc: "아군 ADEPTUS ASTARTES 유닛이 3대 전투 교리(파괴자/전술/강습)의 기동 및 교전 보너스를 유연하게 활용합니다.\n• 급속 이동 후 사격(파괴자), 후퇴 후 사격·돌격(전술), 급속 이동 후 돌격(강습)을 상황에 맞춰 운용하며, 스트라타젬·인핸스먼트로 개별 유닛에 추가 교리를 부여할 수 있습니다.", ruleEnDesc: "CODEX DISCIPLINE: Friendly ADEPTUS ASTARTES units gain enhanced flexibility across all three Combat Doctrines (Devastator, Tactical, Assault), with stratagems and enhancements enabling individual units to activate additional Doctrines.",
         enhancements: [
-          { ko: "규율의 인도자 (Adept of the Codex)", pts: 20, desc: "보유자 유닛은 매 턴 택티컬 교리를 추가로 활성화 가능.", enDesc: "ADEPTUS ASTARTES model only. At start of Command phase, if bearer is on battlefield, you can select Tactical Doctrine for bearer's unit even if already used." },
-          { ko: "화력 규율 (Fire Discipline)", pts: 30, desc: "원거리 공격 [연타 1] 부여 (데바스테이터 활성 시 5+ 치명 명중).", enDesc: "ADEPTUS ASTARTES model only. Ranged attacks made by models in bearer's unit have [SUSTAINED HITS 1] (Critical Hit on 5+ if Devastator Doctrine is active)." },
-          { ko: "명예의 맹세 (The Honour Vehement)", pts: 15, desc: "백병전 무기 A +1, S +1 (강습 교리 활성 시 +2).", enDesc: "ADEPTUS ASTARTES model only. Add 1 to Attacks and Strength of bearer's melee weapons (2 instead if Assault Doctrine is active)." }
+          { ko: "규율의 인도자 (Adept of the Codex)", pts: 20, desc: "보유자 유닛은 매 턴 전술 (Tactical) 교리를 추가로 활성화 가능.", enDesc: "ADEPTUS ASTARTES model only. At start of Command phase, if bearer is on battlefield, you can select Tactical Doctrine for bearer's unit even if already used." },
+          { ko: "화력 규율 (Fire Discipline)", pts: 30, desc: "원거리 공격 [연타 1] 부여 (파괴자 (Devastator) 교리 활성 시 5+ 치명 명중).", enDesc: "ADEPTUS ASTARTES model only. Ranged attacks made by models in bearer's unit have [SUSTAINED HITS 1] (Critical Hit on 5+ if Devastator Doctrine is active)." },
+          { ko: "명예의 맹세 (The Honour Vehement)", pts: 15, desc: "백병전 무기 A +1, S +1 (강습 (Assault) 교리 활성 시 +2).", enDesc: "ADEPTUS ASTARTES model only. Add 1 to Attacks and Strength of bearer's melee weapons (2 instead if Assault Doctrine is active)." }
         ],
         stratagems: [
           { id: "sm_adaptive", ko: "적응형 전략 (ADAPTIVE STRATEGY)", en: "Adaptive Strategy", cp: 1, phases: ["command"], short: "지휘 페이즈에 유닛 1개에 원하는 전투 교리 개별 활성화", when: "자신의 지휘 페이즈.", target: "아군 ADEPTUS ASTARTES 유닛 1개.", effect: "다음 지휘 페이즈까지 원하는 전투 교리를 개별 활성화합니다.", enEffect: "WHEN: Your Command phase.\nTARGET: One ADEPTUS ASTARTES unit.\nEFFECT: Select Assault, Devastator, or Tactical Doctrine to be active for that unit until your next Command phase.", type: "turn_buff" },
           { id: "sm_aoc", ko: "경멸의 갑주 (ARMOUR OF CONTEMPT)", en: "Armour of Contempt", cp: 1, phases: ["shooting","fight"], phaseTurns: { shooting: "opp", fight: "both" }, short: "받는 공격의 관통(AP) 수치를 1만큼 악화", when: "상대 사격/백병전 페이즈, 아군 대상 지정 직후.", target: "아군 ADEPTUS ASTARTES 유닛 1개.", effect: "들어오는 공격의 AP 수치를 1 악화합니다.", enEffect: "WHEN: Opponent's Shooting or Fight phase, when enemy targets your unit.\nTARGET: That unit.\nEFFECT: Worsen the AP characteristic of incoming attacks by 1 until end of phase.", type: "turn_buff", buffKey: "aoc" },
           { id: "sm_responsive", ko: "즉응 전술 (RESPONSIVE TACTICS)", en: "Responsive Tactics", cp: 1, phases: ["movement"], short: "적 9\" 내 이동 종료 시 아군 보병 최대 D6\" 이동", when: "상대 이동 페이즈, 적 9\" 내 이동 종료 직후.", target: "비교전 아군 보병 유닛 1개.", effect: "최대 D6\" 일반 이동 수행.", enEffect: "WHEN: Opponent's Movement phase, after enemy ends move within 9\".\nTARGET: One unengaged INFANTRY unit.\nEFFECT: Make a Normal move of up to D6\".", type: "one_time" },
-          { id: "sm_storm", ko: "파멸의 폭풍 (STORM OF DEVASTATION)", en: "Storm of Devastation", cp: 1, phases: ["shooting"], short: "원거리 무기에 [엄폐 무시] 부여 (데바스테이터 시 AP +1)", when: "자신의 사격 페이즈.", target: "아군 ADEPTUS ASTARTES 유닛 1개.", effect: "원거리 공격 [엄폐 무시] (데바스테이터 활성 시 AP 1 개선).", enEffect: "WHEN: Your Shooting phase.\nTARGET: One ADEPTUS ASTARTES unit.\nEFFECT: Ranged weapons gain [IGNORES COVER] (+1 AP if Devastator Doctrine is active).", type: "turn_buff" }
+          { id: "sm_storm", ko: "파멸의 폭풍 (STORM OF DEVASTATION)", en: "Storm of Devastation", cp: 1, phases: ["shooting"], short: "원거리 무기에 [엄폐 무시] 부여 (데바스테이터 시 AP +1)", when: "자신의 사격 페이즈.", target: "아군 ADEPTUS ASTARTES 유닛 1개.", effect: "원거리 공격 [엄폐 무시] (파괴자 (Devastator) 교리 활성 시 AP 1 개선).", enEffect: "WHEN: Your Shooting phase.\nTARGET: One ADEPTUS ASTARTES unit.\nEFFECT: Ranged weapons gain [IGNORES COVER] (+1 AP if Devastator Doctrine is active).", type: "turn_buff" }
         ]
       },
       phobos_shadow: {
@@ -1083,11 +1148,11 @@ const FACTIONS = {
 
 const PHASES = [
   { id: "start", ko: "턴 시작" },
-  { id: "command", ko: "지휘 페이즈" },
-  { id: "movement", ko: "이동 페이즈" },
-  { id: "shooting", ko: "사격 페이즈" },
-  { id: "charge", ko: "돌격 페이즈" },
-  { id: "fight", ko: "백병전 페이즈" },
+  { id: "command", ko: "지휘" },
+  { id: "movement", ko: "이동" },
+  { id: "shooting", ko: "사격" },
+  { id: "charge", ko: "돌격" },
+  { id: "fight", ko: "백병전" },
   { id: "end", ko: "턴 종료" }
 ];
 
@@ -1169,7 +1234,7 @@ function getDefaultState() {
     battleRound: 1, activeTurn: "me", phaseIdx: 0, viewTeam: "me", partCTeam: "me",
     unitDropdownOpen: { me: false, opp: false },
     selectedUnitId: { me: "", opp: "" },
-    myCP: 0, oppCP: 0, cpClaimedTurnKey: "",
+    myCP: 0, oppCP: 0, cpClaimedTurnKey: "", warlordCpClaimedRound: { me: 0, opp: 0 },
     doctrineUsed: { assault: false, devastator: false, tactical: false }, activeDoctrine: "",
     waaaghUsed: false, waaaghActive: false,
     showActionList: false,
@@ -1192,6 +1257,7 @@ function loadState() {
         ...def, ...p,
         secondaryMode: secMode,
         activeSecondaries: actSec,
+        warlordCpClaimedRound: { ...def.warlordCpClaimedRound, ...(p.warlordCpClaimedRound || {}) },
         unitDropdownOpen: { ...def.unitDropdownOpen, ...(p.unitDropdownOpen || {}) },
         collapse: { ...def.collapse, ...(p.collapse || {}) },
         options: { ...def.options, ...(p.options || {}) }
@@ -1427,9 +1493,15 @@ function updateTopScoreAlerts() {
 
   const cpBtn = document.getElementById("header-cp-btn");
   const turnKey = `R${br}_${state.activeTurn}`;
+  const activeRoster = state.activeTurn === "me" ? state.myRoster : state.oppRoster;
+  const activeFacKey = state.activeTurn === "me" ? state.myFaction : state.oppFaction;
+  const hasLivingWlCP = (FACTIONS[activeFacKey]?.armyRules || []).some(ar => ar.ko.includes("초인적 전략가") || ar.ko.includes("Transhuman Strategist"))
+    && activeRoster.some(x => x.isWarlord && !x.destroyed);
+  const warlordCpReady = curPhase === "start" && state.activeTurn === state.firstTurn && hasLivingWlCP && (state.warlordCpClaimedRound?.[state.activeTurn] || 0) !== br;
+  const normalCpReady = curPhase === "command" && state.cpClaimedTurnKey !== turnKey;
   if (cpBtn) {
-    if (state.mainTab === "B" && curPhase === "command" && state.cpClaimedTurnKey !== turnKey) cpBtn.classList.add("cp-blink");
-    else cpBtn.classList.remove("cp-blink");
+    if (state.mainTab === "B" && (normalCpReady || warlordCpReady)) cpBtn.classList.add("vp-blink");
+    else cpBtn.classList.remove("vp-blink");
   }
 
   const alertBar = document.getElementById("top-vp-alert-bar");
@@ -1515,15 +1587,50 @@ function getResolvedUnitWeapons(unit, ds) {
   return matched.length ? matched : baseWeapons.map(w => ({ ...w, eqCount: null }));
 }
 
+function isUnitBelowHalf(unit, roster = []) {
+  if (!unit || unit.destroyed) return false;
+  const ds = FACTIONS[unit.factionKey]?.datasheets[unit.dsKey];
+  const isCharOrVeh = unit.isVehicleOrMonster || (ds?.keywords || []).includes("캐릭터") || unit.startingModels === 1;
+  const pairing = roster.length ? getUnitPairing(roster, unit) : { leader: null, bodyguard: null, role: "solo" };
+
+  // Attached Leader + Bodyguard combined strength check
+  if (pairing.role === "leader" && pairing.bodyguard && !pairing.bodyguard.destroyed) {
+    const combTot = (unit.startingModels || 1) + (pairing.bodyguard.startingModels || 1);
+    const combRem = (unit.currentModels || 0) + (pairing.bodyguard.currentModels || 0);
+    if (combTot > 1 && combRem <= combTot / 2) return true;
+    // Also check if Leader individually took Precision wounds to <= half W
+    if (unit.maxWoundsPerModel > 1 && unit.currentWounds <= unit.maxWoundsPerModel / 2) return true;
+    return false;
+  }
+  if (pairing.role === "bodyguard" && pairing.leader && !pairing.leader.destroyed) {
+    const combTot = (unit.startingModels || 1) + (pairing.leader.startingModels || 1);
+    const combRem = (unit.currentModels || 0) + (pairing.leader.currentModels || 0);
+    if (combTot > 1 && combRem <= combTot / 2) return true;
+    return false;
+  }
+
+  // Solo / unattached / vehicle / monster / single-model character
+  const useWounds = isCharOrVeh && unit.startingModels <= 1;
+  const rem = useWounds ? unit.currentWounds : unit.currentModels;
+  const tot = useWounds ? unit.maxWoundsPerModel : unit.startingModels;
+  return tot > 1 && rem <= tot / 2;
+}
+
+function isActivatedAbilityActiveNow(unit, abId) {
+  if (!unit?.activatedState?.[abId]) return false;
+  const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+  const curKey = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
+  if (unit.activatedPhaseKey && unit.activatedPhaseKey[abId]) {
+    return unit.activatedPhaseKey[abId] === curKey;
+  }
+  return curPhaseId === "fight";
+}
+
 function computeUnitState(unit, roster = []) {
   const ds = FACTIONS[unit.factionKey]?.datasheets[unit.dsKey];
   const base = ds ? ds.stats : { M:'6"',T:4,Sv:'4+',InSv:'-',W:2,Ld:'7+',OC:1 };
-  const isSingle = unit.startingModels === 1;
-  const rem = isSingle ? unit.currentWounds : unit.currentModels;
-  const tot = isSingle ? unit.maxWoundsPerModel : unit.startingModels;
-  const isHalf = tot > 1 && rem === tot / 2;
-  const isBelowHalf = rem < tot / 2 && !unit.destroyed;
-  const needsBS = !unit.destroyed && (isHalf || isBelowHalf || unit.statuses.battleShocked);
+  const isBelowHalf = isUnitBelowHalf(unit, roster);
+  const needsBS = !unit.destroyed && (isBelowHalf || unit.statuses.battleShocked);
   const isDamaged = unit.isVehicleOrMonster && unit.damageThreshold > 0 && unit.currentWounds <= unit.damageThreshold && !unit.destroyed;
 
   let modM = parseInt(base.M) || 6, modInSv = base.InSv, modOC = base.OC, hitMod = 0;
@@ -1542,6 +1649,23 @@ function computeUnitState(unit, roster = []) {
     }
   }
   if (unit.inReserves) notes.push("전략 예비대 대기 중 (전장 미배치)");
+
+  // Space Marines active Combat Doctrine reflection
+  if (unit.factionKey === "space_marines" && state.activeDoctrine) {
+    if (state.activeDoctrine === "devastator") notes.push("파괴자 (Devastator) 교리 활성: 급속 이동(Advance) 후에도 원거리 사격 가능");
+    else if (state.activeDoctrine === "tactical") notes.push("전술 (Tactical) 교리 활성: 후퇴(Fall Back) 후에도 사격 및 돌격 가능");
+    else if (state.activeDoctrine === "assault") notes.push("강습 (Assault) 교리 활성: 급속 이동(Advance) 후에도 돌격 선언 가능");
+  }
+  if (activeEnh && /Honour Vehement|명예의 맹세/i.test(activeEnh)) {
+    const bonus = (unit.factionKey === "space_marines" && state.activeDoctrine === "assault") ? 2 : 1;
+    notes.push(`인핸스먼트 [명예의 맹세]: 백병전 무기 A +${bonus}, S +${bonus}${bonus===2?' (강습 교리)':''}`);
+  }
+  if (isActivatedAbilityActiveNow(unit, "ab_finest")) {
+    notes.push("최고의 전사 (Finest Hour) 활성: 백병전 무기 A +3, [치명적 피해] 부여");
+  }
+  if (isActivatedAbilityActiveNow(unit, "ab_biggest") && state.waaaghActive) {
+    notes.push("전투 중 가장 거대한 몸집 활성: 백병전 무기 A +4");
+  }
 
   // Faction active round-long buff (Waaagh!)
   if (unit.factionKey === "orks" && state.waaaghActive) {
@@ -1620,6 +1744,26 @@ function renderPartA() {
       } else if (dx > 0 && state.setupStep > 1) {
         state.setupStep -= 1; saveState(); renderPartA();
       }
+    }
+  }, { passive: true });
+})();
+
+(function initPartBSwipe() {
+  let sx = 0, sy = 0, ignoreSwipe = false;
+  document.addEventListener("touchstart", (e) => {
+    if (state.mainTab !== "B" || !e.touches || e.touches.length !== 1) return;
+    const t = e.target;
+    ignoreSwipe = !!t.closest(".overflow-x-auto, select, textarea, input, #light-popover, #modal-backdrop");
+    sx = e.touches[0].clientX;
+    sy = e.touches[0].clientY;
+  }, { passive: true });
+  document.addEventListener("touchend", (e) => {
+    if (state.mainTab !== "B" || ignoreSwipe || !e.changedTouches || e.changedTouches.length !== 1) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    const dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0) selectNextUnit("next");
+      else if (dx > 0) selectNextUnit("prev");
     }
   }, { passive: true });
 })();
@@ -2022,18 +2166,16 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
 
   const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
   const isCmdPhase = curPhaseId === "command";
-  const isSingle = u.startingModels === 1;
-  const rem = isSingle ? u.currentWounds : u.currentModels;
-  const tot = isSingle ? u.maxWoundsPerModel : u.startingModels;
-  const numericallyNeedsBS = !u.destroyed && (tot > 1 && rem <= tot / 2);
+  const numericallyNeedsBS = isUnitBelowHalf(u, roster);
   const needsTestAlert = isCmdPhase && numericallyNeedsBS && !u.bsTestedThisRound && !u.statuses.battleShocked;
+  const needsTestLater = !isCmdPhase && numericallyNeedsBS && !u.statuses.battleShocked;
   const isShocked = !!u.statuses.battleShocked;
 
   const roleBadge = pairingRole === "leader"
-    ? `<span class="px-2 py-0.5 rounded bg-amber-500/25 border border-amber-400 text-amber-300 text-[10px] font-extrabold">리더 · Leader</span>`
-    : (pairingRole === "bodyguard" ? `<span class="px-2 py-0.5 rounded bg-sky-500/25 border border-sky-400 text-sky-300 text-[10px] font-extrabold">호위 · Bodyguard</span>`
-    : (pairingRole === "transport" ? `<span class="px-2 py-0.5 rounded bg-cyan-500/25 border border-cyan-400 text-cyan-300 text-[10px] font-extrabold">수송기 · Transport</span>`
-    : (pairingRole === "passenger" ? `<span class="px-2 py-0.5 rounded bg-teal-500/25 border border-teal-400 text-teal-300 text-[10px] font-extrabold">탑승 중 · Embarked</span>` : "")));
+    ? `<span class="px-2 py-0.5 rounded bg-amber-500/25 border border-amber-400 text-amber-300 text-[10px] font-extrabold">리더</span>`
+    : (pairingRole === "bodyguard" ? `<span class="px-2 py-0.5 rounded bg-sky-500/25 border border-sky-400 text-sky-300 text-[10px] font-extrabold">호위</span>`
+    : (pairingRole === "transport" ? `<span class="px-2 py-0.5 rounded bg-cyan-500/25 border border-cyan-400 text-cyan-300 text-[10px] font-extrabold">수송기</span>`
+    : (pairingRole === "passenger" ? `<span class="px-2 py-0.5 rounded bg-teal-500/25 border border-teal-400 text-teal-300 text-[10px] font-extrabold">탑승 중</span>` : "")));
 
   const statItems = [
     ["M", eff.modM], ["T", eff.base.T], ["Sv", eff.modSv],
@@ -2046,40 +2188,54 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
   const plusFn = isCharOrVeh ? `adjUnitWounds('${u.uid}',1)` : `adjUnitModels('${u.uid}',1)`;
 
   return `
-    <div class="bg-[#111827] border ${u.destroyed?'border-rose-500/40 opacity-75':(team==='me'?'border-blue-500/40':'border-rose-500/40')} rounded-2xl p-4 space-y-3">
-      <div class="flex flex-wrap items-start justify-between gap-2">
-        <div>
-          <div class="flex flex-wrap items-center gap-1.5">
-            ${roleBadge}
-            <h2 class="text-base sm:text-lg font-extrabold text-white">${escapeHtml(disp.label)}</h2>
-            <span class="text-xs text-slate-400">(${escapeHtml(u.enName)})</span>
-            ${u.inReserves ? `<button onclick="toggleUnitReserveAny('${team}','${u.uid}')" class="px-2 py-0.5 rounded bg-purple-600/30 border border-purple-400 text-purple-200 text-[11px] font-bold">전략 예비대 (전장 투입)</button>` : ''}
-            ${needsTestAlert?'<span class="px-2 py-0.5 rounded bg-amber-500/20 border border-amber-500 text-amber-300 text-[11px] font-bold">전투충격 테스트 대상!</span>':''}
-          </div>
-          ${u.enhancement ? `
-            <button type="button" onclick="openEnhancementPopover(event, '${u.factionKey}', '${detKey}', '${escapeHtml(u.enhancement)}')" class="mt-1.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/35 border border-sky-400/50 text-sky-300 text-[11px] font-bold transition cursor-pointer">
-              <i data-lucide="sparkles" class="w-3 h-3"></i>
-              <span>인핸스: ${escapeHtml(u.enhancement)}</span>
-            </button>
-          ` : ''}
-          <div class="flex flex-wrap gap-1 mt-1.5">${(eff.ds?.keywords||[]).map(k=>`<span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[10px]">${k}</span>`).join("")}</div>
+    <div class="bg-[#111827] border ${u.destroyed?'border-rose-500/40 opacity-75':(team==='me'?'border-blue-500/40':'border-rose-500/40')} rounded-2xl p-3.5 sm:p-4 space-y-2.5 sm:space-y-3">
+      <!-- Row 1: Scrollable Unit Name (left) + Pinned W/X/En Controls (right) -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex-1 min-w-0 overflow-x-auto no-scrollbar whitespace-nowrap flex items-center gap-1.5 pr-1">
+          <span class="shrink-0">${roleBadge}</span>
+          <h2 class="text-sm sm:text-lg font-extrabold text-white shrink-0">${escapeHtml(disp.label)}</h2>
+          <span class="text-[11px] sm:text-xs text-slate-400 shrink-0">(${escapeHtml(u.enName)})</span>
         </div>
 
         <!-- Compact Half-Height Counter + Battle-shock Bar + X + En/한 -->
-        <div class="flex items-stretch gap-1">
-          <div class="rounded-lg overflow-hidden border ${isShocked ? 'border-amber-400' : (needsTestAlert ? 'border-amber-400/80' : 'border-rose-500/40')} bg-[#2a0b16] shadow min-w-[122px] flex flex-col justify-between">
-            <div class="flex items-center justify-between gap-1.5 px-1 py-0.5">
+        <div class="shrink-0 flex items-stretch gap-1">
+          <div class="rounded-lg overflow-hidden border ${isShocked ? 'border-amber-400' : (needsTestAlert ? 'border-amber-400/80' : 'border-rose-500/40')} bg-[#2a0b16] shadow min-w-[104px] sm:min-w-[122px] flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-1 px-1 py-0.5">
               <button onclick="${minusFn}" class="w-5 h-5 rounded bg-[#5b1128] hover:bg-[#721734] text-white font-black text-xs flex items-center justify-center leading-none">-</button>
-              <span class="text-xs sm:text-[13px] font-black tracking-tight px-0.5 leading-none ${isShocked ? 'text-amber-300' : 'text-rose-100'}">${counterLabel}</span>
+              <span class="text-[11px] sm:text-[13px] font-black tracking-tight px-0.5 leading-none ${isShocked ? 'text-amber-300' : 'text-rose-100'}">${counterLabel}</span>
               <button onclick="${plusFn}" class="w-5 h-5 rounded bg-[#be123c] hover:bg-[#e11d48] text-white font-black text-xs flex items-center justify-center leading-none">+</button>
             </div>
             <button type="button" onclick="toggleBattleShockBar('${u.uid}')" title="클릭하여 전투충격 ON/OFF 전환" class="block w-full h-1.5 transition ${isShocked ? 'bg-[#fcd34d] border-t border-amber-300' : (needsTestAlert ? 'bs-bar-blink border-t border-amber-400' : 'bg-[#1e293b] border-t border-rose-500/30 hover:bg-slate-700')}"></button>
           </div>
 
-          <button onclick="toggleDestroyUnit('${u.uid}')" title="${u.destroyed?'유닛 복구':'유닛 제거'}" class="w-7 rounded-lg text-xs font-extrabold flex items-center justify-center transition ${u.destroyed?'bg-emerald-600 text-white':'bg-[#2a0b16] hover:bg-rose-600/40 text-rose-300 border border-rose-500/40'}">${u.destroyed?'↺':'✕'}</button>
-          <button onclick="toggleUnitEn('${u.uid}')" class="w-7 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-amber-300 text-[11px] font-extrabold border border-slate-700 flex items-center justify-center transition">${u.showEn?'한':'En'}</button>
+          <button onclick="toggleDestroyUnit('${u.uid}')" title="${u.destroyed?'유닛 복구':'유닛 제거'}" class="w-6 sm:w-7 rounded-lg text-xs font-extrabold flex items-center justify-center transition ${u.destroyed?'bg-emerald-600 text-white':'bg-[#2a0b16] hover:bg-rose-600/40 text-rose-300 border border-rose-500/40'}">${u.destroyed?'↺':'✕'}</button>
+          <button onclick="toggleUnitEn('${u.uid}')" class="w-6 sm:w-7 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-amber-300 text-[10px] sm:text-[11px] font-extrabold border border-slate-700 flex items-center justify-center transition">${u.showEn?'한':'En'}</button>
         </div>
       </div>
+
+      <!-- Row 2: Applied Tags (left, scrollable) + "태그" Popover Button (right) -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex-1 min-w-0 flex items-center gap-1.5 overflow-x-auto no-scrollbar whitespace-nowrap">
+          ${u.inReserves ? `<button onclick="toggleUnitReserveAny('${team}','${u.uid}')" class="shrink-0 px-2 py-0.5 rounded bg-purple-600/30 border border-purple-400 text-purple-200 text-[10px] sm:text-[11px] font-bold">전략 예비대 (전장 투입)</button>` : ''}
+          ${needsTestAlert?'<span class="shrink-0 px-2 py-0.5 rounded bg-amber-500/25 text-amber-200 text-[10px] sm:text-[11px] font-extrabold card-glow-border">⚡ 전투충격 테스트 대상!</span>':''}
+          ${needsTestLater?'<span class="shrink-0 px-2 py-0.5 rounded bg-amber-500/15 border border-amber-500/50 text-amber-300 text-[10px] sm:text-[11px] font-bold">반파 이하 (지휘 테스트 예정)</span>':''}
+          ${u.enhancement ? `
+            <button type="button" onclick="openEnhancementPopover(event, '${u.factionKey}', '${detKey}', '${escapeHtml(u.enhancement)}')" class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/35 border border-sky-400/50 text-sky-300 text-[10px] sm:text-[11px] font-bold transition cursor-pointer">
+              <i data-lucide="sparkles" class="w-3 h-3"></i>
+              <span>인핸스: ${escapeHtml(u.enhancement)}</span>
+            </button>
+          ` : ''}
+          ${(u.activeEffects||[]).map(e => `<span class="shrink-0 px-2 py-0.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-bold">${escapeHtml(e.name)}</span>`).join("")}
+          ${(!u.inReserves && !needsTestAlert && !needsTestLater && !u.enhancement && !(u.activeEffects||[]).length) ? `<span class="text-[10px] text-slate-500">적용된 특수 효과 없음</span>` : ''}
+        </div>
+        <button type="button" onclick="openUnitTagsPopover(event, '${team}', '${u.uid}')" class="shrink-0 px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 text-[10px] sm:text-[11px] font-bold flex items-center gap-1 transition">
+          <i data-lucide="tags" class="w-3 h-3 text-amber-400"></i>
+          <span>태그</span>
+        </button>
+      </div>
+
+      <!-- Desktop Keywords Row (hidden on mobile, all accessible in 태그 popover) -->
+      <div class="hidden sm:flex flex-wrap gap-1">${(eff.ds?.keywords||[]).map(k=>`<span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[10px]">${k}</span>`).join("")}</div>
 
       <div class="grid grid-cols-7 gap-1.5 sm:gap-2 text-center">
         ${statItems.map(([l,v]) => {
@@ -2153,30 +2309,86 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
           <thead><tr class="border-b border-slate-800 text-[11px] text-slate-400"><th class="py-1 px-2">무기</th><th class="px-1.5">사거리</th><th class="px-1.5">A</th><th class="px-1.5">BS/WS</th><th class="px-1.5">S</th><th class="px-1.5">AP</th><th class="px-1.5">D</th><th class="hidden sm:table-cell px-2">키워드</th></tr></thead>
           <tbody class="divide-y divide-slate-800/60">
             ${getResolvedUnitWeapons(u, eff.ds).map(w => {
-              const kwHtml = (w.abilities||[]).map(a=>highlightKeywords(`[${a}]`)).join(" ");
+              const isRanged = String(w.range || "").toLowerCase() !== "melee";
+              const isMelee = !isRanged;
+              const pairingW = roster.length ? getUnitPairing(roster, u) : { leader: null, bodyguard: null, role: "solo" };
+              const enhText = (pairingW.leader?.enhancement || u.enhancement || "");
+
+              // Dynamic A & S & keyword modifiers from Faction / Detachment / Enhancement / Unit Ability
+              let addA = 0, addS = 0;
+              const extraAbs = [];
+              const buffTags = [];
+
+              const isWarHordeFight = curPhaseId === "fight" && isMelee && u.factionKey === "orks" && getTeamDetachments(team).some(d => d.id === "war_horde");
+              if (isWarHordeFight) {
+                if (!(w.abilities||[]).some(a => a.includes("연타"))) extraAbs.push("연타 1");
+                buffTags.push("+[연타 1] (Get Stuck In)");
+              }
+
+              if (isMelee && u.factionKey === "orks" && state.waaaghActive) {
+                addA += 1; addS += 1;
+                buffTags.push("와아아아! (+1A/+1S)");
+              }
+
+              if (isMelee && isActivatedAbilityActiveNow(u, "ab_finest")) {
+                addA += 3;
+                if (!(w.abilities||[]).some(a => a.includes("치명"))) extraAbs.push("치명적 피해");
+                buffTags.push("Finest Hour (+3A, 치명타)");
+              }
+
+              if (isMelee && isActivatedAbilityActiveNow(u, "ab_biggest") && state.waaaghActive) {
+                addA += 4;
+                buffTags.push("가장 거대한 몸집 (+4A)");
+              }
+
+              if (isMelee && /Honour Vehement|명예의 맹세/i.test(u.enhancement || "")) {
+                const hvBonus = (u.factionKey === "space_marines" && state.activeDoctrine === "assault") ? 2 : 1;
+                addA += hvBonus; addS += hvBonus;
+                buffTags.push(`명예의 맹세 (+${hvBonus}A/+${hvBonus}S)`);
+              }
+
+              if (isRanged && /Fire Discipline|화력 규율/i.test(enhText)) {
+                if (!(w.abilities||[]).some(a => a.includes("연타"))) extraAbs.push("연타 1");
+                if (u.factionKey === "space_marines" && state.activeDoctrine === "devastator") extraAbs.push("5+ 치명명중");
+              }
+
+              const fmtStat = (baseVal, delta) => {
+                if (!delta) return `${baseVal}`;
+                const n = parseInt(baseVal, 10);
+                if (!isNaN(n) && String(n) === String(baseVal).trim()) {
+                  return `<span class="text-amber-300 font-extrabold">${n + delta}</span> <span class="text-[10px] text-emerald-300">(+${delta})</span>`;
+                }
+                return `<span class="text-amber-300 font-extrabold">${baseVal}+${delta}</span>`;
+              };
+
+              const kwHtml = [...(w.abilities||[]), ...extraAbs].map(a=>highlightKeywords(`[${a}]`)).join(" ");
               return `
                 <tr>
                   <td class="py-1.5 px-2 font-semibold">${(() => {
                     const mt = u.statuses?.moveType || "";
                     const isShoot = curPhaseId === "shooting";
                     const abs = (w.abilities || []).join(" ").toLowerCase();
-                    const isRanged = String(w.range || "").toLowerCase() !== "melee";
                     const isAssault = abs.includes("기동 사격") || abs.includes("assault");
                     const isHeavy = abs.includes("중화기") || abs.includes("heavy");
                     let wTag = "";
                     if (isShoot && isRanged) {
-                      if (mt === "advance" && isAssault) {
+                      if (mt === "advance" && u.factionKey === "space_marines" && state.activeDoctrine === "devastator") {
+                        wTag = `<span class="ml-1.5 px-1.5 py-0.5 rounded bg-blue-500/25 border border-blue-400 text-blue-300 text-[10px] font-extrabold">사용가능 (파괴자 교리)</span>`;
+                      } else if (mt === "fallback" && u.factionKey === "space_marines" && state.activeDoctrine === "tactical") {
+                        wTag = `<span class="ml-1.5 px-1.5 py-0.5 rounded bg-blue-500/25 border border-blue-400 text-blue-300 text-[10px] font-extrabold">사용가능 (전술 교리)</span>`;
+                      } else if (mt === "advance" && isAssault) {
                         wTag = `<span class="ml-1.5 px-1.5 py-0.5 rounded bg-emerald-500/25 border border-emerald-400 text-emerald-300 text-[10px] font-extrabold">사용가능</span>`;
                       } else if (mt === "stationary" && isHeavy) {
                         wTag = `<span class="ml-1.5 px-1.5 py-0.5 rounded bg-sky-500/25 border border-sky-400 text-sky-300 text-[10px] font-extrabold">사용가능 (+1명중)</span>`;
                       }
                     }
-                    return `${w.eqCount?`<span class="inline-block mr-1 px-1 py-0.2 rounded bg-amber-500/20 text-amber-300 text-[10px] font-bold">${w.eqCount}x</span>`:''}${u.showEn?escapeHtml(w.enName):escapeHtml(w.name)}${wTag}`;
+                    const bTag = buffTags.length ? `<span class="ml-1.5 px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/60 text-amber-200 text-[10px] font-extrabold">${escapeHtml(buffTags.join(" · "))}</span>` : "";
+                    return `${w.eqCount?`<span class="inline-block mr-1 px-1 py-0.2 rounded bg-amber-500/20 text-amber-300 text-[10px] font-bold">${w.eqCount}x</span>`:''}${u.showEn?escapeHtml(w.enName):escapeHtml(w.name)}${wTag}${bTag}`;
                   })()}</td>
                   <td class="px-1.5 whitespace-nowrap">${w.range}</td>
-                  <td class="px-1.5 font-bold whitespace-nowrap">${w.A}</td>
+                  <td class="px-1.5 font-bold whitespace-nowrap">${fmtStat(w.A, addA)}</td>
                   <td class="px-1.5 whitespace-nowrap">${eff.hitMod&&w.skill!=='-'?w.skill+'('+eff.hitMod+')':w.skill}</td>
-                  <td class="px-1.5 whitespace-nowrap">${w.S}</td>
+                  <td class="px-1.5 whitespace-nowrap">${fmtStat(w.S, addS)}</td>
                   <td class="px-1.5 whitespace-nowrap">${w.AP}</td>
                   <td class="px-1.5 whitespace-nowrap">${w.D}</td>
                   <td class="hidden sm:table-cell px-2">${kwHtml}</td>
@@ -2189,6 +2401,34 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
       </div>
     </div>
   `;
+}
+
+function getStratagemDiscountSource(u, roster = []) {
+  if (!u) return null;
+  const pairing = roster.length ? getUnitPairing(roster, u) : { leader: null, bodyguard: null, role: "solo" };
+  const candidates = [u, pairing.leader, pairing.bodyguard].filter(Boolean);
+  for (const c of candidates) {
+    if (c.activatedState?.ab_rites && c.ritesDiscountUsedRound !== state.battleRound) {
+      return c;
+    }
+  }
+  return null;
+}
+
+function getEffectiveStratagemCost(s, u, roster = []) {
+  const discSrc = getStratagemDiscountSource(u, roster);
+  const effectiveCp = discSrc ? Math.max(0, (s.cp || 0) - 1) : (s.cp || 0);
+  return { effectiveCp, discSrc };
+}
+
+function isStratagemActiveOnUnit(s, u, roster = []) {
+  if (!u || !s) return false;
+  const pairing = roster.length ? getUnitPairing(roster, u) : { leader: null, bodyguard: null, role: "solo" };
+  const candidates = [u, pairing.leader, pairing.bodyguard].filter(Boolean);
+  return candidates.some(c =>
+    (s.buffKey && c.statuses?.[s.buffKey]) ||
+    (c.activeEffects || []).some(e => e.id === s.id)
+  );
 }
 
 function getStratagemTurnInfo(s, phaseId, isOwnTurn) {
@@ -2271,37 +2511,72 @@ function renderPartB() {
   const mySelName = mySel ? getUnitDisplayInfo(state.myRoster, mySel).label : "유닛 선택";
   const oppSelName = oppSel ? getUnitDisplayInfo(state.oppRoster, oppSel).label : "유닛 선택";
 
-  const unitNeedsBSTest = (u) => {
-    const isSingle = u.startingModels === 1;
-    const rem = isSingle ? u.currentWounds : u.currentModels;
-    const tot = isSingle ? u.maxWoundsPerModel : u.startingModels;
-    return isCmdPhase && !u.destroyed && (tot > 1 && rem <= tot / 2) && !u.bsTestedThisRound && !u.statuses.battleShocked;
+  const getUnitPhaseActionMarks = (u, r, t) => {
+    if (!u || u.destroyed) return [];
+    const marks = [];
+    const ds = FACTIONS[u.factionKey]?.datasheets[u.dsKey];
+    const teamIsOwnTurn = state.activeTurn === t;
+    const isRoundStart = curPhase.id === "start" && state.activeTurn === state.firstTurn;
+    const hasWlRule = (FACTIONS[u.factionKey]?.armyRules || []).some(ar => ar.ko.includes("초인적 전략가") || ar.ko.includes("Transhuman Strategist"));
+    if (isRoundStart && u.isWarlord && hasWlRule && (state.warlordCpClaimedRound?.[t] || 0) !== state.battleRound) {
+      marks.push("⚡ 워로드 +1CP");
+    }
+    const pairingU = getUnitPairing(r, u);
+    const checkAbUnits = [u, pairingU.leader, pairingU.bodyguard].filter((x, idx, arr) => x && arr.findIndex(y => y.uid === x.uid) === idx);
+    checkAbUnits.forEach(cu => {
+      const cds = FACTIONS[cu.factionKey]?.datasheets[cu.dsKey];
+      (cds?.activatedAbilities || []).forEach(ab => {
+        if (cu.activatedState?.[ab.id]) return;
+        if (ab.id === "ab_finest" && curPhase.id === "fight") marks.push("⚡ Finest Hour");
+        else if (ab.id === "ab_biggest" && curPhase.id === "fight" && state.waaaghActive) marks.push("⚡ 가장 거대한 몸집");
+        else if (ab.id === "ab_thievin" && curPhase.id === "command" && teamIsOwnTurn) marks.push("⚡ 도둑질 (+1CP)");
+        else if (ab.id === "ab_homer" && curPhase.id === "movement" && !teamIsOwnTurn && cu.inReserves) marks.push("⚡ 텔레포트 호머");
+      });
+    });
+    return [...new Set(marks)];
   };
-  const myBSCount = state.myRoster.filter(unitNeedsBSTest).length;
-  const oppBSCount = state.oppRoster.filter(unitNeedsBSTest).length;
+
+  const unitNeedsBSTest = (u, r) => {
+    return isCmdPhase && !u.destroyed && isUnitBelowHalf(u, r) && !u.bsTestedThisRound && !u.statuses.battleShocked;
+  };
+  const myBSCount = state.myRoster.filter(u => unitNeedsBSTest(u, state.myRoster)).length;
+  const oppBSCount = state.oppRoster.filter(u => unitNeedsBSTest(u, state.oppRoster)).length;
+  const myActionCount = state.myRoster.filter(u => getUnitPhaseActionMarks(u, state.myRoster, "me").length > 0).length;
+  const oppActionCount = state.oppRoster.filter(u => getUnitPhaseActionMarks(u, state.oppRoster, "opp").length > 0).length;
 
   const renderTeamDropdown = (t) => {
     if (!state.unitDropdownOpen[t]) return "";
     const r = t === "me" ? state.myRoster : state.oppRoster;
+    const ddPri = (u) => {
+      if (u.phaseDone?.[curPhase.id]) return 3;
+      if (getUnitPhaseActionMarks(u, r, t).length > 0) return 0;
+      if (unitNeedsBSTest(u, r)) return 1;
+      return 2;
+    };
+    const sortedR = [...r].sort((a, b) => ddPri(a) - ddPri(b));
     return `
       <div class="mt-2 bg-slate-950 border ${t==='me'?'border-blue-500/50':'border-rose-500/50'} rounded-xl p-2 space-y-1 max-h-64 overflow-y-auto shadow-2xl">
-        ${r.map(u => {
+        ${sortedR.map(u => {
           const disp = getUnitDisplayInfo(r, u);
           const pairing = getUnitPairing(r, u);
           const sel = u.uid === state.selectedUnitId[t];
-          const showNeedTest = unitNeedsBSTest(u);
+          const isDone = !!u.phaseDone?.[curPhase.id];
+          const actionMarks = getUnitPhaseActionMarks(u, r, t);
+          const showNeedTest = unitNeedsBSTest(u, r);
           const showShockedMark = !isCmdPhase && u.statuses.battleShocked;
           return `
-            <button onclick="selectUnitFromDropdown('${t}','${u.uid}')" class="w-full text-left px-3 py-2 rounded-lg text-xs flex items-center justify-between gap-2 transition ${sel?(t==='me'?'bg-blue-600 text-white font-bold':'bg-rose-600 text-white font-bold'):'hover:bg-slate-800 text-slate-200'}">
-              <span class="truncate flex items-center gap-1.5 flex-wrap ${showShockedMark ? '!text-amber-300 font-extrabold' : ''}">
-                <span>${showShockedMark ? '⚡ ' : ''}${escapeHtml(disp.label)} (${u.startingModels===1?`W ${u.currentWounds}/${u.maxWoundsPerModel}`:`${u.currentModels}/${u.startingModels}`})</span>
-                ${u.phaseDone?.[curPhase.id] ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/25 border border-emerald-400 text-emerald-300 text-[10px] font-extrabold">✓ 완료</span>' : ''}
-                ${showNeedTest ? '<span class="px-1.5 py-0.5 rounded bg-amber-500/30 border border-amber-400 text-amber-200 text-[10px] font-extrabold vp-blink">⚡ 전투충격 테스트 대상</span>' : ''}
-                ${pairing.role==='leader'?'<span class="text-[10px] text-amber-300">[리더]</span>':''}
-                ${pairing.role==='bodyguard'?'<span class="text-[10px] text-sky-300">[호위]</span>':''}
-                ${u.embarkedInUid?'<span class="text-[10px] text-cyan-300">[탑승]</span>':''}
-                ${(FACTIONS[u.factionKey]?.datasheets[u.dsKey]?.keywords||[]).includes("수송") && r.some(p=>p.embarkedInUid===u.uid)?'<span class="text-[10px] text-cyan-300">[수송 중]</span>':''}
-              </span>
+            <button onclick="selectUnitFromDropdown('${t}','${u.uid}')" class="w-full text-left px-3 py-2 rounded-lg text-xs flex items-center justify-between gap-2 transition ${sel?(t==='me'?'bg-blue-600 text-white font-bold':'bg-rose-600 text-white font-bold'):(isDone?'hover:bg-slate-800/70 text-slate-500':'hover:bg-slate-800 text-slate-200')}">
+              <div class="flex-1 min-w-0 overflow-hidden">
+                <div class="dd-marquee-inner inline-flex items-center gap-1.5 whitespace-nowrap ${showShockedMark ? '!text-amber-300 font-extrabold' : ''}">
+                  <span class="${isDone ? 'line-through text-slate-400/75 opacity-70' : ''}">${showShockedMark ? '⚡ ' : ''}${escapeHtml(disp.label)} (${u.startingModels===1?`W ${u.currentWounds}/${u.maxWoundsPerModel}`:`${u.currentModels}/${u.startingModels}`})</span>
+                  ${actionMarks.map(m => `<span class="px-1.5 py-0.5 rounded bg-amber-500/30 text-amber-200 text-[10px] font-extrabold card-glow-border">${escapeHtml(m)}</span>`).join("")}
+                  ${showNeedTest ? '<span class="px-1.5 py-0.5 rounded bg-amber-500/30 text-amber-200 text-[10px] font-extrabold card-glow-border">⚡ 전투충격 테스트 대상</span>' : ''}
+                  ${pairing.role==='leader'?'<span class="text-[10px] text-amber-300">[리더]</span>':''}
+                  ${pairing.role==='bodyguard'?'<span class="text-[10px] text-sky-300">[호위]</span>':''}
+                  ${u.embarkedInUid?'<span class="text-[10px] text-cyan-300">[탑승]</span>':''}
+                  ${(FACTIONS[u.factionKey]?.datasheets[u.dsKey]?.keywords||[]).includes("수송") && r.some(p=>p.embarkedInUid===u.uid)?'<span class="text-[10px] text-cyan-300">[수송 중]</span>':''}
+                </div>
+              </div>
               <span class="flex items-center gap-1 shrink-0 text-[10px]">
                 ${u.inReserves?'<span class="px-1.5 py-0.5 rounded bg-purple-600/40 text-purple-200">예비대</span>':''}
                 ${u.statuses.battleShocked?'<span class="px-1.5 py-0.5 rounded bg-amber-500/30 text-amber-200">⚡충격</span>':''}
@@ -2318,9 +2593,9 @@ function renderPartB() {
     <div class="bg-[#111827] border border-slate-800 rounded-2xl p-3.5 space-y-2.5">
 
 
-      <!-- Phase Stepper -->
-      <div class="flex items-center gap-1.5 overflow-x-auto pb-1">
-        ${PHASES.map((p,i)=>`<button onclick="setPhase(${i})" class="px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap ${state.phaseIdx===i?'bg-amber-500 text-slate-950':'bg-slate-900 text-slate-400 hover:bg-slate-800'}">${p.ko}</button>`).join("")}
+      <!-- Phase Stepper (Single Line Mobile + Desktop) -->
+      <div class="flex flex-nowrap items-center justify-between sm:justify-center gap-0.5 sm:gap-1.5 overflow-x-auto no-scrollbar bg-slate-950/90 border border-slate-700/80 rounded-xl p-1 sm:p-1.5 shadow-inner">
+        ${PHASES.map((p,i)=>`<button onclick="setPhase(${i})" class="flex-1 sm:flex-none text-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-xs tracking-tighter sm:tracking-normal whitespace-nowrap shrink-0 transition ${state.phaseIdx===i?'bg-gradient-to-b from-amber-400 to-amber-500 text-slate-950 font-black border border-amber-200 shadow-md shadow-amber-500/25':'bg-slate-900/90 border border-slate-800 text-slate-300 font-bold hover:bg-slate-800 hover:border-slate-600'}">${p.ko}</button>`).join("")}
       </div>
 
       <!-- Command Phase Order OR Action List Slim Button -->
@@ -2353,7 +2628,10 @@ function renderPartB() {
 
             if (curPhase.id === "shooting" && mt) {
               if (mt === "advance") {
-                if (act.shootRole === "assault") {
+                if (unit?.factionKey === "space_marines" && state.activeDoctrine === "devastator" && act.shootRole === "standard") {
+                  cardAccent = "border-blue-400 bg-blue-950/25";
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-blue-500/25 border border-blue-400 text-blue-200 text-[9px] font-extrabold">데바 교리 활성 · 전진 후 사격 가능</span>';
+                } else if (act.shootRole === "assault") {
                   cardAccent = "border-emerald-400 bg-emerald-950/25";
                   phaseNote = '<span class="px-1.5 py-0.5 rounded bg-emerald-500/25 border border-emerald-400 text-emerald-200 text-[9px] font-extrabold">급속 이동 상태 · 사용 가능</span>';
                 } else if (act.shootRole === "action") {
@@ -2365,7 +2643,12 @@ function renderPartB() {
                 cardAccent = "border-sky-400 bg-sky-950/25";
                 phaseNote = '<span class="px-1.5 py-0.5 rounded bg-sky-500/25 border border-sky-400 text-sky-200 text-[9px] font-extrabold">고정 이동 상태 · [중화기] +1 명중</span>';
               } else if (mt === "fallback") {
-                phaseNote = '<span class="px-1.5 py-0.5 rounded bg-rose-500/20 border border-rose-400/60 text-rose-200 text-[9px] font-bold">주의 : 후퇴 이동 상태 (사격/행동 불가)</span>';
+                if (unit?.factionKey === "space_marines" && state.activeDoctrine === "tactical" && act.shootRole !== "action") {
+                  cardAccent = "border-blue-400 bg-blue-950/25";
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-blue-500/25 border border-blue-400 text-blue-200 text-[9px] font-extrabold">택티컬 교리 활성 · 후퇴 후 사격 가능</span>';
+                } else {
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-rose-500/20 border border-rose-400/60 text-rose-200 text-[9px] font-bold">주의 : 후퇴 이동 상태 (사격/행동 불가)</span>';
+                }
               } else if (mt === "embark") {
                 phaseNote = '<span class="px-1.5 py-0.5 rounded bg-cyan-500/20 border border-cyan-400/60 text-cyan-200 text-[9px] font-bold">주의 : 수송기 탑승 중</span>';
               } else if (mt === "disembark_normal" || mt === "disembark_moved") {
@@ -2373,9 +2656,19 @@ function renderPartB() {
               }
             } else if (curPhase.id === "charge" && act.chargeRole === "declare" && mt) {
               if (mt === "advance") {
-                phaseNote = '<span class="px-1.5 py-0.5 rounded bg-amber-500/25 border border-amber-400 text-amber-200 text-[9px] font-extrabold">주의 : 급속 이동 상태</span>';
+                if (unit?.factionKey === "space_marines" && state.activeDoctrine === "assault") {
+                  cardAccent = "border-blue-400 bg-blue-950/25";
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-blue-500/25 border border-blue-400 text-blue-200 text-[9px] font-extrabold">강습 교리 활성 · 전진 후 돌격 가능</span>';
+                } else {
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-amber-500/25 border border-amber-400 text-amber-200 text-[9px] font-extrabold">주의 : 급속 이동 상태</span>';
+                }
               } else if (mt === "fallback") {
-                phaseNote = '<span class="px-1.5 py-0.5 rounded bg-rose-500/25 border border-rose-400 text-rose-200 text-[9px] font-extrabold">주의 : 후퇴 이동 상태 (돌격 불가)</span>';
+                if (unit?.factionKey === "space_marines" && state.activeDoctrine === "tactical") {
+                  cardAccent = "border-blue-400 bg-blue-950/25";
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-blue-500/25 border border-blue-400 text-blue-200 text-[9px] font-extrabold">택티컬 교리 활성 · 후퇴 후 돌격 가능</span>';
+                } else {
+                  phaseNote = '<span class="px-1.5 py-0.5 rounded bg-rose-500/25 border border-rose-400 text-rose-200 text-[9px] font-extrabold">주의 : 후퇴 이동 상태 (돌격 불가)</span>';
+                }
               } else if (mt === "disembark_moved") {
                 phaseNote = '<span class="px-1.5 py-0.5 rounded bg-amber-500/25 border border-amber-400 text-amber-200 text-[9px] font-extrabold">주의 : 수송기 이동 후 하차 (돌격 불가)</span>';
               } else if (mt === "disembark_normal") {
@@ -2435,6 +2728,7 @@ function renderPartB() {
           const selU = isM ? mySel : oppSel;
           const selN = isM ? mySelName : oppSelName;
           const bsCnt = isM ? myBSCount : oppBSCount;
+          const actCnt = isM ? myActionCount : oppActionCount;
           const activeCls = state.viewTeam === t
             ? (isM ? "bg-blue-600/20 border-blue-500 text-white" : "bg-rose-600/20 border-rose-500 text-white")
             : (isM ? "bg-slate-900 border-slate-700 text-slate-300 hover:border-blue-500/50" : "bg-slate-900 border-slate-700 text-slate-300 hover:border-rose-500/50");
@@ -2445,13 +2739,14 @@ function renderPartB() {
                   <div class="min-w-0">
                     <div class="flex items-center gap-1.5 flex-wrap">
                       <span class="text-xs sm:text-sm font-extrabold ${isM?'text-blue-400':'text-rose-400'}">${isM?'내 팀 유닛 선택':'상대 팀 유닛 선택'}</span>
-                      ${bsCnt > 0 ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/30 border border-amber-400 text-amber-200 text-[10px] font-extrabold vp-blink">⚡ 테스트 ${bsCnt}</span>` : ''}
+                      ${actCnt > 0 ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/30 text-amber-200 text-[10px] font-extrabold card-glow-border">⚡ 액션 ${actCnt}</span>` : ''}
+                      ${bsCnt > 0 ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/30 text-amber-200 text-[10px] font-extrabold card-glow-border">⚡ 테스트 ${bsCnt}</span>` : ''}
                     </div>
                     <div class="text-[11px] text-slate-200 truncate">${escapeHtml(selN)}</div>
                   </div>
                   <i data-lucide="${state.unitDropdownOpen[t]?'chevron-up':'chevron-down'}" class="w-4 h-4 shrink-0 ${isM?'text-blue-300':'text-rose-300'}"></i>
                 </button>
-                ${selU ? `<button type="button" onclick="toggleUnitPhaseDone('${t}','${selU.uid}','${curPhase.id}')" class="w-11 sm:w-12 shrink-0 rounded-xl border-2 flex flex-col items-center justify-center text-[10px] font-extrabold transition ${selU.phaseDone?.[curPhase.id]?'bg-emerald-500/25 border-emerald-400 text-emerald-300':'bg-slate-900 border-slate-700 text-slate-400 hover:border-slate-500'}" title="현재 페이즈 행동 완료 체크"><span>${selU.phaseDone?.[curPhase.id]?'✓':'○'}</span><span>완료</span></button>` : ''}
+
               </div>
               ${renderTeamDropdown(t)}
             </div>
@@ -2504,6 +2799,7 @@ function renderPartB() {
   const fac = FACTIONS[facKey];
   const det = fac.detachments[detKey] || Object.values(fac.detachments)[0];
   const isOwnTurn = state.activeTurn === state.viewTeam;
+  const isAttachedShocked = !!(unit.statuses?.battleShocked || pairing.leader?.statuses?.battleShocked || pairing.bodyguard?.statuses?.battleShocked);
   const detStratsMap = new Map();
   getTeamDetachments(state.viewTeam).forEach(d => {
     (d.stratagems || []).forEach(s => { if (!detStratsMap.has(s.id)) detStratsMap.set(s.id, s); });
@@ -2514,8 +2810,21 @@ function renderPartB() {
   ];
   const phaseStrats = allStrats
     .filter(s => s.phases.includes(curPhase.id))
-    .map(s => ({ ...s, _turnInfo: getStratagemTurnInfo(s, curPhase.id, isOwnTurn) }))
-    .sort((a, b) => Number(b._turnInfo.usableNow) - Number(a._turnInfo.usableNow));
+    .map(s => {
+      const ti = getStratagemTurnInfo(s, curPhase.id, isOwnTurn);
+      const blocked = isAttachedShocked && !s.allowBattleShocked;
+      const isBreakin = s.id === "ork_breakin_heads";
+      const condUnneeded = isBreakin && !isAttachedShocked;
+      const activeTeamHasBSTarget = curPhase.id === "command" && isOwnTurn && roster.some(x => unitNeedsBSTest(x, roster));
+      const shouldGlow = s.id === "insane_bravery" && activeTeamHasBSTarget && ti.usableNow && !blocked;
+      const isStratActive = isStratagemActiveOnUnit(s, unit, roster);
+      const costInfo = getEffectiveStratagemCost(s, unit, roster);
+      return { ...s, _turnInfo: ti, _blocked: blocked, _condUnneeded: condUnneeded, _shouldBlink: shouldGlow, _isActive: isStratActive, _costInfo: costInfo };
+    })
+    .sort((a, b) => {
+      const score = (x) => (x._shouldBlink ? 4 : 0) + (x._isActive ? 3 : 0) + (!x._blocked && !x._condUnneeded && x._turnInfo.usableNow ? 2 : 0) + (!x._blocked ? 1 : 0);
+      return score(b) - score(a);
+    });
   const leaderEnhObj = (pairing.role === "bodyguard" && pairing.leader?.enhancement) ? getEnhancementObj(pairing.leader.factionKey, detKey, pairing.leader.enhancement) : null;
 
   const splitPanels = `
@@ -2530,26 +2839,54 @@ function renderPartB() {
           <div class="${state.collapse.faction?'hidden':'space-y-3'}">
             <div class="bg-slate-900/70 border border-amber-500/30 rounded-xl p-2.5 space-y-2">
               <div class="text-[11px] font-extrabold text-amber-300">${fac.ko} 팩션 룰 · ${getTeamDetachments(state.viewTeam).map(d=>d.ko).join(" / ")}</div>
-              ${(fac.armyRules || []).map(ar => `
-                <details class="bg-slate-950/90 border border-slate-800 rounded-lg p-2">
+              ${(fac.armyRules || []).filter(ar => !ar.ko.includes("스페이스 마린 챕터")).map(ar => {
+                const isWlRule = ar.ko.includes("초인적 전략가") || ar.ko.includes("Transhuman Strategist");
+                const isDocRule = ar.ko.includes("전투 교리") || ar.ko.includes("Combat Doctrines");
+                const livingWl = roster.find(x => x.isWarlord && !x.destroyed);
+                const isRoundStart = curPhase.id === "start" && state.activeTurn === state.firstTurn;
+                const wlClaimed = (state.warlordCpClaimedRound?.[state.viewTeam] || 0) === state.battleRound;
+                const wlReady = isWlRule && !!livingWl && isRoundStart && !wlClaimed;
+                const docNeedsPick = isDocRule && facKey === "space_marines" && curPhase.id === "command" && isOwnTurn && !state.activeDoctrine && (!state.doctrineUsed.assault || !state.doctrineUsed.devastator || !state.doctrineUsed.tactical);
+                const arBlink = wlReady || docNeedsPick;
+                const docActiveSoft = !arBlink && isDocRule && facKey === "space_marines" && !!state.activeDoctrine;
+                return `
+                <details ${arBlink ? 'open' : ''} class="bg-slate-950/90 border ${arBlink ? 'card-glow-border' : (docActiveSoft ? 'card-soft-blink' : 'border-slate-800')} rounded-lg p-2">
                   <summary class="cursor-pointer list-none">
-                    <div class="text-xs font-bold text-white">${ar.ko}</div>
+                    <div class="flex items-center justify-between gap-1.5">
+                      <div class="text-xs font-bold text-white">${ar.ko}</div>
+                      ${wlReady ? '<span class="px-1.5 py-0.5 rounded bg-amber-500/30 text-amber-200 text-[10px] font-extrabold">워로드 +1 CP 타이밍</span>' : ''}
+                      ${docNeedsPick ? '<span class="px-1.5 py-0.5 rounded bg-blue-500/30 text-blue-200 text-[10px] font-extrabold">교리 선택 타이밍</span>' : ''}
+                    </div>
                     ${ar.summary ? `<div class="text-[11px] text-amber-200/80 mt-0.5">${escapeHtml(ar.summary)}</div>` : ''}
                   </summary>
+                  ${isWlRule ? `
+                    <div class="mt-2">
+                      ${livingWl ? `
+                        <button type="button" ${wlReady ? '' : 'disabled'} onclick="claimWarlordCP('${state.viewTeam}')" class="w-full py-1.5 rounded-lg text-xs font-extrabold border transition ${wlReady ? 'bg-amber-500 hover:bg-amber-400 text-slate-950 border-amber-300' : (wlClaimed && isRoundStart ? 'bg-slate-800 text-emerald-300 border-emerald-500/40' : 'bg-slate-900 text-slate-500 border-slate-800 cursor-not-allowed')}">
+                          ${wlReady ? `+1 CP 수급 (${escapeHtml(livingWl.name)} 워로드)` : (wlClaimed && isRoundStart ? `R${state.battleRound} 워로드 +1 CP 수급 완료 ✓` : '배틀 라운드 시작(선턴 턴 시작) 시 활성화')}
+                        </button>
+                      ` : `<div class="text-[11px] text-rose-400 font-bold">전장에 생존한 워로드가 없어 +1 CP 수급 불가</div>`}
+                    </div>
+                  ` : ''}
                   <p class="text-[11px] text-slate-300 mt-1.5 leading-relaxed">${highlightKeywords(ar.desc)}</p>
                   <p class="text-[10px] text-slate-400 italic mt-1.5 bg-slate-900/60 p-1.5 rounded leading-relaxed">${escapeHtml(ar.enDesc).replace(/\n/g, "<br>")}</p>
                 </details>
-              `).join("")}
-              ${getTeamDetachments(state.viewTeam).map(d => `
-                <details class="bg-slate-950/90 border border-slate-800 rounded-lg p-2">
+              `;}).join("")}
+              ${getTeamDetachments(state.viewTeam).map(d => {
+                const detActiveBlink = (d.id === "war_horde" && curPhase.id === "fight");
+                return `
+                <details ${detActiveBlink ? 'open' : ''} class="bg-slate-950/90 border ${detActiveBlink ? 'card-glow-emerald' : 'border-slate-800'} rounded-lg p-2">
                   <summary class="cursor-pointer list-none">
-                    <div class="text-xs font-bold text-sky-300">${d.ko} — ${d.ruleKo}</div>
+                    <div class="flex items-center justify-between gap-1.5">
+                      <div class="text-xs font-bold text-sky-300">${d.ko} — ${d.ruleKo}</div>
+                      ${detActiveBlink ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/25 border border-emerald-400 text-emerald-200 text-[10px] font-extrabold shrink-0">백병전 자동 적용 중!</span>' : ''}
+                    </div>
                     <div class="text-[11px] text-amber-200/80 mt-0.5">${escapeHtml(d.ruleSummary || d.ruleDesc.split("\n")[0])}</div>
                   </summary>
                   <p class="text-[11px] text-slate-300 mt-1.5 leading-relaxed">${highlightKeywords(d.ruleDesc)}</p>
                   <p class="text-[10px] text-slate-400 italic mt-1.5 bg-slate-900/60 p-1.5 rounded leading-relaxed">${escapeHtml(d.ruleEnDesc).replace(/\n/g, "<br>")}</p>
                 </details>
-              `).join("")}
+              `;}).join("")}
 
               ${facKey === "space_marines" ? `
                 <div class="pt-1">
@@ -2558,18 +2895,19 @@ function renderPartB() {
                     <span class="px-1.5 py-0.5 rounded border font-bold ${isOwnTurn?'bg-emerald-500/20 text-emerald-300 border-emerald-500/40':'bg-slate-800 text-slate-400 border-slate-700'}">${isOwnTurn?'내 턴 지휘 선택 가능':'상대 턴 (선언은 내 턴)'}</span>
                   </div>
                   <div class="grid grid-cols-3 gap-1.5">
-                    ${["assault","devastator","tactical"].map(d => {
-                      const l = { assault:"강습 교리", devastator:"데바 교리", tactical:"택티컬 교리" }[d];
+                    ${["devastator","tactical","assault"].map(d => {
+                      const l = { devastator:"파괴자 (Devastator)", tactical:"전술 (Tactical)", assault:"강습 (Assault)" }[d];
                       const isAct = state.activeDoctrine === d;
                       const isUsed = state.doctrineUsed[d] && !isAct;
-                      return `<button onclick="toggleDoctrine('${d}')" ${isUsed?'disabled':''} class="py-1.5 rounded-lg text-[11px] font-bold ${isAct?'bg-blue-600 text-white ring-2 ring-blue-300':(isUsed?'bg-slate-950 text-slate-600':'bg-slate-800 hover:bg-slate-700 text-slate-200')}">${isAct?l+' (취소)':l}</button>`;
+                      const docBlinkBtn = curPhase.id === "command" && isOwnTurn && !state.activeDoctrine && !isUsed;
+                      return `<button onclick="toggleDoctrine('${d}')" ${isUsed?'disabled':''} class="py-1.5 px-1 rounded-lg text-[10px] sm:text-[11px] font-bold ${isAct?'bg-blue-600 text-white ring-2 ring-blue-300 card-soft-blink':(isUsed?'bg-slate-950 text-slate-600':(docBlinkBtn?'bg-blue-500/25 text-blue-200 card-glow-border':'bg-slate-800 hover:bg-slate-700 text-slate-200'))}">${isAct?l+' (취소)':l}</button>`;
                     }).join("")}
                   </div>
                 </div>
               ` : `
                 <div class="pt-1 space-y-1">
                   <div class="flex justify-end"><span class="text-[10px] px-1.5 py-0.5 rounded border font-bold ${isOwnTurn?'bg-emerald-500/20 text-emerald-300 border-emerald-500/40':'bg-slate-800 text-slate-400 border-slate-700'}">${isOwnTurn?'내 턴 선언 가능':'상대 턴 (선언은 내 턴)'}</span></div>
-                  <button onclick="toggleWaaagh()" ${state.waaaghUsed && !state.waaaghActive ? 'disabled' : ''} class="w-full py-1.5 rounded-lg text-xs font-bold ${state.waaaghActive?'bg-emerald-600 text-slate-950 ring-2 ring-emerald-300':(state.waaaghUsed?'bg-slate-950 text-slate-600':'bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40')}">
+                  <button onclick="toggleWaaagh()" ${state.waaaghUsed && !state.waaaghActive ? 'disabled' : ''} class="w-full py-1.5 rounded-lg text-xs font-bold ${state.waaaghActive?'bg-emerald-600 text-slate-950 ring-2 ring-emerald-300 card-soft-blink':(state.waaaghUsed?'bg-slate-950 text-slate-600':'bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40')}">
                     ${state.waaaghActive ? '와아아아! 활성 중 (클릭 시 취소)' : (state.waaaghUsed ? '와아아아! 사용 완료' : '와아아아! 선언 (활성화)')}
                   </button>
                 </div>
@@ -2582,8 +2920,14 @@ function renderPartB() {
                 const isOn = !!unit.activatedState[ab.id];
                 const badge = ab.resetType==="round" ? "라운드당 1회 (다음 라운드 OFF)" : "전투당 1회 (영구 소모)";
                 const abTurn = getAbilityTurnInfo(ab, curPhase.id, isOwnTurn);
+                const isFinest = ab.id === "ab_finest";
+                const isBiggest = ab.id === "ab_biggest";
+                const isThievin = ab.id === "ab_thievin";
+                const isHomer = ab.id === "ab_homer";
+                const condBlink = !isOn && ((isFinest && curPhase.id === "fight") || (isBiggest && curPhase.id === "fight" && state.waaaghActive) || (isThievin && curPhase.id === "command" && isOwnTurn) || (isHomer && curPhase.id === "movement" && !isOwnTurn && unit.inReserves));
+                const abDisabled = !isOn && ((isFinest && curPhase.id !== "fight") || (isBiggest && (!state.waaaghActive || curPhase.id !== "fight")));
                 return `
-                  <div class="bg-slate-900/90 border ${isOn?'border-amber-500/60':'border-slate-800'} rounded-xl p-2.5 space-y-1.5 ${!abTurn.usableNow && !isOn ? 'opacity-65' : ''}">
+                  <div class="bg-slate-900/90 border ${condBlink ? 'card-glow-border' : (isOn && (ab.resetType==='round' || isActivatedAbilityActiveNow(unit, ab.id)) ? 'card-soft-blink' : (isOn?'border-amber-500/60':'border-slate-800'))} rounded-xl p-2.5 space-y-1.5 ${(!abTurn.usableNow || abDisabled) && !isOn ? 'opacity-60' : ''}">
                     <div class="flex items-center justify-between gap-2">
                       <div class="space-y-1">
                         <div class="text-xs font-bold text-white">${ab.ko}</div>
@@ -2592,7 +2936,7 @@ function renderPartB() {
                           <span class="text-[10px] px-1.5 py-0.5 rounded border font-bold ${abTurn.badgeClass}">${abTurn.badgeText}</span>
                         </div>
                       </div>
-                      <button onclick="toggleActivatedAbility('${unit.uid}','${ab.id}')" class="px-3 py-1 rounded-lg text-xs font-extrabold ${isOn?(ab.resetType==='battle'?'bg-slate-800 text-rose-300':'bg-amber-500 text-slate-950'):'bg-emerald-600 text-white'}">${isOn?(ab.resetType==='battle'?'사용 완료':'활성화 ON'):'활성화'}</button>
+                      <button type="button" ${abDisabled ? 'disabled' : ''} onclick="toggleActivatedAbility('${unit.uid}','${ab.id}')" class="px-3 py-1 rounded-lg text-xs font-extrabold ${isOn?(ab.resetType==='battle'?'bg-slate-800 text-rose-300':'bg-amber-500 text-slate-950'):(abDisabled?'bg-slate-800 text-slate-500 cursor-not-allowed':'bg-emerald-600 text-white')}">${isOn?(ab.resetType==='battle'?'사용 완료':(ab.id==='ab_rites' && unit.ritesDiscountUsedRound===state.battleRound?'할인 적용됨 ✓':'활성화 ON')):(abDisabled?'조건 미충족':'활성화')}</button>
                     </div>
                     <details class="text-[11px] text-slate-300">
                       <summary class="cursor-pointer text-amber-400">상세 규칙 &amp; 원문</summary>
@@ -2615,18 +2959,29 @@ function renderPartB() {
             ${phaseStrats.length === 0 ? `<p class="text-[11px] text-slate-400 py-2 text-center">${curPhase.ko} 페이즈에 해당하는 스트라타젬이 없습니다.</p>` : ''}
             ${phaseStrats.map(s => {
               const ti = s._turnInfo;
-              const blocked = unit.statuses.battleShocked && !s.allowBattleShocked;
-              const dimmed = blocked || !ti.usableNow;
+              const blocked = s._blocked;
+              const condUnneeded = s._condUnneeded;
+              const shouldBlink = s._shouldBlink;
+              const isStratActive = s._isActive;
+              const effCp = s._costInfo?.effectiveCp ?? s.cp;
+              const hasDisc = !!s._costInfo?.discSrc && effCp < s.cp;
+              const dimmed = !isStratActive && (blocked || condUnneeded || !ti.usableNow);
               const tag = s.isFaction
                 ? `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/40 text-[10px] font-extrabold shrink-0">[팩션]</span>`
                 : `<span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[10px] font-extrabold shrink-0">[공용]</span>`;
-              const turnTag = `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 ${ti.badgeClass}">${ti.badgeText}</span>`;
+              const turnTag = blocked
+                ? `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 bg-rose-500/20 text-rose-300 border-rose-500/40">전투충격 불가</span>`
+                : (condUnneeded ? `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 bg-slate-800 text-slate-400 border-slate-700">전투충격 시 사용</span>` : `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 ${ti.badgeClass}">${ti.badgeText}</span>`);
+              const cpBadge = hasDisc
+                ? `<span class="text-emerald-300 font-extrabold">(<span class="line-through text-slate-500">${s.cp}</span>→${effCp}CP · 의식 -1)</span>`
+                : `<span class="text-amber-400">(${s.cp}CP)</span>`;
+              const activeBadge = isStratActive ? `<span class="px-1.5 py-0.5 rounded bg-amber-500/25 border border-amber-400 text-amber-200 text-[10px] font-extrabold">지속 중</span>` : '';
               return `
-                <details class="bg-slate-900/80 border ${ti.usableNow && !blocked ? 'border-slate-700' : 'border-slate-800/80'} rounded-xl p-2.5 ${dimmed?'opacity-50':''}">
+                <details class="bg-slate-900/80 border ${isStratActive ? 'card-soft-blink' : (shouldBlink ? 'card-glow-border' : (ti.usableNow && !blocked && !condUnneeded ? 'border-slate-700' : 'border-slate-800/80'))} rounded-xl p-2.5 ${blocked ? 'opacity-40 grayscale' : (dimmed ? 'opacity-50' : '')}">
                   <summary class="cursor-pointer list-none space-y-1">
                     <div class="flex items-center justify-between gap-2 text-xs font-bold text-white">
-                      <span class="flex items-center gap-1.5 flex-wrap">${tag} ${turnTag} <span>${s.ko}</span> <span class="text-amber-400">(${s.cp}CP)</span></span>
-                      <button type="button" ${blocked?'disabled':''} onclick="event.preventDefault(); applyStratagem('${unit.uid}','${s.id}')" class="px-2 py-0.5 rounded text-[11px] font-bold shrink-0 ${blocked?'bg-slate-800 text-slate-500':(!ti.usableNow?'bg-slate-700 text-slate-300':'bg-amber-500 text-slate-950')}">${blocked?'불가':(!ti.usableNow?'참고':'발동')}</button>
+                      <span class="flex items-center gap-1.5 flex-wrap">${tag} ${turnTag} ${activeBadge} <span>${s.ko}</span> ${cpBadge}</span>
+                      <button type="button" ${blocked?'disabled':''} onclick="event.preventDefault(); applyStratagem('${unit.uid}','${s.id}')" class="px-2 py-0.5 rounded text-[11px] font-bold shrink-0 ${blocked?'bg-slate-800 text-slate-500 cursor-not-allowed':(isStratActive?'bg-rose-600/80 text-white hover:bg-rose-500':(!ti.usableNow||condUnneeded?'bg-slate-700 text-slate-300':'bg-amber-500 text-slate-950'))}">${blocked?'불가':(isStratActive?'해제':(!ti.usableNow||condUnneeded?'참고':'발동'))}</button>
                     </div>
                     <p class="text-[11px] text-slate-400">${escapeHtml(s.short || s.effect)}</p>
                   </summary>
@@ -2661,7 +3016,12 @@ function renderPartB() {
     </div>
   `;
 
-  container.innerHTML = topBar + unitCardSection + splitPanels;
+  const slideCls = window._unitSlideDir === "next" ? "unit-slide-next" : (window._unitSlideDir === "prev" ? "unit-slide-prev" : "");
+  const wrappedUnitCard = `<div id="partb-unit-card-wrap" class="${slideCls}">${unitCardSection}</div>`;
+  container.innerHTML = topBar + wrappedUnitCard + splitPanels;
+  window._unitSlideDir = "";
+  initDropdownMarquee();
+  updateFloatingCompleteBtn();
   updateTopScoreAlerts();
   lucide.createIcons();
 }
@@ -2869,31 +3229,80 @@ function toggleActiveTurnFromHeader() {
   if (state.mainTab === "B") renderPartB();
 }
 
+function refreshCPPopoverValues() {
+  const meEl = document.getElementById("cp-pop-me");
+  const oppEl = document.getElementById("cp-pop-opp");
+  if (meEl) meEl.textContent = state.myCP;
+  if (oppEl) oppEl.textContent = state.oppCP;
+}
+
 function openCPPopover(ev) {
   showPopover(ev, `CP 계산기 <span class="text-xs font-normal text-slate-400">(지휘 포인트)</span>`, `
     <div class="grid grid-cols-2 gap-2">
       <div class="bg-blue-950/40 border border-blue-500/30 rounded-xl p-2.5 text-center space-y-1.5">
         <div class="text-[11px] font-bold text-blue-300">내 CP</div>
         <div class="flex items-center justify-center gap-2">
-          <button onclick="adjCP('me',-1); openCPPopover();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">-</button>
-          <span class="text-lg font-black text-white w-6 text-center">${state.myCP}</span>
-          <button onclick="adjCP('me',1); openCPPopover();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">+</button>
+          <button type="button" onclick="event.stopPropagation(); adjCP('me',-1); refreshCPPopoverValues();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">-</button>
+          <span id="cp-pop-me" class="text-lg font-black text-white w-6 text-center">${state.myCP}</span>
+          <button type="button" onclick="event.stopPropagation(); adjCP('me',1); refreshCPPopoverValues();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">+</button>
         </div>
       </div>
-      <div class="bg-emerald-950/40 border border-emerald-500/30 rounded-xl p-2.5 text-center space-y-1.5">
+      <div class="bg-rose-950/40 border border-rose-500/30 rounded-xl p-2.5 text-center space-y-1.5">
         <div class="text-[11px] font-bold text-rose-300">상대 CP</div>
         <div class="flex items-center justify-center gap-2">
-          <button onclick="adjCP('opp',-1); openCPPopover();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">-</button>
-          <span class="text-lg font-black text-white w-6 text-center">${state.oppCP}</span>
-          <button onclick="adjCP('opp',1); openCPPopover();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">+</button>
+          <button type="button" onclick="event.stopPropagation(); adjCP('opp',-1); refreshCPPopoverValues();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">-</button>
+          <span id="cp-pop-opp" class="text-lg font-black text-white w-6 text-center">${state.oppCP}</span>
+          <button type="button" onclick="event.stopPropagation(); adjCP('opp',1); refreshCPPopoverValues();" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 font-bold text-sm">+</button>
         </div>
       </div>
     </div>
-    <button onclick="claimCommandCP(); openCPPopover();" class="w-full py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs">지휘 페이즈 양측 +1 CP 수급</button>
+    <button type="button" onclick="event.stopPropagation(); claimCommandCP(); refreshCPPopoverValues();" class="w-full py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs">지휘 페이즈 양측 +1 CP 수급</button>
   `);
 }
 
 window._statReasonsMap = {};
+function openUnitTagsPopover(ev, team, uid) {
+  const roster = team === "me" ? state.myRoster : state.oppRoster;
+  const u = roster.find(x => x.uid === uid) || findUnit(uid);
+  if (!u) return;
+  const eff = computeUnitState(u, roster);
+  const detKey = team === "me" ? state.myDetachment : state.oppDetachment;
+  const enhObj = u.enhancement ? getEnhancementObj(u.factionKey, detKey, u.enhancement) : null;
+  const kws = eff.ds?.keywords || [];
+  const statusList = [];
+  if (u.statuses?.moveType) statusList.push(MOVE_TYPE_LABELS[u.statuses.moveType] || u.statuses.moveType);
+  if (u.statuses?.cover) statusList.push("엄폐 (적 BS -1)");
+  if (u.statuses?.battleShocked) statusList.push("전투충격 (OC '-')");
+  if (u.statuses?.hitMinus1) statusList.push("명중 -1");
+  if (u.statuses?.aoc) statusList.push("경멸의 갑주 (AP 1 악화)");
+  if (u.inReserves) statusList.push("전략 예비대 대기 중");
+
+  const body = `
+    <div class="space-y-2.5 text-xs">
+      <div>
+        <div class="text-[11px] font-bold text-slate-400 mb-1">유닛 키워드</div>
+        <div class="flex flex-wrap gap-1">${kws.length ? kws.map(k => `<span class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-200 text-[11px]">${escapeHtml(k)}</span>`).join("") : '<span class="text-slate-500">없음</span>'}</div>
+      </div>
+      ${u.enhancement ? `
+        <div class="bg-sky-500/10 border border-sky-500/40 rounded-lg p-2 space-y-1">
+          <div class="font-bold text-sky-300">인핸스먼트: ${escapeHtml(u.enhancement)}</div>
+          ${enhObj ? `<div class="text-[11px] text-slate-200 leading-relaxed">${escapeHtml(enhObj.desc)}</div>` : ''}
+        </div>
+      ` : ''}
+      ${(statusList.length || (u.activeEffects||[]).length) ? `
+        <div>
+          <div class="text-[11px] font-bold text-amber-300 mb-1">적용된 상태 &amp; 효과</div>
+          <div class="space-y-1">
+            ${statusList.map(st => `<div class="px-2 py-1 rounded bg-slate-800/80 border border-slate-700 text-slate-200 text-[11px]">• ${escapeHtml(st)}</div>`).join("")}
+            ${(u.activeEffects||[]).map(e => `<div class="px-2 py-1 rounded bg-amber-500/15 border border-amber-500/40 text-amber-200 text-[11px]"><strong>${escapeHtml(e.name)}</strong>: ${escapeHtml(e.desc)}</div>`).join("")}
+          </div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+  showPopover(ev, `${escapeHtml(u.name)} <span class="text-xs font-normal text-slate-400">태그 &amp; 효과</span>`, body);
+}
+
 function openStatReasonPopover(ev, uid, statLabel) {
   const reasons = window._statReasonsMap[`${uid}_${statLabel}`] || [];
   showPopover(ev, `${statLabel} 능력치 변동 내역`, `
@@ -3446,6 +3855,7 @@ function selectUnitFromDropdown(team, uid) {
   state.viewTeam = team;
   state.selectedUnitId[team] = uid;
   state.unitDropdownOpen[team] = false;
+  window._justFinishedAll = false;
   saveState(); renderPartB();
 }
 function claimCommandCP() {
@@ -3492,7 +3902,18 @@ function changeRound(d) {
   saveState(); renderPartB();
 }
 function adjCP(t,d) { if(t==="me") state.myCP=Math.max(0,state.myCP+d); else state.oppCP=Math.max(0,state.oppCP+d); saveState(); renderPartB(); }
-function setPhase(i) { state.phaseIdx=i; saveState(); renderPartB(); }
+function setPhase(i) {
+  if (state.phaseIdx !== i) {
+    [...state.myRoster, ...state.oppRoster].forEach(u => {
+      u.activeEffects = (u.activeEffects || []).filter(e => e.duration !== "phase");
+      u.statuses.aoc = false;
+    });
+  }
+  window._justFinishedAll = false;
+  state.phaseIdx = i;
+  saveState();
+  renderPartB();
+}
 function nextPhase() {
   if (state.phaseIdx < PHASES.length - 1) {
     setPhase(state.phaseIdx + 1);
@@ -3510,6 +3931,7 @@ function nextPhase() {
         u.statuses.battleShocked = false;
         u.bsTestedThisRound = false;
         const ds = FACTIONS[u.factionKey]?.datasheets[u.dsKey];
+        delete u.ritesDiscountUsedRound;
         (ds?.activatedAbilities || []).forEach(ab => { if (ab.resetType === "round") delete u.activatedState[ab.id]; });
       });
     }
@@ -3521,6 +3943,7 @@ function nextPhase() {
     u.statuses.moveType = "";
     u.phaseDone = {};
   });
+  window._justFinishedAll = false;
   state.phaseIdx = 0;
   saveState();
   renderPartB();
@@ -3548,6 +3971,116 @@ function setUnitMoveType(uid, moveKey) {
   if (!u.statuses) u.statuses = {};
   u.statuses.moveType = (u.statuses.moveType === moveKey) ? "" : moveKey;
   saveState(); renderPartB();
+}
+
+function findNextUnitCandidate(team, dir = "next", excludeUid = "") {
+  const roster = team === "me" ? state.myRoster : state.oppRoster;
+  if (!roster.length) return null;
+  const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+  const curUid = excludeUid || state.selectedUnitId[team];
+  const curIdx = Math.max(0, roster.findIndex(u => u.uid === curUid));
+  const len = roster.length;
+  const ordered = [];
+  for (let step = 1; step < len; step++) {
+    const idx = dir === "next" ? (curIdx + step) % len : (curIdx - step + len) % len;
+    ordered.push(roster[idx]);
+  }
+  // Priority 1: non-destroyed & not yet phaseDone
+  const uncompleted = ordered.find(u => !u.destroyed && !u.phaseDone?.[curPhaseId]);
+  if (uncompleted) return uncompleted;
+  // Priority 2: any non-destroyed unit
+  const alive = ordered.find(u => !u.destroyed);
+  return alive || null;
+}
+
+function initDropdownMarquee() {
+  requestAnimationFrame(() => {
+    document.querySelectorAll(".dd-marquee-inner").forEach(el => {
+      const box = el.parentElement;
+      if (!box) return;
+      const diff = el.scrollWidth - box.clientWidth;
+      if (diff > 6) {
+        el.style.setProperty("--marquee-dist", `-${diff + 10}px`);
+        const dur = Math.max(3.2, Math.min(8, diff / 28 + 2.2));
+        el.style.setProperty("--marquee-dur", `${dur.toFixed(1)}s`);
+        el.classList.add("dd-marquee-active");
+      } else {
+        el.classList.remove("dd-marquee-active");
+        el.style.removeProperty("--marquee-dist");
+      }
+    });
+  });
+}
+
+function selectNextUnit(dir = "next") {
+  const team = state.viewTeam || "me";
+  const nextU = findNextUnitCandidate(team, dir);
+  if (!nextU) { showToast("전환할 다른 유닛이 없습니다"); return; }
+  state.selectedUnitId[team] = nextU.uid;
+  window._unitSlideDir = dir;
+  saveState();
+  renderPartB();
+}
+
+function updateFloatingCompleteBtn() {
+  const btn = document.getElementById("floating-complete-unit-btn");
+  if (!btn) return;
+  const team = state.viewTeam || "me";
+  const roster = team === "me" ? state.myRoster : state.oppRoster;
+  const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+  const curU = roster.find(u => u.uid === state.selectedUnitId[team]);
+  const aliveUnits = roster.filter(u => !u.destroyed);
+  const allDone = aliveUnits.length > 0 && aliveUnits.every(u => !!u.phaseDone?.[curPhaseId]);
+  const curDone = !!(curU && curU.phaseDone?.[curPhaseId]);
+
+  if (allDone && window._justFinishedAll) {
+    btn.disabled = true;
+    btn.className = "flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-700 text-slate-300 font-extrabold text-xs shadow-lg border border-slate-500/60 cursor-not-allowed opacity-85 transition";
+    btn.innerHTML = `<i data-lucide="check-check" class="w-3.5 h-3.5"></i><span>모든 유닛 완료</span>`;
+  } else if (curDone) {
+    btn.disabled = false;
+    btn.className = "flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs shadow-xl border border-rose-300/70 transition transform hover:scale-105";
+    btn.innerHTML = `<i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i><span>완료 취소</span>`;
+  } else {
+    btn.disabled = false;
+    btn.className = "flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs shadow-xl border border-emerald-300/70 transition transform hover:scale-105";
+    btn.innerHTML = `<i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i><span>완료/다음 유닛</span>`;
+  }
+}
+
+function completeAndNextUnit() {
+  const team = state.viewTeam || "me";
+  const roster = team === "me" ? state.myRoster : state.oppRoster;
+  const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+  const curU = roster.find(u => u.uid === state.selectedUnitId[team]);
+  if (!curU) return;
+  curU.phaseDone = curU.phaseDone || {};
+
+  // If current unit is already done, clicking means "완료 취소"
+  if (curU.phaseDone[curPhaseId]) {
+    curU.phaseDone[curPhaseId] = false;
+    window._justFinishedAll = false;
+    saveState();
+    renderPartB();
+    showToast(`${curU.name} 완료 취소`);
+    return;
+  }
+
+  curU.phaseDone[curPhaseId] = true;
+  const nextU = findNextUnitCandidate(team, "next", curU.uid);
+  if (nextU && !nextU.phaseDone?.[curPhaseId]) {
+    state.selectedUnitId[team] = nextU.uid;
+    window._unitSlideDir = "next";
+    window._justFinishedAll = false;
+    saveState();
+    renderPartB();
+    showToast(`${curU.name} 완료 → 다음: ${nextU.name}`);
+  } else {
+    window._justFinishedAll = true;
+    saveState();
+    renderPartB();
+    showToast(`${team === "me" ? "내 팀" : "상대 팀"} 모든 유닛 완료!`);
+  }
 }
 
 function toggleUnitPhaseDone(team, uid, phaseId) {
@@ -3589,18 +4122,87 @@ function drawTacticalToTwo(team) {
   if (state.mainTab === "A") renderPartA();
   showToast(`${team==='me'?'내 팀':'상대 팀'} 전술 임무 드로우 완료`);
 }
-function toggleActivatedAbility(uid,abId) { const u=findUnit(uid); if(!u)return; u.activatedState[abId]=!u.activatedState[abId]; saveState(); renderPartB(); }
+function toggleActivatedAbility(uid,abId) {
+  const u=findUnit(uid); if(!u)return;
+  u.activatedState[abId]=!u.activatedState[abId];
+  u.activatedPhaseKey = u.activatedPhaseKey || {};
+  const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+  if (u.activatedState[abId]) u.activatedPhaseKey[abId] = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
+  else delete u.activatedPhaseKey[abId];
+  saveState(); renderPartB();
+}
+function claimWarlordCP(team) {
+  const roster = team === "me" ? state.myRoster : state.oppRoster;
+  const wl = roster.find(u => u.isWarlord && !u.destroyed);
+  if (!wl) { showToast("전장에 생존한 워로드가 없습니다"); return; }
+  if (!state.warlordCpClaimedRound) state.warlordCpClaimedRound = { me: 0, opp: 0 };
+  if (state.warlordCpClaimedRound[team] === state.battleRound) { showToast("이미 이번 라운드 워로드 CP를 수급했습니다"); return; }
+  if (team === "me") state.myCP += 1; else state.oppCP += 1;
+  state.warlordCpClaimedRound[team] = state.battleRound;
+  saveState(); renderPartB();
+  showToast(`${team === "me" ? "내 팀" : "상대 팀"} 워로드(${wl.name}) +1 CP 수급!`);
+}
+
 function applyStratagem(uid,sid) {
   const u=findUnit(uid);
   const allS=[...CORE_STRATAGEMS,...Object.values(FACTIONS).flatMap(f=>Object.values(f.detachments).flatMap(d=>d.stratagems||[]))];
   const s=allS.find(x=>x.id===sid); if(!u||!s)return;
   const team=state.myRoster.some(x=>x.uid===uid)?"me":"opp";
-  if((team==="me"?state.myCP:state.oppCP)<s.cp){ showToast("CP 부족"); return; }
-  if(team==="me")state.myCP-=s.cp; else state.oppCP-=s.cp;
+  const roster=team==="me"?state.myRoster:state.oppRoster;
+  const pairing=getUnitPairing(roster,u);
+  const candidates=[u, pairing.leader, pairing.bodyguard].filter(Boolean);
+
+  // If already active on this unit/pair, toggle off (cancel) & refund spent CP
+  if (isStratagemActiveOnUnit(s, u, roster)) {
+    let refundCp = 0;
+    let restoredRites = false;
+    let foundEffect = false;
+    candidates.forEach(c => {
+      if (s.buffKey) c.statuses[s.buffKey] = false;
+      const kept = [];
+      (c.activeEffects || []).forEach(e => {
+        if (e.id === s.id) {
+          foundEffect = true;
+          refundCp += (typeof e.spentCp === "number" ? e.spentCp : s.cp);
+          if (e.discSrcUid) {
+            const dUnit = findUnit(e.discSrcUid);
+            if (dUnit && dUnit.ritesDiscountUsedRound === state.battleRound) {
+              delete dUnit.ritesDiscountUsedRound;
+              restoredRites = true;
+            }
+          }
+        } else {
+          kept.push(e);
+        }
+      });
+      c.activeEffects = kept;
+    });
+    if (!foundEffect) refundCp = s.cp;
+    if (team === "me") state.myCP += refundCp;
+    else state.oppCP += refundCp;
+    saveState(); renderPartB();
+    showToast(`${s.ko} 해제 (+${refundCp} CP 복원${restoredRites ? ', 의식 할인 복구' : ''})`);
+    return;
+  }
+
+  const isShocked=!!(u.statuses?.battleShocked||pairing.leader?.statuses?.battleShocked||pairing.bodyguard?.statuses?.battleShocked);
+  if(isShocked && !s.allowBattleShocked){ showToast("전투충격 상태에서는 스트라타젬을 사용할 수 없습니다"); return; }
+
+  const { effectiveCp, discSrc } = getEffectiveStratagemCost(s, u, roster);
+  if((team==="me"?state.myCP:state.oppCP)<effectiveCp){ showToast("CP 부족"); return; }
+  if(team==="me")state.myCP-=effectiveCp; else state.oppCP-=effectiveCp;
+  const usedDisc = !!(discSrc && effectiveCp < s.cp);
+  if (usedDisc) {
+    discSrc.ritesDiscountUsedRound = state.battleRound;
+  }
+
   if(s.buffKey)u.statuses[s.buffKey]=true;
   if(s.id==="ork_breakin_heads")u.statuses.battleShocked=false;
-  u.activeEffects.push({id:s.id,name:s.ko,desc:s.effect,duration:s.type==="turn_buff"?"turn":"one_time"});
-  saveState(); renderPartB(); showToast(`${s.ko} 발동 (-${s.cp} CP)`);
+  const isPhaseDur = /end of (the )?phase|페이즈 종료/i.test(`${s.effect || ""} ${s.enEffect || ""}`);
+  const dur = s.type==="turn_buff" ? (isPhaseDur ? "phase" : "turn") : "one_time";
+  u.activeEffects.push({id:s.id,name:s.ko,desc:s.effect,duration:dur,spentCp:effectiveCp,discSrcUid:usedDisc?discSrc.uid:""});
+  saveState(); renderPartB();
+  showToast(usedDisc ? `${s.ko} 발동 (전투의 의식 -1CP → ${effectiveCp} CP 소모)` : `${s.ko} 발동 (-${effectiveCp} CP)`);
 }
 function toggleDoctrine(d) {
   if (state.activeDoctrine === d) { state.activeDoctrine = ""; state.doctrineUsed[d] = false; showToast("전투 교리 활성화 취소"); }
