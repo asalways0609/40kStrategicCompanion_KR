@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "id": "Burna-bommer",
+    "slug": "burna-bommer",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Burna-bommer",
+  "en": "Burna-bommer",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "-",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "6+",
+    "W": 12,
+    "Ld": "7+",
+    "OC": "-"
+  },
+  "keywords": [
+    "비클",
+    "항공기",
+    "비행",
+    "스피드 프리크",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 (Damaged) 4, 치명적 최후 (Deadly Demise) D3",
+      "enDesc": "Damaged 4, Deadly Demise D3"
+    },
+    {
+      "ko": "버나 폭탄 (Burna Bomb)",
+      "desc": "상대 백병전 페이즈 종료 시, 36\" 이내 시야에 보이는 적 유닛(단독 작전병·MONSTER/VEHICLE 제외) 하나를 선택해 D6을 굴려 모탈 운드를 입힙니다.",
+      "enDesc": "At the end of your opponent's Fight phase, s@iect one visible enemy unit (excluding Lone Operative and MONSTER/VEHICLE units) within 36\" of this unit, and roll one D6 for * het enemy unit suffers D3 mortal wounds * ‘That enemy unit cannot be hidden until the end of your * Ranged attacks that target that enemy unit have [IGHORES COVER] until the end of your next turn"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_burna_bomb",
+      "ko": "버나 폭탄 (Burna Bomb)",
+      "resetType": "round",
+      "desc": "상대 백병전 페이즈 종료 시, 36\" 이내 시야에 보이는 적 유닛(단독 작전병·MONSTER/VEHICLE 제외) 하나를 선택해 D6을 굴려 모탈 운드를 입힙니다.",
+      "enDesc": "At the end of your opponent's Fight phase, s@iect one visible enemy unit (excluding Lone Operative and MONSTER/VEHICLE units) within 36\" of this unit, and roll one D6 for * het enemy unit suffers D3 mortal wounds * ‘That enemy unit cannot be hidden until the end of your * Ranged attacks that target that enemy unit have [IGHORES COVER] until the end of your next turn"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Dual Big Shoota",
+      "enName": "Dual Big Shoota",
+      "range": "36\"",
+      "A": "6",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 4"
+      ]
+    },
+    {
+      "name": "Dual Supa-shoota",
+      "enName": "Dual Supa-shoota",
+      "range": "36\"",
+      "A": "8",
+      "skill": "5+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 4",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Skorcha Missile Rack",
+      "enName": "Skorcha Missile Rack",
+      "range": "36\"",
+      "A": "6",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 4
+}

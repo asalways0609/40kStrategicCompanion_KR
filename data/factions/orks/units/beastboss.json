@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "id": "Beastboss",
+    "slug": "beastboss",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Beastboss",
+  "en": "Beastboss",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "5+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "비스트 스내거",
+    "캐릭터",
+    "워보스",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "이거 피해봐! (Dodge Dis!)",
+      "desc": "이 유닛의 공격은 명중 굴림 +1 보너스를 받습니다.",
+      "enDesc": "This unit's attacks have +1 to hit rolls."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Shoota",
+      "enName": "Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "4+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Beast Snagga Klaw and Beastchoppa",
+      "enName": "Beast Snagga Klaw and Beastchoppa",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "12",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "SUSTAINED HITS 2: MONSTER/VEHICLE"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

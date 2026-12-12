@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "id": "Inceptor Squad",
+    "slug": "inceptor-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Inceptor Squad",
+  "en": "Inceptor Squad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "10\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "유성 강하 (Meteoric Descent)",
+      "desc": "이 턴에 전장 투입(Ingress) 이동을 했다면 이 유닛의 원거리 공격은 명중 굴림 +1을 얻습니다.",
+      "enDesc": "/f this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls"
+    },
+    {
+      "ko": "포물선 제트 도약 (Parabolic Jetleap)",
+      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대(Strategic Reserves)로 올릴 수 있습니다.",
+      "enDesc": "At the end of your opponent's Fight phase, if this £ unit is unengaged, you can place this unit in strategic reserves"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_parabolic_jetleap",
+      "ko": "포물선 제트 도약 (Parabolic Jetleap)",
+      "resetType": "round",
+      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대(Strategic Reserves)로 올릴 수 있습니다.",
+      "enDesc": "At the end of your opponent's Fight phase, if this £ unit is unengaged, you can place this unit in strategic reserves"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Assault Bolters",
+      "enName": "Assault Bolters",
+      "range": "18\"",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "CLOSE-QUARTERS",
+        "SUSTAINED HITS 2",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Plasma Exterminators - Standard",
+      "enName": "Plasma Exterminators - Standard",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "CLOSE-QUARTERS",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Plasma Exterminators - Supercharge",
+      "enName": "Plasma Exterminators - Supercharge",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "8",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "ASSAULT",
+        "CLOSE-QUARTERS",
+        "HAZARDOUS",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

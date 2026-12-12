@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "id": "Painboy",
+    "slug": "painboy",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Painboy",
+  "en": "Painboy",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
+      "ko": "거친 외과술 (Crude Surgery)",
+      "desc": "아군 지휘 페이즈에 이 유닛은 체력을 3 회복합니다.",
+      "enDesc": "In your Command phase, this unit heals 3 wounds."
+    },
+    {
+      "ko": "저 빨간 부품 잡아! (Catch Dat Red Bit)",
+      "desc": "전투당 1회, 거친 외과술(Crude Surgery) 사용 시 회복량에 D3을 추가로 더합니다.",
+      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_crude_surgery",
+      "ko": "Crude Surgery",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, this unit heals 3 wounds.",
+      "enDesc": "In your Command phase, this unit heals 3 wounds."
+    },
+    {
+      "id": "ab_catch_dat_red_bit_once_per_b",
+      "ko": "Catch Dat Red Bit (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used.",
+      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "'Urty Syringe",
+      "enName": "'Urty Syringe",
+      "range": "Melee",
+      "A": "1",
+      "skill": "3+",
+      "S": "2",
+      "AP": "0",
+      "D": "D6",
+      "abilities": [
+        "ANTI-INFANTRY 4+",
+        "DEVASTATING WOUNDS: INFANTRY",
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Dok's Toolz",
+      "enName": "Dok's Toolz",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

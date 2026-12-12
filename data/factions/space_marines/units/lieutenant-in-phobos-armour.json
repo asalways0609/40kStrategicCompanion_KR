@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "id": "Lieutenant in Phobos Armour",
+    "slug": "lieutenant-in-phobos-armour",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Lieutenant in Phobos Armour",
+  "en": "Lieutenant in Phobos Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "8\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 침투병 (Infiltrators), 정찰병 (Scouts) 6\", 지원 (Support)",
+      "enDesc": "Deep Strike, Infiltrators, Scouts 6\", Support"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Master-crafted Bolt Carbine",
+      "enName": "Master-crafted Bolt Carbine",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Special-issue Bolt Pistol",
+      "enName": "Special-issue Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Monomolecular Combat Blades",
+      "enName": "Monomolecular Combat Blades",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "PRECISION",
+        "SUSTAINED HITS 1"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

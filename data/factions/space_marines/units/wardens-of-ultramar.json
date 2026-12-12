@@ -1,0 +1,165 @@
+{
+  "_meta": {
+    "id": "Wardens of Ultramar",
+    "slug": "wardens-of-ultramar",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Wardens of Ultramar",
+  "en": "Wardens of Ultramar",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 4,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 3,
+    "Sv": "4+",
+    "InSv": "5+",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "군기를 높여라 (Raise the Banner)",
+      "desc": "아군 이동 페이즈 종료 시 이 유닛이 목표물을 점령 중이라면 해당 목표물을 확보(Sticky) 상태로 만듭니다.",
+      "enDesc": "At the end of your Movement phase, if this unit is ... controlling an objective, that objective is secured. ~» Strategium Command: When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES cs units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in » Strategic reserves"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Archeotech Laspistol",
+      "enName": "Archeotech Laspistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "4",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Astropathic Blast",
+      "enName": "Astropathic Blast",
+      "range": "12\"",
+      "A": "3",
+      "skill": "3+",
+      "S": "4",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Bolt Rifle - Focused Fire",
+      "enName": "Bolt Rifle - Focused Fire",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "HEAVY",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Bolt Rifle - Saturation",
+      "enName": "Bolt Rifle - Saturation",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Force Stave",
+      "enName": "Force Stave",
+      "range": "Melee",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "2+",
+      "S": "4",
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Ultramarlan Combat Weapons",
+      "enName": "Ultramarlan Combat Weapons",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,72 @@
+{
+  "_meta": {
+    "id": "Boss Snikrot",
+    "slug": "boss-snikrot",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Boss Snikrot",
+  "en": "Boss Snikrot",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "5+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "EPICHERO",
+    "폭발물",
+    "SMOKE",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "침투병 (Infiltrators), 지휘관 (Leader), 단독 작전병 (Lone Operative), 은신 (Stealth)",
+      "enDesc": "Infiltrators, Leader, Lone Operative, Stealth"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Mork's Teef",
+      "enName": "Mork's Teef",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ANTI-INFANTRY 2+",
+        "PRECISION"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

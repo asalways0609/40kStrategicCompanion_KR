@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "id": "Runtherd",
+    "slug": "runtherd",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Runtherd",
+  "en": "Runtherd",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Runtherd's Toolz",
+      "enName": "Runtherd's Toolz",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

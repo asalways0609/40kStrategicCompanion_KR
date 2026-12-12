@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "id": "Land Speeder",
+    "slug": "land-speeder",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Land Speeder",
+  "en": "Land Speeder",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "14\"",
+    "T": 8,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 9,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 3"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Pyrecannon",
+      "enName": "Pyrecannon",
+      "range": "12\"",
+      "A": "4",
+      "skill": "-",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Stormfury Missile Launcher",
+      "enName": "Stormfury Missile Launcher",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

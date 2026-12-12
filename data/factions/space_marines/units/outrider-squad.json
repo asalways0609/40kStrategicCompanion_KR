@@ -1,0 +1,131 @@
+{
+  "_meta": {
+    "id": "Outrider Squad",
+    "slug": "outrider-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Outrider Squad",
+  "en": "Outrider Squad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "기병",
+    "폭발물",
+    "IMPERIUM F",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "전속력 강습 (Full-throttle Assault)",
+      "desc": "이 턴에 돌격 이동을 했다면 선더 해머는 명중 +1 및 [지속 명중 1], 기타 백병전 무기는 피해량 +1 및 [지속 명중 1]을 얻습니다.",
+      "enDesc": "if this unit made a charge move this turn, this unit's: * Thunder Hammer weapons have +1 to hit rolls and [SUSTAINED HITS 1]. : * Other melee weapons have +1 D and [SUSTAINED HITS 1]. 1 cama i"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "8",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "HAZARDOUS"
+      ]
+    },
+    {
+      "name": "Twin Bolt Rifle",
+      "enName": "Twin Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "RAPID FIRE 2",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Thunder Hammer",
+      "enName": "Thunder Hammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "8",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "DEVASTATING WOUNDS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

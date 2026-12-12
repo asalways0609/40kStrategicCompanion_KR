@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "id": "Trukk",
+    "slug": "trukk",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "트럭",
+  "en": "Trukk",
+  "pts": 65,
+  "base": "Hull",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 3,
+  "stats": {
+    "M": "12\"",
+    "T": 8,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 10,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "기체",
+    "수송",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "갑판 사격 12",
+      "desc": "탑승 모델 최대 12개 사격 가능.",
+      "enDesc": "Firing Deck 12."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "빅 슈타",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 2"
+      ]
+    }
+  ]
+}

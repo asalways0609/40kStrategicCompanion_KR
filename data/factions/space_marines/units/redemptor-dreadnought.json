@@ -1,0 +1,66 @@
+{
+  "_meta": {
+    "id": "Redemptor Dreadnought",
+    "slug": "redemptor-dreadnought",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "리뎀터 드레드노트",
+  "en": "Redemptor Dreadnought",
+  "pts": 210,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "기체",
+    "보행체",
+    "드레드노트",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "직무 영원 (Duty Eternal)",
+      "desc": "받는 공격 피해(D) -1 (최소 1).",
+      "enDesc": "Subtract 1 from Damage characteristic of attacks allocated to this model."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "마크로 플라즈마 인시너레이터",
+      "enName": "Macro Plasma Incinerator",
+      "range": "36\"",
+      "A": "D6+1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-4",
+      "D": "3",
+      "abilities": [
+        "폭발",
+        "위험"
+      ]
+    },
+    {
+      "name": "리뎀터 피스트",
+      "enName": "Redemptor Fist",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    }
+  ]
+}

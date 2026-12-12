@@ -1,0 +1,127 @@
+{
+  "_meta": {
+    "id": "Vanguard Veteran Squad with Jump Packs",
+    "slug": "vanguard-veteran-squad-with-jump-packs",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Vanguard Veteran Squad with Jump Packs",
+  "en": "Vanguard Veteran Squad with Jump Packs",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "선봉대 강습 (Vanguard Assault)",
+      "desc": "이 턴에 돌격 이동을 했다면 백병전 공격 횟수(A) +1을 얻습니다. (Combat Shield 장비 시 5+ 무적 세이브)",
+      "enDesc": "|f this unit made a charge move this turn, this unit’s melee attacks have +1A | =i Fey combat Shield: This mode! has 5+ InSv 2 ae 2"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "8",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "HAZARDOUS"
+      ]
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "8",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Relic Blade",
+      "enName": "Relic Blade",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Thunder Hammer",
+      "enName": "Thunder Hammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "8",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "DEVASTATING WOUNDS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

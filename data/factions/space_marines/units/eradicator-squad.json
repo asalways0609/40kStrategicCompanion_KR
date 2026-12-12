@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "id": "Eradicator Squad",
+    "slug": "eradicator-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "에라디케이터 스쿼드",
+  "en": "Eradicator Squad",
+  "pts": 100,
+  "base": "40mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "그라비스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "전면 말살 (Total Obliteration)",
+      "desc": "괴수/기체 사격 시 명중·타격·피해 굴림 재굴림 가능.",
+      "enDesc": "Re-roll Hit, Wound, and Damage rolls vs MONSTER or VEHICLE."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "멜타 라이플",
+      "enName": "Melta Rifle",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-4",
+      "D": "D6",
+      "abilities": [
+        "중화기",
+        "멜타 2"
+      ]
+    },
+    {
+      "name": "멀티 멜타",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-4",
+      "D": "D6",
+      "abilities": [
+        "중화기",
+        "멜타 2"
+      ]
+    },
+    {
+      "name": "세라마이트 피스트",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

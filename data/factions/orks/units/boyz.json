@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "id": "Boyz",
+    "slug": "boyz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "보이즈",
+  "en": "Boyz",
+  "pts": 80,
+  "base": "32mm",
+  "defaultModels": 10,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 1,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "전열",
+    "떼거리",
+    "폭발물",
+    "보이즈"
+  ],
+  "abilities": [
+    {
+      "ko": "좋은 건 챙겨 놔",
+      "desc": "지휘 페이즈 종료 시 목표물 확보(Sticky).",
+      "enDesc": "Controlled objectives remain secured."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "슈타",
+      "enName": "Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 1"
+      ]
+    },
+    {
+      "name": "초파",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

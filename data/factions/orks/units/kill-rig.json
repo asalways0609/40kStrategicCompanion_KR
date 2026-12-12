@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "id": "Kill Rig",
+    "slug": "kill-rig",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Kill Rig",
+  "en": "Kill Rig",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "10\"",
+    "T": 10,
+    "Sv": "3+",
+    "InSv": "6+",
+    "W": 16,
+    "Ld": "7+",
+    "OC": 5
+  },
+  "keywords": [
+    "몬스터",
+    "비스트 스내거",
+    "사이커",
+    "수송",
+    "WAGON",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 (Damaged) 6, 치명적 최후 (Deadly Demise) D6,",
+      "enDesc": "Damaged 6, Deadly Demise D6,"
+    },
+    {
+      "ko": "워보이 (사이커 레벨 1)",
+      "desc": "이 모델은 사이킥 능력 목록의 사이킥 능력을 보유합니다.",
+      "enDesc": "This mode! has the psychic abilities listed in the Psychic Abilities section (see left)."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "'Eavy Lobba",
+      "enName": "'Eavy Lobba",
+      "range": "48\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "6",
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "BLAST 2",
+        "INDIRECT FIRE"
+      ]
+    },
+    {
+      "name": "Stikka Kannon",
+      "enName": "Stikka Kannon",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 2+"
+      ]
+    },
+    {
+      "name": "Wurrtower",
+      "enName": "Wurrtower",
+      "range": "24\"",
+      "A": "1",
+      "skill": "-",
+      "S": "12",
+      "AP": "-3",
+      "D": "6",
+      "abilities": [
+        "HAZARDOUS",
+        "PSYCHIC",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Butcha Boyz",
+      "enName": "Butcha Boyz",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+",
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Savage Horns and Hooves",
+      "enName": "Savage Horns and Hooves",
+      "range": "Melee",
+      "A": "4",
+      "skill": "4+",
+      "S": "8",
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "EXTRA ATTACKS",
+        "LANCE"
+      ]
+    },
+    {
+      "name": "Saw Blades",
+      "enName": "Saw Blades",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1",
+        "EXTRA ATTACKS"
+      ]
+    }
+  ],
+  "damageThreshold": 6
+}

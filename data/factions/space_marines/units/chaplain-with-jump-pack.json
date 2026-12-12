@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "id": "Chaplain with Jump Pack",
+    "slug": "chaplain-with-jump-pack",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Chaplain with Jump Pack",
+  "en": "Chaplain with Jump Pack",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 4,
+    "Ld": "5+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "증오의 기도 (Litany of Hate)",
+      "desc": "이 유닛의 백병전 공격은 [랜스(LANCE)]를 얻습니다. (Spiritual Leader: 배틀 라운드당 1회 아군 전투충격 유닛 해제 가능)",
+      "enDesc": "This unit's melee attacks have [LANCE] :"
+    },
+    {
+      "ko": "분노의 권고 (Exhortation of Rage)",
+      "desc": "이 유닛이 반감 병력(Half-strength) 이하인 동안 백병전 공격의 상처 굴림을 리롤할 수 있습니다.",
+      "enDesc": "While this unit is at or below half-strength, this unit's melee attacks can re-rol] wound rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Crozius Arcanum",
+      "enName": "Crozius Arcanum",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

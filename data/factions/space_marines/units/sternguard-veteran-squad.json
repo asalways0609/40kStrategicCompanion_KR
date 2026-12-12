@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "id": "Sternguard Veteran Squad",
+    "slug": "sternguard-veteran-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "스턴가드 베테랑 스쿼드",
+  "en": "Sternguard Veteran Squad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "abilities": [
+    {
+      "ko": "스턴가드 집중 사격 (Sternguard Focus)",
+      "desc": "맹세의 대상 공격 시 타격 굴림 재굴림.",
+      "enDesc": "Re-roll Wound rolls vs Oath of Moment target."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "스턴가드 볼트 라이플",
+      "enName": "Sternguard Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "기동 사격",
+        "치명타",
+        "속사 1"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "클로즈 컴뱃 웨폰",
+      "enName": "Close Combat Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

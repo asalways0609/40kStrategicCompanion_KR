@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "id": "Ghazghkull Thraka",
+    "slug": "ghazghkull-thraka",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Ghazghkull Thraka",
+  "en": "Ghazghkull Thraka",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 16,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "비클",
+    "보병",
+    "캐릭터",
+    "EPICHERO",
+    "폭발물",
+    "워보스",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "위대한 와아아아!의 예언자 (오라)",
+      "desc": "이 유닛 6\" 이내의 아군 ORKS 유닛은 백병전 공격 시 명중 굴림 +1 및 상처 굴림 +1을 얻습니다.",
+      "enDesc": "While a friendly ORKS unit is within 6\" of this unit, that unit's melee attacks have: = +1 to hit rolls | = +] to wound rolls"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Mork's Roar - Aimed",
+      "enName": "Mork's Roar - Aimed",
+      "range": "36\"",
+      "A": "12",
+      "skill": "5+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 4"
+      ]
+    },
+    {
+      "name": "Mork's Roar - Point Blank",
+      "enName": "Mork's Roar - Point Blank",
+      "range": "9\"",
+      "A": "2D6+2",
+      "skill": "-",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Adamantine 'Eadbutt",
+      "enName": "Adamantine 'Eadbutt",
+      "range": "Melee",
+      "A": "1",
+      "skill": "2+",
+      "S": "14",
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": [
+        "DEVASTATING WOUNDS",
+        "EXTRA ATTACKS",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Gork's Klaw",
+      "enName": "Gork's Klaw",
+      "range": "Melee",
+      "A": "7",
+      "skill": "2+",
+      "S": "14",
+      "AP": "-3",
+      "D": "4",
+      "abilities": [
+        "CLEAVE 2",
+        "DEVASTATING WOUNDS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

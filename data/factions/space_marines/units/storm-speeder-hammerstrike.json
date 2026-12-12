@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "id": "Storm Speeder Hammerstrike",
+    "slug": "storm-speeder-hammerstrike",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Storm Speeder Hammerstrike",
+  "en": "Storm Speeder Hammerstrike",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "14\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 (Deadly Demise) D3, 딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deadly Demise D3, Deep Strike"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Hammerstrike Missile Launcher",
+      "enName": "Hammerstrike Missile Launcher",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": []
+    },
+    {
+      "name": "Krakstorm Grenade Launchers",
+      "enName": "Krakstorm Grenade Launchers",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "9",
+      "AP": "-1",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Melta Destroyer",
+      "enName": "Melta Destroyer",
+      "range": "18\"",
+      "A": "3",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 3"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

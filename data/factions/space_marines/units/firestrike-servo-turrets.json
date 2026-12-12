@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "id": "Firestrike Servo-turrets",
+    "slug": "firestrike-servo-turrets",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Firestrike Servo-turrets",
+  "en": "Firestrike Servo-turrets",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Twin Firestrike Autocannon",
+      "enName": "Twin Firestrike Autocannon",
+      "range": "48\"",
+      "A": "4",
+      "skill": "2+",
+      "S": "9",
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "RAPID FIRE 2",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Twin Firestrike Las-talon",
+      "enName": "Twin Firestrike Las-talon",
+      "range": "36\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Hovering Bulk",
+      "enName": "Hovering Bulk",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

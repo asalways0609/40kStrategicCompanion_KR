@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "id": "Caanok Var",
+    "slug": "caanok-var",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "카녹 바르",
+  "en": "Caanok Var",
+  "pts": 100,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "터미네이터",
+    "제국",
+    "아이언 핸즈"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "터미네이터 스쿼드 등에 합류 가능.",
+      "enDesc": "Can lead Terminator units."
+    },
+    {
+      "ko": "냉혹한 계산 (Cold Calculation)",
+      "desc": "지휘 유닛의 사격/백병전 타격 효율을 강화합니다.",
+      "enDesc": "Improves unit targeting and combat efficiency."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "스톰 볼터",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 2"
+      ]
+    },
+    {
+      "name": "액시엄 (Axiom)",
+      "enName": "Axiom",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "치명적 명중"
+      ]
+    }
+  ]
+}

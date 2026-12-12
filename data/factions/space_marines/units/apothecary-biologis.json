@@ -1,0 +1,62 @@
+{
+  "_meta": {
+    "id": "Apothecary Biologis",
+    "slug": "apothecary-biologis",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Apothecary Biologis",
+  "en": "Apothecary Biologis",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "생체분광 표적 분석",
+      "desc": "이 유닛의 공격은 [치명적 명중: 비-VEHICLE]을 얻습니다.",
+      "enDesc": "This unit's attacks have [LETHAL HITS: non-VEHICLE]"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Servo-armature",
+      "enName": "Servo-armature",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,114 @@
+{
+  "_meta": {
+    "id": "Wazdakka Gutsmek",
+    "slug": "wazdakka-gutsmek",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Wazdakka Gutsmek",
+  "en": "Wazdakka Gutsmek",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "14\"",
+    "T": 8,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 10,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "기병",
+    "비클",
+    "캐릭터",
+    "에픽 히어로",
+    "SMOKE",
+    "SPEED FREEKS E",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 (Deadly Demise) D3, 딥 스트라이크 (Deep Strike),",
+      "enDesc": "Deadly Demise D3, Deep Strike,"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Grabba Dragga",
+      "enName": "Grabba Dragga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "ASSAULT",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Psyko-gatler",
+      "enName": "Psyko-gatler",
+      "range": "24\"",
+      "A": "12",
+      "skill": "4+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Speeding Bulk and Flaming Exhaust",
+      "enName": "Speeding Bulk and Flaming Exhaust",
+      "range": "Melee",
+      "A": "3",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLEAVE 1",
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Fixit's Wrench",
+      "enName": "Fixit's Wrench",
+      "range": "Melee",
+      "A": "1",
+      "skill": "4+",
+      "S": "3",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Grabba Dragga",
+      "enName": "Grabba Dragga",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLEAVE 2",
+        "LANCE"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

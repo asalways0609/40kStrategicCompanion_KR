@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "id": "Librarian in Terminator Armour",
+    "slug": "librarian-in-terminator-armour",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Librarian in Terminator Armour",
+  "en": "Librarian in Terminator Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "라이브러리안 (사이커 레벨 1)",
+      "desc": "사이킥 능력 보유. (Psychic Hood: 사이킥 공격에 대해 고통을 잊는 자 4+)",
+      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section (see left). = Psychic Hood (Psychic): This unit has Feel No Pain 4+ against psychic attacks."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Smite - Focused Witchfire",
+      "enName": "Smite - Focused Witchfire",
+      "range": "24\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "DEVASTATING WOUNDS",
+        "HAZARDOUS",
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Smite - Witchfire",
+      "enName": "Smite - Witchfire",
+      "range": "24\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Force Weapon",
+      "enName": "Force Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

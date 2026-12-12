@@ -1,0 +1,129 @@
+{
+  "_meta": {
+    "id": "Wazbom Blastajet",
+    "slug": "wazbom-blastajet",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Wazbom Blastajet",
+  "en": "Wazbom Blastajet",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "-",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "6+",
+    "W": 12,
+    "Ld": "7+",
+    "OC": "-"
+  },
+  "keywords": [
+    "비클",
+    "항공기",
+    "비행",
+    "SMOKE",
+    "스피드 프리크",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 (Damaged) 4, 치명적 최후 (Deadly Demise) D3",
+      "enDesc": "Damaged 4, Deadly Demise D3"
+    },
+    {
+      "ko": "약점을 노려라 (Go fer da Weak Spot)",
+      "desc": "아군 사격 페이즈에 이 유닛이 MONSTER/VEHICLE 유닛을 대상으로 하는 원거리 공격은 상처 굴림 +1을 얻습니다.",
+      "enDesc": "in your Shooting phase, this unit's ranged attacks that target a MONSTER/ VEHICLE unit have +1 to wound rolls."
+    },
+    {
+      "ko": "블라스타젯 역장 (Blastajet Force Field)",
+      "desc": "이 유닛의 모델들은 5+ 무적 세이브(InSv)를 가지며 SMOKE 키워드가 없습니다.",
+      "enDesc": "Models in this unit * Have 5+ InSv * Don't have SMOKE"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_go_fer_da_weak_spot",
+      "ko": "Go fer da Weak Spot",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, this unit's ranged attacks thet target 2 MONSTER/ VEHICLE unit have 상처 굴림 +1.",
+      "enDesc": "in your Shooting phase, this unit's ranged attacks thet target 2 MONSTER/ VEHICLE unit have +1 to wound rolls."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Dual Supa-shoota",
+      "enName": "Dual Supa-shoota",
+      "range": "36\"",
+      "A": "8",
+      "skill": "4+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "IGNORES COVER",
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 4"
+      ]
+    },
+    {
+      "name": "Dual Tellyport Mega-blasta",
+      "enName": "Dual Tellyport Mega-blasta",
+      "range": "24\"",
+      "A": "6",
+      "skill": "4+",
+      "S": "9",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "BLAST 1",
+        "IGNORES COVER",
+        "RAPID FIRE 6"
+      ]
+    },
+    {
+      "name": "Dual Wazbom Mega-kannon",
+      "enName": "Dual Wazbom Mega-kannon",
+      "range": "36\"",
+      "A": "4",
+      "skill": "4+",
+      "S": "12",
+      "AP": "-2",
+      "D": "4",
+      "abilities": [
+        "HAZARDOUS",
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "name": "Smasha Gun",
+      "enName": "Smasha Gun",
+      "range": "48\"",
+      "A": "4",
+      "skill": "4+",
+      "S": "6",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 4
+}

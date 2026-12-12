@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "id": "Stompa",
+    "slug": "stompa",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Stompa",
+  "en": "Stompa",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "10\"",
+    "T": 14,
+    "Sv": "2+",
+    "InSv": "5+",
+    "W": 30,
+    "Ld": "6+",
+    "OC": 12
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "와아아아! 토템 (Waaagh! Effigy)",
+      "desc": "이 유닛은 흥분 상태(Riled up)입니다.",
+      "enDesc": "This unit is riled up."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Deffkannon and Supa-rokkits",
+      "enName": "Deffkannon and Supa-rokkits",
+      "range": "72\"",
+      "A": "12",
+      "skill": "5+",
+      "S": "14",
+      "AP": "-3",
+      "D": "D6+2",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Skorcha",
+      "enName": "Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Supa-gatler - Aimed",
+      "enName": "Supa-gatler - Aimed",
+      "range": "24\"",
+      "A": "30",
+      "skill": "5+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Supa-gatler - Point Blank",
+      "enName": "Supa-gatler - Point Blank",
+      "range": "12\"",
+      "A": "3D6+3",
+      "skill": "-",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Mega-choppa",
+      "enName": "Mega-choppa",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": "24",
+      "AP": "-4",
+      "D": "10",
+      "abilities": [
+        "CLEAVE 4"
+      ]
+    }
+  ],
+  "damageThreshold": 10
+}

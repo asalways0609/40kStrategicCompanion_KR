@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "id": "Heavy Intercessor Squad",
+    "slug": "heavy-intercessor-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "헤비 인터세서 스쿼드",
+  "en": "Heavy Intercessor Squad",
+  "pts": 100,
+  "base": "40mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "전열",
+    "폭발물",
+    "제국",
+    "그라비스"
+  ],
+  "abilities": [
+    {
+      "ko": "완고한 결의 (Unyielding in the Face of the Foe)",
+      "desc": "목표물 범위 내에 있을 때 받는 공격의 피해량이 1이면 방호 굴림 +1.",
+      "enDesc": "While within range of an objective marker, +1 to Saving throws vs Damage 1 attacks."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "헤비 볼트 라이플",
+      "enName": "Heavy Bolt Rifle",
+      "range": "30\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "기동 사격",
+        "중화기"
+      ]
+    },
+    {
+      "name": "헤비 볼터",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "중화기",
+        "연타 1"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "클로즈 컴뱃 웨폰",
+      "enName": "Close Combat Weapon",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

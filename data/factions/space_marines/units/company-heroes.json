@@ -1,0 +1,105 @@
+{
+  "_meta": {
+    "id": "Company Heroes",
+    "slug": "company-heroes",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Company Heroes",
+  "en": "Company Heroes",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 4,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘 분대 (Command Squad)",
+      "desc": "이 유닛을 대상으로 하는 공격은 상처 굴림 -1을 적용합니다.",
+      "enDesc": "Attacks that target this unit have -1 to 57 wound rolls 1 ¥ roe"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Master-crafted Bolt Pistol",
+      "enName": "Master-crafted Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Bolt Rifle",
+      "enName": "Master-crafted Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Master-crafted Heavy Bolter",
+      "enName": "Master-crafted Heavy Bolter",
+      "range": "36\"",
+      "A": "4",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "HEAVY",
+        "RAPID FIRE 2",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Combat Knife",
+      "enName": "Combat Knife",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PRECISION"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

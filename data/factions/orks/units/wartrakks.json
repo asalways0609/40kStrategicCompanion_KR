@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "id": "Wartrakks",
+    "slug": "wartrakks",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Wartrakks",
+  "en": "Wartrakks",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 7,
+    "Ld": "7+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "기병",
+    "스피드 프리크",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "스피드놉 지원 (Speednob Support)",
+      "desc": "아군 SPEED FREEKS 유닛(WARTRAKK 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
+      "enDesc": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative. Bust ’Em: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_speednob_support",
+      "ko": "Speednob Support",
+      "resetType": "round",
+      "desc": "While each model in this unit is within 3” ofa friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has 단독 작전병 (Lone Operative). Bust ’Em: 아군 사격 페이즈에, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]",
+      "enDesc": "While each model in this unit is within 3” ofa friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative. Bust ’Em: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Kustom Shoota",
+      "enName": "Kustom Shoota",
+      "range": "18\"",
+      "A": "4",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Multi-busta Launcha",
+      "enName": "Multi-busta Launcha",
+      "range": "24\"",
+      "A": "D3+3",
+      "skill": "5+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Kustom Choppa",
+      "enName": "Kustom Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

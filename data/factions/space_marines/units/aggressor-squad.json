@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "id": "Aggressor Squad",
+    "slug": "aggressor-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "어그레서 스쿼드",
+  "en": "Aggressor Squad",
+  "pts": 120,
+  "base": "40mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "제국",
+    "그라비스"
+  ],
+  "abilities": [
+    {
+      "ko": "근접 화력 지원 (Close-quarters Firepower)",
+      "desc": "가장 가까운 적 공격 시 AP +1 개선.",
+      "enDesc": "Improve AP by 1 when targeting closest eligible enemy."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "오토 볼트스톰 건틀릿",
+      "enName": "Auto Boltstorm Gauntlets",
+      "range": "18\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "쌍열"
+      ]
+    },
+    {
+      "name": "프래그스톰 유탄 발사기",
+      "enName": "Fragstorm Grenade Launcher",
+      "range": "18\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "폭발"
+      ]
+    },
+    {
+      "name": "트윈 파워 피스트",
+      "enName": "Twin Power Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "쌍열"
+      ]
+    }
+  ]
+}

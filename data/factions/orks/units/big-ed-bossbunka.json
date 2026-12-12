@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "id": "Big'ed Bossbunka",
+    "slug": "big-ed-bossbunka",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Big'ed Bossbunka",
+  "en": "Big'ed Bossbunka",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "-",
+    "T": 10,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "7+",
+    "OC": 0
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 (Deadly Demise) D3, 사격 갑판 (Firing Deck) 11",
+      "enDesc": "Deadly Demise D3, Firing Deck 11"
+    },
+    {
+      "ko": "시끌벅적한 탑승자 (Raucous Occupants)",
+      "desc": "이 모델이 아군 홈 목표물 범위 내에 있는 동안, 이 모델에 탑승한 모델들의 OC를 이 모델의 OC에 더합니다.",
+      "enDesc": "While this model is within range of your home objective, add the OC of models embarked within this model to this model's OC."
+    },
+    {
+      "ko": "요새 (Fortification)",
+      "desc": "적 유닛이 요새(FORTIFICATION) 유닛과만 교전 중일 때도 원거리 공격의 대상으로 선택할 수 있으며, 해당 적 유닛을 사격할 때 [엄폐 무시] 및 명중 굴림 -1이 적용되지 않습니다.",
+      "enDesc": "While an enemy unit is engaged with only FORTIFICATION units * That enemy unit can be selected as a target of ranged attacks. * When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks). = When that enemy unit is selected to make a fall-back move, if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked, hazard rolls made for that enemy unit are automatically passed."
+    },
+    {
+      "ko": "엉성한 엄폐 (Ramshackle Cover)",
+      "desc": "이 유닛 때문에 공격 모델의 시야에서 완전히 보이지 않는 유닛이 공격받을 때, 해당 대상은 엄폐의 이점을 얻습니다.",
+      "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Gaze of Gork - Glare",
+      "enName": "Gaze of Gork - Glare",
+      "range": "24\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Gaze of Gork - Squint",
+      "enName": "Gaze of Gork - Squint",
+      "range": "18\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "12",
+      "AP": "-3",
+      "D": "3",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

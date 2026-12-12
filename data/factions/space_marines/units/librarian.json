@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "id": "Librarian",
+    "slug": "librarian",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Librarian",
+  "en": "Librarian",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Smite - Focused Witchfire",
+      "enName": "Smite - Focused Witchfire",
+      "range": "24\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "DEVASTATING WOUNDS",
+        "HAZARDOUS",
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Smite - Witchfire",
+      "enName": "Smite - Witchfire",
+      "range": "24\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Force Weapon",
+      "enName": "Force Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

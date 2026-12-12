@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "id": "Intercessor Squad",
+    "slug": "intercessor-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "인터세서 스쿼드",
+  "en": "Intercessor Squad",
+  "pts": 80,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "전열",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "abilities": [
+    {
+      "ko": "목표물 확보 (Objective Secured)",
+      "desc": "지휘 페이즈 종료 시 장악한 목표물을 떠나도 계속 확보(Sticky).",
+      "enDesc": "End of Command phase: controlled objectives remain under your control."
+    },
+    {
+      "ko": "표적 제압 (Target Elimination)",
+      "desc": "볼트 라이플로 동일 대상 사격 시 A +2.",
+      "enDesc": "If all models shoot same target with Bolt Rifles, +2 Attacks."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "볼트 라이플",
+      "enName": "Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "중화기",
+        "기동 사격"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "클로즈 컴뱃 웨폰",
+      "enName": "Close Combat Weapon",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

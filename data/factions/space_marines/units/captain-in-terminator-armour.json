@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "id": "Captain in Terminator Armour",
+    "slug": "captain-in-terminator-armour",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Captain in Terminator Armour",
+  "en": "Captain in Terminator Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Combi-weapon - Infernus",
+      "enName": "Combi-weapon - Infernus",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Purgatus",
+      "enName": "Combi-weapon - Purgatus",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Combi-weapon - Damnatus",
+      "enName": "Combi-weapon - Damnatus",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "9",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 2"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Relic Fist",
+      "enName": "Relic Fist",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "8",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Relic Weapon",
+      "enName": "Relic Weapon",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "id": "Kor'sarro Khan",
+    "slug": "kor-sarro-khan",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Kor'sarro Khan",
+  "en": "Kor'sarro Khan",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Anzuq",
+      "enName": "Anzuq",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "4",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ANTI-INFANTRY 4+",
+        "CLOSE-QUARTERS",
+        "DEVASTATING WOUNDS: INFANTRY"
+      ]
+    },
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Moonfang",
+      "enName": "Moonfang",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "ANTI-CHARACTER 5+",
+        "DEVASTATING WOUNDS",
+        "PRECISION"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

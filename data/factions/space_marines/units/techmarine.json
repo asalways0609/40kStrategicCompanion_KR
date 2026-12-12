@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "id": "Techmarine",
+    "slug": "techmarine",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "테크마린",
+  "en": "Techmarine",
+  "pts": 55,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "테크마린",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "인터세서 등 아군 보병에 합류 가능.",
+      "enDesc": "Leader."
+    },
+    {
+      "ko": "옴니시아의 축복 (Blessing of the Omnissiah)",
+      "desc": "지휘 페이즈에 3\" 내 아군 기체 D3W 수리 및 명중 +1.",
+      "enDesc": "Command phase: repair friendly VEHICLE within 3\" (D3W) and +1 to Hit."
+    },
+    {
+      "ko": "기계의 분노",
+      "desc": "12\" 내 아군 기체 파괴 시 턴 종료까지 백병전 A +3.",
+      "enDesc": "If friendly VEHICLE within 12\" is destroyed, +3 melee Attacks."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "포지 볼터",
+      "enName": "Forge Bolter",
+      "range": "24\"",
+      "A": "3",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "그라브 피스톨",
+      "enName": "Grav-pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 4,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "근접 사격",
+        "특화"
+      ]
+    },
+    {
+      "name": "옴니시아 파워 액스 & 서보 암",
+      "enName": "Omnissian Power Axe and Servo-arm",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

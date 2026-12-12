@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "id": "Gorkanaut",
+    "slug": "gorkanaut",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Gorkanaut",
+  "en": "Gorkanaut",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "9\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "6+",
+    "W": 20,
+    "Ld": "7+",
+    "OC": 8
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "초중형 워커 (Super-heavy Walker)",
+      "enDesc": "Super-heavy Walker"
+    },
+    {
+      "ko": "배출 해치 (Gut Hatch)",
+      "desc": "아군 이동 페이즈에 이 유닛이 일반 이동을 마칠 때, 탑승 중인 유닛들이 강습 하차(Assault Disembark) 이동을 할 수 있습니다.",
+      "enDesc": "in your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move (pg 121) Big an’ Stompy: This unit's melee attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_gut_hatch",
+      "ko": "Gut Hatch",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, when this unit ends a normal move, units embarked within this unit can make an assault disembark move (pg 121) Big an’ Stompy: This unit's melee attacks can re-roll hit rolls of 1. TRANSPORT This model has a transport capacity of 12 ORKS INFANTRY models. It cannot transport GHAZGHKULL THRAKA models. Each MEGA ARMOUR/ JUMP PACK mode! takes up the space of 2 models.",
+      "enDesc": "in your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move (pg 121) Big an’ Stompy: This unit's melee attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Deffstorm Mega-shoota - Aimed",
+      "enName": "Deffstorm Mega-shoota - Aimed",
+      "range": "36\"",
+      "A": "20",
+      "skill": "5+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Deffstorm Mega-shoota - Point Blank",
+      "enName": "Deffstorm Mega-shoota - Point Blank",
+      "range": "12\"",
+      "A": "3D6",
+      "skill": "-",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Dual Big Shoota",
+      "enName": "Dual Big Shoota",
+      "range": "36\"",
+      "A": "6",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 4"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Skorcha",
+      "enName": "Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Klaw of Gork",
+      "enName": "Klaw of Gork",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": "18",
+      "AP": "-3",
+      "D": "6",
+      "abilities": [
+        "CLEAVE 3"
+      ]
+    }
+  ],
+  "damageThreshold": 7
+}

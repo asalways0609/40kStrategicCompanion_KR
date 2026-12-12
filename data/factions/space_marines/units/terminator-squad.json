@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "id": "Terminator Squad",
+    "slug": "terminator-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "터미네이터 스쿼드",
+  "en": "Terminator Squad",
+  "pts": 170,
+  "base": "40mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "제국",
+    "터미네이터"
+  ],
+  "abilities": [
+    {
+      "ko": "심층 타격 (Deep Strike)",
+      "desc": "적 8\" 초과 거리 예비대 진입.",
+      "enDesc": "Deep Strike."
+    },
+    {
+      "ko": "불굴의 분노 (Fury of the First)",
+      "desc": "지정 표적 공격 시 명중 +1.",
+      "enDesc": "+1 to Hit rolls vs marked target."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_homer",
+      "ko": "텔레포트 호머 (Teleport Homer)",
+      "resetType": "battle",
+      "desc": "전투당 1회, 0 CP로 신속 진입 사용.",
+      "enDesc": "Once per battle, 0CP Rapid Ingress within 3\" of Homer token."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "스톰 볼터",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 2"
+      ]
+    },
+    {
+      "name": "어썰트 캐논",
+      "enName": "Assault Cannon",
+      "range": "24\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "치명타"
+      ]
+    },
+    {
+      "name": "파워 피스트",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "id": "Warbuggies",
+    "slug": "warbuggies",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Warbuggies",
+  "en": "Warbuggies",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "12\"",
+    "T": 7,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 9,
+    "Ld": "7+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "폭발물",
+    "스피드 프리크",
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Extra Dakka",
+      "enName": "Extra Dakka",
+      "range": "12\"",
+      "A": "4",
+      "skill": "5+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Rivet Kannon - Aimed",
+      "enName": "Rivet Kannon - Aimed",
+      "range": "24\"",
+      "A": "6",
+      "skill": "4+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ANTI-INFANTRY 4+",
+        "ASSAULT",
+        "DEVASTATING WOUNDS: INFANTRY"
+      ]
+    },
+    {
+      "name": "Rivet Kannon - Point Blank",
+      "enName": "Rivet Kannon - Point Blank",
+      "range": "6\"",
+      "A": "D3+1",
+      "skill": "-",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ANTI-INFANTRY 4+",
+        "ASSAULT",
+        "DEVASTATING WOUNDS: INFANTRY",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Mek Speshul - Aimed",
+      "enName": "Mek Speshul - Aimed",
+      "range": "24\"",
+      "A": "14",
+      "skill": "4+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Mek Speshul - Point Blank",
+      "enName": "Mek Speshul - Point Blank",
+      "range": "6\"",
+      "A": "2D6+2",
+      "skill": "-",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Spiked Ram",
+      "enName": "Spiked Ram",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

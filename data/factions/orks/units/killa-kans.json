@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "id": "Killa Kans",
+    "slug": "killa-kans",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Killa Kans",
+  "en": "Killa Kans",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "8\"",
+    "T": 7,
+    "Sv": "3+",
+    "InSv": "6+",
+    "W": 5,
+    "Ld": "8+",
+    "OC": 2
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 (Deadly Demise) 1",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "심술궂은 폭주 (Spiteful Power Trip)",
+      "desc": "T 7+ 모델이 없는 유닛을 대상으로 하는 이 유닛의 공격은 명중 굴림 +1을 얻습니다.",
+      "enDesc": "This unit's attacks that target a unit that has no models with a T of 7+ have +1 to hit rolls."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Kan Blasta - Dakka",
+      "enName": "Kan Blasta - Dakka",
+      "range": "24\"",
+      "A": "4",
+      "skill": "4+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "IGNORES COVER",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Kan Blasta - Kill Shot",
+      "enName": "Kan Blasta - Kill Shot",
+      "range": "24\"",
+      "A": "2",
+      "skill": "4+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Kan Blasta - Point Blank",
+      "enName": "Kan Blasta - Point Blank",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Kan Klaw",
+      "enName": "Kan Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "8",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

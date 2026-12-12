@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "id": "Suboden Khan",
+    "slug": "suboden-khan",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Suboden Khan",
+  "en": "Suboden Khan",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 8,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "숙련된 기수 (Skilled Riders)",
+      "desc": "이 유닛은 MOBILE 키워드(전진/후퇴 후 기동 보너스)를 가집니다.",
+      "enDesc": "This unit has MOBILE es"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Power Sword",
+      "enName": "Power Sword",
+      "range": "Melee",
+      "A": "3",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "EXTRA ATTACKS",
+        "SUSTAINED HITS 1: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Stormtooth",
+      "enName": "Stormtooth",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+",
+        "LANCE"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

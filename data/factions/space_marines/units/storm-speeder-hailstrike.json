@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "id": "Storm Speeder Hailstrike",
+    "slug": "storm-speeder-hailstrike",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Storm Speeder Hailstrike",
+  "en": "Storm Speeder Hailstrike",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "14\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Fragstorm Grenade Launchers",
+      "enName": "Fragstorm Grenade Launchers",
+      "range": "18\"",
+      "A": "6",
+      "skill": "3+",
+      "S": "4",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "name": "Ironhail Heavy Stubber Array",
+      "enName": "Ironhail Heavy Stubber Array",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": "4",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "IGNORES COVER",
+        "RAPID FIRE 6"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non-MONSTER/VEHICLE",
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

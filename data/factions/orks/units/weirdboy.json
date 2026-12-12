@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "id": "Weirdboy",
+    "slug": "weirdboy",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Weirdboy",
+  "en": "Weirdboy",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "사이커",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "와아아아! 에너지 (사이커 레벨 1)",
+      "desc": "이 모델은 사이킥 능력 목록의 사이킥 능력을 보유합니다.",
+      "enDesc": "This model has the psychic :"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Power Vomit",
+      "enName": "Power Vomit",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "5",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "BLAST 1",
+        "HAZARDOUS",
+        "PSYCHIC",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Copper Staff",
+      "enName": "Copper Staff",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "8",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

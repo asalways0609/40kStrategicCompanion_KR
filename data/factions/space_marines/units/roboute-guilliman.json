@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "id": "Roboute Guilliman",
+    "slug": "roboute-guilliman",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Roboute Guilliman",
+  "en": "Roboute Guilliman",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 16,
+    "Ld": "5+",
+    "OC": 4
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "아스타르테스의 지도자 (Leader of Astartes)",
+      "desc": "아군 ADEPTUS ASTARTES INFANTRY 유닛 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
+      "enDesc": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Hand of Dominion",
+      "enName": "Hand of Dominion",
+      "range": "36\"",
+      "A": "4",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "RAPID FIRE 2",
+        "SUSTAINED HITS 1"
+      ]
+    },
+    {
+      "name": "Emperor's Sword",
+      "enName": "Emperor's Sword",
+      "range": "Melee",
+      "A": "10",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2",
+        "DEVASTATING WOUNDS"
+      ]
+    },
+    {
+      "name": "Hand of Dominion",
+      "enName": "Hand of Dominion",
+      "range": "Melee",
+      "A": "7",
+      "skill": "2+",
+      "S": "14",
+      "AP": "-4",
+      "D": "4",
+      "abilities": [
+        "LETHAL HITS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

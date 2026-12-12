@@ -1,0 +1,82 @@
+{
+  "_meta": {
+    "id": "Storm Speeder Thunderstrike",
+    "slug": "storm-speeder-thunderstrike",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "스톰 스피더 썬더스트라이크",
+  "en": "Storm Speeder Thunderstrike",
+  "pts": 140,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "14\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "기체",
+    "비행",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "심층 타격 (Deep Strike)",
+      "desc": "적 8\" 초과 거리 예비대 진입.",
+      "enDesc": "Deep Strike."
+    },
+    {
+      "ko": "썬더스트라이크 (Thunderstrike)",
+      "desc": "사격 명중한 적 괴수/기체에 아군 타격 굴림 +1 부여.",
+      "enDesc": "After shooting, mark 1 MONSTER/VEHICLE hit: friendly units get +1 to Wound vs it."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "썬더스트라이크 라스-탈론",
+      "enName": "Thunderstrike Las-talon",
+      "range": "36\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D6+1",
+      "abilities": []
+    },
+    {
+      "name": "스톰퓨리 미사일 런처",
+      "enName": "Stormfury Missile Launcher",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D6+1",
+      "abilities": [
+        "특화"
+      ]
+    },
+    {
+      "name": "썬더스트라이크 이카루스 로켓 포드",
+      "enName": "Thunderstrike Icarus Rocket Pod",
+      "range": "24\"",
+      "A": "D3",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "특화"
+      ]
+    }
+  ]
+}

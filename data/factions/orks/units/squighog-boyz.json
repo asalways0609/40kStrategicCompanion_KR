@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "id": "Squighog Boyz",
+    "slug": "squighog-boyz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Squighog Boyz",
+  "en": "Squighog Boyz",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "10\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "폭탄 스퀴그 (Bomb Squig)",
+      "desc": "전투당 1회, 아군 이동 페이즈에 일반 이동 종료 시 12\" 이내 시야의 적 유닛에게 D6을 굴려 3+이면 D3 모탈 운드를 입힙니다.",
+      "enDesc": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6 = On a 3+, that enemy unit suffers D3 mortal wounds. Place one Bomb Squig token next to the unit, removing it ofterthis ability is used"
+    },
+    {
+      "ko": "잔혹한 충격 (Brutal Impact)",
+      "desc": "이 턴에 돌격 이동을 했다면 이 유닛의 공격은 피해량(D) +1을 얻습니다.",
+      "enDesc": "If this unit made a charge move this turn, this unit’s attacks have +1 D"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_bomb_squig_once_per_battle_p",
+      "ko": "Bomb Squig (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6 = Ona 3+, that enemy unit suffers D3 모탈 운드. Place one Bomb Squig token next to the unit, removing it ofterthis ability is used",
+      "enDesc": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6 = Ona 3+, that enemy unit suffers D3 mortal wounds. Place one Bomb Squig token next to the unit, removing it ofterthis ability is used"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Saddlegit's Shiv",
+      "enName": "Saddlegit's Shiv",
+      "range": "9\"",
+      "A": "1",
+      "skill": "4+",
+      "S": "3",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT"
+      ]
+    },
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Stikka",
+      "enName": "Stikka",
+      "range": "9\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+",
+        "ASSAULT"
+      ]
+    },
+    {
+      "name": "Big Choppa",
+      "enName": "Big Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+",
+        "CLEAVE 2"
+      ]
+    },
+    {
+      "name": "Squig's Jaws",
+      "enName": "Squig's Jaws",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Stikka",
+      "enName": "Stikka",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

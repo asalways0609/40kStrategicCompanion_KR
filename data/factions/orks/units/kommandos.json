@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "id": "Kommandos",
+    "slug": "kommandos",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "코만도스",
+  "en": "Kommandos",
+  "pts": 120,
+  "base": "32mm",
+  "defaultModels": 10,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 1,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "연막탄",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "정찰 6\" (Scouts 6\")",
+      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 6\" 일반 이동.",
+      "enDesc": "Scouts 6\" pre-battle move."
+    },
+    {
+      "ko": "침투조 (Infiltrators)",
+      "desc": "적 배치 구역/모델 8\" 초과 위치에 선배치 가능.",
+      "enDesc": "Infiltrators."
+    },
+    {
+      "ko": "은폐 (Hidden)",
+      "desc": "고밀도 지형 내 은폐 효과 적용.",
+      "enDesc": "Hidden in Dense terrain."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "스럭가",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "초파",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

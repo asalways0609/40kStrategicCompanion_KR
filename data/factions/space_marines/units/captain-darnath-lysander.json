@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "id": "Captain Darnath Lysander",
+    "slug": "captain-darnath-lysander",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Captain Darnath Lysander",
+  "en": "Captain Darnath Lysander",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 7,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "성벽 (Rampart)",
+      "desc": "전투당 1회, 아무 페이즈 시작 시 선언하면 해당 페이즈 종료까지 이 모델은 2+ 무적 세이브(InSv)를 얻습니다.",
+      "enDesc": "At the start of any phase, you can use this ability. if you do, this model has 2+ InSv until the end of the phase"
+    },
+    {
+      "ko": "불굴의 상징 (Icon of Obstinacy)",
+      "desc": "이 유닛을 대상으로 하는 공격은 명중 굴림 -1을 받습니다.",
+      "enDesc": "Attacks that target this unit have -1 to hit rolls."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_rampart_once_per_battle_per_",
+      "ko": "Rampart (Once per battle, per army)",
+      "resetType": "battle",
+      "desc": "At the start of any phase, you can use this ability. if you do, this model has 2+ InSv until the end of the phase",
+      "enDesc": "At the start of any phase, you can use this ability. if you do, this model has 2+ InSv until the end of the phase"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Fist of Dorn",
+      "enName": "Fist of Dorn",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "CLEAVE 1",
+        "DEVASTATING WOUNDS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

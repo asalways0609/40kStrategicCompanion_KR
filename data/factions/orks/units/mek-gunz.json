@@ -1,0 +1,114 @@
+{
+  "_meta": {
+    "id": "Mek Gunz",
+    "slug": "mek-gunz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Mek Gunz",
+  "en": "Mek Gunz",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 6,
+    "Ld": "8+",
+    "OC": 2
+  },
+  "keywords": [
+    "비클",
+    "FRAME",
+    "GROTS",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "무모한 포격 (Madcap Artillery)",
+      "desc": "아군 사격 페이즈에 이 유닛의 모든 모델이 동일한 원거리 무기를 장비하고 사격했다면, 명중한 적 유닛 하나는 다음 턴까지 이동 제한/페널티 효과를 받습니다.",
+      "enDesc": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks: That enemy unit has the ability below that matches that weapon's name until the start of your next turn: * Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks * Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld * Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M * Traktor Kannon: This unit is grounded. While a unit is grounded, it cannot take to the skies. Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound)."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_madcap_artillery",
+      "ko": "Madcap Artillery",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks: That enemy unit has the ability below that matches that weapon's name until the start of your next turn: * Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks * Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld * Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M * Traktor Kannon: This unit is grounded. While a unit is grounded, it cannot take to the skies. Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).",
+      "enDesc": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks: That enemy unit has the ability below that matches that weapon's name until the start of your next turn: * Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks * Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld * Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M * Traktor Kannon: This unit is grounded. While a unit is grounded, it cannot take to the skies. Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound)."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bubblechukka",
+      "enName": "Bubblechukka",
+      "range": "48\"",
+      "A": "8",
+      "skill": "4+",
+      "S": "3",
+      "AP": "-3",
+      "D": "1",
+      "abilities": [
+        "BLAST 3",
+        "LETHAL HITS"
+      ]
+    },
+    {
+      "name": "Kustom Mega-kannon",
+      "enName": "Kustom Mega-kannon",
+      "range": "36\"",
+      "A": "D3+1",
+      "skill": "4+",
+      "S": "12",
+      "AP": "-2",
+      "D": "4",
+      "abilities": [
+        "BLAST 1",
+        "HAZARDOUS"
+      ]
+    },
+    {
+      "name": "Smasha Gun",
+      "enName": "Smasha Gun",
+      "range": "48\"",
+      "A": "4",
+      "skill": "4+",
+      "S": "7",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Traktor Kannon",
+      "enName": "Traktor Kannon",
+      "range": "48\"",
+      "A": "2",
+      "skill": "4+",
+      "S": "6",
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": [
+        "ANTI-FLY 2+"
+      ]
+    },
+    {
+      "name": "Scavenged Shivs",
+      "enName": "Scavenged Shivs",
+      "range": "Melee",
+      "A": "5",
+      "skill": "5+",
+      "S": "2",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

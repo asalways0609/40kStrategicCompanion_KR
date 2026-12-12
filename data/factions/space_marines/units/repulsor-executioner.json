@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "id": "Repulsor Executioner",
+    "slug": "repulsor-executioner",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "리펄서 엑시큐셔너",
+  "en": "Repulsor Executioner",
+  "pts": 260,
+  "base": "Hull",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 5,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 16,
+    "Ld": "6+",
+    "OC": 5
+  },
+  "keywords": [
+    "기체",
+    "연막탄",
+    "수송",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "처형자 (Executioner)",
+      "desc": "절반 전력 이하 적 공격 시 명중 +1.",
+      "enDesc": "+1 to Hit vs units Below Half-Strength."
+    },
+    {
+      "ko": "치명적 최후 D6",
+      "desc": "파괴 시 D6=6이면 6\" 내 D6 치명상.",
+      "enDesc": "Deadly Demise D6."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "마크로 플라즈마 인시너레이터",
+      "enName": "Macro Plasma Incinerator",
+      "range": "36\"",
+      "A": "D6+1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-4",
+      "D": "3",
+      "abilities": [
+        "폭발",
+        "위험"
+      ]
+    },
+    {
+      "name": "헤비 온슬로트 개틀링 캐논",
+      "enName": "Heavy Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "12",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "치명타"
+      ]
+    },
+    {
+      "name": "트윈 헤비 볼터",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "연타 1",
+        "쌍열"
+      ]
+    },
+    {
+      "name": "디펜시브 어레이",
+      "enName": "Defensive Array",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 4"
+      ]
+    },
+    {
+      "name": "장갑 선체",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

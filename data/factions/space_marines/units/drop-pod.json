@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "id": "Drop Pod",
+    "slug": "drop-pod",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Drop Pod",
+  "en": "Drop Pod",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "-",
+    "T": 7,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 8,
+    "Ld": "6+",
+    "OC": "-"
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "배치 완료 (Deployment Complete)",
+      "desc": "이 유닛이 배치되고 탑승 유닛이 모두 하차한 뒤에는 다시 이 유닛에 탑승할 수 없습니다.",
+      "enDesc": "When this unit is set up and all units embarked within it have disembarked, units cannot embark withi= this unit"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [],
+  "damageThreshold": 0
+}

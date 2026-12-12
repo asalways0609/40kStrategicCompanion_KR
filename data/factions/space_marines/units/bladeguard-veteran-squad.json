@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "id": "Bladeguard Veteran Squad",
+    "slug": "bladeguard-veteran-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "블레이드가드 베테랑 스쿼드",
+  "en": "Bladeguard Veteran Squad",
+  "pts": 90,
+  "base": "40mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "abilities": [
+    {
+      "ko": "블레이드가드 (Bladeguard)",
+      "desc": "백병전 페이즈에 명중 1 재굴림 또는 특수방호 1 재굴림 선택.",
+      "enDesc": "Re-roll Hit rolls of 1 or Saving throws of 1 in Fight phase."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "헤비 볼트 피스톨",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "마스터-크래프티드 파워 웨폰",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "id": "Rhino",
+    "slug": "rhino",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Rhino",
+  "en": "Rhino",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "12\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 10,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "14",
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

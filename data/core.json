@@ -1,0 +1,2763 @@
+{
+  "KEYWORDS": {
+    "전투충격": {
+      "en": "Battle-shock",
+      "cat": "핵심 상태",
+      "koDesc": "전투충격 굴림(2D6 ≥ 통솔 수치)에 실패하면 유닛은 전투충격 상태가 됩니다. ① 모든 모델의 OC가 '-'로 변경 ② 스트라타젬 대상 지정 불가 ③ 특수 행동 시작/완료 불가. (코어 룰 01.07)",
+      "enDesc": "OC becomes '-'. Cannot be targeted by Stratagems. Cannot start or complete Actions. (Core Rules 01.07)"
+    },
+    "엄폐 효과": {
+      "en": "Benefit of Cover",
+      "cat": "지형 / 방어",
+      "koDesc": "11판 코어 룰(13.08): 원거리 공격 대상 유닛이 엄폐 효과를 받으면 해당 공격의 사격 요구치(BS)를 1만큼 악화합니다 (예: BS 3+ → 4+).",
+      "enDesc": "11th Ed Core Rules (13.08): Worsen the Ballistic Skill (BS) characteristic of ranged attacks targeting this unit by 1."
+    },
+    "은폐": {
+      "en": "Hidden",
+      "cat": "지형 / 시야",
+      "koDesc": "보병/야수/무리 모델이 고밀도 지형 범위에 있고 이번/직전 턴에 사격하지 않았다면 은폐 상태가 되어 발각 범위(15\") 내 적에게만 보입니다. (코어 룰 13.09)",
+      "enDesc": "Models in Dense terrain that did not shoot this/previous turn are Hidden (visible only within 15\")."
+    },
+    "차폐": {
+      "en": "Obscuring",
+      "cat": "지형 / 시야",
+      "koDesc": "저밀도/고밀도 지형지물이 포함된 지형 범위입니다. 어느 한쪽도 범위 내에 있지 않은 한, 범위 너머의 모델 간 시야가 차단됩니다. (코어 룰 13.10)",
+      "enDesc": "Models cannot see across Obscuring terrain unless one model is inside it."
+    },
+    "절반 전력": {
+      "en": "Half-Strength",
+      "cat": "핵심 개념",
+      "koDesc": "시작 전력의 절반 이하인 유닛은 지휘 페이즈 전투충격 단계에서 전투충격 굴림(2D6 ≥ Ld)을 수행합니다. (코어 룰 86p)",
+      "enDesc": "Units at or below Half-Strength take Battle-shock tests in the Command phase."
+    },
+    "특화": {
+      "en": "Anti-X Y+",
+      "cat": "무기 능력",
+      "koDesc": "[X 특화 Y+]: 대상이 X 키워드를 가졌고 보정 전 타격(Wound) 굴림이 Y+라면 결정적 타격(Critical Wound) 발생.",
+      "enDesc": "[ANTI-X Y+]: Unmodified Wound roll of Y+ vs keyword X scores a Critical Wound."
+    },
+    "기동 사격": {
+      "en": "Assault",
+      "cat": "무기 능력",
+      "koDesc": "[기동 사격]: 이번 턴 급속 이동(Advance)을 한 유닛이라도 이 무기로 사격 가능.",
+      "enDesc": "[ASSAULT]: Can shoot even if the unit Advanced this turn."
+    },
+    "폭발": {
+      "en": "Blast",
+      "cat": "무기 능력",
+      "koDesc": "[폭발 X]: 대상 모델 5개마다 공격 주사위 X개 추가. 교전 중 적에게 사격 불가.",
+      "enDesc": "[BLAST X]: +X Attacks per 5 models in target unit."
+    },
+    "근접 사격": {
+      "en": "Close-quarters",
+      "cat": "무기 능력",
+      "koDesc": "[근접 사격]: 교전 상태에서도 교전 중인 적 유닛에 사격 가능.",
+      "enDesc": "[CLOSE-QUARTERS]: Can shoot while within Engagement Range."
+    },
+    "치명적 최후": {
+      "en": "Deadly Demise X",
+      "cat": "유닛 능력",
+      "koDesc": "파괴 시 D6=6이면 6\" 내 모든 유닛에 X 치명상.",
+      "enDesc": "On destruction, roll D6: on 6, all units within 6\" suffer X mortal wounds."
+    },
+    "심층 타격": {
+      "en": "Deep Strike",
+      "cat": "유닛 능력",
+      "koDesc": "전략 예비대 진입 시 적 8\" 초과 거리 어디에나 배치 가능.",
+      "enDesc": "Arrive from Strategic Reserves >8\" away from enemy models."
+    },
+    "치명타": {
+      "en": "Devastating Wounds",
+      "cat": "무기 능력",
+      "koDesc": "[치명타]: 결정적 타격 시 방호/특수방호 없이 피해량만큼 치명상.",
+      "enDesc": "[DEVASTATING WOUNDS]: Critical Wounds inflict mortal wounds (no saves)."
+    },
+    "추가타": {
+      "en": "Extra Attacks",
+      "cat": "무기 능력",
+      "koDesc": "[추가타]: 다른 백병전 무기와 함께 추가로 공격.",
+      "enDesc": "[EXTRA ATTACKS]: Attack in addition to other melee weapons."
+    },
+    "불굴": {
+      "en": "Feel No Pain X+",
+      "cat": "유닛 능력",
+      "koDesc": "체력을 잃을 때마다 피해 1점당 D6을 굴려 X+면 무시.",
+      "enDesc": "Roll D6 per wound lost; on X+, ignore that wound."
+    },
+    "선제공격": {
+      "en": "Fights First",
+      "cat": "유닛 능력",
+      "koDesc": "백병전 페이즈 선제공격 단계에서 일반 유닛보다 먼저 싸움.",
+      "enDesc": "Fights in the Fights First step of the Fight phase."
+    },
+    "갑판 사격": {
+      "en": "Firing Deck X",
+      "cat": "수송 능력",
+      "koDesc": "탑승 모델 X개의 원거리 무기를 수송 모델이 대신 발사.",
+      "enDesc": "Up to X embarked models shoot from the Transport."
+    },
+    "위험": {
+      "en": "Hazardous",
+      "cat": "무기 능력",
+      "koDesc": "[위험]: 공격 후 D6=1이면 캐릭터/괴수/기체는 3 치명상, 그 외 모델 1개 파괴.",
+      "enDesc": "[HAZARDOUS]: Roll D6; on 1, 3 MW or 1 model destroyed."
+    },
+    "중화기": {
+      "en": "Heavy",
+      "cat": "무기 능력",
+      "koDesc": "[중화기]: 비전투/미배치/3\" 이하 이동 시 명중 굴림 +1.",
+      "enDesc": "[HEAVY]: +1 to Hit if not engaged, didn't arrive, and moved <=3\"."
+    },
+    "연막탄": {
+      "en": "Smoke",
+      "cat": "유닛 키워드 · 기본 스트라타젬 (15.10)",
+      "koDesc": "연막탄(1CP): 상대 사격 페이즈 시작 시 사용. 페이즈 종료까지 이 연막탄 유닛과, 이 유닛 모델로 인해 완전한 시야가 가려진 다른 아군 유닛이 공격받을 때 엄폐 효과(13.08, 적 BS -1)를 받습니다.",
+      "enDesc": "SMOKESCREEN (1CP, 15.10): Start of opponent's Shooting phase. Until end of phase, target SMOKE unit (and other friendly units whose full visibility is blocked by its models) gains Benefit of Cover."
+    },
+    "엄폐 무시": {
+      "en": "Ignores Cover",
+      "cat": "무기 능력",
+      "koDesc": "[엄폐 무시]: 대상은 엄폐 효과(BS -1)를 받을 수 없음.",
+      "enDesc": "[IGNORES COVER]: Target cannot have Benefit of Cover."
+    },
+    "간접 발사": {
+      "en": "Indirect Fire",
+      "cat": "무기 능력",
+      "koDesc": "[간접 발사]: 시야 밖 적 사격 가능 (비보정 1-3 실패, 대상 엄폐 적용).",
+      "enDesc": "[INDIRECT FIRE]: Target non-visible enemies (1-3 fails, target gets Cover)."
+    },
+    "침투조": {
+      "en": "Infiltrators",
+      "cat": "유닛 능력",
+      "koDesc": "배치 단계에서 적 배치 구역/모델 8\" 초과 거리 어디에나 배치.",
+      "enDesc": "Deploy >8\" from enemy DZ and enemy models."
+    },
+    "지휘관": {
+      "en": "Leader",
+      "cat": "유닛 능력",
+      "koDesc": "허용된 호위 유닛에 합류해 합류 유닛을 구성.",
+      "enDesc": "Attach to an eligible Bodyguard unit."
+    },
+    "치명적 명중": {
+      "en": "Lethal Hits",
+      "cat": "무기 능력",
+      "koDesc": "[치명적 명중]: 결정적 명중 시 타격 굴림 없이 자동 타격.",
+      "enDesc": "[LETHAL HITS]: Critical Hits automatically wound."
+    },
+    "단독 요원": {
+      "en": "Lone Operative",
+      "cat": "유닛 능력",
+      "koDesc": "합류 유닛이 아닌 한 12\" 내 적에게만 사격 대상이 됨.",
+      "enDesc": "Cannot be targeted outside 12\" unless Attached."
+    },
+    "멜타": {
+      "en": "Melta X",
+      "cat": "무기 능력",
+      "koDesc": "[멜타 X]: 사거리 절반 이내 공격 시 피해(D) +X.",
+      "enDesc": "[MELTA X]: +X Damage within half range."
+    },
+    "정밀": {
+      "en": "Precision",
+      "cat": "무기 능력",
+      "koDesc": "[정밀]: 합류 유닛 공격 시 시야 확보 적 캐릭터에 직접 피해 할당.",
+      "enDesc": "[PRECISION]: Allocate wounds directly to visible Character."
+    },
+    "속사": {
+      "en": "Rapid Fire X",
+      "cat": "무기 능력",
+      "koDesc": "[속사 X]: 사거리 절반 이내 공격 시 공격 주사위(A) +X.",
+      "enDesc": "[RAPID FIRE X]: +X Attacks within half range."
+    },
+    "정찰": {
+      "en": "Scouts X\"",
+      "cat": "유닛 능력",
+      "koDesc": "첫 턴 시작 전 적 8\" 밖으로 최대 X\" 일반 이동.",
+      "enDesc": "Pre-battle Normal move up to X\" (>8\" from enemies)."
+    },
+    "스텔스": {
+      "en": "Stealth",
+      "cat": "유닛 능력",
+      "koDesc": "원거리 공격 대상으로 지정될 때 항상 엄폐 효과(BS -1) 적용.",
+      "enDesc": "Always has Benefit of Cover against ranged attacks."
+    },
+    "연타": {
+      "en": "Sustained Hits X",
+      "cat": "무기 능력",
+      "koDesc": "[연타 X]: 결정적 명중 시 X개의 추가 명중 발생.",
+      "enDesc": "[SUSTAINED HITS X]: Each Critical Hit scores X extra hits."
+    },
+    "화염방사": {
+      "en": "Torrent",
+      "cat": "무기 능력",
+      "koDesc": "[화염방사]: 명중 굴림 없이 자동 명중.",
+      "enDesc": "[TORRENT]: Attacks automatically hit."
+    },
+    "쌍열": {
+      "en": "Twin-linked",
+      "cat": "무기 능력",
+      "koDesc": "[쌍열]: 타격(Wound) 굴림 재굴림 가능.",
+      "enDesc": "[TWIN-LINKED]: Re-roll the Wound roll."
+    },
+    "베어가르기": {
+      "en": "Cleave X",
+      "cat": "무기 능력",
+      "koDesc": "[베어가르기 X]: 다수 적 보병 상대 백병전 효율 강화.",
+      "enDesc": "[CLEAVE X]: Enhanced melee sweep capability."
+    },
+    "와아아아!": {
+      "en": "Waaagh!",
+      "cat": "오크 팩션 룰",
+      "koDesc": "급속 이동 재굴림. 전투당 1회 전투의 함성으로 다음 턴 종료까지 5+ InSv, [기동 사격], 급속 이동 후 돌격 가능.",
+      "enDesc": "Re-roll Advance. War Cry (1/battle): 5+ InSv, [ASSAULT], Advance+Charge."
+    },
+    "전투 교리": {
+      "en": "Combat Doctrines",
+      "cat": "스페이스 마린 팩션 룰",
+      "koDesc": "지휘 페이즈 시작 시 파괴자/전술/강습 교리 중 1개 선택(각 전투당 1회).",
+      "enDesc": "Select Devastator, Tactical, or Assault Doctrine (once each/battle)."
+    },
+    "기체": {
+      "en": "Vehicle (17.01~17.03)",
+      "cat": "코어 룰 17 · 괴수 및 기체",
+      "koDesc": "① 일반/급속 이동 시 다른 괴수/기체를 제외한 아군·적 모델 통과 가능(17.01). ② 교전 중에도 원거리 사격 대상 지정 및 근접 사격 가능. 단 명중 굴림 -1 적용([근접 사격] 무기로 교전 대상 사격 시 제외, [폭발] 무기는 비교전 대상만 지정 가능)(17.03).",
+      "koRaw": "17.01 괴수와 기체의 이동: 유닛 내 괴수/기체 모델은 일반 또는 급속 이동 시 아군 및 적 모델을 통과할 수 있습니다(다른 괴수/기체 모델 제외).\n17.02 동체: 모델에 동체 키워드가 있다면 거리 측정 시 베이스가 아닌 모델에서 비교 지점과 가장 가까운 부분을 기준으로 합니다. 베이스가 없는 동체 모델을 이동 중에 회전할 때는 중심축을 기준으로 회전합니다.\n17.03 교전 중인 괴수와 기체 유닛에 대한 사격: 자신의 사격 페이즈에는 적 괴수/기체 유닛이 교전 중이더라도 원거리 공격의 대상으로 지정할 수 있습니다. 그러한 유닛에 아군 모델이 원거리 공격을 가할 때는 항상 명중 굴림 값을 -1만큼 변경해야 합니다(단, 대상과 교전 중인 유닛의 모델이 [근접 사격] 무기로 하는 공격은 예외). 기체 역시 교전 중 근접 사격을 사용해 사격할 수 있으며, 명중 -1이 적용됩니다([근접 사격] 무기 예외 / [폭발] 무기는 비교전 유닛만 지정 가능).",
+      "enDesc": "17.01 Move through non-Monster/Vehicle models. 17.02 Frame measures from closest part of model. 17.03 Engaged Vehicles/Monsters can shoot and be shot at (-1 to Hit unless Close-quarters vs engaged target; Blast cannot target engaged)."
+    },
+    "괴수": {
+      "en": "Monster (17.01~17.03)",
+      "cat": "코어 룰 17 · 괴수 및 기체",
+      "koDesc": "① 일반/급속 이동 시 다른 괴수/기체를 제외한 모델 통과 가능(17.01). ② 교전 중에도 원거리 사격 가능·피격 가능(명중 -1, [근접 사격] 예외, [폭발]은 비교전만)(17.03).",
+      "koRaw": "17.01~17.03 괴수 및 기체: 일반/급속 이동 시 다른 괴수/기체를 제외한 아군·적 모델을 통과할 수 있습니다. 사격 페이즈에 교전 중인 괴수/기체도 원거리 공격 대상이 되며(명중 -1, 교전 모델의 [근접 사격] 예외), 괴수/기체 역시 교전 중 사격이 가능합니다(명중 -1).",
+      "enDesc": "Core Rules 17.01~17.03: Same movement pass-through and Shooting while Engaged rules as Vehicle."
+    },
+    "동체": {
+      "en": "Frame / Hull (17.02)",
+      "cat": "코어 룰 17 · 동체",
+      "koDesc": "동체 키워드 모델은 거리 측정 시 베이스가 아닌 모델에서 가장 가까운 부분을 기준으로 측정하며, 이동 회전 시 중심축을 기준으로 회전합니다(17.02).",
+      "koRaw": "17.02 동체: 규칙상 모델과 전장 내 다른 기물의 위치를 비교해야 할 때(예: 거리 측정), 모델에 동체 키워드가 있다면 달리 명시되지 않은 한 그 모델에서 비교 지점과 가장 가까운 부분을 기준으로 합니다. 즉, 베이스가 있더라도 규칙의 기준이 베이스가 아닐 수 있습니다. 베이스가 없는 동체 모델을 이동 중에 회전할 때는 모델을 반듯이 세운 상태에서 중심축을 기준으로 원하는 만큼 방향을 돌려야 합니다.",
+      "enDesc": "Core Rules 17.02 (Frame): Measure distances from the closest part of the model, not its base. Pivot around its central axis."
+    },
+    "비행": {
+      "en": "Fly / Flying Model (21.03)",
+      "cat": "코어 룰 21 · 비행 모델",
+      "koDesc": "일반·급속·후퇴·돌격 이동 시 '비상'을 선언하면 최대 이동 거리가 2\" 감소하는 대신, 수직 거리를 무시하고 모든 모델(괴수/기체 포함)과 지형지물을 수직·수평 통과할 수 있습니다(21.03).",
+      "koRaw": "21.03 비행 모델: 비행 유닛이 일반, 급속, 후퇴, 돌격 이동을 시행할 때, 활성 플레이어는 이동 전에 그 유닛에 속한 모델의 비상을 선언할 수 있습니다. 비상한 모델이 그 이동을 처리할 때는 다음 규칙이 적용됩니다.\n• 최대 이동 거리가 2\" 줄어듭니다.\n• 이동 거리 계산에서 모든 수직 거리를 제외합니다.\n• 이동 시 모든 모델(적 모델과 괴수, 기체 모델 포함)을 통과할 수 있습니다.\n• 어떤 유형의 지형지물이든 가리지 않고 수직 및 수평 방향으로 통과해 이동할 수 있습니다.",
+      "enDesc": "Core Rules 21.03 (Flying Models): When declaring a Soar/Fly move (Normal, Advance, Fall Back, Charge), reduce max Move by 2\", ignore vertical distances, and move over all models and terrain features."
+    },
+    "하차 이동": {
+      "en": "Disembark (18.04~18.05)",
+      "cat": "코어 룰 18 · 수송 하차",
+      "koDesc": "전술 하차(3\", 일반/급속 이동 가능), 신속 하차(3\", 수송기 이동 후 하차·돌격 불가), 전투 하차(6\", 위험 굴림·전투충격·돌격 불가), 비상 하차(18.05, 수송기 파괴 시 6\"·위험 굴림·전투충격·돌격 불가).",
+      "koRaw": "18.04 하차 이동 (놓는 거리: 신속/전술 3\", 전투 6\"):\n• 신속 하차: 수송 모델이 이번 페이즈에 일반/진입 이동을 수행했다면 선택. 3\" 내 배치, 이번 턴 돌격 선언 불가 (진입 이동 제약 동일 적용).\n• 전술 하차: 수송 모델이 대기/미이동 상태라면 선택. 3\" 내 배치 후 일반 또는 급속 이동 수행 가능.\n• 전투 하차: 위 둘에 해당하지 않을 때 선택. 모델마다 위험 굴림 수행, 6\" 내 배치(수송기와 교전 중인 적과 교전 배치 가능), 하차 후 전투충격 상태 및 돌격 불가.\n18.05 비상 하차 이동: 방금 파괴된 수송 모델에서 하차. 모델마다 위험 굴림 후 6\" 내 최대한 가깝게 배치(불가 시 파괴), 전투충격 상태 및 돌격 불가.",
+      "enDesc": "18.04 Disembark: Tactical (3\", can move), Rapid (3\", if Transport moved/arrived, no charge), Combat (6\", Hazardous tests, Battle-shocked, no charge). 18.05 Emergency: 6\" on destroyed Transport, Hazardous, Battle-shocked, no charge."
+    }
+  },
+  "PHASE_CORE_ACTIONS": {
+    "start": [
+      {
+        "name": "턴 시작 규칙 처리",
+        "en": "Start of Turn Rules",
+        "when": "WHEN: Start of your turn",
+        "summary": "턴 시작 시 발동하는 유닛/미션 규칙 처리.",
+        "ruleCard": {
+          "title": "턴 시작 규칙",
+          "ruleNum": "",
+          "enTitle": "START OF TURN",
+          "theme": "command",
+          "subHeader": "시점: 자신의 턴 시작 시",
+          "sections": [
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "지휘 페이즈로 넘어가기 전, '턴 시작 시(Start of your turn)'에 발동한다고 명시된 데이터시트, 디태치먼트 및 미션 규칙을 먼저 처리합니다."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "command": [
+      {
+        "name": "1. 지휘 CP 획득",
+        "en": "Gain Core CP (08.02)",
+        "isCpStep": true,
+        "when": "WHEN: Command phase, Step 2",
+        "summary": "양측 플레이어 각 +1 CP 획득.",
+        "ruleCard": {
+          "title": "기본 CP 획득",
+          "ruleNum": "08.02",
+          "enTitle": "GAIN CORE CP",
+          "theme": "command",
+          "subHeader": "단계: 지휘 페이즈 · 2단계",
+          "sections": [
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "각 플레이어는 지휘 포인트(CP)를 1점씩 획득합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이렇게 획득한 기본 CP는 다른 CP와 동일하게 스트라타젬(15) 사용에 활용할 수 있습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "배틀 라운드당 추가 규칙(예: 워로드 능력 등)으로 얻을 수 있는 보너스 CP는 최대 +1 CP로 제한됩니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "2. 전투충격 테스트",
+        "en": "Battle-shock Test (08.03)",
+        "when": "WHEN: Command phase, Step 3",
+        "summary": "절반 전력 이하 또는 이미 전투충격 상태인 유닛 2D6 ≥ Ld 테스트.",
+        "ruleCard": {
+          "title": "전투충격",
+          "ruleNum": "08.03",
+          "enTitle": "BATTLE-SHOCK",
+          "theme": "command",
+          "subHeader": "단계: 지휘 페이즈 · 3단계",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "활성 플레이어는 자신의 유닛 중 다음의 조건을 하나 이상 만족하는 유닛마다 전투충격 굴림(01.07)을 한 번 수행해야 합니다:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "유닛이 현재 전투충격 상태일 때"
+                },
+                {
+                  "type": "bullet",
+                  "text": "유닛이 현재 절반 전력 이하일 때"
+                }
+              ]
+            },
+            {
+              "label": "판정 (01.07)",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "2D6을 굴려 그 합이 해당 유닛의 가장 우수한 통솔(Ld) 수치 이상이면 성공, 미만이면 실패하여 다음 배틀 라운드 시작 시까지 전투충격 상태가 됩니다."
+                },
+                {
+                  "type": "arrow",
+                  "text": "이 단계 시작 시 전투충격 상태인 유닛이 전투충격 굴림에 성공하면 전투충격 상태에서 벗어납니다."
+                }
+              ]
+            },
+            {
+              "label": "전투충격 상태 효과",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "해당 유닛에 속한 모든 모델의 목표물 장악 수치(OC)가 '-'로 변경됩니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "플레이어는 해당 유닛을 대상으로 스트라타젬을 사용할 수 없습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "해당 유닛은 특수 행동(16.01)을 시작하거나 완료할 수 없습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "3. 지휘 능력 & 교리",
+        "en": "Command Abilities (08.04)",
+        "isTacticalDrawStep": true,
+        "when": "WHEN: Start/During Command phase",
+        "summary": "전술 임무 2장 드로우(지휘 페이즈 시작 시), 전투 교리, 와아아아! 선언.",
+        "ruleCard": {
+          "title": "지휘 능력",
+          "ruleNum": "08.04",
+          "enTitle": "COMMAND ABILITIES",
+          "theme": "command",
+          "subHeader": "단계: 지휘 페이즈 · 4단계",
+          "sections": [
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "지휘 페이즈에서 발동되는 규칙(지휘 페이즈의 시작 또는 종료, 기본 CP 획득, 전투충격 굴림과 함께 발동되는 규칙은 제외)을 이때 처리합니다."
+                }
+              ]
+            },
+            {
+              "label": "함께 처리",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "지휘 페이즈 시작 시: 전술 추가 임무 카드가 2장이 될 때까지 드로우합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "스페이스 마린: 전투 교리(파괴자 / 전술 / 강습) 중 하나를 선택해 활성화할 수 있습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "오크: 배틀 라운드당 1회 Waaagh! 함성을 선언할 수 있습니다(배틀 라운드 시작 시)."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "4. 주요 임무 VP 계산",
+        "en": "Score Primary Mission",
+        "when": "WHEN: End of Command phase (BR 2-5)",
+        "summary": "목표물 장악 여부 확인 및 주요 임무 VP 정산.",
+        "ruleCard": {
+          "title": "지휘 페이즈 종료",
+          "ruleNum": "08.05",
+          "enTitle": "END OF COMMAND PHASE",
+          "theme": "command",
+          "subHeader": "단계: 지휘 페이즈 · 5단계 (2~5 라운드)",
+          "sections": [
+            {
+              "label": "처리 순서",
+              "items": [
+                {
+                  "type": "arrow",
+                  "text": "1. 이 단계에서 발동되는 규칙 중 임무 규칙을 제외한 나머지를 처리합니다."
+                },
+                {
+                  "type": "arrow",
+                  "text": "2. 이 단계에서 발동되는 임무(주요 임무)를 달성했는지 여부를 확인하고 VP를 정산합니다."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "movement": [
+      {
+        "name": "일반 이동",
+        "en": "Normal Move (09.05)",
+        "moveKey": "normal",
+        "when": "WHEN: Movement phase, Step 2",
+        "summary": "교전 상태가 아닌 유닛이 이동력(M) 이하 이동.",
+        "ruleCard": {
+          "title": "일반 이동",
+          "ruleNum": "09.05",
+          "enTitle": "NORMAL MOVE",
+          "theme": "movement",
+          "subHeader": "최대 거리: 해당 유닛의 이동 수치(M).",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "아군 유닛이 전장에 배치되어 있으며 교전 상태가 아닐 것."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛은 교전 상태가 되어서는 안 됩니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "급속 이동",
+        "en": "Advance Move (09.06)",
+        "moveKey": "advance",
+        "when": "WHEN: Movement phase, Step 2",
+        "summary": "M + D6″ 이동 (원칙적으로 [기동 사격] 외 사격/돌격/액션 불가).",
+        "ruleCard": {
+          "title": "급속 이동",
+          "ruleNum": "09.06",
+          "enTitle": "ADVANCE MOVE",
+          "theme": "movement",
+          "subHeader": "최대 거리: 급속 이동 굴림 값 + 해당 유닛의 이동 수치(M).",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "아군 유닛이 전장에 배치되어 있으며 교전 상태가 아닐 것."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "D6 한 개로 급속 이동 굴림을 수행합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "해당 유닛은 교전 상태가 되어서는 안 됩니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "달리 명시되지 않은 한, 턴 종료 시까지 해당 유닛은 돌격을 선언하거나 특수 행동을 개시할 수 없습니다. ([기동 사격] 무기를 제외한 사격 불가)"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "후퇴 이동",
+        "en": "Fall Back Move (09.07)",
+        "isFallback": true,
+        "when": "WHEN: Movement phase, Step 2",
+        "summary": "질서정연한 퇴각 / 필사적인 탈출 선택 (사격·돌격·특수행동 불가).",
+        "ruleCard": {
+          "title": "후퇴 이동",
+          "ruleNum": "09.07",
+          "enTitle": "FALL BACK MOVE",
+          "theme": "movement",
+          "subHeader": "최대 거리: 해당 유닛의 이동 수치(M).",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "아군 유닛이 교전 상태일 것."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "다음 후퇴 하부 유형 중 하나를 선택합니다:"
+                },
+                {
+                  "type": "arrow",
+                  "text": "질서정연한 퇴각: 유닛이 전투충격 상태에 빠지지 않았다면, 이 후퇴 하부 유형을 선택할 수 있습니다."
+                },
+                {
+                  "type": "arrow",
+                  "text": "필사적인 탈출: 유닛이 전투충격 상태라면, 반드시 이 후퇴 하부 유형을 선택해야만 합니다(비전투충격이어도 선택 가능). 유닛의 각 모델마다 위험 굴림을 수행해야 합니다(06.03)."
+                }
+              ]
+            },
+            {
+              "label": "이동 중",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "필사적인 탈출: 이동하는 각 모델은 적 모델을 통과해 이동할 수 있습니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "해당 유닛은 교전 상태가 되어서는 안 됩니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "달리 명시되지 않은 한, 턴 종료 시까지 해당 유닛은 사격, 돌격 선언, 특수 행동 개시를 할 수 없습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "필사적인 탈출: 해당 유닛이 전투충격 상태가 아니라면, 전투충격 굴림을 수행해야만 합니다(01.07)."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "대기",
+        "en": "Remain Stationary (09.04)",
+        "moveKey": "stationary",
+        "when": "WHEN: Movement phase, Step 2",
+        "summary": "이동하지 않음 ([중화기] 명중 +1 조건 충족).",
+        "ruleCard": {
+          "title": "대기",
+          "ruleNum": "09.04",
+          "enTitle": "REMAIN STATIONARY",
+          "theme": "movement",
+          "subHeader": "최대 거리: '–'",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "유닛일 것."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "모든 모델이 대기합니다(직선 이동, 회전 모두 하지 않음). 이때, 유닛 이동 시작과 종료 시 발동되는 규칙은 발동되지 않습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "수송 하차 이동",
+        "en": "Disembark Move (18.04~18.05)",
+        "isDisembark": true,
+        "when": "WHEN: Movement phase",
+        "summary": "전술 하차(3″·이동 가능) / 신속 하차(3″·돌격 불가) / 전투·비상 하차(6″·위험/충격).",
+        "ruleCard": {
+          "title": "하차 이동",
+          "ruleNum": "18.04",
+          "enTitle": "DISEMBARK MOVE",
+          "theme": "movement",
+          "subHeader": "놓는 거리: 신속/전술 하차 3″ · 전투/비상 하차 6″",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "유닛이 전장에 배치된 수송 모델 안에 탑승."
+                },
+                {
+                  "type": "bullet",
+                  "text": "유닛이 이번 페이즈에 해당 수송 모델에 탑승하지 않음."
+                },
+                {
+                  "type": "bullet",
+                  "text": "해당 수송 모델이 이번 페이즈에 급속 이동 또는 후퇴 이동을 하지 않음."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "유닛 놓기(03.02) 규칙에 따라 해당 유닛을 전장에 놓습니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전 (하부 유형 선택)",
+              "items": [
+                {
+                  "type": "arrow",
+                  "text": "신속 하차: 수송 모델이 이번 페이즈에 일반 혹은 진입 이동을 수행했다면 반드시 선택."
+                },
+                {
+                  "type": "arrow",
+                  "text": "전술 하차: 수송 모델이 대기하였거나 아직 이동을 위해 지정되지 않았고 놓는 거리 내 배치가 가능하다면 반드시 선택."
+                },
+                {
+                  "type": "arrow",
+                  "text": "전투 하차: 위 두 조건에 해당하지 않을 때 선택하며 모델마다 위험 굴림(06.03)을 수행."
+                },
+                {
+                  "type": "arrow",
+                  "text": "비상 하차(18.05): 파괴된 수송 모델에서 하차 시 모델마다 위험 굴림(06.03) 수행, 6″ 내 배치(불가 모델 파괴)."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "신속 하차: 턴 종료 시까지 돌격 선언 불가."
+                },
+                {
+                  "type": "bullet",
+                  "text": "전술 하차: 하차한 유닛을 지정하여 일반 또는 급속 이동을 수행 가능."
+                },
+                {
+                  "type": "bullet",
+                  "text": "전투 / 비상 하차: 하차한 유닛이 전투충격 상태가 되며 턴 종료 시까지 돌격 선언 불가."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "수송 승차",
+        "en": "Embark (18.02)",
+        "moveKey": "embark",
+        "when": "WHEN: Movement phase",
+        "summary": "이동 종료 시 모든 모델이 아군 수송기 3″ 내면 탑승.",
+        "ruleCard": {
+          "title": "탑승",
+          "ruleNum": "18.02",
+          "enTitle": "EMBARK",
+          "theme": "movement",
+          "subHeader": "조건 거리: 아군 수송 모델로부터 3″ 이내",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "첫 전투 라운드가 시작된 후, 아군 유닛이 일반, 급속, 후퇴 이동을 하고 나서 아래 조건을 전부 충족하면 탑승할 수 있습니다:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "탑승하려는 유닛의 각 모델이 해당 수송 모델로부터 3″ 내에 있어야 합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "탑승하려는 유닛은 이번 턴에 전장에 놓인 유닛이 아니어야 합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "해당 수송 모델의 데이터시트에 명시된 탑승 요건 및 남은 수송 적재량을 충족해야 합니다."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "유닛 탑승 후 탑승한 유닛을 전장에서 제거하여 한쪽에 치워두며, 전장에 배치되지 않은 상태로 간주합니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "전략 예비대 편입/진입",
+        "en": "Arrive from Reserves (20.04)",
+        "isReserveAction": true,
+        "moveKey": "reserves_arrived",
+        "when": "WHEN: Movement phase (BR 2+)",
+        "summary": "전장 가장자리 6″ 내 또는 심층 타격(적 8″ 초과) 배치.",
+        "ruleCard": {
+          "title": "진입 이동",
+          "ruleNum": "20.04",
+          "enTitle": "ARRIVE FROM RESERVES",
+          "theme": "movement",
+          "subHeader": "놓는 거리: 6″",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "아군 유닛이 전략 예비대에 속해 있을 것(단, 전략 예비대 내의 수송 모델에 탑승한 유닛은 제외)."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "유닛이 놓기(03.02) 규칙에 따라 전장에 놓입니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 중",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛을 하나 또는 여러 전장 가장자리의 놓는 거리(6″) 내에 완전히 들어가며 적 유닛으로부터 수평 거리로 8인치보다 멀리 떨어진 위치에 놓아야 합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "세 번째 전투 라운드 이전인 경우: 상대의 배치 구역 내에 모델을 놓을 수 없습니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "달리 명시되지 않은 한, 다음 돌격 페이즈 전까지 해당 유닛은 어떤 이동도 할 수 없습니다. (3라운드 종료 시까지 미진입 유닛은 파괴)"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "shooting": [
+      {
+        "name": "일반 사격",
+        "en": "Standard Shoot (10.04)",
+        "shootRole": "standard",
+        "when": "WHEN: Your Shooting phase",
+        "summary": "교전/급속/후퇴하지 않은 유닛이 모든 원거리 무기로 사격.",
+        "ruleCard": {
+          "title": "일반 사격",
+          "ruleNum": "10.04",
+          "enTitle": "STANDARD SHOOT",
+          "theme": "shooting",
+          "subHeader": "단계: 사격 페이즈 · 사격 유형",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "아군 유닛이 교전 상태가 아니며 해당 턴에 급속 이동(또는 후퇴 이동)을 수행하지 않았을 것."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 공격하기(04) 규칙에 따라 사격합니다."
+                }
+              ]
+            },
+            {
+              "label": "사격 후",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "턴 종료 시까지 해당 유닛은 돌격을 선언하거나 특수 행동을 개시할 수 없습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "기동 사격",
+        "en": "Assault Shoot (10.05)",
+        "shootRole": "assault",
+        "when": "WHEN: Your Shooting phase",
+        "summary": "급속 이동한 유닛이 [기동 사격] 무기로 사격.",
+        "ruleCard": {
+          "title": "기동 사격",
+          "ruleNum": "10.05",
+          "enTitle": "ASSAULT SHOOT",
+          "theme": "shooting",
+          "subHeader": "단계: 사격 페이즈 · 사격 유형",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 다음 요건을 모두 충족할 것:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 상태가 아니며 현재 턴에 급속 이동을 수행하였음."
+                },
+                {
+                  "type": "bullet",
+                  "text": "한 개 이상의 [기동 사격] 무기를 장비."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 공격하기(04) 규칙에 따라 사격합니다."
+                }
+              ]
+            },
+            {
+              "label": "사격 중",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "사격 수행 시 [기동 사격] 무기만 선택할 수 있습니다."
+                }
+              ]
+            },
+            {
+              "label": "사격 후",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "페이즈 종료 시까지 해당 유닛은 특수 행동을 개시할 수 없습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "근접 사격",
+        "en": "Close-quarters Shoot (10.06)",
+        "shootRole": "close",
+        "when": "WHEN: Your Shooting phase",
+        "summary": "교전 중 [근접 사격] 무기 또는 괴수/기체 사격 (괴수/기체는 -1 명중).",
+        "ruleCard": {
+          "title": "근접 사격",
+          "ruleNum": "10.06",
+          "enTitle": "CLOSE-QUARTERS SHOOT",
+          "theme": "shooting",
+          "subHeader": "단계: 사격 페이즈 · 사격 유형",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 다음 요건을 모두 충족할 것:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 상태이며 현재 턴에 급속 이동을 수행하지 않았음."
+                },
+                {
+                  "type": "bullet",
+                  "text": "한 개 이상의 [근접 사격] 무기를 장비하고 있거나, 해당 유닛이 괴수 또는 기체 유닛임."
+                }
+              ]
+            },
+            {
+              "label": "사격 중",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛의 모델은 자신과 백병전 중인 적 유닛을 사격 대상으로 지정할 수 있습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "괴수, 기체 모델: [근접 사격] 무기를 사용하지 않았거나 백병전 중인 적이 아닌 대상을 사격하면 명중 굴림 값 -1 적용. [폭발] 무기로는 교전 중인 적 지정 불가."
+                },
+                {
+                  "type": "bullet",
+                  "text": "괴수, 기체 외 모델: [근접 사격] 무기로만 공격 가능하며, 대상도 백병전 중인 적 유닛으로 한정됩니다."
+                }
+              ]
+            },
+            {
+              "label": "사격 후",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "페이즈 종료 시까지 해당 유닛은 특수 행동을 개시할 수 없습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "간접 사격",
+        "en": "Indirect Fire (10.07)",
+        "shootRole": "indirect",
+        "when": "WHEN: Your Shooting phase",
+        "summary": "시야 밖 적을 [간접 발사] 무기로 사격 (1-3 실패, 엄폐 부여).",
+        "ruleCard": {
+          "title": "간접 사격",
+          "ruleNum": "10.07",
+          "enTitle": "INDIRECT FIRE",
+          "theme": "shooting",
+          "subHeader": "단계: 사격 페이즈 · 사격 유형",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 다음 요건을 모두 충족할 것:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 상태가 아니며 해당 턴에 급속 이동을 수행하지 않았음."
+                },
+                {
+                  "type": "bullet",
+                  "text": "한 개 이상의 [간접 발사] 무기를 장비."
+                }
+              ]
+            },
+            {
+              "label": "사격 중",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "[간접 발사] 무기를 장비한 유닛은 시야가 확보되지 않은 적도 공격 대상으로 지정할 수 있습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "공격 대상은 해당 공격에 대해 엄폐 효과를 받습니다(13.08)."
+                },
+                {
+                  "type": "bullet",
+                  "text": "플레이어는 명중 굴림을 재굴림할 수 없습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "보정되지 않은 명중 굴림 1~5는 실패합니다. (단, 해당 턴에 대기했고 사격 대상이 아군 시야 내에 있으면 1~3 실패)"
+                }
+              ]
+            },
+            {
+              "label": "사격 후",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "페이즈 종료 시까지 해당 유닛은 특수 행동을 개시할 수 없습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "특수 행동 개시",
+        "en": "Perform Action (16.01)",
+        "isSpecialAction": true,
+        "shootRole": "action",
+        "when": "WHEN: Shooting phase (Instead of shooting)",
+        "summary": "교전/전투충격/급속/후퇴 상태가 아닌 유닛이 임무 액션 시작.",
+        "ruleCard": {
+          "title": "특수 행동 수행",
+          "ruleNum": "16.01",
+          "enTitle": "PERFORM ACTION",
+          "theme": "shooting",
+          "subHeader": "코어 룰 16 · 특수 행동",
+          "sections": [
+            {
+              "label": "특수 행동 시작 불가 조건",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "전장에 배치되지 않은 상태 / 항공기 / 요새 유닛"
+                },
+                {
+                  "type": "bullet",
+                  "text": "전투충격 상태이거나 장악 수치(OC)가 0 혹은 '-'인 유닛"
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 상태(거대 유닛 제외)"
+                },
+                {
+                  "type": "bullet",
+                  "text": "이번 턴에 급속 이동 또는 후퇴 이동을 수행했거나, 다른 특수 행동을 시작함"
+                }
+              ]
+            },
+            {
+              "label": "제한사항 (시작 후 턴 종료까지)",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "사격할 수 없습니다(거대 유닛 제외)."
+                },
+                {
+                  "type": "bullet",
+                  "text": "돌격을 선언할 수 없습니다."
+                }
+              ]
+            },
+            {
+              "label": "특수 행동 완료",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "특수 행동을 수행 중인 유닛이 이동(밀착 및 규합 이동 제외)하거나 전장을 이탈할 경우 완료하지 못한 것으로 간주합니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "쇄도 이동",
+        "en": "Surge Move (21.02)",
+        "isSurgeMove": true,
+        "shootRole": "surge",
+        "when": "WHEN: 적 사격 피해 직후 등 쇄도 능력 발동 시",
+        "summary": "비전투충격·비교전·미이동 유닛이 가장 가까운 적을 향해 이동.",
+        "ruleCard": {
+          "title": "쇄도 이동",
+          "ruleNum": "21.02",
+          "enTitle": "SURGE MOVE",
+          "theme": "shooting",
+          "subHeader": "최대 거리: 이 이동 유형을 허용하는 규칙에 명시된 만큼",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "해당 이동 유형을 허용하는 규칙이 발동됨."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이동하려는 유닛이 전투충격 상태가 아님."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이동하려는 유닛이 교전 중이 아님."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이동하려는 유닛이 이번 페이즈에 아직 이동하지 않음."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "가장 가까운 적 유닛을 쇄도 대상으로 지정합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 중",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "각 모델은 가능하다면 반드시 쇄도 대상과 교전 상태로 이동을 종료해야 합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "쇄도 대상과 교전 상태로 이동을 종료할 수 없는 모델은 가능한 한 쇄도 대상에 가장 가까운 위치에서 이동을 종료해야 합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "이동한 유닛은 쇄도 대상으로 지정하지 않은 적 유닛과는 교전 상태가 될 수 없습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이동한 유닛은 이번 페이즈에 다시 이동할 수 없습니다."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "charge": [
+      {
+        "name": "돌격 이동 선언",
+        "en": "Declare Charge (11.02 / 11.04)",
+        "chargeRole": "declare",
+        "when": "WHEN: Your Charge phase",
+        "summary": "적 12″ 내 유닛이 2D6으로 돌격 이동 (선제공격 획득).",
+        "ruleCard": {
+          "title": "돌격 이동",
+          "ruleNum": "11.04",
+          "enTitle": "CHARGE MOVE",
+          "theme": "charge",
+          "subHeader": "최대 거리: 돌격 굴림 값 (2D6)",
+          "sections": [
+            {
+              "label": "요건 (11.02)",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "이 페이즈에 아군 유닛이 돌격을 선언했을 것. (아래 경우 돌격 선언 불가):"
+                },
+                {
+                  "type": "bullet",
+                  "text": "돌격하려는 유닛으로부터 12″ 내에 들어온 적 유닛이 없음"
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 상태임 / 현재 턴에 급속 이동 또는 후퇴 이동을 수행함"
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "아군 유닛으로부터 12″ 내에 들어가 있으며 최대 거리 내에도 들어오는 적 유닛을 한 개 이상 돌격 대상으로 지정합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 중",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "각 모델은 한 개 이상의 돌격 대상과 이전보다 더 가까워진 위치에서 이동을 마쳐야 합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "1″ 내에 들어갈 수 있는 모델 / 교전 상태로 마칠 수 있는 모델은 모두 그렇게 움직여야 합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "유닛은 모든 돌격 대상과 교전에 돌입해야 하며, 돌격 대상이 아닌 적과는 교전에 돌입할 수 없습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "현재 턴이 끝날 때까지 해당 유닛의 모든 모델에 선제공격(24.13) 능력이 부여됩니다."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "fight": [
+      {
+        "name": "밀착 이동",
+        "en": "Pile In (12.03)",
+        "when": "WHEN: Fight phase, Step 2",
+        "summary": "교전 중이거나 돌격한 유닛이 가장 가까운 적을 향해 3″ 이동.",
+        "ruleCard": {
+          "title": "밀착 이동",
+          "ruleNum": "12.03",
+          "enTitle": "PILE-IN MOVE",
+          "theme": "fight",
+          "subHeader": "최대 거리: 3″",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "백병전 페이즈에서 아군 유닛이 다음 중 하나 이상을 충족할 것:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 상태임."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이번 턴에 돌격 이동을 수행함."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이번 페이즈에 달려들기(12.06)를 수행함."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "밀착 대상을 지정합니다:"
+                },
+                {
+                  "type": "arrow",
+                  "text": "해당 유닛이 이미 교전 상태라면, 그 유닛과 교전 중인 모든 적 유닛을 밀착 대상으로 지정해야 합니다."
+                },
+                {
+                  "type": "arrow",
+                  "text": "아군 유닛이 교전 상태가 아니라면, 그 유닛으로부터 5″ 내에 들어오는 한 개 이상의 적 유닛을 지정해야 합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 중",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "한 개 이상의 적 모델과 베이스끼리 맞닿은 모델은 움직일 수 없습니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "이동한 각 모델은 가장 가까운 밀착 대상과 이전보다 더 가까워진 위치에서 이동을 마쳐야 하며, 이때 최대한 교전 상태로 들어가야 합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "밀착을 수행한 유닛이 반드시 교전 상태로 들어가야 합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "밀착을 개시할 때 적 유닛과 교전 상태였던 모델은 모두 해당 적 유닛과 계속하여 교전 상태여야 합니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "선제공격 백병전",
+        "en": "Fights First Step (12.04)",
+        "when": "WHEN: Fight phase, Step 3a",
+        "summary": "선제공격 능력을 가진 유닛들이 번갈아 백병전 공격 수행.",
+        "ruleCard": {
+          "title": "선제공격 전투 처리",
+          "ruleNum": "12.04",
+          "enTitle": "FIGHTS FIRST",
+          "theme": "fight",
+          "subHeader": "단계: 백병전 페이즈 · 3a단계",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "이번 페이즈에 아직 백병전을 지정받지 않았고, 선제공격 능력(이번 턴 돌격 포함)을 보유하며 다음 중 하나를 충족하는 유닛:"
+                },
+                {
+                  "type": "bullet",
+                  "text": "현재 교전 상태이거나, 백병전 단계가 시작될 때 교전 상태였음"
+                },
+                {
+                  "type": "bullet",
+                  "text": "이번 턴에 돌격 이동을 수행함"
+                }
+              ]
+            },
+            {
+              "label": "진행 절차",
+              "items": [
+                {
+                  "type": "arrow",
+                  "text": "현재 턴을 진행 중인 플레이어부터 시작해 번갈아 가며, 선제공격 능력을 가졌고 백병전을 수행할 수 있는 아군 유닛을 하나 골라 백병전을 처리합니다."
+                },
+                {
+                  "type": "arrow",
+                  "text": "한쪽이 선제공격 유닛이 더 이상 없다면 상대가 남은 선제공격 유닛을 지정하며, 양측 모두 없으면 나머지 전투 처리 단계로 넘어갑니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "일반 백병전",
+        "en": "Remaining Combats (12.04~12.06)",
+        "when": "WHEN: Fight phase, Step 3b",
+        "summary": "나머지 교전 유닛들이 번갈아 일반 백병전 / 달려들기 수행.",
+        "ruleCard": {
+          "title": "나머지 전투 처리",
+          "ruleNum": "12.04",
+          "enTitle": "REMAINING COMBATS",
+          "theme": "fight",
+          "subHeader": "단계: 백병전 페이즈 · 3b단계",
+          "sections": [
+            {
+              "label": "일반 백병전 (12.05)",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "요건: 아군이 교전 상태일 것. → 공격하기(04) 규칙에 따라 백병전을 수행합니다."
+                }
+              ]
+            },
+            {
+              "label": "달려들기 (12.06)",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "요건: 현재 교전 상태가 아니거나 단계 시작 시 교전 상태가 아니었지만, 백병전 페이즈 중에 교전 상태가 되었을 것."
+                },
+                {
+                  "type": "bullet",
+                  "text": "유닛이 밀착 이동을 한 번 추가로 수행할 수 있으며, 이후 공격하기(04) 규칙에 따라 백병전을 수행합니다."
+                }
+              ]
+            },
+            {
+              "label": "교대 지정",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "선제공격 단계가 끝난 플레이어부터 시작해 번갈아 가며 나머지 교전 유닛을 지정해 백병전을 처리합니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "규합 이동",
+        "en": "Consolidate (12.08)",
+        "when": "WHEN: Fight phase, Step 4",
+        "summary": "백병전 종료 후 가장 가까운 적 또는 목표물을 향해 3″ 이동.",
+        "ruleCard": {
+          "title": "규합 이동",
+          "ruleNum": "12.08",
+          "enTitle": "CONSOLIDATE MOVE",
+          "theme": "fight",
+          "subHeader": "최대 거리: 3″",
+          "sections": [
+            {
+              "label": "요건",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "현재 백병전 페이즈가 진행 중이며, 아군 유닛이 이 페이즈에 백병전을 수행할 수 있었을 것."
+                }
+              ]
+            },
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "해당 유닛이 이동(03) 규칙에 따라 이동합니다."
+                }
+              ]
+            },
+            {
+              "label": "이동 전 (하부 유형 선택)",
+              "items": [
+                {
+                  "type": "arrow",
+                  "text": "지속 규합: 이미 교전 상태라면 반드시 선택하고 교전 중인 모든 적 유닛을 대상으로 지정."
+                },
+                {
+                  "type": "arrow",
+                  "text": "교전 규합: 위가 아니며 적 유닛 3″ 내라면 반드시 선택하고 적 유닛 1개 이상을 대상으로 지정."
+                },
+                {
+                  "type": "arrow",
+                  "text": "목표 규합: 위 두 경우에 해당하지 않고 목표물 3″ 내라면 반드시 선택해 해당 목표물 1개를 지정."
+                }
+              ]
+            },
+            {
+              "label": "이동 중 / 이동 후",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "지속 규합: 베이스 접촉 모델 이동 불가, 기존 교전 적과 계속 교전 상태 유지."
+                },
+                {
+                  "type": "bullet",
+                  "text": "교전 규합: 지정한 모든 적과 반드시 교전 돌입(미지정 적 유닛은 반격 가능)."
+                },
+                {
+                  "type": "bullet",
+                  "text": "목표 규합: 지정한 목표물 범위 내에 들어가도록 이동 종료."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "end": [
+      {
+        "name": "추가 임무 VP 달성 / 폐기",
+        "en": "Achieve / Discard Secondaries",
+        "when": "WHEN: End of your turn",
+        "summary": "달성한 추가 임무 VP 정산 또는 전술 카드 폐기 후 +1 CP.",
+        "ruleCard": {
+          "title": "턴 종료 · 추가 임무",
+          "ruleNum": "",
+          "enTitle": "END OF TURN · SECONDARIES",
+          "theme": "end",
+          "subHeader": "시점: 각 플레이어의 턴 종료 시",
+          "sections": [
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "bullet",
+                  "text": "달성 조건을 충족한 추가 임무(고정/전술)의 VP를 정산하고 전술 카드는 폐기합니다."
+                },
+                {
+                  "type": "bullet",
+                  "text": "활성 플레이어는 활성 전술 추가 임무 카드를 1장 이상 원할 경우 자발적으로 폐기하여 +1 CP를 획득할 수 있습니다."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "턴 지속 효과 종료",
+        "en": "End of Turn Cleanup",
+        "when": "WHEN: End of your turn",
+        "summary": "이번 턴 종료까지 지속되는 버프/디버프 해제 및 라운드 진행.",
+        "ruleCard": {
+          "title": "턴 지속 효과 종료",
+          "ruleNum": "",
+          "enTitle": "END OF TURN CLEANUP",
+          "theme": "end",
+          "subHeader": "시점: 턴 종료 시",
+          "sections": [
+            {
+              "label": "효과",
+              "items": [
+                {
+                  "type": "text",
+                  "text": "'턴 종료 시까지(until the end of the turn)' 지속되는 모든 능력, 스트라타젬 및 이동 제한 효과가 만료됩니다."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "FORCE_DISPOSITIONS": [
+    {
+      "id": "take_and_hold",
+      "ko": "점령과 유지",
+      "en": "Take and Hold"
+    },
+    {
+      "id": "disruption",
+      "ko": "방해 작전",
+      "en": "Disruption"
+    },
+    {
+      "id": "purge_the_foe",
+      "ko": "적군 격멸",
+      "en": "Purge the Foe"
+    },
+    {
+      "id": "priority_assets",
+      "ko": "최우선 자산",
+      "en": "Priority Assets"
+    },
+    {
+      "id": "reconnaissance",
+      "ko": "정찰",
+      "en": "Reconnaissance"
+    }
+  ],
+  "PRIMARY_MATRIX": {
+    "take_and_hold": {
+      "take_and_hold": {
+        "myKo": "전장 지배",
+        "myEn": "Battlefield Dominance",
+        "oppKo": "전장 지배",
+        "oppEn": "Battlefield Dominance",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시 (5라운드 후공 플레이어는 턴 종료 시)\n• 아군이 장악한 목표물 지점 1개당: 5 VP\n(배틀 라운드당 최대 15 VP / 전체 최대 45 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase (or end of your turn if going second in the 5th battle round)\n• For each objective marker you control: 5 VP\n(Up to 15 VP per battle round, max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방의 지휘 페이즈 종료 시\n• 상대가 장악한 목표물 지점 1개당: 5 VP (라운드 최대 15 VP)",
+        "oppEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of opponent's Command phase\n• For each objective marker opponent controls: 5 VP",
+        "layoutPrefix": "th_th"
+      },
+      "purge_the_foe": {
+        "myKo": "부동의 목표",
+        "myEn": "Unwavering Objective",
+        "oppKo": "불가항력",
+        "oppEn": "Irresistible Force",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 아군 배치 구역 바깥 목표물 1개 이상 장악: 5 VP\n• 아군 배치 구역 바깥 목표물 2개 이상 장악: 추가 5 VP\n• 상대보다 더 많은 목표물 장악: 추가 5 VP",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• You control 1 or more objective markers not within your deployment zone: 5 VP\n• You control 2 or more objective markers not within your deployment zone: 5 VP\n• You control more objective markers than your opponent: 5 VP",
+        "oppKoRaw": "1~5 배틀 라운드\nWHEN: 각 배틀 라운드 종료 시\n• 아군 유닛 1개 이상 파괴: 4 VP\n• 더 많은 유닛 파괴: 4 VP\n• 목표물 1개 이상 장악: 4 VP / 더 많은 목표물 장악: 4 VP",
+        "oppEnRaw": "First to fifth battle rounds\nWHEN: End of each battle round\n• 1+ enemy units destroyed: 4 VP\n• Destroyed more enemy units than opponent: 4 VP\n• Control 1+ objective: 4 VP / More objectives: 4 VP",
+        "layoutPrefix": "th_pf"
+      },
+      "disruption": {
+        "myKo": "결의의 탈환",
+        "myEn": "Determined Reclamation",
+        "oppKo": "죽음의 덫",
+        "oppEn": "Death Trap",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 장악한 목표물 1개당: 5 VP\n• 상대 작전 마커가 없는 무인 지대 목표물 확보 시 추가 VP (최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• For each objective marker you control: 5 VP\n• Bonus for reclaiming No Man's Land objectives without opponent operation markers (max 15 VP/round)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 턴 종료 시\n• 함정 지형 범위 내에서 시작한 적 유닛 파괴 시: 5 VP (최대 15 VP)",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: End of turn\n• Enemy unit starting within a trapped terrain area was destroyed: 5 VP",
+        "layoutPrefix": "th_dis"
+      },
+      "reconnaissance": {
+        "myKo": "격멸과 확보",
+        "myEn": "Clear and Secure",
+        "oppKo": "수색 정찰",
+        "oppEn": "Sweep and Scout",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 장악한 목표물 1개당: 5 VP (최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Control objectives cleared of enemy reconnaissance units: 5 VP each (max 15 VP/round)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방의 턴 종료 시\n• 무인 지대 및 아군 영역 지형 정찰 완료 시 라운드당 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: End of your turn\n• Scout No Man's Land and enemy terrain areas: up to 15 VP/round",
+        "layoutPrefix": "th_rec"
+      },
+      "priority_assets": {
+        "myKo": "불가피한 지배",
+        "myEn": "Inevitable Dominance",
+        "oppKo": "자산 확보",
+        "oppEn": "Secure Assets",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 장악한 목표물 수에 따라 5 / 10 / 15 VP 획득",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Control 1 / 2 / 3+ priority objectives: 5 / 10 / 15 VP",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방의 지휘 페이즈 종료 시\n• 장악한 목표물 위 작전 마커 유지 시 라운드당 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: End of your Command phase\n• Maintain operation markers on controlled objectives: up to 15 VP/round",
+        "layoutPrefix": "th_pri"
+      }
+    },
+    "purge_the_foe": {
+      "take_and_hold": {
+        "myKo": "불가항력",
+        "myEn": "Irresistible Force",
+        "oppKo": "부동의 목표",
+        "oppEn": "Unwavering Objective",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "1~5R 턴/라운드 종료 시"
+          }
+        ],
+        "myKoRaw": "1~5 배틀 라운드\nWHEN: 각 배틀 라운드 종료 시\n• 이번 라운드 적 유닛 1개 이상 파괴: 4 VP\n• 상대보다 많은 적 유닛 파괴: 4 VP\n• 목표물 1개 이상 장악: 4 VP\n• 상대보다 많은 목표물 장악: 4 VP (라운드 최대 15 VP)",
+        "myEnRaw": "First, second, third, fourth and fifth battle rounds\nWHEN: End of each battle round\n• 1 or more enemy units were destroyed this battle round: 4 VP\n• More enemy units destroyed than opponent: 4 VP\n• You control 1 or more objective markers: 4 VP\n• You control more objective markers than opponent: 4 VP (max 15 VP/round)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방의 지휘 페이즈 종료 시\n• 배치 구역 밖 목표물 1+ 장악: 5 VP / 2+ 장악: 5 VP / 더 많이 장악: 5 VP",
+        "oppEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of opponent's Command phase\n• Control 1+ outside DZ: 5 VP / 2+ outside DZ: 5 VP / More than opponent: 5 VP",
+        "layoutPrefix": "th_pf"
+      },
+      "purge_the_foe": {
+        "myKo": "고기 분쇄기",
+        "myEn": "Meat Grinder",
+        "oppKo": "고기 분쇄기",
+        "oppEn": "Meat Grinder",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "1~5R 라운드 종료 시"
+          }
+        ],
+        "myKoRaw": "1~5 배틀 라운드\nWHEN: 각 배틀 라운드 종료 시\n• 적 유닛 1개 이상 파괴: 4 VP\n• 상대보다 많은 적 유닛 파괴: 4 VP\n• 목표물 1개 이상 장악: 4 VP / 상대보다 많이 장악: 4 VP",
+        "myEnRaw": "First to fifth battle rounds\nWHEN: End of each battle round\n• 1+ enemy unit destroyed: 4 VP\n• More enemy units destroyed: 4 VP\n• Control 1+ objective: 4 VP / More objectives: 4 VP (max 15 VP/round)",
+        "oppKoRaw": "1~5 배틀 라운드\nWHEN: 각 배틀 라운드 종료 시\n• 적 유닛 1+ 파괴: 4 VP / 더 많이 파괴: 4 VP / 목표물 1+ 장악: 4 VP / 더 많이 장악: 4 VP",
+        "oppEnRaw": "First to fifth battle rounds\nWHEN: End of each battle round\n• 1+ enemy unit destroyed: 4 VP / More destroyed: 4 VP / Control 1+ objective: 4 VP / More objectives: 4 VP",
+        "layoutPrefix": "pf_pf"
+      },
+      "disruption": {
+        "myKo": "처벌",
+        "myEn": "Punishment",
+        "oppKo": "지연 작전",
+        "oppEn": "Delaying Action",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 처벌 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Punishment primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 지연 작전 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Delaying Action conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pf_pf"
+      },
+      "reconnaissance": {
+        "myKo": "축성",
+        "myEn": "Fortification",
+        "oppKo": "삼각 측량",
+        "oppEn": "Triangulation",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 축성 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Fortification primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 삼각 측량 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Triangulation conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pf_pf"
+      },
+      "priority_assets": {
+        "myKo": "파괴자의 분노",
+        "myEn": "Destroyer's Wrath",
+        "oppKo": "중요 연결로",
+        "oppEn": "Vital Link",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 파괴자의 분노 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Destroyer's Wrath primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 중요 연결로 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Vital Link conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pf_pf"
+      }
+    },
+    "disruption": {
+      "take_and_hold": {
+        "myKo": "죽음의 덫",
+        "myEn": "Death Trap",
+        "oppKo": "결의의 탈환",
+        "oppEn": "Determined Reclamation",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 죽음의 덫 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Death Trap primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 결의의 탈환 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Determined Reclamation conditions: up to 15 VP per battle round",
+        "layoutPrefix": "th_dis"
+      },
+      "purge_the_foe": {
+        "myKo": "지연 작전",
+        "myEn": "Delaying Action",
+        "oppKo": "처벌",
+        "oppEn": "Punishment",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 지연 작전 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Delaying Action primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 처벌 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Punishment conditions: up to 15 VP per battle round",
+        "layoutPrefix": "dis_dis"
+      },
+      "disruption": {
+        "myKo": "한 수 앞에",
+        "myEn": "One Step Ahead",
+        "oppKo": "한 수 앞에",
+        "oppEn": "One Step Ahead",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 한 수 앞에 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill One Step Ahead primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 한 수 앞에 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills One Step Ahead conditions: up to 15 VP per battle round",
+        "layoutPrefix": "dis_dis"
+      },
+      "reconnaissance": {
+        "myKo": "연기와 거울",
+        "myEn": "Smoke and Mirrors",
+        "oppKo": "적군 탐색",
+        "oppEn": "Surveil the Foe",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 연기와 거울 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Smoke and Mirrors primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 적군 탐색 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Surveil the Foe conditions: up to 15 VP per battle round",
+        "layoutPrefix": "dis_dis"
+      },
+      "priority_assets": {
+        "myKo": "물색과 격퇴",
+        "myEn": "Seek and Repel",
+        "oppKo": "성물 추출",
+        "oppEn": "Relic Extraction",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 물색과 격퇴 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Seek and Repel primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 성물 추출 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Relic Extraction conditions: up to 15 VP per battle round",
+        "layoutPrefix": "dis_dis"
+      }
+    },
+    "reconnaissance": {
+      "take_and_hold": {
+        "myKo": "수색 정찰",
+        "myEn": "Sweep and Scout",
+        "oppKo": "격멸과 확보",
+        "oppEn": "Clear and Secure",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 수색 정찰 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Sweep and Scout primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 격멸과 확보 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Clear and Secure conditions: up to 15 VP per battle round",
+        "layoutPrefix": "th_rec"
+      },
+      "purge_the_foe": {
+        "myKo": "삼각 측량",
+        "myEn": "Triangulation",
+        "oppKo": "축성",
+        "oppEn": "Fortification",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 삼각 측량 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Triangulation primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 축성 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Fortification conditions: up to 15 VP per battle round",
+        "layoutPrefix": "rec_rec"
+      },
+      "disruption": {
+        "myKo": "적군 탐색",
+        "myEn": "Surveil the Foe",
+        "oppKo": "연기와 거울",
+        "oppEn": "Smoke and Mirrors",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 적군 탐색 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Surveil the Foe primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 연기와 거울 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Smoke and Mirrors conditions: up to 15 VP per battle round",
+        "layoutPrefix": "rec_rec"
+      },
+      "reconnaissance": {
+        "myKo": "정보 수집",
+        "myEn": "Gather Intelligence",
+        "oppKo": "정보 수집",
+        "oppEn": "Gather Intelligence",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 정보 수집 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Gather Intelligence primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 정보 수집 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Gather Intelligence conditions: up to 15 VP per battle round",
+        "layoutPrefix": "rec_rec"
+      },
+      "priority_assets": {
+        "myKo": "선봉 작전",
+        "myEn": "Vanguard Action",
+        "oppKo": "수색과 소탕",
+        "oppEn": "Search and Destroy",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "end",
+            "whenLabel": "2~5R 턴 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 선봉 작전 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your turn\n• Fulfill Vanguard Action primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 수색과 소탕 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Search and Destroy conditions: up to 15 VP per battle round",
+        "layoutPrefix": "rec_rec"
+      }
+    },
+    "priority_assets": {
+      "take_and_hold": {
+        "myKo": "자산 확보",
+        "myEn": "Secure Assets",
+        "oppKo": "불가피한 지배",
+        "oppEn": "Inevitable Dominance",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 자산 확보 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Fulfill Secure Assets primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 불가피한 지배 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Inevitable Dominance conditions: up to 15 VP per battle round",
+        "layoutPrefix": "th_pri"
+      },
+      "purge_the_foe": {
+        "myKo": "중요 연결로",
+        "myEn": "Vital Link",
+        "oppKo": "파괴자의 분노",
+        "oppEn": "Destroyer's Wrath",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 중요 연결로 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Fulfill Vital Link primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 파괴자의 분노 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Destroyer's Wrath conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pri_pri"
+      },
+      "disruption": {
+        "myKo": "성물 추출",
+        "myEn": "Relic Extraction",
+        "oppKo": "물색과 격퇴",
+        "oppEn": "Seek and Repel",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 성물 추출 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Fulfill Relic Extraction primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 물색과 격퇴 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Seek and Repel conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pri_pri"
+      },
+      "reconnaissance": {
+        "myKo": "수색과 소탕",
+        "myEn": "Search and Destroy",
+        "oppKo": "선봉 작전",
+        "oppEn": "Vanguard Action",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 수색과 소탕 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Fulfill Search and Destroy primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 선봉 작전 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Vanguard Action conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pri_pri"
+      },
+      "priority_assets": {
+        "myKo": "파괴 공작",
+        "myEn": "Sabotage",
+        "oppKo": "파괴 공작",
+        "oppEn": "Sabotage",
+        "scoringSchedule": [
+          {
+            "rounds": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "phase": "command",
+            "whenLabel": "2~5R 지휘 페이즈 종료 시"
+          }
+        ],
+        "myKoRaw": "2~5 배틀 라운드\nWHEN: 당신의 지휘 페이즈 종료 시\n• 파괴 공작 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 각 5 VP (라운드 최대 15 VP)",
+        "myEnRaw": "Second, third, fourth and fifth battle rounds\nWHEN: End of your Command phase\n• Fulfill Sabotage primary objective conditions: up to 15 VP per battle round (max 45 VP)",
+        "oppKoRaw": "2~5 배틀 라운드\nWHEN: 상대방 득점 타이밍\n• 상대가 파괴 공작 임무 조건(목표물 장악/작전 마커/정찰) 달성 시 라운드 최대 15 VP",
+        "oppEnRaw": "Second to fifth battle rounds\nWHEN: Opponent scoring timing\n• Opponent fulfills Sabotage conditions: up to 15 VP per battle round",
+        "layoutPrefix": "pri_pri"
+      }
+    }
+  },
+  "ALL_PAIR_LABELS": {
+    "purge_the_foe_disruption": [
+      "처벌",
+      "Punishment",
+      "지연 작전",
+      "Delaying Action",
+      "pf_pf",
+      "end"
+    ],
+    "purge_the_foe_reconnaissance": [
+      "축성",
+      "Fortification",
+      "삼각 측량",
+      "Triangulation",
+      "pf_pf",
+      "end"
+    ],
+    "purge_the_foe_priority_assets": [
+      "파괴자의 분노",
+      "Destroyer's Wrath",
+      "중요 연결로",
+      "Vital Link",
+      "pf_pf",
+      "end"
+    ],
+    "disruption_take_and_hold": [
+      "죽음의 덫",
+      "Death Trap",
+      "결의의 탈환",
+      "Determined Reclamation",
+      "th_dis",
+      "end"
+    ],
+    "disruption_purge_the_foe": [
+      "지연 작전",
+      "Delaying Action",
+      "처벌",
+      "Punishment",
+      "dis_dis",
+      "end"
+    ],
+    "disruption_disruption": [
+      "한 수 앞에",
+      "One Step Ahead",
+      "한 수 앞에",
+      "One Step Ahead",
+      "dis_dis",
+      "end"
+    ],
+    "disruption_reconnaissance": [
+      "연기와 거울",
+      "Smoke and Mirrors",
+      "적군 탐색",
+      "Surveil the Foe",
+      "dis_dis",
+      "end"
+    ],
+    "disruption_priority_assets": [
+      "물색과 격퇴",
+      "Seek and Repel",
+      "성물 추출",
+      "Relic Extraction",
+      "dis_dis",
+      "end"
+    ],
+    "reconnaissance_take_and_hold": [
+      "수색 정찰",
+      "Sweep and Scout",
+      "격멸과 확보",
+      "Clear and Secure",
+      "th_rec",
+      "end"
+    ],
+    "reconnaissance_purge_the_foe": [
+      "삼각 측량",
+      "Triangulation",
+      "축성",
+      "Fortification",
+      "rec_rec",
+      "end"
+    ],
+    "reconnaissance_disruption": [
+      "적군 탐색",
+      "Surveil the Foe",
+      "연기와 거울",
+      "Smoke and Mirrors",
+      "rec_rec",
+      "end"
+    ],
+    "reconnaissance_reconnaissance": [
+      "정보 수집",
+      "Gather Intelligence",
+      "정보 수집",
+      "Gather Intelligence",
+      "rec_rec",
+      "end"
+    ],
+    "reconnaissance_priority_assets": [
+      "선봉 작전",
+      "Vanguard Action",
+      "수색과 소탕",
+      "Search and Destroy",
+      "rec_rec",
+      "end"
+    ],
+    "priority_assets_take_and_hold": [
+      "자산 확보",
+      "Secure Assets",
+      "불가피한 지배",
+      "Inevitable Dominance",
+      "th_pri",
+      "command"
+    ],
+    "priority_assets_purge_the_foe": [
+      "중요 연결로",
+      "Vital Link",
+      "파괴자의 분노",
+      "Destroyer's Wrath",
+      "pri_pri",
+      "command"
+    ],
+    "priority_assets_disruption": [
+      "성물 추출",
+      "Relic Extraction",
+      "물색과 격퇴",
+      "Seek and Repel",
+      "pri_pri",
+      "command"
+    ],
+    "priority_assets_reconnaissance": [
+      "수색과 소탕",
+      "Search and Destroy",
+      "선봉 작전",
+      "Vanguard Action",
+      "pri_pri",
+      "command"
+    ],
+    "priority_assets_priority_assets": [
+      "파괴 공작",
+      "Sabotage",
+      "파괴 공작",
+      "Sabotage",
+      "pri_pri",
+      "command"
+    ]
+  },
+  "SECONDARY_MISSIONS": [
+    {
+      "id": "assassination",
+      "ko": "암살 (Assassination)",
+      "en": "Assassination",
+      "fixed": true,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "자신의 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 이번 턴에 파괴된 적 캐릭터 모델 1개당: 4 VP (워로드 파괴 시 +1 VP, 턴당 최대 5 VP)",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• For each Enemy CHARACTER model destroyed this turn: 4 VP (+1 VP if WARLORD, max 5 VP)"
+    },
+    {
+      "id": "bring_it_down",
+      "ko": "거신 격파 (Bring It Down)",
+      "en": "Bring It Down",
+      "fixed": true,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "자신의 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 파괴한 적 괴수/기체 유닛당: 2 VP (총 W 15+ 시 +2 VP, W 20+ 시 +4 VP, 최대 5 VP)",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• Per Enemy MONSTER/VEHICLE unit destroyed: 2 VP (+2 if W15+, +4 if W20+, max 5 VP)"
+    },
+    {
+      "id": "behind_enemy_lines",
+      "ko": "적진 배후 (Behind Enemy Lines)",
+      "en": "Behind Enemy Lines",
+      "fixed": true,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "자신의 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 적 배치 구역 내 아군 유닛 1개: 3 VP\n• 적 배치 구역 내 아군 유닛 2개 이상: 5 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• 1 friendly unit wholly within enemy DZ: 3 VP\n• 2+ friendly units wholly within enemy DZ: 5 VP"
+    },
+    {
+      "id": "engage_on_all_fronts",
+      "ko": "전 전선 교전 (Engage on All Fronts)",
+      "en": "Engage on All Fronts",
+      "fixed": true,
+      "maxVp": 4,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "자신의 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 중심 6\" 초과 이격된 아군이 3개 사분면 점유: 2 VP\n• 4개 사분면 모두 점유: 4 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• Friendly units >6\" from center in 3 table quarters: 2 VP\n• In all 4 table quarters: 4 VP"
+    },
+    {
+      "id": "cleanse",
+      "ko": "정화 (Cleanse)",
+      "en": "Cleanse",
+      "fixed": true,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "사격 페이즈 액션 → 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시 (사격 페이즈 액션 완료)\n• 아군 배치 구역 밖 목표물 1곳 정화: 2 VP\n• 2곳 이상 정화: 5 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn (Shooting phase Action)\n• 1 objective outside your DZ cleansed: 2 VP\n• 2+ objectives cleansed: 5 VP"
+    },
+    {
+      "id": "establish_locus",
+      "ko": "거점 구축 (Establish Locus)",
+      "en": "Establish Locus",
+      "fixed": true,
+      "maxVp": 4,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "사격 페이즈 액션 → 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시 (사격 페이즈 액션 완료)\n• 전장 중심 6\" 내 완료: 2 VP\n• 적 배치 구역 내 완료: 4 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn (Shooting phase Action)\n• Completed within 6\" of center: 2 VP\n• Completed wholly within enemy DZ: 4 VP"
+    },
+    {
+      "id": "recover_assets",
+      "ko": "자산 회수 (Recover Assets)",
+      "en": "Recover Assets",
+      "fixed": false,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "사격 페이즈 액션 → 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 무인 지대 2곳 회수: 3 VP / 적 영역 포함 3곳: 5 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• 2+ units complete action in NML: 3 VP / 3+ incl. enemy territory: 5 VP"
+    },
+    {
+      "id": "area_denial",
+      "ko": "구역 거부 (Area Denial)",
+      "en": "Area Denial",
+      "fixed": false,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "자신의 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 중심 3\" 내 아군 존재 & 적 부재: 2 VP\n• 중심 6\" 내 적 부재: 5 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• Friendly unit within 3\" of center & no enemy within 3\": 2 VP / within 6\": 5 VP"
+    },
+    {
+      "id": "storm_hostile_objective",
+      "ko": "적 목표물 강습 (Storm Hostile Objective)",
+      "en": "Storm Hostile Objective",
+      "fixed": false,
+      "maxVp": 4,
+      "rounds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "2~5R 자신의 턴 종료 시",
+      "koRaw": "2~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 이번 턴 시작 시 적이 장악했던 목표물 1개 이상을 탈환·장악: 4 VP",
+      "enRaw": "Second to fifth battle rounds\nWHEN: End of your turn\n• Control 1+ objective marker opponent controlled at start of turn: 4 VP"
+    },
+    {
+      "id": "extend_battle_lines",
+      "ko": "전선 확장 (Extend Battle Lines)",
+      "en": "Extend Battle Lines",
+      "fixed": false,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "자신의 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 아군 배치 구역 목표물 1+ 및 무인 지대 목표물 1+ 동시 장악: 5 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• Control 1+ objective in your DZ and 1+ in No Man's Land: 5 VP"
+    },
+    {
+      "id": "sabotage",
+      "ko": "사보타주 (Sabotage)",
+      "en": "Sabotage",
+      "fixed": false,
+      "maxVp": 6,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "상대 턴 종료 시 완료",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 상대방의 다음 턴 종료 시\n• 무인 지대 지형 사보타주: 3 VP / 적 영역 지형 사보타주: 6 VP",
+      "enRaw": "Any battle round\nWHEN: End of opponent's next turn\n• Terrain in NML: 3 VP / Terrain in enemy territory: 6 VP"
+    },
+    {
+      "id": "plunder",
+      "ko": "약탈 (Plunder)",
+      "en": "Plunder",
+      "fixed": false,
+      "maxVp": 5,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timingPhase": "end",
+      "when": "사격 페이즈 액션 → 턴 종료 시",
+      "koRaw": "1~5 배틀 라운드\nWHEN: 당신의 턴 종료 시\n• 아군 영역 바깥 지형 범위 내 약탈 액션 완료: 5 VP",
+      "enRaw": "Any battle round\nWHEN: End of your turn\n• 1 unit within a terrain area not within your territory completes Plunder: 5 VP"
+    }
+  ],
+  "CORE_STRATAGEMS": [
+    {
+      "id": "cmd_reroll",
+      "ko": "지휘 재굴림",
+      "en": "Command Re-roll",
+      "cp": 1,
+      "phases": [
+        "command",
+        "movement",
+        "shooting",
+        "charge",
+        "fight"
+      ],
+      "short": "주요 주사위 굴림 1회 재굴림 (돌격은 2D6 모두)",
+      "when": "페이즈를 불문하고 급속 이동/돌격/피해/위험/명중/방호/타격/공격횟수 굴림 직후.",
+      "target": "해당 아군 유닛 또는 모델 1개.",
+      "effect": "해당 주사위 굴림을 재굴림합니다 (돌격 굴림은 2D6 모두 재굴림).",
+      "enEffect": "WHEN: Any phase, just after an Advance, Charge, Damage, Hazardous, Hit, Saving, Wound, or Attacks roll.\nTARGET: That unit/model.\nEFFECT: Re-roll that roll/test/saving throw.",
+      "type": "one_time"
+    },
+    {
+      "id": "insane_bravery",
+      "ko": "광적인 용맹",
+      "en": "Insane Bravery",
+      "cp": 1,
+      "phases": [
+        "command"
+      ],
+      "short": "전투당 1회, 전투충격 굴림 자동 성공",
+      "when": "지휘 페이즈 전투충격 단계, 전투충격 굴림 직전.",
+      "target": "해당 아군 유닛 1개.",
+      "effect": "해당 전투충격 굴림을 자동 성공합니다 (전투당 1회 제한).",
+      "enEffect": "WHEN: Battle-shock step of Command phase.\nTARGET: That unit.\nEFFECT: Automatically pass that Battle-shock test (Once per battle).",
+      "type": "one_time"
+    },
+    {
+      "id": "explosives",
+      "ko": "폭발물",
+      "en": "Explosives",
+      "cp": 1,
+      "phases": [
+        "shooting"
+      ],
+      "short": "8\" 내 적에게 6D6 굴려 4+마다 1 치명상",
+      "when": "자신의 사격 페이즈.",
+      "target": "교전/급속이동하지 않고 사격 가능한 아군 폭발물 유닛 1개.",
+      "effect": "8\" 내 적에게 D6을 6개 굴려 4+마다 1 치명상.",
+      "enEffect": "WHEN: Your Shooting phase.\nTARGET: One unengaged, non-Advanced EXPLOSIVES unit.\nEFFECT: Roll 6D6 vs visible enemy within 8\": each 4+ inflicts 1 MW.",
+      "type": "one_time"
+    },
+    {
+      "id": "tank_shock",
+      "ko": "충각",
+      "en": "Tank Shock",
+      "cp": 1,
+      "phases": [
+        "charge"
+      ],
+      "short": "돌격한 괴수/기체 내구(T)만큼 D6 굴려 5+마다 치명상",
+      "when": "돌격 페이즈, 아군 괴수/기체가 돌격 이동을 끝낸 직후.",
+      "target": "해당 아군 괴수/기체 유닛.",
+      "effect": "내구(T)만큼 D6 굴려 1=자해 1 치명상, 5+=적 1 치명상(최대 6).",
+      "enEffect": "WHEN: Charge phase, after MONSTER/VEHICLE ends Charge.\nTARGET: That unit.\nEFFECT: Roll D6 equal to Toughness; 1 = 1 MW to self, 5+ = 1 MW to enemy (max 6).",
+      "type": "one_time"
+    },
+    {
+      "id": "rapid_ingress",
+      "ko": "신속 진입",
+      "en": "Rapid Ingress",
+      "cp": 1,
+      "phases": [
+        "movement"
+      ],
+      "short": "상대 이동 페이즈 종료 시 전략 예비대 조기 투입",
+      "when": "상대 이동 페이즈 종료 시 (2라운드+).",
+      "target": "전략 예비대(항공기 제외) 아군 유닛 1개.",
+      "effect": "진입 이동을 즉시 수행합니다.",
+      "enEffect": "WHEN: End of opponent's Movement phase (BR 2+).\nTARGET: One Strategic Reserves unit.\nEFFECT: Arrives on battlefield immediately.",
+      "type": "one_time"
+    },
+    {
+      "id": "fire_overwatch",
+      "ko": "경계 사격",
+      "en": "Fire Overwatch",
+      "cp": 1,
+      "phases": [
+        "movement"
+      ],
+      "short": "상대 이동 페이즈 종료 시 24\" 내 적에게 스냅 샷(6만 명중) 사격",
+      "when": "상대방의 이동 페이즈 종료 시 (15.08).",
+      "target": "교전 중이 아닌 아군 유닛 1개(거대 제외).",
+      "effect": "24\" 내 적에 스냅 샷(비보정 6만 명중) 사격.",
+      "enEffect": "WHEN: End of opponent's Movement/Charge phase.\nTARGET: Unengaged non-TITANIC unit.\nEFFECT: Shoot visible enemy within 24\" (unmodified 6s hit).",
+      "type": "one_time"
+    },
+    {
+      "id": "smokescreen",
+      "ko": "연막탄",
+      "en": "Smokescreen",
+      "cp": 1,
+      "phases": [
+        "shooting"
+      ],
+      "short": "연막탄 유닛 및 시야가 가려진 아군에게 엄폐 효과(적 BS -1) 부여",
+      "when": "상대방의 사격 페이즈 시작 시 (15.10).",
+      "target": "아군의 연막탄(SMOKE) 유닛 하나.",
+      "effect": "페이즈 종료까지 적 공격이 해당 연막탄 유닛을 대상으로 하거나, 이 유닛 모델로 인해 완전한 시야를 확보하지 못한 다른 아군 유닛을 대상으로 할 때 엄폐 효과(13.08, 적 BS -1)를 받습니다.",
+      "enEffect": "WHEN: Start of opponent's Shooting phase (15.10).\nTARGET: One friendly SMOKE unit.\nEFFECT: Until end of phase, when an enemy attack targets that SMOKE unit or another friendly unit not fully visible due to that SMOKE unit's models, the target gains Benefit of Cover (13.08).",
+      "type": "turn_buff",
+      "buffKey": "cover"
+    },
+    {
+      "id": "heroic_intervention",
+      "ko": "영웅적 개입",
+      "en": "Heroic Intervention",
+      "cp": 1,
+      "phases": [
+        "charge"
+      ],
+      "short": "적 돌격 페이즈 종료 시 12\" 내 적에게 반격 돌격",
+      "when": "적 돌격 페이즈 종료 시.",
+      "target": "적 12\" 내 비교전 아군 유닛 1개.",
+      "effect": "방어의 도약 또는 전투 속으로(6\" 내 돌격) 수행.",
+      "enEffect": "WHEN: End of enemy Charge phase.\nTARGET: Friendly unit within 12\" of enemy.\nEFFECT: Declare a Heroic Intervention charge.",
+      "type": "one_time"
+    },
+    {
+      "id": "epic_challenge",
+      "turnScope": "both",
+      "ko": "장엄한 대결",
+      "en": "Epic Challenge",
+      "cp": 1,
+      "phases": [
+        "fight"
+      ],
+      "short": "아군 캐릭터 백병전 무기에 [정밀] 부여",
+      "when": "백병전 페이즈, 캐릭터 공격 지정 직후.",
+      "target": "해당 캐릭터 유닛.",
+      "effect": "페이즈 종료까지 백병전 무기에 [정밀] 부여.",
+      "enEffect": "WHEN: Fight phase, when CHARACTER is selected to fight.\nTARGET: That unit.\nEFFECT: Melee weapons gain [PRECISION] until end of phase.",
+      "type": "turn_buff"
+    },
+    {
+      "id": "counter_offensive",
+      "turnScope": "both",
+      "ko": "역공",
+      "en": "Counter-Offensive",
+      "cp": 2,
+      "phases": [
+        "fight"
+      ],
+      "short": "적 공격 직후 아군 유닛에 선제공격 부여해 즉시 반격",
+      "when": "상대 백병전 페이즈, 적 1개 유닛 공격 직후.",
+      "target": "백병전 요건 충족 아군 유닛 1개.",
+      "effect": "선제공격을 얻어 다음으로 백병전 수행.",
+      "enEffect": "WHEN: Fight phase, just after an enemy unit fights.\nTARGET: One eligible friendly unit.\nEFFECT: Gains Fights First and fights next.",
+      "type": "one_time"
+    }
+  ],
+  "PHASES": [
+    {
+      "id": "start",
+      "ko": "턴 시작"
+    },
+    {
+      "id": "command",
+      "ko": "지휘"
+    },
+    {
+      "id": "movement",
+      "ko": "이동"
+    },
+    {
+      "id": "shooting",
+      "ko": "사격"
+    },
+    {
+      "id": "charge",
+      "ko": "돌격"
+    },
+    {
+      "id": "fight",
+      "ko": "백병전"
+    },
+    {
+      "id": "end",
+      "ko": "턴 종료"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "_meta": {
+    "id": "Iron Father Feirros",
+    "slug": "iron-father-feirros",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "아이언 파더 페이로스",
+  "en": "Iron Father Feirros",
+  "pts": 85,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "그라비스",
+    "테크마린",
+    "제국",
+    "아이언 핸즈"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "헤비 인터세서, 어그레서, 에라디케이터 스쿼드에 합류 가능.",
+      "enDesc": "Can lead Heavy Intercessors, Aggressors, Eradicators."
+    },
+    {
+      "ko": "리테니의 영감 (Rites of Tempering)",
+      "desc": "지휘 유닛에 불굴 5+ 부여.",
+      "enDesc": "While leading a unit, models in that unit have Feel No Pain 5+."
+    },
+    {
+      "ko": "아이언 파더 (Iron Father)",
+      "desc": "지휘 페이즈에 3\" 내 아군 기체 최대 3W 수리 및 명중 +1 부여.",
+      "enDesc": "In Command phase, repair friendly VEHICLE within 3\" (up to 3W) and +1 to Hit."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "고르곤의 분노",
+      "enName": "Gorgon's Wrath",
+      "range": "36\"",
+      "A": "3",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "연타 2"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "해로우핸드",
+      "enName": "Harrowhand",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "메두사 마니풀리",
+      "enName": "Medusan Manipuli",
+      "range": "Melee",
+      "A": "2",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "추가타"
+      ]
+    }
+  ]
+}

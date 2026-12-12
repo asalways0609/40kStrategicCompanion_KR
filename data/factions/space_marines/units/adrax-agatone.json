@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "id": "Adrax Agatone",
+    "slug": "adrax-agatone",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Adrax Agatone",
+  "en": "Adrax Agatone",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "화염쇄도자의 군주 (Lord of the Pyroclasts)",
+      "desc": "이 유닛과 교전 중인 적 유닛은 OC가 -1 감소합니다.",
+      "enDesc": "While an enemy unit is engaged with this unit, that enemy unit has -1 OC"
+    },
+    {
+      "ko": "모루를 향하여 (Unto the Anvil)",
+      "desc": "이 유닛의 백병전 공격은 상처 굴림 1을 리롤하며, 어썰트 교리(Assault Doctrine)가 활성화되어 있다면 모든 상처 굴림을 리롤합니다.",
+      "enDesc": "This unit's melee attacks can = Re-roll wound rolls of 1 * Or Ifthe assault doctrine is active for this unit, re-roll wound rolls."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Drakkis",
+      "enName": "Drakkis",
+      "range": "12\"",
+      "A": "D6+3",
+      "skill": "-",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Malleus Noctum",
+      "enName": "Malleus Noctum",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "DEVASTATING WOUNDS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

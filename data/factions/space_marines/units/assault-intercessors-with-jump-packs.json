@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "id": "Assault Intercessors with Jump Packs",
+    "slug": "assault-intercessors-with-jump-packs",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "어썰트 인터세서 위드 점프 팩",
+  "en": "Assault Intercessors with Jump Packs",
+  "pts": 90,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "비행",
+    "점프 팩",
+    "폭발물",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "심층 타격 (Deep Strike)",
+      "desc": "적 8\" 초과 거리 예비대 진입.",
+      "enDesc": "Deep Strike."
+    },
+    {
+      "ko": "해머 오브 래스 (Hammer of Wrath)",
+      "desc": "돌격 종료 시 모델당 D6 4+마다 1 치명상.",
+      "enDesc": "On Charge, roll D6 per model: 4+ inflicts 1 MW."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "헤비 볼트 피스톨",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "아스타르테스 체인소드",
+      "enName": "Astartes Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

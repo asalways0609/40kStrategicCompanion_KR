@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "id": "Hellblaster Squad",
+    "slug": "hellblaster-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "헬블라스터 스쿼드",
+  "en": "Hellblaster Squad",
+  "pts": 115,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "택티쿠스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "죽음 속의 사격 (For the Chapter!)",
+      "desc": "모델 파괴 시 D6 3+이면 제거 전 원거리 무기 사격 1회 수행.",
+      "enDesc": "On 3+ when a model is destroyed, shoot before removing it."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "플라즈마 인시너레이터",
+      "enName": "Plasma Incinerator",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "기동 사격",
+        "중화기",
+        "위험"
+      ]
+    },
+    {
+      "name": "플라즈마 피스톨",
+      "enName": "Plasma Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "근접 사격",
+        "위험"
+      ]
+    },
+    {
+      "name": "세라마이트 피스트",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

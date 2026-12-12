@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "id": "Captain in Gravis Armour",
+    "slug": "captain-in-gravis-armour",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Captain in Gravis Armour",
+  "en": "Captain in Gravis Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Boltstorm Gauntlet",
+      "enName": "Boltstorm Gauntlet",
+      "range": "12\"",
+      "A": "3",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Heavy Bolt Rifle",
+      "enName": "Master-crafted Heavy Bolt Rifle",
+      "range": "30\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "ASSAULT",
+        "HEAVY",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Boltstorm Gauntlet",
+      "enName": "Boltstorm Gauntlet",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "8",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Relic Blade",
+      "enName": "Relic Blade",
+      "range": "Melee",
+      "A": "2",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Relic Chainsword",
+      "enName": "Relic Chainsword",
+      "range": "Melee",
+      "A": "3",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Relic Power Fist",
+      "enName": "Relic Power Fist",
+      "range": "Melee",
+      "A": "1",
+      "skill": "2+",
+      "S": "8",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

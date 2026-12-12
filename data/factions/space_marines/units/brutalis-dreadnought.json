@@ -1,0 +1,68 @@
+{
+  "_meta": {
+    "id": "Brutalis Dreadnought",
+    "slug": "brutalis-dreadnought",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "브루탈리스 드레드노트",
+  "en": "Brutalis Dreadnought",
+  "pts": 160,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "기체",
+    "보행체",
+    "드레드노트",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "브루탈리스 돌진 (Brutalis Charge)",
+      "desc": "돌격 종료 시 D6 2-3: D3 치명상, 4-5: 3 치명상, 6: D3+3 치명상.",
+      "enDesc": "On Charge, inflict mortal wounds on 2+."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "트윈 멀티-멜타",
+      "enName": "Twin Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-4",
+      "D": "D6",
+      "abilities": [
+        "멜타 2",
+        "쌍열"
+      ]
+    },
+    {
+      "name": "브루탈리스 탤런",
+      "enName": "Brutalis Talons",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "쌍열"
+      ]
+    }
+  ]
+}

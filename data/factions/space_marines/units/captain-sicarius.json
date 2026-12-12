@@ -1,0 +1,90 @@
+{
+  "_meta": {
+    "id": "Captain Sicarius",
+    "slug": "captain-sicarius",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Captain Sicarius",
+  "en": "Captain Sicarius",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "명예 아니면 죽음 (Honour or Death)",
+      "desc": "이 유닛을 대상으로 영웅적 개입(Heroic Intervention) 스트라타젬을 사용할 때 비용이 -1 CP 감소합니다.",
+      "enDesc": "When you target this unit with the Heroic , Intervention stratagem, that use is -1 CP. %"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Artisan Plasma Pistol",
+      "enName": "Artisan Plasma Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "8",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Talassarian Tempest Blade - Strike",
+      "enName": "Talassarian Tempest Blade - Strike",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "DEVASTATING WOUNDS"
+      ]
+    },
+    {
+      "name": "Talassarian Tempest Blade - Coup de Grace",
+      "enName": "Talassarian Tempest Blade - Coup de Grace",
+      "range": "Melee",
+      "A": "7",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Talassarian Tempest Blade - Sweep",
+      "enName": "Talassarian Tempest Blade - Sweep",
+      "range": "Melee",
+      "A": "9",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "SUSTAINED HITS 1: INFANTRY"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

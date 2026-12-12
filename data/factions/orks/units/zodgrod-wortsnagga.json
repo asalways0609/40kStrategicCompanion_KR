@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "id": "Zodgrod Wortsnagga",
+    "slug": "zodgrod-wortsnagga",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Zodgrod Wortsnagga",
+  "en": "Zodgrod Wortsnagga",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "6+",
+    "W": 5,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Squigstoppa",
+      "enName": "Squigstoppa",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+",
+        "CLOSE-QUARTERS",
+        "DEVASTATING WOUNDS: MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Da Grabzappa",
+      "enName": "Da Grabzappa",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

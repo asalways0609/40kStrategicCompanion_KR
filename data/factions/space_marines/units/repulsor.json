@@ -1,0 +1,90 @@
+{
+  "_meta": {
+    "id": "Repulsor",
+    "slug": "repulsor",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "리펄서",
+  "en": "Repulsor",
+  "pts": 180,
+  "base": "Hull",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 6,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 16,
+    "Ld": "6+",
+    "OC": 5
+  },
+  "keywords": [
+    "기체",
+    "수송",
+    "연막탄",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "긴급 승선 (Emergency Embarkation)",
+      "desc": "적 돌격 선언 시 3\" 이내 아군 보병 즉시 탑승 가능.",
+      "enDesc": "Friendly Infantry within 3\" can embark when enemy declares a Charge."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "헤비 온슬로트 개틀링 캐논",
+      "enName": "Heavy Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "12",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "치명타"
+      ]
+    },
+    {
+      "name": "트윈 헤비 볼터",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "연타 1",
+        "쌍열"
+      ]
+    },
+    {
+      "name": "리펄서 방어 포대",
+      "enName": "Repulsor Defensive Array",
+      "range": "24\"",
+      "A": "18",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "장갑 선체",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

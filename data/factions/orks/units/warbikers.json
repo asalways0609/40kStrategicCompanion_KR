@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "id": "Warbikers",
+    "slug": "warbikers",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Warbikers",
+  "en": "Warbikers",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Dual Kombi-rokkit - Dakkagun",
+      "enName": "Dual Kombi-rokkit - Dakkagun",
+      "range": "18\"",
+      "A": "6",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Dual Kombi-rokkit - Busta Rokkit",
+      "enName": "Dual Kombi-rokkit - Busta Rokkit",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "ASSAULT"
+      ]
+    },
+    {
+      "name": "Dual Dakkagun",
+      "enName": "Dual Dakkagun",
+      "range": "18\"",
+      "A": "6",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Kustom Choppa",
+      "enName": "Kustom Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

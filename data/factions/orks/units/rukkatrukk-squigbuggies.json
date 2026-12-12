@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "id": "Rukkatrukk Squigbuggies",
+    "slug": "rukkatrukk-squigbuggies",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Rukkatrukk Squigbuggies",
+  "en": "Rukkatrukk Squigbuggies",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "12\"",
+    "T": 7,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 9,
+    "Ld": "7+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "폭발물",
+    "스피드 프리크",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 (Deadly Demise) 1",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "스퀴그 탄막 (Squig Barrage)",
+      "desc": "아군 사격 페이즈에 스퀴그 런처에 명중한 적 유닛(MONSTER/VEHICLE 제외)에게 스퀴그 마커를 부여해 이동/돌격 페널티를 줍니다.",
+      "enDesc": "In your Shooting phase, when this unit has shot, select one enemy unit (excluding MONSTER/ VEHICLE units) hit by this unit's Squig Launchas weapons. That enemy unit is covered in Squigs until the start of your next turn * While a unit is covered in Squigs, that unit's attacks have -1 to hit rolls"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_squig_barrage",
+      "ko": "Squig Barrage",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, when this unit has shot, select one enemy unit (excluding MONSTER/ VEHICLE units) hit by this unit's Squig Launchas weapons. That enemy unit is covered in Squigs until the start of your next turn * While a unit is covered in Squigs, that unit's attacks have -1 to hit rolls",
+      "enDesc": "In your Shooting phase, when this unit has shot, select one enemy unit (excluding MONSTER/ VEHICLE units) hit by this unit's Squig Launchas weapons. That enemy unit is covered in Squigs until the start of your next turn * While a unit is covered in Squigs, that unit's attacks have -1 to hit rolls"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Sawn-off Shotgun",
+      "enName": "Sawn-off Shotgun",
+      "range": "12\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Squig Launchas",
+      "enName": "Squig Launchas",
+      "range": "24\"",
+      "A": "D6+6",
+      "skill": "4+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "name": "Saw Blades",
+      "enName": "Saw Blades",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,82 @@
+{
+  "_meta": {
+    "id": "Captain",
+    "slug": "captain",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "캡틴",
+  "en": "Captain",
+  "pts": 80,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "캡틴",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "인터세서, 어썰트 인터세서 등에 합류 가능.",
+      "enDesc": "Can be attached to Intercessor or Assault Intercessor squads."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_rites",
+      "ko": "전투의 의식 (Rites of Battle)",
+      "resetType": "round",
+      "desc": "배틀 라운드당 1회, 이 모델의 유닛을 대상으로 하는 스트라타젬 비용 -1 CP.",
+      "enDesc": "Once per battle round, reduce the CP cost of a Stratagem targeting this unit by 1CP."
+    },
+    {
+      "id": "ab_finest",
+      "ko": "최고의 전사 (Finest Hour)",
+      "resetType": "battle",
+      "desc": "전투당 1회 백병전 페이즈 시작 시 선언: 백병전 A +3 및 [치명타] 부여.",
+      "enDesc": "Once per battle, start of Fight phase: +3 Attacks and [DEVASTATING WOUNDS] for melee weapons until end of phase."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "마스터-크래프티드 볼트 라이플",
+      "enName": "Master-crafted Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 4,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "중화기",
+        "기동 사격"
+      ]
+    },
+    {
+      "name": "마스터-크래프티드 파워 웨폰",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

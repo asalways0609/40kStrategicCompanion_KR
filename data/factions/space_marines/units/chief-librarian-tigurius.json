@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "id": "Chief Librarian Tigurius",
+    "slug": "chief-librarian-tigurius",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Chief Librarian Tigurius",
+  "en": "Chief Librarian Tigurius",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "치프 라이브러리안 (사이커 레벨 3)",
+      "desc": "사이킥 능력 보유. (Hood of Hellfire: 사이킥 공격 및 모탈 운드에 대해 고통을 잊는 자 4+)",
+      "enDesc": "This model has the psychic 2 abilities listed in the Psychic Abilities section (see left) 2g Hood of Hellfire (Psychic): This unit has Feel No Pain 4+ against psychic attacks and mortal wounds jake"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Storm of the Emperor's Wrath",
+      "enName": "Storm of the Emperor's Wrath",
+      "range": "18\"",
+      "A": "D3+6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "BLAST 1",
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Rod of Tigurius",
+      "enName": "Rod of Tigurius",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

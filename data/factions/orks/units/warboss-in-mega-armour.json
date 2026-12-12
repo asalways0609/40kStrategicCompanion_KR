@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "id": "Warboss in Mega Armour",
+    "slug": "warboss-in-mega-armour",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Warboss in Mega Armour",
+  "en": "Warboss in Mega Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 7,
+    "Sv": "2+",
+    "InSv": "5+",
+    "W": 7,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "메가 아머",
+    "워보스",
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "4+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "'Uge Choppa",
+      "enName": "'Uge Choppa",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "id": "Mek",
+    "slug": "mek",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Mek",
+  "en": "Mek",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "EXPLOSIVES AT",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "Kustom Dakka",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [IGNORES COVER].",
+      "enDesc": "This unit's ranged attacks have [IGNORES COVER]."
+    },
+    {
+      "ko": "영리한 손재주 (Clever Know-wotz)",
+      "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ORKS VEHICLE(AIRCRAFT/TITANIC 제외) 1기를 선택해 수리 및 명중 +1 버프를 부여합니다.",
+      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE mocel (excluding AIRCRAFT/TITANIC models) within 3\" of this model: * That VEHICLE mode! heals D3 wounds * That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_clever_know_wotz",
+      "ko": "Clever Know-wotz",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE mocel (excluding AIRCRAFT/TITANIC models) within 3\" of this model: * That VEHICLE mode! heals D3 wounds * That VEHICLE model's attacks have 명중 굴림 +1 until the start of your next Movement phase",
+      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE mocel (excluding AIRCRAFT/TITANIC models) within 3\" of this model: * That VEHICLE mode! heals D3 wounds * That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Kustom Mega-slugga",
+      "enName": "Kustom Mega-slugga",
+      "range": "12\"",
+      "A": "3",
+      "skill": "4+",
+      "S": "8",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "HAZARDOUS"
+      ]
+    },
+    {
+      "name": "Mek's Toolz",
+      "enName": "Mek's Toolz",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

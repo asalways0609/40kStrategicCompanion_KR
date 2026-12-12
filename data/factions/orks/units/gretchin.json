@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "id": "Gretchin",
+    "slug": "gretchin",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "그레친",
+  "en": "Gretchin",
+  "pts": 40,
+  "base": "25mm",
+  "defaultModels": 11,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 2,
+    "Sv": "7+",
+    "InSv": "-",
+    "W": 1,
+    "Ld": "8+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "그로츠",
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_thievin",
+      "ko": "도둑질 (Thievin' Scavengers)",
+      "resetType": "round",
+      "desc": "라운드당 1회 지휘 페이즈 시작 시 목표물 위에서 4+ 시 +1 CP.",
+      "enDesc": "Start of Command phase on objective: 4+ for +1CP."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "그롯 블라스타",
+      "enName": "Grot Blasta",
+      "range": "12\"",
+      "A": "1",
+      "skill": "4+",
+      "S": 3,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    }
+  ]
+}

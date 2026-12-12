@@ -1,0 +1,72 @@
+{
+  "_meta": {
+    "id": "Chaplain",
+    "slug": "chaplain",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Chaplain",
+  "en": "Chaplain",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 4,
+    "Ld": "5+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "증오의 기도 (Litany of Hate)",
+      "desc": "이 유닛의 백병전 공격은 [랜스(LANCE)]를 얻습니다. (Spiritual Leader: 배틀 라운드당 1회 아군 전투충격 유닛 해제 가능)",
+      "enDesc": "This unit's melee attacks have [LANCE] Spiritual Leader (Once per battle round, per unit): At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_litany_of_hate",
+      "ko": "Litany of Hate",
+      "resetType": "battle",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [LANCE] Spiritual 지휘관 (Leader) (전투당 1회, round, per unit): At the start of any phase, you can select one friendly 전투충격 상태 ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer 전투충격 상태",
+      "enDesc": "This unit's melee attacks have [LANCE] Spiritual Leader (Once per battle round, per unit): At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Crozius Arcanum",
+      "enName": "Crozius Arcanum",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

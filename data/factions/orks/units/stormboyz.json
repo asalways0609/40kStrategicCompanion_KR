@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "id": "Stormboyz",
+    "slug": "stormboyz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Stormboyz",
+  "en": "Stormboyz",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 1,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Kustom Choppa",
+      "enName": "Kustom Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

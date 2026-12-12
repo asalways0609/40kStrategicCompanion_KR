@@ -1,0 +1,72 @@
+{
+  "_meta": {
+    "id": "Chaplain on Bike",
+    "slug": "chaplain-on-bike",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Chaplain on Bike",
+  "en": "Chaplain on Bike",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "5+",
+    "OC": 2
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Twin Bolt Rifle",
+      "enName": "Twin Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 2",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Crozius Arcanum",
+      "enName": "Crozius Arcanum",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

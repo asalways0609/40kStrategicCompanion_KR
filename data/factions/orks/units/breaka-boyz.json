@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "id": "Breaka Boyz",
+    "slug": "breaka-boyz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Breaka Boyz",
+  "en": "Breaka Boyz",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "전리품 사냥꾼 (Trophy Hunters)",
+      "desc": "이 유닛은 돌격 굴림 +1 보너스를 받습니다.",
+      "enDesc": "This unit has +1 to charge rolls."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Rokkit Pistol",
+      "enName": "Rokkit Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Knucklebustas",
+      "enName": "Knucklebustas",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+"
+      ]
+    },
+    {
+      "name": "Smash Hammer - Standard",
+      "enName": "Smash Hammer - Standard",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Smash Hammer - Hunter",
+      "enName": "Smash Hammer - Hunter",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Tankhammer",
+      "enName": "Tankhammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "DEVASTATING WOUNDS",
+        "HAZARDOUS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

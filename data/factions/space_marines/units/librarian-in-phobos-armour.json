@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "id": "Librarian in Phobos Armour",
+    "slug": "librarian-in-phobos-armour",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "포보스 아머 라이브러리안",
+  "en": "Librarian in Phobos Armour",
+  "pts": 70,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "사이커",
+    "포보스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "인커서, 인필트레이터, 엘리미네이터 스쿼드에 합류 가능.",
+      "enDesc": "Can lead Incursor, Infiltrator, Eliminator Squads."
+    },
+    {
+      "ko": "침투조 (Infiltrators)",
+      "desc": "적 배치 구역/모델 8\" 초과 위치 선배치.",
+      "enDesc": "Infiltrators."
+    },
+    {
+      "ko": "은폐의 장막 (Shrouding)",
+      "desc": "지휘 유닛은 12\" 초과 거리 적에게 사격 대상이 되지 않음 (사이킥).",
+      "enDesc": "While leading a unit, models in that unit cannot be targeted by ranged attacks from >12\" away."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "스마이트 (위치파이어)",
+      "enName": "Smite",
+      "range": "24\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "D3",
+      "abilities": [
+        "치명타"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "포스 웨폰",
+      "enName": "Force Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "D3",
+      "abilities": []
+    }
+  ]
+}

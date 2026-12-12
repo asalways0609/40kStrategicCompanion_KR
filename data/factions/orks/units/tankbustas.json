@@ -1,0 +1,131 @@
+{
+  "_meta": {
+    "id": "Tankbustas",
+    "slug": "tankbustas",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Tankbustas",
+  "en": "Tankbustas",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "펄사 로킷 (Pulsa Rokkit)",
+      "desc": "전투당 1회, 아군 사격 페이즈에 사격 대상으로 선택될 때 24\" 이내의 적 MONSTER/VEHICLE 유닛 1개를 선택하면, 이 유닛의 해당 대상 공격은 힘(S) +1 및 AP -1 추가 개선을 얻습니다.",
+      "enDesc": "In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do, this unit's attacks that target that unit have: * +1AP = [LETHAL HITS]"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_pulsa_rokkit_once_per_battle",
+      "ko": "Pulsa Rokkit (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 사격 페이즈에, 이 유닛이 사격 대상으로 선택될 때, you can select one yg enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do, this unit's attacks that target that unit have: * +1AP = [LETHAL HITS] NIT COMPOSITION 1Nob model ' § Tankbusta models he Nob is equipped with: 1 Choppa; 2 Rokkit Pistol very Tankbusta is equipped with: } Busta Rokkit Launcha; Gitstikka",
+      "enDesc": "In your Shooting phase, when this unit is selected to shoot, you can select one yg enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do, this unit's attacks that target that unit have: * +1AP = [LETHAL HITS] NIT COMPOSITION 1Nob model ' § Tankbusta models he Nob is equipped with: 1 Choppa; 2 Rokkit Pistol very Tankbusta is equipped with: } Busta Rokkit Launcha; Gitstikka"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Busta Rokkit Launcha - Standard",
+      "enName": "Busta Rokkit Launcha - Standard",
+      "range": "24\"",
+      "A": "2",
+      "skill": "4+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Busta Rokkit Launcha - Hunter",
+      "enName": "Busta Rokkit Launcha - Hunter",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Rokkit Pistol",
+      "enName": "Rokkit Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "4+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Gitstikka",
+      "enName": "Gitstikka",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Smash Hammer - Standard",
+      "enName": "Smash Hammer - Standard",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Smash Hammer - Hunter",
+      "enName": "Smash Hammer - Hunter",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

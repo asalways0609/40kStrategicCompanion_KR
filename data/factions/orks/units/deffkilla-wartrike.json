@@ -1,0 +1,107 @@
+{
+  "_meta": {
+    "id": "Deffkilla Wartrike",
+    "slug": "deffkilla-wartrike",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Deffkilla Wartrike",
+  "en": "Deffkilla Wartrike",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "5+",
+    "W": 9,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "연료 배합 그롯 (Fuel-mixa Grot)",
+      "desc": "이 유닛은 전진(Advance) 굴림 +1 보너스를 받습니다.",
+      "enDesc": "This unit has +1 to advance rolls"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Boomstikks",
+      "enName": "Boomstikks",
+      "range": "12\"",
+      "A": "6",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Snagga Klaw",
+      "enName": "Snagga Klaw",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Killa Jet - Burna",
+      "enName": "Killa Jet - Burna",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLEAVE 1",
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Killa Jet - Cutta",
+      "enName": "Killa Jet - Cutta",
+      "range": "Melee",
+      "A": "1",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D6+2",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Snagga Klaw",
+      "enName": "Snagga Klaw",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

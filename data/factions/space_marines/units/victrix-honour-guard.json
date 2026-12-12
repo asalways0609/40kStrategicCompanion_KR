@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "id": "Victrix Honour Guard",
+    "slug": "victrix-honour-guard",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Victrix Honour Guard",
+  "en": "Victrix Honour Guard",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Master-crafted Bolt Carbine",
+      "enName": "Master-crafted Bolt Carbine",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Blades of Honour",
+      "enName": "Blades of Honour",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PRECISION",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

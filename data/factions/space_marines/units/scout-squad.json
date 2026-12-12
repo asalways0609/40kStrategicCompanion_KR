@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "id": "Scout Squad",
+    "slug": "scout-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "스카우트 스쿼드",
+  "en": "Scout Squad",
+  "pts": 65,
+  "base": "28.5mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "연막탄",
+    "제국",
+    "스카우트"
+  ],
+  "abilities": [
+    {
+      "ko": "정찰 6\" (Scouts 6\")",
+      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 6\" 일반 이동.",
+      "enDesc": "Scouts 6\" pre-battle move."
+    },
+    {
+      "ko": "침투조 (Infiltrators)",
+      "desc": "배치 단계에서 적 배치 구역/모델 8\" 초과 위치 배치.",
+      "enDesc": "Infiltrators."
+    },
+    {
+      "ko": "게릴라 전술",
+      "desc": "상대 턴 종료 시 적 3\" 초과면 전략 예비대로 회수 가능.",
+      "enDesc": "End of opponent's turn: return to Strategic Reserves if >3\" from enemies."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "볼트건",
+      "enName": "Boltgun",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "스카우트 스나이퍼 라이플",
+      "enName": "Scout Sniper Rifle",
+      "range": "36\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "중화기",
+        "정밀"
+      ]
+    }
+  ]
+}

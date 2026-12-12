@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "id": "Kayvaan Shrike",
+    "slug": "kayvaan-shrike",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Kayvaan Shrike",
+  "en": "Kayvaan Shrike",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader), 단독 작전병 (Lone Operative) }",
+      "enDesc": "Deep Strike, Leader, Lone Operative }"
+    },
+    {
+      "ko": "레이븐스파이어의 메아리",
+      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대로 올릴 수 있습니다.",
+      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_5266",
+      "ko": "레이븐스파이어의 메아리",
+      "resetType": "round",
+      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대로 올릴 수 있습니다.",
+      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Blackout",
+      "enName": "Blackout",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Raven's Talons",
+      "enName": "Raven's Talons",
+      "range": "Melee",
+      "A": "7",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PRECISION",
+        "TWIN-LINKED"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

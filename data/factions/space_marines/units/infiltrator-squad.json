@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "id": "Infiltrator Squad",
+    "slug": "infiltrator-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "인필트레이터 스쿼드",
+  "en": "Infiltrator Squad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "연막탄",
+    "포보스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "침투조 (Infiltrators)",
+      "desc": "적 배치 구역/모델 8\" 초과 위치 선배치.",
+      "enDesc": "Infiltrators."
+    },
+    {
+      "ko": "옴니-스크램블러 (Omni-scramblers)",
+      "desc": "12\" 이내 적 예비대 진입 불가.",
+      "enDesc": "Enemy units cannot arrive from Reserves within 12\"."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "마크스맨 볼트 카빈",
+      "enName": "Marksman Bolt Carbine",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "중화기"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "클로즈 컴뱃 웨폰",
+      "enName": "Close Combat Weapon",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

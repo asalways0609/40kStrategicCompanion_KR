@@ -1,0 +1,98 @@
+{
+  "_meta": {
+    "id": "Mozrog Skragbad",
+    "slug": "mozrog-skragbad",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Mozrog Skragbad",
+  "en": "Mozrog Skragbad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "10\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 10,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "마지막 한 방 (One Last Kill)",
+      "desc": "백병전 페이즈에 이 모델이 파괴될 때 아직 공격하지 않았다면 D6을 굴려 2+이면 전장에 남아 공격한 뒤 제거됩니다.",
+      "enDesc": "in the Fight phase, when this model is destroyed, # iS this unit has not been selected to fight this phase, roll one D6: = On a 2+,do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield. Da Bigger Dey Iz...: This unit's melee attacks that target a MONSTER/VEHICLE unit can re-ro!! wound rolls."
+    },
+    {
+      "ko": "비스트 스나가 추종자 (Beast Snagga Following)",
+      "desc": "아군 BEAST SNAGGA 유닛(MONSTER CHARACTER 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
+      "enDesc": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Thump Gun",
+      "enName": "Thump Gun",
+      "range": "18\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "6",
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+"
+      ]
+    },
+    {
+      "name": "Big Chompa's Jaws",
+      "enName": "Big Chompa's Jaws",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "4",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 3+",
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Gutrippa - Standard",
+      "enName": "Gutrippa - Standard",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "9",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    },
+    {
+      "name": "Gutrippa - Hunter",
+      "enName": "Gutrippa - Hunter",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "12",
+      "AP": "-2",
+      "D": "D6+1",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE",
+        "LETHAL HITS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

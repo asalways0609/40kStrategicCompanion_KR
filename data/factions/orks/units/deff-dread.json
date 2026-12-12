@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "id": "Deff Dread",
+    "slug": "deff-dread",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "데프 드레드",
+  "en": "Deff Dread",
+  "pts": 120,
+  "base": "60mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 3,
+  "stats": {
+    "M": "8\"",
+    "T": 9,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 8,
+    "Ld": "7+",
+    "OC": 3
+  },
+  "keywords": [
+    "기체",
+    "보행체",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "공포 유발",
+      "desc": "돌격 후 6\" 내 적 전투충격.",
+      "enDesc": "Battle-shock within 6\"."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "드레드 클로",
+      "enName": "Dread Klaw",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "id": "Eliminator Squad",
+    "slug": "eliminator-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "엘리미네이터 스쿼드",
+  "en": "Eliminator Squad",
+  "pts": 85,
+  "base": "40mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "포보스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "침투조 (Infiltrators)",
+      "desc": "적 배치 구역/모델 8\" 초과 위치 선배치.",
+      "enDesc": "Infiltrators."
+    },
+    {
+      "ko": "은폐 (Stealth)",
+      "desc": "원거리 공격 시 항상 엄폐 효과 적용.",
+      "enDesc": "Stealth."
+    },
+    {
+      "ko": "표식 사격 (Mark the Target)",
+      "desc": "고정 시 원거리 무기에 [치명타] 부여.",
+      "enDesc": "If Remained Stationary, ranged weapons gain [DEVASTATING WOUNDS]."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "라스 퓨질",
+      "enName": "Las Fusil",
+      "range": "36\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D6",
+      "abilities": [
+        "중화기"
+      ]
+    },
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "세라마이트 피스트",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

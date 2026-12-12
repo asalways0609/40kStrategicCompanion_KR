@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "id": "Aethon Shaan",
+    "slug": "aethon-shaan",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Aethon Shaan",
+  "en": "Aethon Shaan",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "14\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 단독 작전병 (Lone Operative), 은신 (Stealth)",
+      "enDesc": "Deep Strike, Lone Operative, Stealth"
+    },
+    {
+      "ko": "그림자의 대가 (Master of Shadows)",
+      "desc": "아군 지휘 페이즈에 아군 ADEPTUS ASTARTES INFANTRY 유닛 하나를 선택해 다음 지휘 페이즈까지 돌격 굴림 리롤을 부여합니다.",
+      "enDesc": "in your Command phase, you can select one 2 friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase"
+    },
+    {
+      "ko": "블랙윙 망토 (Blackwing Mantle)",
+      "desc": "페이즈당 1회, 다른 사용 여부와 무관하게 이 유닛에 영웅적 개입(Heroic Intervention) 스트라타젬을 -1 CP 비용으로 사용할 수 있습니다.",
+      "enDesc": "You can target t= unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do = That use is -1 CP. * That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_master_of_shadows",
+      "ko": "Master of Shadows",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, you can select one 2 friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase",
+      "enDesc": "in your Command phase, you can select one 2 friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Claws of Severax",
+      "enName": "Claws of Severax",
+      "range": "Melee",
+      "A": "7",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "SUSTAINED HITS 2: non-MONSTER/VEHICLE",
+        "TWIN-LINKED"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "id": "Meganobz",
+    "slug": "meganobz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "메가노브즈",
+  "en": "Meganobz",
+  "pts": 105,
+  "base": "40mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "메가 아머",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "단단한 갑옷",
+      "desc": "와아아아! 중 불굴 5+.",
+      "enDesc": "FNP 5+ during Waaagh!."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "파워 클로",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

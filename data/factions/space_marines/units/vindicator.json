@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "id": "Vindicator",
+    "slug": "vindicator",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "빈디케이터",
+  "en": "Vindicator",
+  "pts": 185,
+  "base": "Hull",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "9\"",
+    "T": 11,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "기체",
+    "연막탄",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "공성 방패 (Siege Shield)",
+      "desc": "교전 거리 내에서도 사격 시 명중 패널티 없음.",
+      "enDesc": "No penalty to shooting while within Engagement Range."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "데몰리셔 캐논",
+      "enName": "Demolisher Cannon",
+      "range": "24\"",
+      "A": "D6+3",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D6",
+      "abilities": [
+        "폭발"
+      ]
+    },
+    {
+      "name": "스톰 볼터",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 2"
+      ]
+    },
+    {
+      "name": "장갑 선체",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

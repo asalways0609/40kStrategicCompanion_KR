@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "id": "Blitza-bommer",
+    "slug": "blitza-bommer",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Blitza-bommer",
+  "en": "Blitza-bommer",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "-",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "6+",
+    "W": 12,
+    "Ld": "7+",
+    "OC": "-"
+  },
+  "keywords": [
+    "비클",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "붐 폭탄 (Boom Bomb)",
+      "desc": "상대 백병전 페이즈 종료 시, 24\" 이내 시야에 보이는 적 유닛(단독 작전병 제외) 하나를 선택해 D6을 굴려 눈금에 따라 모탈 운드를 입힙니다.",
+      "enDesc": "At the end of your opponent's Fight phase, select one eS visible enemy unit (excluding Lone Operative units) within 24\" of this unit, and roll one D6 for that unit = Onat-3,that enemy unit suffers D3 mortal wounds * Ona4-5S, that enemy unit suffers 3 mortal wounds * On a6, that enemy unit suffers D3+3 mortal wounds"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_boom_bomb",
+      "ko": "붐 폭탄 (Boom Bomb)",
+      "resetType": "round",
+      "desc": "상대 백병전 페이즈 종료 시, 24\" 이내 시야에 보이는 적 유닛(단독 작전병 제외) 하나를 선택해 D6을 굴려 눈금에 따라 모탈 운드를 입힙니다.",
+      "enDesc": "At the end of your opponent's Fight phase, select one eS visible enemy unit (excluding Lone Operative units) within 24\" of this unit, and roll one D6 for that unit = Onat-3,that enemy unit suffers D3 mortal wounds * Ona4-5S, that enemy unit suffers 3 mortal wounds * On a6, that enemy unit suffers D3+3 mortal wounds"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Dual Supa-shoota",
+      "enName": "Dual Supa-shoota",
+      "range": "36\"",
+      "A": "8",
+      "skill": "5+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 4"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 4
+}

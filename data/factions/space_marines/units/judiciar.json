@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "id": "Judiciar",
+    "slug": "judiciar",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Judiciar",
+  "en": "Judiciar",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "템포르모티스 (Tempormortis)",
+      "desc": "이 유닛은 선제 타격(Fights First)을 가집니다.",
+      "enDesc": "This unit has Fights First."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Executioner Relic Blade",
+      "enName": "Executioner Relic Blade",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "DEVASTATING WOUNDS",
+        "PRECISION"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

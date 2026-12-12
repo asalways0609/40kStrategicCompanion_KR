@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "id": "Warboss",
+    "slug": "warboss",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "워보스",
+  "en": "Warboss",
+  "pts": 75,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "5+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "워보스",
+    "폭발물",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "보이즈, 노브즈 합류 가능.",
+      "enDesc": "Leader."
+    },
+    {
+      "ko": "대장의 명령",
+      "desc": "지휘 유닛 백병전 명중 +1.",
+      "enDesc": "+1 melee Hit."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_biggest",
+      "ko": "전투 중 가장 거대한 몸집",
+      "resetType": "battle",
+      "desc": "전투당 1회 와아아아! 턴에 백병전 A +4.",
+      "enDesc": "Add 4 to melee Attacks during Waaagh!."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "콤비웨폰",
+      "enName": "Kombi-weapon",
+      "range": "24\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "특화",
+        "치명타",
+        "속사 1"
+      ]
+    },
+    {
+      "name": "파워 클로",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

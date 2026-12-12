@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "id": "Marneus Calgar",
+    "slug": "marneus-calgar",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Marneus Calgar",
+  "en": "Marneus Calgar",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "썬더호크 강습 투입 (Thunderhawk Insertion)",
+      "desc": "전투 대형 선언 단계에서 아군 GRAVIS/PHOBOS/TACTICUS 유닛 1개에 딥 스트라이크(Deep Strike)를 부여할 수 있습니다.",
+      "enDesc": "In the Declare Battle Formations step, you can select one friendly GRAVIS/PHOBOS/TACTICUS unit. That unit has Deep Strike."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Gauntlets of Ultramar",
+      "enName": "Gauntlets of Ultramar",
+      "range": "18\"",
+      "A": "4",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Gauntlets of Ultramar",
+      "enName": "Gauntlets of Ultramar",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Gauntlets of Ultramar - Overhead Smash",
+      "enName": "Gauntlets of Ultramar - Overhead Smash",
+      "range": "Melee",
+      "A": "1",
+      "skill": "2+",
+      "S": "14",
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "EXTRA ATTACKS",
+        "TWIN-LINKED"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

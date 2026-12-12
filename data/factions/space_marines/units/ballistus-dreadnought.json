@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "id": "Ballistus Dreadnought",
+    "slug": "ballistus-dreadnought",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "발리스투스 드레드노트",
+  "en": "Ballistus Dreadnought",
+  "pts": 130,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "기체",
+    "보행체",
+    "드레드노트",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "발리스투스 타격 (Ballistus Strike)",
+      "desc": "절반 전력 초과인 적 공격 시 명중 굴림 재굴림.",
+      "enDesc": "Re-roll Hit rolls vs targets not Below Half-Strength."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "발리스투스 라스캐논",
+      "enName": "Ballistus Lascannon",
+      "range": "48\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D6+1",
+      "abilities": []
+    },
+    {
+      "name": "발리스투스 미사일 런처",
+      "enName": "Ballistus Missile Launcher",
+      "range": "48\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D6",
+      "abilities": []
+    },
+    {
+      "name": "아마드 피트",
+      "enName": "Armoured Feet",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 7,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

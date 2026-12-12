@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "id": "Painboss",
+    "slug": "painboss",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Painboss",
+  "en": "Painboss",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "비스트 스내거",
+    "캐릭터",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "강인한 바이오닉스 (Hardy Bioniks)",
+      "desc": "이 유닛의 T보다 높은 S의 공격을 받을 때 상처 굴림 -1을 적용합니다. MOUNTED 유닛에 합류 시 돌격/전진 제약이 완화됩니다.",
+      "enDesc": "Attacks that target this unit with aS greater than this unit's T have -1 to wound rolls. Runnin’ wiv da Herd: While this model is attached to a MOUNTED unit, this model: = Does not have INFANTRY. * Has MOBILE and MOUNTED. * Has +4\"M."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Beast Snagga Klaw",
+      "enName": "Beast Snagga Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

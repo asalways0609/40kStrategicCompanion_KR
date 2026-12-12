@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "id": "Gladiator Valiant",
+    "slug": "gladiator-valiant",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Gladiator Valiant",
+  "en": "Gladiator Valiant",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "10\"",
+    "T": 10,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "우선 표적 포착 (Priority Target Acquisition)",
+      "desc": "12\" 이내의 유닛을 대상으로 하는 이 유닛의 원거리 공격은 힘(S) +1을 얻습니다.",
+      "enDesc": "This unit's ranged attacks that target a dl unit within 12\" of this unit have +1 S."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Defensive Array",
+      "enName": "Defensive Array",
+      "range": "24\"",
+      "A": "6",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 6"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 3"
+      ]
+    },
+    {
+      "name": "Twin Las-talon",
+      "enName": "Twin Las-talon",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 4
+}

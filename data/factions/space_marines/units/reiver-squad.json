@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "id": "Reiver Squad",
+    "slug": "reiver-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Reiver Squad",
+  "en": "Reiver Squad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "8\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "공포 부대 (오라)",
+      "desc": "이 유닛 3\" 이내의 적 모델은 OC가 -1 감소합니다.",
+      "enDesc": "While an enemy model is within 3\" of this | unit, that enemy model has -1 OC"
+    },
+    {
+      "ko": "두려운 강습 (Fearsome Assault)",
+      "desc": "백병전 페이즈 시작 시 이 유닛과 교전 중인 적 유닛들은 전투충격 판정 굴림에 -1 페널티를 받습니다.",
+      "enDesc": "At the start of the Fight phase, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS"
+    },
+    {
+      "ko": "그래플 런처 (Grapnel Launchers)",
+      "desc": "이동 시 모든 모델을 통과할 수 있고 수직 이동 거리를 무시합니다.",
+      "enDesc": "When this unit makes a move, this € unit can: “ * Move through all types of model ~ oe * Ignore all vertical distance for the purposes of how far this ; unit has moved »s"
+    },
+    {
+      "ko": "그라브 슈트 (Grav-chutes)",
+      "desc": "이 유닛은 딥 스트라이크(Deep Strike)를 가집니다.",
+      "enDesc": "This unit has Deep Strike."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_fearsome_assault",
+      "ko": "Fearsome Assault",
+      "resetType": "round",
+      "desc": "백병전 페이즈 시작 시, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS",
+      "enDesc": "At the start of the Fight phase, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bolt Carbine",
+      "enName": "Bolt Carbine",
+      "range": "18\"",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Special-issue Bolt Pistol",
+      "enName": "Special-issue Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Monomolecular Combat Knife",
+      "enName": "Monomolecular Combat Knife",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "PRECISION"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

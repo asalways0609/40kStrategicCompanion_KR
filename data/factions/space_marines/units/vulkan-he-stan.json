@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "id": "Vulkan He'stan",
+    "slug": "vulkan-he-stan",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Vulkan He'stan",
+  "en": "Vulkan He'stan",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "대장장이 아버지 (Forgefather)",
+      "desc": "아군 사격 페이즈에 24\" 이내 시야의 적 유닛 1개를 선택하면 아군 ADEPTUS ASTARTES의 [MELTA]/[TORRENT] 공격이 해당 대상에게 힘(S) +2를 얻습니다.",
+      "enDesc": "In your Shooting phase, select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [MELTA]/ [TORRENT] attacks that target that enemy unit have +2 S."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_forgefather",
+      "ko": "Forgefather",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, select one visible enemy unit within 24” of this model. Friendly ADEPTUS ASTARTES units’ [MELTA]/ [TORRENT] attacks that target that enemy unit have +2 S.",
+      "enDesc": "In your Shooting phase, select one visible enemy unit within 24” of this model. Friendly ADEPTUS ASTARTES units’ [MELTA]/ [TORRENT] attacks that target that enemy unit have +2 S."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Gauntlet of the Forge",
+      "enName": "Gauntlet of the Forge",
+      "range": "12\"",
+      "A": "D6+3",
+      "skill": "-",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Spear of Vulkan",
+      "enName": "Spear of Vulkan",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "DEVASTATING WOUNDS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

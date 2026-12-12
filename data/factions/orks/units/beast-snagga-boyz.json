@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "id": "Beast Snagga Boyz",
+    "slug": "beast-snagga-boyz",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Beast Snagga Boyz",
+  "en": "Beast Snagga Boyz",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 10,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 1,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Thump Gun",
+      "enName": "Thump Gun",
+      "range": "18\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "6",
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+"
+      ]
+    },
+    {
+      "name": "Choppa - Standard",
+      "enName": "Choppa - Standard",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Choppa - Hunter",
+      "enName": "Choppa - Hunter",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Power Snappa",
+      "enName": "Power Snappa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "8",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "id": "Nazdreg",
+    "slug": "nazdreg",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Nazdreg",
+  "en": "Nazdreg",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 7,
+    "Sv": "2+",
+    "InSv": "5+",
+    "W": 8,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "MEGAARMOUR",
+    "워보스",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Kustom Blasta X - Gatler",
+      "enName": "Kustom Blasta X - Gatler",
+      "range": "24\"",
+      "A": "6",
+      "skill": "4+",
+      "S": "9",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "HAZARDOUS"
+      ]
+    },
+    {
+      "name": "Kustom Blasta X - Shoota",
+      "enName": "Kustom Blasta X - Shoota",
+      "range": "18\"",
+      "A": "4",
+      "skill": "4+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Kustom Blasta X - Skorcha",
+      "enName": "Kustom Blasta X - Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Kustom Blasta X",
+      "enName": "Kustom Blasta X",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLEAVE 1",
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Moonchewa",
+      "enName": "Moonchewa",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "12",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLEAVE 1",
+        "TWIN-LINKED"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

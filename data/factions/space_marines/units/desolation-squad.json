@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "id": "Desolation Squad",
+    "slug": "desolation-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Desolation Squad",
+  "en": "Desolation Squad",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Castellan Launcher",
+      "enName": "Castellan Launcher",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "HEAVY"
+      ]
+    },
+    {
+      "name": "Superfrag Rocket Launcher",
+      "enName": "Superfrag Rocket Launcher",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "HEAVY"
+      ]
+    },
+    {
+      "name": "Superkrak Rocket Launcher",
+      "enName": "Superkrak Rocket Launcher",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": [
+        "HEAVY"
+      ]
+    },
+    {
+      "name": "Vengor Launcher",
+      "enName": "Vengor Launcher",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "BLAST 1",
+        "HEAVY",
+        "INDIRECT FIRE"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

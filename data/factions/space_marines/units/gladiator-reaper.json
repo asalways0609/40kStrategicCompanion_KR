@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "id": "Gladiator Reaper",
+    "slug": "gladiator-reaper",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Gladiator Reaper",
+  "en": "Gladiator Reaper",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "10\"",
+    "T": 10,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "수확의 기록 (Reaping Tally)",
+      "desc": "MONSTER/VEHICLE이 아닌 유닛을 대상으로 하는 이 유닛의 원거리 공격은 AP -1 추가 개선을 얻습니다.",
+      "enDesc": "This unit's ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 AP"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Defensive Array",
+      "enName": "Defensive Array",
+      "range": "24\"",
+      "A": "12",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 12"
+      ]
+    },
+    {
+      "name": "Twin Heavy Onslaught Gatling Cannon",
+      "enName": "Twin Heavy Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "12",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non-MONSTER/VEHICLE",
+        "SUSTAINED HITS 2: non-MONSTER/VEHICLE",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "6",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 4
+}

@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "id": "Assault Intercessor Squad",
+    "slug": "assault-intercessor-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "어썰트 인터세서 스쿼드",
+  "en": "Assault Intercessor Squad",
+  "pts": 75,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "전열",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "abilities": [
+    {
+      "ko": "충격 돌격 (Shock Assault)",
+      "desc": "백병전 타격 굴림 1 재굴림 (목표물 위 적 공격 시 전체 재굴림).",
+      "enDesc": "Re-roll Wound rolls of 1 in melee (all if enemy within objective)."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "헤비 볼트 피스톨",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "아스타르테스 체인소드",
+      "enName": "Astartes Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

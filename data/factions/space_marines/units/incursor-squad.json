@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "id": "Incursor Squad",
+    "slug": "incursor-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "인커서 스쿼드",
+  "en": "Incursor Squad",
+  "pts": 90,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "연막탄",
+    "포보스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "정찰 6\" (Scouts 6\")",
+      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 6\" 일반 이동.",
+      "enDesc": "Scouts 6\" pre-battle move."
+    },
+    {
+      "ko": "다중 스펙트럼 배열 (Multi-spectrum Array)",
+      "desc": "사격 명중한 적 1유닛에 아군 사격 명중 +1 부여.",
+      "enDesc": "After shooting, mark 1 enemy hit: friendly units get +1 to Hit vs that target."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "오큘러스 볼트 카빈",
+      "enName": "Occulus Bolt Carbine",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "기동 사격",
+        "엄폐 무시"
+      ]
+    },
+    {
+      "name": "쌍수 전투 단검",
+      "enName": "Paired Combat Blades",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "연타 1"
+      ]
+    }
+  ]
+}

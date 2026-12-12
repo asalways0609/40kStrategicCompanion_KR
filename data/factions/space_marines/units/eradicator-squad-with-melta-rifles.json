@@ -1,0 +1,119 @@
+{
+  "_meta": {
+    "id": "Eradicator Squad with Melta Rifles",
+    "slug": "eradicator-squad-with-melta-rifles",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Eradicator Squad with Melta Rifles",
+  "en": "Eradicator Squad with Melta Rifles",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "그라비스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "완전 섬멸 (Total Obliteration)",
+      "desc": "이 유닛의 원거리 공격은 피해량(D) 굴림을 리롤할 수 있습니다.",
+      "enDesc": "This unit's ranged attacks can re-roll 3+2 damage rolls )3+2 ae"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Melta Rifle",
+      "enName": "Melta Rifle",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 2"
+      ]
+    },
+    {
+      "name": "Melta Rifle - Hunter",
+      "enName": "Melta Rifle - Hunter",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "12",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE",
+        "MELTA 2"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 3"
+      ]
+    },
+    {
+      "name": "Multi-melta - Hunter",
+      "enName": "Multi-melta - Hunter",
+      "range": "18\"",
+      "A": "2",
+      "skill": "2+",
+      "S": "12",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE",
+        "MELTA 3"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

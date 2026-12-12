@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "id": "Apothecary",
+    "slug": "apothecary",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Apothecary",
+  "en": "Apothecary",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "나르테시움 (Narthecium)",
+      "desc": "아군 지휘 페이즈에 이 유닛은 체력을 D3+1 회복합니다.",
+      "enDesc": "in your Command phase, this unit heals D3+1 wounds ee"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_narthecium",
+      "ko": "Narthecium",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, this unit heals 03+1 wounds ee UNIT COMPOSITION * Apothecary model",
+      "enDesc": "in your Command phase, this unit heals 03+1 wounds ee UNIT COMPOSITION * Apothecary model"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Reductor Pistol",
+      "enName": "Reductor Pistol",
+      "range": "Melee",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-4",
+      "D": "2",
+      "abilities": [
+        "EXTRA ATTACKS"
+      ]
+    },
+    {
+      "name": "Servo-armature",
+      "enName": "Servo-armature",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "id": "Kaius Konorius",
+    "slug": "kaius-konorius",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Kaius Konorius",
+  "en": "Kaius Konorius",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "칼가의 투사 (Calgar's Champion)",
+      "desc": "CHARACTER 유닛을 대상으로 하는 이 모델의 공격은 명중 굴림 1과 상처 굴림 1을 리롤합니다.",
+      "enDesc": "This model's attacks that target a CHARACTER unit can = Re-roll hit rolls of 1 * Re-roll wound rolls of 1"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Severance and Rebuke - Strike",
+      "enName": "Severance and Rebuke - Strike",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": "10",
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "PRECISION"
+      ]
+    },
+    {
+      "name": "Severance and Rebuke - Sweep",
+      "enName": "Severance and Rebuke - Sweep",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": "6",
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

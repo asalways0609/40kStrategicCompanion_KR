@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "id": "Impulsor",
+    "slug": "impulsor",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "임펄서",
+  "en": "Impulsor",
+  "pts": 70,
+  "base": "Hull",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "12\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "기체",
+    "수송",
+    "전용 수송",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "갑판 사격 6 (Firing Deck 6)",
+      "desc": "탑승 모델 최대 6개의 원거리 무기 발사 가능.",
+      "enDesc": "Firing Deck 6."
+    },
+    {
+      "ko": "강습 차량 (Assault Vehicle)",
+      "desc": "이 수송 차량이 전진/이동한 뒤에도 탑승 유닛이 하차할 수 있습니다.",
+      "enDesc": "Units can disembark after this Transport has Advanced/Moved."
+    },
+    {
+      "ko": "치명적 최후 D3",
+      "desc": "파괴 시 D6=6이면 6\" 내 D3 치명상.",
+      "enDesc": "Deadly Demise D3."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "벨리카투스 미사일 어레이",
+      "enName": "Bellicatus Missile Array",
+      "range": "48\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "폭발"
+      ]
+    },
+    {
+      "name": "프래그스톰 유탄 발사기",
+      "enName": "Fragstorm Grenade Launchers",
+      "range": "18\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "폭발"
+      ]
+    },
+    {
+      "name": "아이언헤일 헤비 스터버",
+      "enName": "Ironhail Heavy Stubber",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "속사 3"
+      ]
+    },
+    {
+      "name": "장갑 선체",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

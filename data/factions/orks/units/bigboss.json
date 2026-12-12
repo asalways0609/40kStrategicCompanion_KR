@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "id": "Bigboss",
+    "slug": "bigboss",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Bigboss",
+  "en": "Bigboss",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 5,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Big Choppa",
+      "enName": "Big Choppa",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": "7",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PRECISION"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

@@ -1,0 +1,176 @@
+{
+  "_meta": {
+    "id": "Big Mek in Mega Armour",
+    "slug": "big-mek-in-mega-armour",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Big Mek in Mega Armour",
+  "en": "Big Mek in Mega Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 5,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "BIG MEK",
+    "캐릭터",
+    "폭발물",
+    "메가 아머",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "장갑 수리 완료 (Fix Dat Armour Up)",
+      "desc": "전투당 1회, 아군 지휘 페이즈에 이 유닛은 체력을 3 회복합니다. 사용 시 그롯 오일러 토큰을 제거합니다.",
+      "enDesc": "In your Command phase, this unit heals 3 wounds Place a Grot Oiler token next to the unit, removing it when this ability is used."
+    },
+    {
+      "ko": "더 많은 다카! (More Dakka)",
+      "desc": "이 유닛의 원거리 공격은 [엄폐 무시]를 얻으며, 흥분 상태(Riled up)라면 [지속 명중 1]도 추가로 얻습니다.",
+      "enDesc": "This unit's ranged attacks have: = [IGNORES COVER] = if this unit is riled up, [SUSTAINED HITS 1]."
+    },
+    {
+      "ko": "커스텀 역장 (Kustom Force Field)",
+      "desc": "이 유닛은 원거리 공격에 대해 4+ 무적 세이브(InSv)를 가집니다.",
+      "enDesc": "This unit has 4+ InSv against ranged attacks"
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_fix_dat_armour_up_once_per_b",
+      "ko": "Fix Dat Armour Up (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 지휘 페이즈에, this unit heals 3 wounds Place a Grot Oiler token next to the unit, removing it when this ability is used.",
+      "enDesc": "In your Command phase, this unit heals 3 wounds Place a Grot Oiler token next to the unit, removing it when this ability is used."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Kombi-weapon - Shoota",
+      "enName": "Kombi-weapon - Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "4+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Kombi-weapon - Kill Shot",
+      "enName": "Kombi-weapon - Kill Shot",
+      "range": "24\"",
+      "A": "1",
+      "skill": "4+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Kombi-weapon - Point Blank",
+      "enName": "Kombi-weapon - Point Blank",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": "5",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": "9",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "HAZARDOUS"
+      ]
+    },
+    {
+      "name": "Kustom Shoota - Aimed",
+      "enName": "Kustom Shoota - Aimed",
+      "range": "18\"",
+      "A": "4",
+      "skill": "4+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Kustom Shoota - Point Blank",
+      "enName": "Kustom Shoota - Point Blank",
+      "range": "6\"",
+      "A": "D3+3",
+      "skill": "-",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Tellyport Blasta",
+      "enName": "Tellyport Blasta",
+      "range": "12\"",
+      "A": "6",
+      "skill": "4+",
+      "S": "9",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Killsaw",
+      "enName": "Killsaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

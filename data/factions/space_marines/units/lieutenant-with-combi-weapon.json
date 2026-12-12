@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "id": "Lieutenant with Combi-weapon",
+    "slug": "lieutenant-with-combi-weapon",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "콤비웨폰 루테넌트",
+  "en": "Lieutenant with Combi-weapon",
+  "pts": 70,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "폭발물",
+    "포보스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "단독 요원 / 침투조 / 은폐",
+      "desc": "12\" 밖 사격 불가, 선배치, 항상 엄폐.",
+      "enDesc": "Lone Operative, Infiltrators, Stealth."
+    },
+    {
+      "ko": "우선 목표물 (Priority Objective)",
+      "desc": "지정 목표물 위 적 공격 시 타격 굴림 1 재굴림.",
+      "enDesc": "Re-roll Wound rolls of 1 vs enemies on selected objective."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "콤비-웨폰",
+      "enName": "Combi-weapon",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "특화",
+        "치명타",
+        "속사 1"
+      ]
+    },
+    {
+      "name": "페어드 컴뱃 블레이드",
+      "enName": "Paired Combat Blades",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "연타 1"
+      ]
+    }
+  ]
+}

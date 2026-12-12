@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "id": "Bannernob",
+    "slug": "bannernob",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Bannernob",
+  "en": "Bannernob",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 3
+  },
+  "keywords": [
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "와아아아! 깃발 (Waaagh! Banner)",
+      "desc": "이 유닛은 돌격 굴림 +1 보너스를 받습니다.",
+      "enDesc": "This unit has +1 to charge rolls"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Shoota",
+      "enName": "Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non-MONSTER/VEHICLE",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "name": "Kustom Choppa",
+      "enName": "Kustom Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

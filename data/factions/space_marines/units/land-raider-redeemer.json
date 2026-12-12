@@ -1,0 +1,117 @@
+{
+  "_meta": {
+    "id": "Land Raider Redeemer",
+    "slug": "land-raider-redeemer",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Land Raider Redeemer",
+  "en": "Land Raider Redeemer",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "stats": {
+    "M": "12\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 16,
+    "Ld": "6+",
+    "OC": 5
+  },
+  "keywords": [
+    "비클",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "기계령의 진노 (Wrath of the Machine Spirit)",
+      "desc": "12\" 이내의 유닛을 대상으로 하는 이 유닛의 원거리 공격은 [치명적 상처: 비-MONSTER/VEHICLE]을 얻습니다.",
+      "enDesc": "This unit's ranged a, attacks that target a unit within 12\" of this unit have [DEVASTATING WOUNDS: non-MONSTER/VEHICLE] Al"
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Flamestorm Cannon",
+      "enName": "Flamestorm Cannon",
+      "range": "12\"",
+      "A": "4",
+      "skill": "-",
+      "S": "6",
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "BLAST 2",
+        "TORRENT"
+      ]
+    },
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": "14",
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "10",
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "MELTA 3"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Twin Assault Cannon",
+      "enName": "Twin Assault Cannon",
+      "range": "24\"",
+      "A": "6",
+      "skill": "3+",
+      "S": "6",
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "SUSTAINED HITS 1",
+        "TWIN-LINKED"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": "8",
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 6
+}

@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "id": "Ancient in Terminator Armour",
+    "slug": "ancient-in-terminator-armour",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Ancient in Terminator Armour",
+  "en": "Ancient in Terminator Armour",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지원 (Support)",
+      "enDesc": "Deep Strike, Support"
+    },
+    {
+      "ko": "군기는 결코 쓰러지지 않는다",
+      "desc": "이 유닛이 목표물 범위 내에 있는 동안, 유닛의 T보다 높은 S의 공격은 상처 굴림 -1을 받습니다.",
+      "enDesc": "While this unit is within range of an objective, attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "RAPID FIRE 2"
+      ]
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

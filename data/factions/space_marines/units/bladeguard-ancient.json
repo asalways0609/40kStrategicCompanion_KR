@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "id": "Bladeguard Ancient",
+    "slug": "bladeguard-ancient",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Bladeguard Ancient",
+  "en": "Bladeguard Ancient",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "군기를 높여라 (Raise the Banner)",
+      "desc": "아군 이동 페이즈 종료 시 이 유닛이 목표물을 점령 중이라면 해당 목표물을 확보(Sticky) 상태로 만듭니다.",
+      "enDesc": "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured"
+    },
+    {
+      "ko": "전설적인 위업 (Deeds of Legend)",
+      "desc": "이 유닛이 목표물 범위 내에 있는 동안 백병전 공격 횟수(A) +1을 얻습니다.",
+      "enDesc": "While this unit is within range of an objective, this unit’s melee attacks have +1 A."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Relics of Battle",
+      "enName": "Relics of Battle",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ],
+  "damageThreshold": 0
+}

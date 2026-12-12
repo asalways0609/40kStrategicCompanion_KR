@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "id": "Lieutenant",
+    "slug": "lieutenant",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "루테넌트",
+  "en": "Lieutenant",
+  "pts": 65,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "abilities": [
+    {
+      "ko": "지휘관 (Leader)",
+      "desc": "인터세서, 헬블라스터 등 보병 유닛에 합류 가능.",
+      "enDesc": "Can lead Intercessor, Hellblaster Squads."
+    },
+    {
+      "ko": "전술적 정밀함 (Tactical Precision)",
+      "desc": "지휘 유닛 무기에 [치명적 명중] 부여.",
+      "enDesc": "Weapons have [LETHAL HITS]."
+    },
+    {
+      "ko": "표적 우선순위 (Target Priority)",
+      "desc": "후퇴 이동 후에도 사격 및 돌격 가능.",
+      "enDesc": "Eligible to shoot and charge after Falling Back."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "헤비 볼트 피스톨",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "근접 사격"
+      ]
+    },
+    {
+      "name": "마스터-크래프티드 파워 웨폰",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

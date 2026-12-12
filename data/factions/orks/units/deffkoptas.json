@@ -1,0 +1,146 @@
+{
+  "_meta": {
+    "id": "Deffkoptas",
+    "slug": "deffkoptas",
+    "faction": "orks",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "Deffkoptas",
+  "en": "Deffkoptas",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "기병",
+    "폭발물",
+    "비행",
+    "스피드 프리크",
+    "오크"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deep Strike"
+    },
+    {
+      "ko": "하늘에서의 죽음 (Deff from Above)",
+      "desc": "아군 사격 페이즈에 이 유닛이 이번 턴 전장 투입(Ingress) 이동을 했다면 원거리 공격에 명중 굴림 +1을 얻습니다.",
+      "enDesc": "in your Shooting phase, if this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls."
+    },
+    {
+      "ko": "공중 기동 (Aerial Manoeuvre)",
+      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대(Strategic Reserves)로 올릴 수 있습니다.",
+      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_deff_from_above",
+      "ko": "하늘에서의 죽음 (Deff from Above)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에 이 유닛이 이번 턴 전장 투입(Ingress) 이동을 했다면 원거리 공격에 명중 굴림 +1을 얻습니다.",
+      "enDesc": "in your Shooting phase, if this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls."
+    },
+    {
+      "id": "ab_aerial_manoeuvre",
+      "ko": "공중 기동 (Aerial Manoeuvre)",
+      "resetType": "round",
+      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대(Strategic Reserves)로 올릴 수 있습니다.",
+      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": "10",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "LETHAL HITS"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "5+",
+      "S": "9",
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "HAZARDOUS",
+        "LETHAL HITS"
+      ]
+    },
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": "4",
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non-MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Spinnin' Blades",
+      "enName": "Spinnin' Blades",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": "5",
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLEAVE 1",
+        "HAZARDOUS"
+      ]
+    }
+  ],
+  "damageThreshold": 0
+}

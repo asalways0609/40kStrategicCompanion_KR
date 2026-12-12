@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "id": "Invictor Tactical Warsuit",
+    "slug": "invictor-tactical-warsuit",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "11th_codex"
+  },
+  "ko": "인빅터 택티컬 워슈트",
+  "en": "Invictor Tactical Warsuit",
+  "pts": 135,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "8\"",
+    "T": 8,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "기체",
+    "보행체",
+    "포보스",
+    "제국"
+  ],
+  "abilities": [
+    {
+      "ko": "정찰 8\" (Scouts 8\")",
+      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 8\" 일반 이동.",
+      "enDesc": "Scouts 8\" pre-battle move."
+    },
+    {
+      "ko": "전투 지원 (Combat Support)",
+      "desc": "적 사격에 6\" 내 PHOBOS 유닛이 맞으면 반격 사격.",
+      "enDesc": "When friendly PHOBOS within 6\" is shot, shoot back."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "인센디움 캐논",
+      "enName": "Incendium Cannon",
+      "range": "12\"",
+      "A": "D6+3",
+      "skill": "N/A",
+      "S": 6,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "화염방사",
+        "엄폐 무시"
+      ]
+    },
+    {
+      "name": "헤비 볼터",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "연타 1"
+      ]
+    },
+    {
+      "name": "인빅터 피스트",
+      "enName": "Invictor Fist",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    }
+  ]
+}
