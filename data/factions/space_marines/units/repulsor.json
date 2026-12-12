@@ -4,12 +4,12 @@
     "slug": "repulsor",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "리펄서",
   "en": "Repulsor",
   "pts": 180,
-  "base": "Hull",
+  "base": "100mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
   "damageThreshold": 6,
@@ -23,20 +23,44 @@
     "OC": 5
   },
   "keywords": [
-    "기체",
-    "수송",
-    "연막탄",
-    "제국"
+    "차량",
+    "FRAME",
+    "제국",
+    "연막",
+    "TRANSPORT , DEATHWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "TRANSPORT , DEATHWING"
   ],
   "abilities": [
     {
-      "ko": "긴급 승선 (Emergency Embarkation)",
-      "desc": "적 돌격 선언 시 3\" 이내 아군 보병 즉시 탑승 가능.",
-      "enDesc": "Friendly Infantry within 3\" can embark when enemy declares a Charge."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
+      "enDesc": "Damaged 6, Deadly Demise D6"
+    },
+    {
+      "ko": "Combat Embarkation",
+      "desc": "상대 돌격 페이즈에 적이 돌격 목표를 지정했을 때, 그 목표 중 이 수송 차량 3\" 이내에 전원 위치하고 비교전 상태인 아군 ADEPTUS ASTARTES 유닛 1개를 탑승시킬 수 있습니다. 이후 적은 새 돌격 목표를 지정할 수 있습니다.",
+      "enDesc": "In your opponent’s Charge phase , when an enemy unit has selected charge targets , you can select one friendly unengaged ADEPTUS ASTARTES unit that was one of those charge targets and is eligible to embark within this TRANSPORT . If every model in that unit is within 3\" of this TRANSPORT , that unit can embark within this TRANSPORT . That enemy unit can then select new charge targets for that charge move ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
+    {
+      "name": "Defensive Array",
+      "enName": "Defensive Array",
+      "range": "24\"",
+      "A": "18",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
     {
       "name": "헤비 온슬로트 개틀링 캐논",
       "enName": "Heavy Onslaught Gatling Cannon",
@@ -44,11 +68,37 @@
       "A": "12",
       "skill": "3+",
       "S": 6,
-      "AP": "0",
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "치명타"
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE",
+        "SUSTAINED HITS 2: non- MONSTER/VEHICLE"
       ]
+    },
+    {
+      "name": "Hunter-slayer Missile",
+      "enName": "Hunter-slayer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Indirect Fire",
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Las-talon",
+      "enName": "Las-talon",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
     },
     {
       "name": "트윈 헤비 볼터",
@@ -60,20 +110,23 @@
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "연타 1",
-        "쌍열"
+        "Rapid Fire 2",
+        "Sustained Hits 1",
+        "Twin-linked"
       ]
     },
     {
-      "name": "리펄서 방어 포대",
-      "enName": "Repulsor Defensive Array",
-      "range": "24\"",
-      "A": "18",
+      "name": "Twin Lascannon",
+      "enName": "Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
       "skill": "3+",
-      "S": 4,
-      "AP": "0",
-      "D": "1",
-      "abilities": []
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
     },
     {
       "name": "장갑 선체",

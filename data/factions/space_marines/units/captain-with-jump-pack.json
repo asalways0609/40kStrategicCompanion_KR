@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Captain with Jump Pack",
+    "id": "Captain With Jump Pack",
     "slug": "captain-with-jump-pack",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain with Jump Pack",
-  "en": "Captain with Jump Pack",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Captain With Jump Pack",
+  "en": "Captain With Jump Pack",
+  "pts": 90,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 5,
@@ -22,18 +23,45 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "폭발물",
+    "비행",
+    "제국",
+    "점프 팩",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "FLY",
+    "IMPERIUM",
+    "JUMP PACK",
+    "TACTICUS"
   ],
   "abilities": [
     {
-      "ko": "전략적 혜안 (Strategic Acumen)",
-      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 적용할 전투 교리(Combat Doctrine) 1종을 선택할 수 있습니다.",
-      "enDesc": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase S Angel’s Wrath: This unit has +1 to advance rolls and charge rolls"
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "유물 방패 (Relic Shield)",
-      "desc": "이 모델은 상처(W) +1 보너스를 가집니다.",
-      "enDesc": "This model has +1 W. ee"
+      "ko": "Strategic Acumen",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "ko": "Angel’s Wrath",
+      "desc": "이 유닛은 전진(Advance) 굴림과 돌격(Charge) 굴림에 +1 보너스를 얻습니다.",
+      "enDesc": "This unit has +1 to advance rolls and charge rolls ."
+    },
+    {
+      "ko": "Relic Shield",
+      "desc": "이 모델의 체력(W)이 +1 증가합니다.",
+      "enDesc": "This model has +1 W ."
     }
   ],
   "activatedAbilities": [
@@ -41,8 +69,8 @@
       "id": "ab_strategic_acumen",
       "ko": "Strategic Acumen",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase S Angel’s Wrath: This unit has +1 to advance rolls and charge rolls",
-      "enDesc": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase S Angel’s Wrath: This unit has +1 to advance rolls and charge rolls"
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     }
   ],
   "weapons": [
@@ -52,12 +80,12 @@
       "range": "9\"",
       "A": "3",
       "skill": "-",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -66,7 +94,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -79,7 +107,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "1",
       "abilities": [
@@ -92,12 +120,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "8",
+      "S": 8,
       "AP": "-3",
       "D": "2",
       "abilities": [
-        "CLOSE-QUARTERS",
-        "HAZARDOUS"
+        "Hazardous",
+        "CLOSE-QUARTERS"
       ]
     },
     {
@@ -106,11 +134,11 @@
       "range": "Melee",
       "A": "8",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "SUSTAINED HITS 1"
+        "Sustained Hits 1"
       ]
     },
     {
@@ -119,7 +147,7 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -130,7 +158,7 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -141,13 +169,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "3+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
-      "D": "2",
+      "D": "3",
       "abilities": [
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

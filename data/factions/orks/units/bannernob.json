@@ -4,31 +4,42 @@
     "slug": "bannernob",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Bannernob",
   "en": "Bannernob",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 30,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
     "Sv": "4+",
-    "InSv": "-",
+    "InSv": "5+",
     "W": 4,
     "Ld": "7+",
     "OC": 3
   },
   "keywords": [
-    "오크"
+    "보병",
+    "캐릭터"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
       "ko": "와아아아! 깃발 (Waaagh! Banner)",
       "desc": "이 유닛은 돌격 굴림 +1 보너스를 받습니다.",
-      "enDesc": "This unit has +1 to charge rolls"
+      "enDesc": "This unit has +1 to charge rolls ."
     }
   ],
   "activatedAbilities": [],
@@ -39,12 +50,12 @@
       "range": "18\"",
       "A": "2",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
       ]
     },
     {
@@ -53,11 +64,10 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

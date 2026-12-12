@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Vulkan He'stan",
+    "id": "Vulkan He’stan",
     "slug": "vulkan-he-stan",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Vulkan He'stan",
-  "en": "Vulkan He'stan",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Vulkan He’stan",
+  "en": "Vulkan He’stan",
+  "pts": 105,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,13 +23,36 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
-      "ko": "대장장이 아버지 (Forgefather)",
-      "desc": "아군 사격 페이즈에 24\" 이내 시야의 적 유닛 1개를 선택하면 아군 ADEPTUS ASTARTES의 [MELTA]/[TORRENT] 공격이 해당 대상에게 힘(S) +2를 얻습니다.",
-      "enDesc": "In your Shooting phase, select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [MELTA]/ [TORRENT] attacks that target that enemy unit have +2 S."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "고통을 잊는 자 6+ (Feel No Pain 6+), 지휘관 (Leader)",
+      "enDesc": "Feel No Pain 6+, Leader"
+    },
+    {
+      "ko": "Seeker of the Unfound",
+      "desc": "The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective , this model has: 10 OC . 5+ Ld . 고통을 잊는 자 4+ (Feel No Pain 4+) .",
+      "enDesc": "The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective , this model has: 10 OC . 5+ Ld . Feel No Pain 4+ ."
+    },
+    {
+      "ko": "Forgefather",
+      "desc": "아군 사격 페이즈에, , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S .",
+      "enDesc": "In your Shooting phase , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S ."
     }
   ],
   "activatedAbilities": [
@@ -36,8 +60,8 @@
       "id": "ab_forgefather",
       "ko": "Forgefather",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, select one visible enemy unit within 24” of this model. Friendly ADEPTUS ASTARTES units’ [MELTA]/ [TORRENT] attacks that target that enemy unit have +2 S.",
-      "enDesc": "In your Shooting phase, select one visible enemy unit within 24” of this model. Friendly ADEPTUS ASTARTES units’ [MELTA]/ [TORRENT] attacks that target that enemy unit have +2 S."
+      "desc": "아군 사격 페이즈에, , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S .",
+      "enDesc": "In your Shooting phase , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S ."
     }
   ],
   "weapons": [
@@ -47,7 +71,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -60,12 +84,12 @@
       "range": "12\"",
       "A": "D6+3",
       "skill": "-",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "CLOSE-QUARTERS",
-        "TORRENT"
+        "Torrent",
+        "CLOSE-QUARTERS"
       ]
     },
     {
@@ -74,13 +98,12 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

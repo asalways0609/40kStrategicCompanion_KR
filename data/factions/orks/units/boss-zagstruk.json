@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "id": "Boss Zagstruk",
+    "slug": "boss-zagstruk",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Boss Zagstruk",
+  "en": "Boss Zagstruk",
+  "pts": 90,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "5+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "캐릭터",
+    "에픽 히어로",
+    "비행",
+    "보병",
+    "점프 팩"
+  ],
+  "enKeywords": [
+    "CHARACTER",
+    "EPIC HERO",
+    "FLY",
+    "INFANTRY",
+    "JUMP PACK"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader), 딥 스트라이크 (Deep Strike), 고통을 잊는 자 6+ (Feel No Pain 6+)",
+      "enDesc": "Leader, Deep Strike, Feel No Pain 6+"
+    },
+    {
+      "ko": "Drill Boss",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
+      "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
+    },
+    {
+      "ko": "Plummeting Descent",
+      "desc": "이번 턴에 이 유닛이 진입(Ingress) 이동을 했다면 돌격 굴림을 재굴림할 수 있습니다.",
+      "enDesc": "If this unit made an ingress move this turn, this unit can re-roll charge rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Da Vulcha's Klaws and Choppa",
+      "enName": "Da Vulcha's Klaws and Choppa",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

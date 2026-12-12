@@ -1,0 +1,190 @@
+{
+  "_meta": {
+    "id": "Sicaran",
+    "slug": "sicaran",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Sicaran",
+  "en": "Sicaran",
+  "pts": 180,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 5,
+  "stats": {
+    "M": "10\"",
+    "T": 11,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 14,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 손상 5 (Damaged 5)",
+      "enDesc": "Deadly Demise D3, Damaged 5"
+    },
+    {
+      "ko": "Armoured Spearhead",
+      "desc": "이 유닛의 원거리 공격은 명중 굴림, 상처 굴림, 피해량 굴림 중 각각 1개씩 재굴림할 수 있습니다.",
+      "enDesc": "This unit’s ranged attacks can re-roll one : Hit roll . Wound roll . Damage roll ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Arcus Multi-launcher",
+      "enName": "Arcus Multi-launcher",
+      "range": "48\"",
+      "A": "7",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "Indirect Fire"
+      ]
+    },
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Sustained Hits 1",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Herakles-pattern Autocannon",
+      "enName": "Herakles-pattern Autocannon",
+      "range": "48\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Lascannon",
+      "enName": "Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Omega Plasma Array - Standard",
+      "enName": "Omega Plasma Array - Standard",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Omega Plasma Array - Supercharge",
+      "enName": "Omega Plasma Array - Supercharge",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Punisher Rotary Cannon",
+      "enName": "Punisher Rotary Cannon",
+      "range": "36\"",
+      "A": "18",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Venator Neutron Laser",
+      "enName": "Venator Neutron Laser",
+      "range": "48\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 16,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

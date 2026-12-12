@@ -4,7 +4,7 @@
     "slug": "tankbustas",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Tankbustas",
   "en": "Tankbustas",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,14 +24,27 @@
   },
   "keywords": [
     "보병",
-    "폭발물",
-    "오크"
+    "폭발물"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES"
   ],
   "abilities": [
     {
-      "ko": "펄사 로킷 (Pulsa Rokkit)",
-      "desc": "전투당 1회, 아군 사격 페이즈에 사격 대상으로 선택될 때 24\" 이내의 적 MONSTER/VEHICLE 유닛 1개를 선택하면, 이 유닛의 해당 대상 공격은 힘(S) +1 및 AP -1 추가 개선을 얻습니다.",
-      "enDesc": "In your Shooting phase, when this unit is selected to shoot, you can select one enemy MONSTER/VEHICLE unit within 24\" of this unit. If you do, this unit's attacks that target that unit have: * +1AP = [LETHAL HITS]"
+      "ko": "Rokkit Barrage",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll , with -1 to that battle-shock roll .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll , with -1 to that battle-shock roll ."
+    },
+    {
+      "ko": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used."
+    },
+    {
+      "ko": "Pulsa Rokkit (Once per battle, per unit)",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one enemy MONSTER / VEHICLE unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have: +1 AP [LETHAL HITS]",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one enemy MONSTER / VEHICLE unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have: +1 AP [LETHAL HITS]"
     }
   ],
   "activatedAbilities": [
@@ -49,7 +63,7 @@
       "range": "24\"",
       "A": "2",
       "skill": "4+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": []
@@ -60,12 +74,10 @@
       "range": "24\"",
       "A": "3",
       "skill": "4+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
-      "abilities": [
-        "HUNTER: MONSTER/VEHICLE"
-      ]
+      "abilities": []
     },
     {
       "name": "Rokkit Pistol",
@@ -73,7 +85,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "4+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
@@ -86,7 +98,7 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": []
@@ -97,7 +109,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
@@ -108,7 +120,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -119,13 +131,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
-      "abilities": [
-        "HUNTER: MONSTER/VEHICLE"
-      ]
+      "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

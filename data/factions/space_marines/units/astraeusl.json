@@ -1,0 +1,177 @@
+{
+  "_meta": {
+    "id": "AstraeusL",
+    "slug": "astraeusl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "AstraeusL",
+  "en": "AstraeusL",
+  "pts": 100,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 8,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "5+",
+    "W": 24,
+    "Ld": "6+",
+    "OC": 8
+  },
+  "keywords": [
+    "차량",
+    "타이타닉",
+    "FRAME",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "TITANIC",
+    "FRAME",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D6+2 (Deadly Demise D6+2), 손상 8 (Damaged 8)",
+      "enDesc": "Deadly Demise D6+2, Damaged 8"
+    },
+    {
+      "ko": "Suppression Fire",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_suppression_fire",
+      "ko": "Suppression Fire",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Astareus Las-ripper",
+      "enName": "Astareus Las-ripper",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Ironhail Heavy Stubber",
+      "enName": "Ironhail Heavy Stubber",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 3"
+      ]
+    },
+    {
+      "name": "Plasma Eradicator - Standard",
+      "enName": "Plasma Eradicator - Standard",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Plasma Eradicator - Supercharge",
+      "enName": "Plasma Eradicator - Supercharge",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "BLAST 2",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Twin-linked",
+        "Sustained Hits 1",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Lascannon",
+      "enName": "Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Twin Macro-accelerator Cannon",
+      "enName": "Twin Macro-accelerator Cannon",
+      "range": "72\"",
+      "A": "12",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Twin-linked",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

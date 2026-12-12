@@ -1,0 +1,183 @@
+{
+  "_meta": {
+    "id": "LieutenantL",
+    "slug": "lieutenantl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "LieutenantL",
+  "en": "LieutenantL",
+  "pts": 50,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
+      "ko": "Demi-company Commander (Once per turn, per unit)",
+      "desc": "아군 CAPTAIN 유닛이 Strategic Acumen 능력을 사용할 때 이 능력을 함께 발동하면, 다음 아군 지휘 페이즈 시작까지 선택한 전투 교리가 이 유닛에도 활성화됩니다.",
+      "enDesc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase ."
+    },
+    {
+      "ko": "Tactical Precision",
+      "desc": "이 유닛의 공격은 [Lethal Hits: 비-MONSTER/VEHICLE] 특성을 가집니다.",
+      "enDesc": "This unit’s attacks have [Lethal Hits: non- MONSTER/VEHICLE] ."
+    },
+    {
+      "ko": "Storm Shield",
+      "desc": "이 모델은 4+ 무적 세이브(InSv)를 가집니다.",
+      "enDesc": "This model has a 4+ InSv ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_demi_company_commander_once_",
+      "ko": "Demi-company Commander (Once per turn, per unit)",
+      "resetType": "round",
+      "desc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase .",
+      "enDesc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Bolter",
+      "enName": "Master-crafted Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Neo-volkite Pistol",
+      "enName": "Neo-volkite Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 5,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 6,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "4",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

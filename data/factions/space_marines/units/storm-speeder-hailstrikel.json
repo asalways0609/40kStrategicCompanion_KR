@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "id": "Storm Speeder HailstrikeL",
+    "slug": "storm-speeder-hailstrikel",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Storm Speeder HailstrikeL",
+  "en": "Storm Speeder HailstrikeL",
+  "pts": 100,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "14\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "차량",
+    "비행",
+    "FRAME",
+    "제국",
+    "SPEEDER , RAVENWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FLY",
+    "FRAME",
+    "IMPERIUM",
+    "SPEEDER , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deadly Demise D3, Deep Strike"
+    },
+    {
+      "ko": "Hailstrike",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_hailstrike",
+      "ko": "Hailstrike",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Fragstorm Grenade Launchers",
+      "enName": "Fragstorm Grenade Launchers",
+      "range": "18\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Ignores Cover"
+      ]
+    },
+    {
+      "name": "Ironhail Heavy Stubber Array",
+      "enName": "Ironhail Heavy Stubber Array",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 6",
+        "Ignores Cover"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE",
+        "Ignores Cover"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

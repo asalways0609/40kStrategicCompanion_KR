@@ -1,19 +1,20 @@
 {
   "_meta": {
-    "id": "Librarian in Phobos Armour",
+    "id": "Librarian In Phobos Armour",
     "slug": "librarian-in-phobos-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "포보스 아머 라이브러리안",
-  "en": "Librarian in Phobos Armour",
-  "pts": 70,
+  "ko": "Librarian In Phobos Armour",
+  "en": "Librarian In Phobos Armour",
+  "pts": 75,
   "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
-    "M": "6\"",
+    "M": "8\"",
     "T": 4,
     "Sv": "3+",
     "InSv": "-",
@@ -24,65 +25,109 @@
   "keywords": [
     "보병",
     "캐릭터",
-    "사이커",
+    "폭발물",
+    "제국",
     "포보스",
-    "제국"
+    "사이커"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS",
+    "PSYKER"
   ],
   "abilities": [
     {
-      "ko": "지휘관 (Leader)",
-      "desc": "인커서, 인필트레이터, 엘리미네이터 스쿼드에 합류 가능.",
-      "enDesc": "Can lead Incursor, Infiltrator, Eliminator Squads."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 침투병 (Infiltrators), 지휘관 (Leader), 정찰병 6\" (Scouts 6\"), 은신 (Stealth)",
+      "enDesc": "Deep Strike, Infiltrators, Leader, Scouts 6\", Stealth"
     },
     {
-      "ko": "침투조 (Infiltrators)",
-      "desc": "적 배치 구역/모델 8\" 초과 위치 선배치.",
-      "enDesc": "Infiltrators."
+      "ko": "Shrouding (psychic level 1)",
+      "desc": "적이 이 유닛을 공격 대상으로 지정할 때(비-전투 충격 상태), 사이킥 굴림(1D6)을 할 수 있습니다. 1이 나오면 전투 충격 상태가 되며, 페이즈 종료까지 이 유닛을 목표로 한 공격의 명중 굴림이 -1 됩니다.",
+      "enDesc": "When an enemy unit targets this unit, if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Attacks that target this unit have -1 to hit rolls until the end of the phase."
     },
     {
-      "ko": "은폐의 장막 (Shrouding)",
-      "desc": "지휘 유닛은 12\" 초과 거리 적에게 사격 대상이 되지 않음 (사이킥).",
-      "enDesc": "While leading a unit, models in that unit cannot be targeted by ranged attacks from >12\" away."
+      "ko": "Soul Sight (psychic level 1)",
+      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] .",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] ."
+    },
+    {
+      "ko": "Librarian (psyker level 1)",
+      "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
+      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
+    },
+    {
+      "ko": "Psychic Hood (Psychic)",
+      "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks .",
+      "enDesc": "This unit has Feel No Pain 4+ against psychic attacks ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_soul_sight_psychic_level_1",
+      "ko": "Soul Sight (psychic level 1)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] .",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] ."
+    }
+  ],
   "weapons": [
     {
-      "name": "스마이트 (위치파이어)",
-      "enName": "Smite",
-      "range": "24\"",
-      "A": "D6",
-      "skill": "3+",
-      "S": 5,
-      "AP": "-1",
-      "D": "D3",
-      "abilities": [
-        "치명타"
-      ]
-    },
-    {
-      "name": "볼트 피스톨",
+      "name": "Bolt Pistol",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS"
       ]
     },
     {
-      "name": "포스 웨폰",
+      "name": "Smite - Focused Witchfire",
+      "enName": "Smite - Focused Witchfire",
+      "range": "24\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "Devastating Wounds",
+        "PSYCHIC",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Smite - Witchfire",
+      "enName": "Smite - Witchfire",
+      "range": "24\"",
+      "A": "D6",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    },
+    {
+      "name": "Force Weapon",
       "enName": "Force Weapon",
       "range": "Melee",
       "A": "4",
       "skill": "3+",
       "S": 6,
-      "AP": "-1",
-      "D": "D3",
-      "abilities": []
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
     }
   ]
 }

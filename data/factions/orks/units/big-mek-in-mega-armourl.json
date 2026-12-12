@@ -1,0 +1,187 @@
+{
+  "_meta": {
+    "id": "Big Mek In Mega ArmourL",
+    "slug": "big-mek-in-mega-armourl",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Big Mek In Mega ArmourL",
+  "en": "Big Mek In Mega ArmourL",
+  "pts": 90,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 5,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "BIG MEK",
+    "캐릭터",
+    "폭발물",
+    "메가 아머"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BIG MEK",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "MEGA ARMOUR"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Fix Dat Armour Up (Once per battle, per unit)",
+      "desc": "아군 지휘 페이즈에, , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",
+      "enDesc": "In your Command phase , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used."
+    },
+    {
+      "ko": "More Dakka",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
+      "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
+    },
+    {
+      "ko": "Kustom Force Field",
+      "desc": "이 유닛은 원거리 공격에 대해 4+ 무적 세이브(InSv)를 가집니다.",
+      "enDesc": "This unit has 4+ InSv against ranged attacks."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_fix_dat_armour_up_once_per_b",
+      "ko": "Fix Dat Armour Up (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 지휘 페이즈에, , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",
+      "enDesc": "In your Command phase , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Kombi-weapon - Shoota",
+      "enName": "Kombi-weapon - Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Kombi-weapon - Kill Shot",
+      "enName": "Kombi-weapon - Kill Shot",
+      "range": "24\"",
+      "A": "1",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Kombi-weapon - Point Blank",
+      "enName": "Kombi-weapon - Point Blank",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Kustom Shoota - Aimed",
+      "enName": "Kustom Shoota - Aimed",
+      "range": "18\"",
+      "A": "4",
+      "skill": "4+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Kustom Shoota - Point Blank",
+      "enName": "Kustom Shoota - Point Blank",
+      "range": "6\"",
+      "A": "D3+3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Tellyport Blasta",
+      "enName": "Tellyport Blasta",
+      "range": "12\"",
+      "A": "6",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Killsaw",
+      "enName": "Killsaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

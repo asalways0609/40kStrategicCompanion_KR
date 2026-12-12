@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "id": "Invader ATVsL",
+    "slug": "invader-atvsl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Invader ATVsL",
+  "en": "Invader ATVsL",
+  "pts": 100,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "10\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 8,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "기승",
+    "차량",
+    "FRAME",
+    "IMPERIUM , RAVENWING"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "Aggressive Reconnaissance",
+      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have 상처 굴림 +1 .",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_aggressive_reconnaissance",
+      "ko": "Aggressive Reconnaissance",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have 상처 굴림 +1 .",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Twin Bolt Rifle",
+      "enName": "Twin Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Twin-linked",
+        "ASSAULT",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

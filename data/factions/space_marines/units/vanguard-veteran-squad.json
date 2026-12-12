@@ -1,0 +1,147 @@
+{
+  "_meta": {
+    "id": "Vanguard Veteran Squad",
+    "slug": "vanguard-veteran-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Vanguard Veteran Squad",
+  "en": "Vanguard Veteran Squad",
+  "pts": 120,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "제국"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "정찰병 6\" (Scouts 6\")",
+      "enDesc": "Scouts 6\""
+    },
+    {
+      "ko": "Vanguard Assault",
+      "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: [LETHAL HITS] .",
+      "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have [LETHAL HITS] ."
+    },
+    {
+      "ko": "Storm Shield",
+      "desc": "이 모델은 4+ 무적 세이브(InSv)를 가집니다.",
+      "enDesc": "This model has a 4+ InSv ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Inferno Pistol",
+      "enName": "Inferno Pistol",
+      "range": "9\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Hand Flamer",
+      "enName": "Hand Flamer",
+      "range": "9\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Grav-pistol",
+      "enName": "Grav-pistol",
+      "range": "12\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 2,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Anti-Vehicle 2+"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "Hazardous",
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Heirloom Weapon",
+      "enName": "Heirloom Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

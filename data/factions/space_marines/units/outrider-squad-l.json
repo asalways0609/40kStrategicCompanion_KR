@@ -1,0 +1,135 @@
+{
+  "_meta": {
+    "id": "Outrider Squad L",
+    "slug": "outrider-squad-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Outrider Squad L",
+  "en": "Outrider Squad L",
+  "pts": 80,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "기승",
+    "폭발물",
+    "IMPERIUM , RAVENWING"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "EXPLOSIVES",
+    "IMPERIUM , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "Full-throttle Assault",
+      "desc": "If this unit made a charge move this turn, this unit’s: Thunder Hammer weapons have 명중 굴림 +1 and [Sustained Hits 1] . Other melee weapons have +1 D and [Sustained Hits 1] .",
+      "enDesc": "If this unit made a charge move this turn, this unit’s: Thunder Hammer weapons have +1 to hit rolls and [Sustained Hits 1] . Other melee weapons have +1 D and [Sustained Hits 1] ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Twin Bolt Rifle",
+      "enName": "Twin Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Twin-linked",
+        "ASSAULT",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Thunder Hammer",
+      "enName": "Thunder Hammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    }
+  ]
+}

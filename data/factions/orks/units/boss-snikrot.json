@@ -4,14 +4,15 @@
     "slug": "boss-snikrot",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Boss Snikrot",
   "en": "Boss Snikrot",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 80,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -24,16 +25,32 @@
   "keywords": [
     "보병",
     "캐릭터",
-    "EPICHERO",
+    "에픽 히어로",
     "폭발물",
-    "SMOKE",
-    "오크"
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "SMOKE"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
       "desc": "침투병 (Infiltrators), 지휘관 (Leader), 단독 작전병 (Lone Operative), 은신 (Stealth)",
       "enDesc": "Infiltrators, Leader, Lone Operative, Stealth"
+    },
+    {
+      "ko": "Kunnin’ Infiltrator",
+      "desc": "At the end of your opponent’s Fight phase , if each model in this unit is hidden and unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "enDesc": "At the end of your opponent’s Fight phase , if each model in this unit is hidden and unengaged , you can place this unit in strategic reserves ."
+    },
+    {
+      "ko": "Deff from the Shadows (First battle round onwards)",
+      "desc": "At the end of your opponent’s Movement phase , if this unit is in 전략 예비대 (Strategic Reserves) , this unit can make an ingress move .",
+      "enDesc": "At the end of your opponent’s Movement phase , if this unit is in strategic reserves , this unit can make an ingress move ."
     }
   ],
   "activatedAbilities": [],
@@ -44,29 +61,28 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "PRECISION"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Precision"
       ]
     },
     {
-      "name": "Mork's Teef",
-      "enName": "Mork's Teef",
+      "name": "Mork’s Teef",
+      "enName": "Mork’s Teef",
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "ANTI-INFANTRY 2+",
-        "PRECISION"
+        "Anti-Infantry 2+",
+        "Precision"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

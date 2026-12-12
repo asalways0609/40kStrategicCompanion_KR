@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "id": "Kaptin Badrukk",
+    "slug": "kaptin-badrukk",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Kaptin Badrukk",
+  "en": "Kaptin Badrukk",
+  "pts": 80,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 6,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "캐릭터",
+    "에픽 히어로",
+    "보병"
+  ],
+  "enKeywords": [
+    "CHARACTER",
+    "EPIC HERO",
+    "INFANTRY"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Flashiest Gitz",
+      "desc": "이 유닛의 원거리 공격은 명중 굴림을 재굴림할 수 있습니다.",
+      "enDesc": "This unit’s ranged attacks can re-roll hit rolls ."
+    },
+    {
+      "ko": "Ded Glowy Ammo",
+      "desc": "이 모델 6\" 이내의 적 유닛은 내구력(T)이 1 감소합니다 (-1 T).",
+      "enDesc": "Enemy units within 6\" of this model have -1 T ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Da Rippa - Standard",
+      "enName": "Da Rippa - Standard",
+      "range": "24\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "Heavy",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Da Rippa - Supercharge",
+      "enName": "Da Rippa - Supercharge",
+      "range": "24\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 8,
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "Hazardous",
+        "Heavy",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

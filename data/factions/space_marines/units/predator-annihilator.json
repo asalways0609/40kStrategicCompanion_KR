@@ -1,0 +1,127 @@
+{
+  "_meta": {
+    "id": "Predator Annihilator",
+    "slug": "predator-annihilator",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Predator Annihilator",
+  "en": "Predator Annihilator",
+  "pts": 100,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "10\"",
+    "T": 10,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 11,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 손상 4 (Damaged 4)",
+      "enDesc": "Deadly Demise D3, Damaged 4"
+    },
+    {
+      "ko": "Annihilator",
+      "desc": "이 유닛이 MONSTER / VEHICLE 유닛을 대상으로 하는 원거리 공격은 피해량 굴림을 재굴림할 수 있습니다.",
+      "enDesc": "This unit’s ranged attacks that target a MONSTER / VEHICLE unit can re-roll damage rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Lascannon",
+      "enName": "Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Predator Twin Lascannon",
+      "enName": "Predator Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

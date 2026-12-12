@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "id": "ChaplainL",
+    "slug": "chaplainl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "ChaplainL",
+  "en": "ChaplainL",
+  "pts": 60,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 4,
+    "Ld": "5+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Litany of Hate",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
+      "enDesc": "This unit’s melee attacks have [Lance] ."
+    },
+    {
+      "ko": "Spiritual Leader (Once per battle round, per unit)",
+      "desc": "아무 페이즈 시작 시, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked .",
+      "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_spiritual_leader_once_per_ba",
+      "ko": "Spiritual Leader (Once per battle round, per unit)",
+      "resetType": "battle",
+      "desc": "아무 페이즈 시작 시, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked .",
+      "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Absolvor Bolt Pistol",
+      "enName": "Absolvor Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Crozius Arcanum",
+      "enName": "Crozius Arcanum",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1"
+      ]
+    }
+  ]
+}

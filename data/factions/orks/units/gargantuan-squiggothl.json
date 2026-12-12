@@ -1,0 +1,107 @@
+{
+  "_meta": {
+    "id": "Gargantuan SquiggothL",
+    "slug": "gargantuan-squiggothl",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Gargantuan SquiggothL",
+  "en": "Gargantuan SquiggothL",
+  "pts": 100,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 10,
+  "stats": {
+    "M": "10\"",
+    "T": 13,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 30,
+    "Ld": "7+",
+    "OC": 12
+  },
+  "keywords": [
+    "FRAME",
+    "괴물",
+    "타이타닉",
+    "TOWERING",
+    "수송"
+  ],
+  "enKeywords": [
+    "FRAME",
+    "MONSTER",
+    "TITANIC",
+    "TOWERING",
+    "TRANSPORT"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 2D6 (Deadly Demise 2D6), 사격 갑판 11 (Firing Deck 11), 손상 10 (Damaged 10), 초중형 워커 (Super-heavy Walker)",
+      "enDesc": "Deadly Demise 2D6, Firing Deck 11, Damaged 10, Super-heavy Walker"
+    },
+    {
+      "ko": "Walking Bastion",
+      "desc": "이 유닛의 공격은 BS/WS 및 명중 굴림에 대한 수정치를 무시할 수 있습니다.",
+      "enDesc": "This unit’s attacks can ignore modifiers to: BS/WS . Hit rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Kannon - frag",
+      "enName": "Kannon - frag",
+      "range": "36\"",
+      "A": "6",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 6",
+        "Blast 1"
+      ]
+    },
+    {
+      "name": "Kannon - shell",
+      "enName": "Kannon - shell",
+      "range": "36\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D6+1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Supa-kannon",
+      "enName": "Supa-kannon",
+      "range": "60\"",
+      "A": "8",
+      "skill": "5+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Blast 1"
+      ]
+    },
+    {
+      "name": "Huge tusks",
+      "enName": "Huge tusks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "12",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    }
+  ]
+}

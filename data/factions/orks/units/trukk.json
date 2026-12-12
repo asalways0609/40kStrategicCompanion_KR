@@ -4,49 +4,128 @@
     "slug": "trukk",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "트럭",
   "en": "Trukk",
   "pts": 65,
-  "base": "Hull",
+  "base": "Use model",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
-  "damageThreshold": 3,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 8,
     "Sv": "4+",
-    "InSv": "-",
+    "InSv": "6+",
     "W": 10,
     "Ld": "7+",
     "OC": 2
   },
   "keywords": [
-    "기체",
-    "수송",
-    "오크"
+    "차량",
+    "전용 수송",
+    "FRAME",
+    "스피드 프리크",
+    "수송"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "DEDICATED TRANSPORT",
+    "FRAME",
+    "SPEED FREEKS",
+    "TRANSPORT"
   ],
   "abilities": [
     {
-      "ko": "갑판 사격 12",
-      "desc": "탑승 모델 최대 12개 사격 가능.",
-      "enDesc": "Firing Deck 12."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 사격 갑판 12 (Firing Deck 12)",
+      "enDesc": "Deadly Demise D3, Firing Deck 12"
+    },
+    {
+      "ko": "Pilin’ Out",
+      "desc": "상대 이동 페이즈에 적 유닛이 이 모델 8\" 이내에서 이동을 마치면, 탑승 중인 유닛들이 신속 하차(Rapid Disembark) 모드로 하차할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "빅 슈타",
-      "enName": "Big Shoota",
+      "name": "Dual Big Shoota",
+      "enName": "Dual Big Shoota",
       "range": "36\"",
-      "A": "3",
+      "A": "6",
       "skill": "5+",
       "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "속사 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 4"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Buzzsaw",
+      "enName": "Buzzsaw",
+      "range": "Melee",
+      "A": "2",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 1",
+        "Extra Attacks"
+      ]
+    },
+    {
+      "name": "Grabbin’ Klaw",
+      "enName": "Grabbin’ Klaw",
+      "range": "Melee",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "Extra Attacks"
+      ]
+    },
+    {
+      "name": "Spiked Ram",
+      "enName": "Spiked Ram",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLEAVE 1"
       ]
     }
   ]

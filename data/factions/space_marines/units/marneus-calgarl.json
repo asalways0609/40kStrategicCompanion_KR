@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "id": "Marneus CalgarL",
+    "slug": "marneus-calgarl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Marneus CalgarL",
+  "en": "Marneus CalgarL",
+  "pts": 180,
+  "base": "50mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "CHAPTER MASTER",
+    "캐릭터",
+    "에픽 히어로",
+    "제국",
+    "터미네이터"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHAPTER MASTER",
+    "CHARACTER",
+    "EPIC HERO",
+    "IMPERIUM",
+    "TERMINATOR"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
+    },
+    {
+      "ko": "Codex Adept",
+      "desc": "이 유닛에는 돌격 교리(Assault), 데바스테이터 교리(Devastator), 전술 교리(Tactical)가 모두 활성화됩니다.",
+      "enDesc": "The assault doctrine , devastator doctrine and tactical doctrine are active for this unit."
+    },
+    {
+      "ko": "Master Tactician",
+      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase .",
+      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase ."
+    },
+    {
+      "ko": "Thunderhawk Insertion",
+      "desc": "In the Declare Battle Formations step, you can select one friendly GRAVIS / PHOBOS / TACTICUS unit. That unit has 딥 스트라이크 (Deep Strike) .",
+      "enDesc": "In the Declare Battle Formations step, you can select one friendly GRAVIS / PHOBOS / TACTICUS unit. That unit has Deep Strike ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_master_tactician",
+      "ko": "Master Tactician",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase .",
+      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Gauntlets of Ultramar",
+      "enName": "Gauntlets of Ultramar",
+      "range": "18\"",
+      "A": "4",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Gauntlets of Ultramar",
+      "enName": "Gauntlets of Ultramar",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 10,
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Gauntlets of Ultramar - Overhead Smash",
+      "enName": "Gauntlets of Ultramar - Overhead Smash",
+      "range": "Melee",
+      "A": "1",
+      "skill": "2+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Extra Attacks",
+        "Twin-linked"
+      ]
+    }
+  ]
+}

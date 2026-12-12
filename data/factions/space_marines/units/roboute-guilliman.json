@@ -4,14 +4,15 @@
     "slug": "roboute-guilliman",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Roboute Guilliman",
   "en": "Roboute Guilliman",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 415,
+  "base": "60mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 10,
@@ -22,17 +23,57 @@
     "OC": 4
   },
   "keywords": [
-    "비클",
-    "제국"
+    "괴물",
+    "캐릭터",
+    "에픽 히어로",
+    "제국",
+    "MOBILE",
+    "PRIMARCH"
+  ],
+  "enKeywords": [
+    "MONSTER",
+    "CHARACTER",
+    "EPIC HERO",
+    "IMPERIUM",
+    "MOBILE",
+    "PRIMARCH"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "고통을 잊는 자 5+ (Feel No Pain 5+)",
+      "enDesc": "Feel No Pain 5+"
+    },
+    {
+      "ko": "Codex Adept",
+      "desc": "이 유닛에는 돌격 교리(Assault), 데바스테이터 교리(Devastator), 전술 교리(Tactical)가 모두 활성화됩니다.",
+      "enDesc": "The assault doctrine , devastator doctrine and tactical doctrine are active for this unit."
+    },
+    {
+      "ko": "Primarch of the XIII (Aura)",
+      "desc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: 명중 굴림 1 리롤. 상처 굴림 1 리롤.",
+      "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
+    },
+    {
+      "ko": "Author of the Codex",
+      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase .",
+      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase ."
+    },
+    {
       "ko": "아스타르테스의 지도자 (Leader of Astartes)",
       "desc": "아군 ADEPTUS ASTARTES INFANTRY 유닛 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
-      "enDesc": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative"
+      "enDesc": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_author_of_the_codex",
+      "ko": "Author of the Codex",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase .",
+      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase ."
+    }
+  ],
   "weapons": [
     {
       "name": "Hand of Dominion",
@@ -40,26 +81,26 @@
       "range": "36\"",
       "A": "4",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "RAPID FIRE 2",
-        "SUSTAINED HITS 1"
+        "Rapid Fire 2",
+        "Sustained Hits 1"
       ]
     },
     {
-      "name": "Emperor's Sword",
-      "enName": "Emperor's Sword",
+      "name": "Emperor’s Sword",
+      "enName": "Emperor’s Sword",
       "range": "Melee",
       "A": "10",
       "skill": "2+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "2",
       "abilities": [
-        "CLEAVE 2",
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds",
+        "CLEAVE 2"
       ]
     },
     {
@@ -68,13 +109,12 @@
       "range": "Melee",
       "A": "7",
       "skill": "2+",
-      "S": "14",
+      "S": 14,
       "AP": "-4",
       "D": "4",
       "abilities": [
-        "LETHAL HITS"
+        "Lethal Hits"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

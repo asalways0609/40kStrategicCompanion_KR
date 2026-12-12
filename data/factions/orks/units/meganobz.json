@@ -4,7 +4,7 @@
     "slug": "meganobz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "메가노브즈",
   "en": "Meganobz",
@@ -12,6 +12,7 @@
   "base": "40mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -23,28 +24,129 @@
   },
   "keywords": [
     "보병",
-    "메가 아머",
-    "오크"
+    "폭발물",
+    "메가 아머"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "MEGA ARMOUR"
   ],
   "abilities": [
     {
-      "ko": "단단한 갑옷",
-      "desc": "와아아아! 중 불굴 5+.",
-      "enDesc": "FNP 5+ during Waaagh!."
+      "ko": "Arrogant Invulnerability",
+      "desc": "이 유닛을 목표로 한 공격의 관통력(AP)이 1 약화됩니다 (-1 AP).",
+      "enDesc": "Attacks that target this unit have -1 AP ."
+    },
+    {
+      "ko": "Krumpin’ Time",
+      "desc": "백병전 페이즈에, , if this unit is riled up , this unit has 명중 굴림 +1 .",
+      "enDesc": "In the Fight phase , if this unit is riled up , this unit has +1 to hit rolls ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
+      "name": "Kombi-weapon - Shoota",
+      "enName": "Kombi-weapon - Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Kombi-weapon - Kill Shot",
+      "enName": "Kombi-weapon - Kill Shot",
+      "range": "24\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Kombi-weapon - Point Blank",
+      "enName": "Kombi-weapon - Point Blank",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Kustom Shoota - Aimed",
+      "enName": "Kustom Shoota - Aimed",
+      "range": "18\"",
+      "A": "4",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Kustom Shoota - Point Blank",
+      "enName": "Kustom Shoota - Point Blank",
+      "range": "6\"",
+      "A": "D3+3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Killsaw",
+      "enName": "Killsaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
       "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "3",
-      "skill": "4+",
-      "S": 9,
+      "skill": "3+",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": []
+    },
+    {
+      "name": "Twin Killsaws",
+      "enName": "Twin Killsaws",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Twin-linked"
+      ]
     }
   ]
 }

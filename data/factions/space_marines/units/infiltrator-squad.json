@@ -4,16 +4,17 @@
     "slug": "infiltrator-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "인필트레이터 스쿼드",
   "en": "Infiltrator Squad",
-  "pts": 100,
+  "pts": 85,
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
-    "M": "6\"",
+    "M": "8\"",
     "T": 4,
     "Sv": "3+",
     "InSv": "-",
@@ -24,57 +25,85 @@
   "keywords": [
     "보병",
     "폭발물",
-    "연막탄",
+    "제국",
     "포보스",
-    "제국"
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS",
+    "SMOKE"
   ],
   "abilities": [
     {
-      "ko": "침투조 (Infiltrators)",
-      "desc": "적 배치 구역/모델 8\" 초과 위치 선배치.",
-      "enDesc": "Infiltrators."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "침투병 (Infiltrators)",
+      "enDesc": "Infiltrators"
     },
     {
       "ko": "옴니-스크램블러 (Omni-scramblers)",
-      "desc": "12\" 이내 적 예비대 진입 불가.",
-      "enDesc": "Enemy units cannot arrive from Reserves within 12\"."
+      "desc": "아군 사격 페이즈에, , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range .",
+      "enDesc": "In your Shooting phase , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range ."
+    },
+    {
+      "ko": "Helix Gauntlet",
+      "desc": "아군 지휘 페이즈에, , this unit heals D3 wounds.",
+      "enDesc": "In your Command phase , this unit heals D3 wounds."
     }
   ],
-  "activatedAbilities": [],
-  "weapons": [
+  "activatedAbilities": [
     {
-      "name": "마크스맨 볼트 카빈",
-      "enName": "Marksman Bolt Carbine",
-      "range": "24\"",
-      "A": "2",
-      "skill": "3+",
-      "S": 4,
-      "AP": "0",
-      "D": "1",
-      "abilities": [
-        "중화기"
-      ]
+      "id": "ab_omni_scramblers",
+      "ko": "옴니-스크램블러 (Omni-scramblers)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range .",
+      "enDesc": "In your Shooting phase , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range ."
     },
+    {
+      "id": "ab_helix_gauntlet",
+      "ko": "Helix Gauntlet",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , this unit heals D3 wounds.",
+      "enDesc": "In your Command phase , this unit heals D3 wounds."
+    }
+  ],
+  "weapons": [
     {
       "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS"
       ]
     },
     {
-      "name": "클로즈 컴뱃 웨폰",
-      "enName": "Close Combat Weapon",
+      "name": "마크스맨 볼트 카빈",
+      "enName": "Marksman Bolt Carbine",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 1",
+        "Precision"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []

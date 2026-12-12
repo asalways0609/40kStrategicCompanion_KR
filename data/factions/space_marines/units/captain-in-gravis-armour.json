@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Captain in Gravis Armour",
+    "id": "Captain In Gravis Armour",
     "slug": "captain-in-gravis-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain in Gravis Armour",
-  "en": "Captain in Gravis Armour",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Captain In Gravis Armour",
+  "en": "Captain In Gravis Armour",
+  "pts": 90,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -22,10 +23,47 @@
     "OC": 1
   },
   "keywords": [
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "폭발물",
+    "그라비스",
     "제국"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "GRAVIS",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Strategic Acumen",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "ko": "Refuse to Yield",
+      "desc": "이 모델에 할당된 공격의 피해량(D)이 1 감소합니다 (-1 D).",
+      "enDesc": "Attacks allocated to this model have -1 D ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_strategic_acumen",
+      "ko": "Strategic Acumen",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    }
+  ],
   "weapons": [
     {
       "name": "Boltstorm Gauntlet",
@@ -33,7 +71,7 @@
       "range": "12\"",
       "A": "3",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -46,13 +84,13 @@
       "range": "30\"",
       "A": "2",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "3",
       "abilities": [
+        "Heavy",
         "ASSAULT",
-        "HEAVY",
-        "RAPID FIRE 1"
+        "Rapid Fire 1"
       ]
     },
     {
@@ -61,7 +99,7 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -72,7 +110,7 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -83,11 +121,11 @@
       "range": "Melee",
       "A": "2",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -96,11 +134,11 @@
       "range": "Melee",
       "A": "3",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -109,13 +147,12 @@
       "range": "Melee",
       "A": "1",
       "skill": "2+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

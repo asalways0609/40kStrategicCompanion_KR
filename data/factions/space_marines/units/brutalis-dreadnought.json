@@ -4,7 +4,7 @@
     "slug": "brutalis-dreadnought",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "브루탈리스 드레드노트",
   "en": "Brutalis Dreadnought",
@@ -14,7 +14,7 @@
   "isVehicleOrMonster": true,
   "damageThreshold": 4,
   "stats": {
-    "M": "8\"",
+    "M": "10\"",
     "T": 10,
     "Sv": "2+",
     "InSv": "-",
@@ -23,10 +23,16 @@
     "OC": 4
   },
   "keywords": [
-    "기체",
-    "보행체",
+    "차량",
     "드레드노트",
-    "제국"
+    "제국",
+    "WALKER , DEATHWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "DREADNOUGHT",
+    "IMPERIUM",
+    "WALKER , DEATHWING"
   ],
   "abilities": [
     {
@@ -35,9 +41,9 @@
       "enDesc": "Damaged 4, Deadly Demise D3"
     },
     {
-      "ko": "브루탈리스 돌진 (Brutalis Charge)",
-      "desc": "페이즈당 1회, 이번 페이즈에 다른 사용 여부와 무관하게 이 유닛에 분쇄 충격(Crushing Impact) 스트라타젬을 사용할 수 있으며, 비용이 -1 CP 감소합니다.",
-      "enDesc": "Once per phase, per unit: You can target this unit with the Crushing Impact stratagem, regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
+      "ko": "Brutalis Charge (Once per phase, per unit)",
+      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 Crushing Impact 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
+      "enDesc": "You can target this unit with the Crushing Impact stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
     }
   ],
   "activatedAbilities": [
@@ -51,30 +57,88 @@
   ],
   "weapons": [
     {
+      "name": "Bolt Rifles",
+      "enName": "Bolt Rifles",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Twin-linked",
+        "Sustained Hits 1",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Icarus Ironhail Heavy Stubber",
+      "enName": "Twin Icarus Ironhail Heavy Stubber",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Anti-Fly 3+",
+        "Rapid Fire 3",
+        "Twin-linked"
+      ]
+    },
+    {
       "name": "트윈 멀티-멜타",
       "enName": "Twin Multi-melta",
       "range": "18\"",
       "A": "2",
       "skill": "3+",
-      "S": 9,
-      "AP": "-4",
-      "D": "D6",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
       "abilities": [
-        "멜타 2",
-        "쌍열"
+        "Twin-linked",
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Brutalis Fists",
+      "enName": "Brutalis Fists",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
       ]
     },
     {
       "name": "브루탈리스 탤런",
       "enName": "Brutalis Talons",
       "range": "Melee",
-      "A": "6",
+      "A": "8",
       "skill": "3+",
-      "S": 12,
+      "S": 10,
       "AP": "-2",
-      "D": "3",
+      "D": "2",
       "abilities": [
-        "쌍열"
+        "SUSTAINED HITS 1: non- MONSTER/VEHICLE",
+        "Twin-linked",
+        "CLEAVE 2"
       ]
     }
   ]

@@ -4,14 +4,15 @@
     "slug": "judiciar",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Judiciar",
   "en": "Judiciar",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 50,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,13 +23,27 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "선제 타격 (Fights First), 지원 (Support)",
+      "enDesc": "Fights First, Support"
+    },
+    {
       "ko": "템포르모티스 (Tempormortis)",
       "desc": "이 유닛은 선제 타격(Fights First)을 가집니다.",
-      "enDesc": "This unit has Fights First."
+      "enDesc": "This unit has Fights First ."
     }
   ],
   "activatedAbilities": [],
@@ -39,7 +54,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
@@ -52,14 +67,13 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "DEVASTATING WOUNDS",
-        "PRECISION"
+        "Precision",
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

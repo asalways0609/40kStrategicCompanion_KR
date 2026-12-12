@@ -1,0 +1,148 @@
+{
+  "_meta": {
+    "id": "Grot Tanks",
+    "slug": "grot-tanks",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Grot Tanks",
+  "en": "Grot Tanks",
+  "pts": 155,
+  "base": "Use model",
+  "defaultModels": 4,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "10\"",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 5,
+    "Ld": "8+",
+    "OC": 2
+  },
+  "keywords": [
+    "FRAME",
+    "그롯",
+    "차량"
+  ],
+  "enKeywords": [
+    "FRAME",
+    "GROTS",
+    "VEHICLE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "Scatter! (Once per phase, per unit)",
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_scatter_once_per_phase_per_u",
+      "ko": "Scatter! (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\".",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Grot Tank Shoota",
+      "enName": "Grot Tank Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Devastating Wounds",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Grotzooka",
+      "enName": "Grotzooka",
+      "range": "18\"",
+      "A": "D3+3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Ignores Cover"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Skorcha",
+      "enName": "Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Ramshackle Hull",
+      "enName": "Ramshackle Hull",
+      "range": "Melee",
+      "A": "3",
+      "skill": "5+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

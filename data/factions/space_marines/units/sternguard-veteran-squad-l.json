@@ -1,0 +1,175 @@
+{
+  "_meta": {
+    "id": "Sternguard Veteran Squad L",
+    "slug": "sternguard-veteran-squad-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Sternguard Veteran Squad L",
+  "en": "Sternguard Veteran Squad L",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "제국",
+    "TACTICUS , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS , DEATHWING"
+  ],
+  "abilities": [
+    {
+      "ko": "Veteran Marksmen",
+      "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤.",
+      "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Artificer Firearm - Infernus",
+      "enName": "Artificer Firearm - Infernus",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Artificer Firearm - Purgatus",
+      "enName": "Artificer Firearm - Purgatus",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Artificer Firearm - Damnatus",
+      "enName": "Artificer Firearm - Damnatus",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "ASSAULT",
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Heavy",
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Pyrecannon",
+      "enName": "Pyrecannon",
+      "range": "12\"",
+      "A": "4",
+      "skill": "-",
+      "S": 6,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

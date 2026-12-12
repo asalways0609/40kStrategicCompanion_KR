@@ -4,14 +4,15 @@
     "slug": "ancient",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Ancient",
   "en": "Ancient",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 40,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,13 +23,34 @@
     "OC": 2
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
+      "ko": "Raise the Banner",
+      "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
+    },
+    {
       "ko": "중대의 명예 (Honour of the Company)",
       "desc": "이 유닛은 OC +1 보너스를 얻습니다.",
-      "enDesc": "This unjt has +1 OC. “"
+      "enDesc": "This unit has +1 OC ."
     }
   ],
   "activatedAbilities": [],
@@ -39,7 +61,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -52,12 +74,12 @@
       "range": "24\"",
       "A": "1",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "HEAVY",
-        "RAPID FIRE 1"
+        "Rapid Fire 1",
+        "Heavy"
       ]
     },
     {
@@ -66,12 +88,12 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "ASSAULT",
-        "RAPID FIRE 1"
+        "Rapid Fire 1",
+        "ASSAULT"
       ]
     },
     {
@@ -80,7 +102,7 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
@@ -91,11 +113,10 @@
       "range": "Melee",
       "A": "5",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

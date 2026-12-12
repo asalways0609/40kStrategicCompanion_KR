@@ -1,0 +1,186 @@
+{
+  "_meta": {
+    "id": "GunwagonL",
+    "slug": "gunwagonl",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "GunwagonL",
+  "en": "GunwagonL",
+  "pts": 100,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 6,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "3+",
+    "InSv": "6+",
+    "W": 16,
+    "Ld": "7+",
+    "OC": 5
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "수송",
+    "WAGON"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "TRANSPORT",
+    "WAGON"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
+      "enDesc": "Damaged 6, Deadly Demise D6"
+    },
+    {
+      "ko": "Mobile Arsenal",
+      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_mobile_arsenal",
+      "ko": "Mobile Arsenal",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Kannon - Frag",
+      "enName": "Kannon - Frag",
+      "range": "36\"",
+      "A": "4",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 3",
+        "Rapid Fire 4"
+      ]
+    },
+    {
+      "name": "Kannon - Shell",
+      "enName": "Kannon - Shell",
+      "range": "36\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D6+1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Killkannon",
+      "enName": "Killkannon",
+      "range": "24\"",
+      "A": "4",
+      "skill": "4+",
+      "S": 6,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "Anti-Infantry 3+",
+        "BLAST 1",
+        "Rapid Fire 4"
+      ]
+    },
+    {
+      "name": "Lobba",
+      "enName": "Lobba",
+      "range": "48\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 3",
+        "Indirect Fire"
+      ]
+    },
+    {
+      "name": "Zzap Gun",
+      "enName": "Zzap Gun",
+      "range": "36\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "4",
+      "abilities": [
+        "ANTI-MONSTER/VEHICLE 4+",
+        "DEVASTATING WOUNDS: MONSTER/VEHICLE",
+        "Rapid Fire 2",
+        "Sustained Hits 2"
+      ]
+    },
+    {
+      "name": "Crushin’ Bulk",
+      "enName": "Crushin’ Bulk",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    },
+    {
+      "name": "Grabbin’ Klaw",
+      "enName": "Grabbin’ Klaw",
+      "range": "Melee",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "Extra Attacks"
+      ]
+    },
+    {
+      "name": "Wreckin’ Ball",
+      "enName": "Wreckin’ Ball",
+      "range": "Melee",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "0",
+      "D": "D6",
+      "abilities": [
+        "CLEAVE 2",
+        "Extra Attacks"
+      ]
+    }
+  ]
+}

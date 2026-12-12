@@ -4,14 +4,15 @@
     "slug": "kill-rig",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Kill Rig",
   "en": "Kill Rig",
   "pts": 100,
-  "base": "32mm",
+  "base": "170 x 109mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 6,
   "stats": {
     "M": "10\"",
     "T": 10,
@@ -22,39 +23,70 @@
     "OC": 5
   },
   "keywords": [
-    "몬스터",
-    "비스트 스내거",
+    "괴물",
+    "비스트 스나가",
     "사이커",
     "수송",
-    "WAGON",
-    "오크"
+    "WAGON"
+  ],
+  "enKeywords": [
+    "MONSTER",
+    "BEAST SNAGGA",
+    "PSYKER",
+    "TRANSPORT",
+    "WAGON"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "손상 (Damaged) 6, 치명적 최후 (Deadly Demise) D6,",
-      "enDesc": "Damaged 6, Deadly Demise D6,"
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6), 고통을 잊는 자 5+ (Feel No Pain 5+)",
+      "enDesc": "Damaged 6, Deadly Demise D6, Feel No Pain 5+"
     },
     {
-      "ko": "워보이 (사이커 레벨 1)",
-      "desc": "이 모델은 사이킥 능력 목록의 사이킥 능력을 보유합니다.",
-      "enDesc": "This mode! has the psychic abilities listed in the Psychic Abilities section (see left)."
+      "ko": "Beastscent (psychic level 1)",
+      "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have 상처 굴림 +1 until the end of the turn.",
+      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn."
+    },
+    {
+      "ko": "Warpath (psychic level 1)",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 백병전 공격은 다음을 얻습니다: [Lethal Hits] and [Psychic] .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have [Lethal Hits] and [Psychic] ."
+    },
+    {
+      "ko": "Wurrboy (psyker level 1)",
+      "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
+      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_beastscent_psychic_level_1",
+      "ko": "Beastscent (psychic level 1)",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have 상처 굴림 +1 until the end of the turn.",
+      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn."
+    },
+    {
+      "id": "ab_warpath_psychic_level_1",
+      "ko": "Warpath (psychic level 1)",
+      "resetType": "round",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 백병전 공격은 다음을 얻습니다: [Lethal Hits] and [Psychic] .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have [Lethal Hits] and [Psychic] ."
+    }
+  ],
   "weapons": [
     {
-      "name": "'Eavy Lobba",
-      "enName": "'Eavy Lobba",
+      "name": "’Eavy Lobba",
+      "enName": "’Eavy Lobba",
       "range": "48\"",
       "A": "3",
       "skill": "5+",
-      "S": "6",
+      "S": 6,
       "AP": "0",
       "D": "2",
       "abilities": [
         "BLAST 2",
-        "INDIRECT FIRE"
+        "Indirect Fire"
       ]
     },
     {
@@ -63,7 +95,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
       "abilities": [
@@ -76,13 +108,13 @@
       "range": "24\"",
       "A": "1",
       "skill": "-",
-      "S": "12",
+      "S": 12,
       "AP": "-3",
       "D": "6",
       "abilities": [
-        "HAZARDOUS",
+        "Hazardous",
         "PSYCHIC",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -91,12 +123,12 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "ANTI-MONSTER/VEHICLE 4+",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -105,12 +137,12 @@
       "range": "Melee",
       "A": "4",
       "skill": "4+",
-      "S": "8",
+      "S": 8,
       "AP": "-1",
       "D": "3",
       "abilities": [
-        "EXTRA ATTACKS",
-        "LANCE"
+        "Extra Attacks",
+        "Lance"
       ]
     },
     {
@@ -119,14 +151,13 @@
       "range": "Melee",
       "A": "6",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "CLEAVE 1",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     }
-  ],
-  "damageThreshold": 6
+  ]
 }

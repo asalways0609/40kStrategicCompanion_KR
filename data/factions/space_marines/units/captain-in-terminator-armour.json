@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Captain in Terminator Armour",
+    "id": "Captain In Terminator Armour",
     "slug": "captain-in-terminator-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain in Terminator Armour",
-  "en": "Captain in Terminator Armour",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Captain In Terminator Armour",
+  "en": "Captain In Terminator Armour",
+  "pts": 90,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -22,16 +23,45 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "제국",
+    "TERMINATOR , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "IMPERIUM",
+    "TERMINATOR , DEATHWING"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
       "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
       "enDesc": "Deep Strike, Leader"
+    },
+    {
+      "ko": "Strategic Acumen",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "ko": "Unstoppable Valour",
+      "desc": "이 유닛의 돌격 굴림을 재굴림할 수 있습니다.",
+      "enDesc": "You can re-roll charge rolls for this unit."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_strategic_acumen",
+      "ko": "Strategic Acumen",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    }
+  ],
   "weapons": [
     {
       "name": "Combi-weapon - Infernus",
@@ -39,12 +69,12 @@
       "range": "12\"",
       "A": "3",
       "skill": "-",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "BLAST 1",
-        "TORRENT"
+        "Torrent",
+        "BLAST 1"
       ]
     },
     {
@@ -53,7 +83,7 @@
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -64,11 +94,11 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "9",
+      "S": 9,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "MELTA 2"
+        "Melta 2"
       ]
     },
     {
@@ -77,11 +107,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -90,7 +120,7 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -101,11 +131,10 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

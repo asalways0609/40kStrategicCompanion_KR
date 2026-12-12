@@ -1,0 +1,227 @@
+{
+  "_meta": {
+    "id": "Intercessor Squad L",
+    "slug": "intercessor-squad-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Intercessor Squad L",
+  "en": "Intercessor Squad L",
+  "pts": 85,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "전투열",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BATTLELINE",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "Bolter Discipline",
+      "desc": "아군 사격 페이즈에, , if any of the following apply, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 : This unit is within range of an objective . The target of that attack is within range of an objective .",
+      "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 to hit rolls : This unit is within range of an objective . The target of that attack is within range of an objective ."
+    },
+    {
+      "ko": "Tactical Mainstay",
+      "desc": "교전 중이거나 전투 충격 상태여도 행동(Action)을 시작할 수 있으며, 행동을 시작해도 사격 자격을 잃지 않습니다.",
+      "enDesc": "Being engaged / battle-shocked does not prevent this unit from being eligible to start an action . When this unit starts an action , that action does not prevent this unit from being eligible to shoot ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_bolter_discipline",
+      "ko": "Bolter Discipline",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , if any of the following apply, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 : This unit is within range of an objective . The target of that attack is within range of an objective .",
+      "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 to hit rolls : This unit is within range of an objective . The target of that attack is within range of an objective ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Bolt Rifle - Focused Fire",
+      "enName": "Bolt Rifle - Focused Fire",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 1",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Bolt Rifle - Saturation",
+      "enName": "Bolt Rifle - Saturation",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Grenade Launcher - Frag",
+      "enName": "Grenade Launcher - Frag",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Grenade Launcher - Krak",
+      "enName": "Grenade Launcher - Krak",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Hand Flamer",
+      "enName": "Hand Flamer",
+      "range": "9\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Knives and Fists",
+      "enName": "Knives and Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Thunder Hammer",
+      "enName": "Thunder Hammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    }
+  ]
+}

@@ -4,12 +4,12 @@
     "slug": "gladiator-lancer",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "글래디에이터 랜서",
   "en": "Gladiator Lancer",
   "pts": 160,
-  "base": "Hull",
+  "base": "100mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
   "damageThreshold": 4,
@@ -23,9 +23,16 @@
     "OC": 3
   },
   "keywords": [
-    "기체",
-    "연막탄",
-    "제국"
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
   ],
   "abilities": [
     {
@@ -36,36 +43,47 @@
     {
       "ko": "아퀼론 옵틱스 (Aquilon Optics)",
       "desc": "이 유닛이 MONSTER/VEHICLE 유닛을 대상으로 하는 원거리 공격은 명중 굴림 1개, 상처 굴림 1개, 피해량 굴림 1개를 리롤할 수 있습니다.",
-      "enDesc": "This unit's ranged attacks that target a MONSTER/VEHICLE unit can: Re-roll one hit roll; Re-roll one wound roll; Re-roll one damage roll."
+      "enDesc": "This unit’s ranged attacks that target a MONSTER / VEHICLE unit can: Re-roll one hit roll . Re-roll one wound roll . Re-roll one damage roll ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "랜서 레이저 디스트로이어",
-      "enName": "Lancer Laser Destroyer",
+      "name": "Defensive Array",
+      "enName": "Defensive Array",
+      "range": "24\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 6"
+      ]
+    },
+    {
+      "name": "Laser Destroyer",
+      "enName": "Laser Destroyer",
       "range": "72\"",
       "A": "2",
       "skill": "3+",
       "S": 14,
-      "AP": "-4",
+      "AP": "-3",
       "D": "D6+3",
       "abilities": [
-        "중화기"
+        "Heavy"
       ]
     },
     {
-      "name": "이카루스 로켓 포드",
-      "enName": "Icarus Rocket Pod",
-      "range": "24\"",
-      "A": "D3",
-      "skill": "3+",
-      "S": 8,
-      "AP": "-1",
-      "D": "2",
-      "abilities": [
-        "특화"
-      ]
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
     }
   ]
 }

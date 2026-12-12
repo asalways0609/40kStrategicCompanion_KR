@@ -4,14 +4,15 @@
     "slug": "deffkilla-wartrike",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Deffkilla Wartrike",
   "en": "Deffkilla Wartrike",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 80,
+  "base": "150 x 95mm",
   "defaultModels": 1,
-  "isVehicleOrMonster": true,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 6,
@@ -22,17 +23,43 @@
     "OC": 3
   },
   "keywords": [
-    "비클",
-    "오크"
+    "기승",
+    "캐릭터",
+    "스피드 프리크",
+    "WARBOSS"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "CHARACTER",
+    "SPEED FREEKS",
+    "WARBOSS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1), 지휘관 (Leader)",
+      "enDesc": "Deadly Demise 1, Leader"
+    },
+    {
+      "ko": "Get Back in da Race! (Once per battle round, per army)",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
+    },
+    {
       "ko": "연료 배합 그롯 (Fuel-mixa Grot)",
       "desc": "이 유닛은 전진(Advance) 굴림 +1 보너스를 받습니다.",
-      "enDesc": "This unit has +1 to advance rolls"
+      "enDesc": "This unit has +1 to advance rolls ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_get_back_in_da_race_once_per",
+      "ko": "Get Back in da Race! (Once per battle round, per army)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
+    }
+  ],
   "weapons": [
     {
       "name": "Boomstikks",
@@ -40,12 +67,12 @@
       "range": "12\"",
       "A": "6",
       "skill": "5+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
         "ASSAULT",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -54,12 +81,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "ASSAULT",
-        "PRECISION"
+        "Precision"
       ]
     },
     {
@@ -68,12 +95,12 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "CLEAVE 1",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -82,11 +109,11 @@
       "range": "Melee",
       "A": "1",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "D6+2",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -95,13 +122,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "CLEAVE 2"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

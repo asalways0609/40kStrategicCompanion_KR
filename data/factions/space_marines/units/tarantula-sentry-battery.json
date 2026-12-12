@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "id": "Tarantula Sentry Battery",
+    "slug": "tarantula-sentry-battery",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Tarantula Sentry Battery",
+  "en": "Tarantula Sentry Battery",
+  "pts": 30,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "-",
+    "T": 6,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "차량",
+    "ARTILLERY",
+    "FRAME",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "ARTILLERY",
+    "FRAME",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "desc": "이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용하면, 해당 스트라타젬 해결 동안 비수정 명중 굴림 4+로 명중합니다.",
+      "enDesc": "When you target this unit with the Fire Overwatch stratagem , this unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_sentinel_protocols_once_per_",
+      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "When you target this unit with the Fire Overwatch stratagem , this unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved.",
+      "enDesc": "When you target this unit with the Fire Overwatch stratagem , this unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Sustained Hits 1",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Lascannon",
+      "enName": "Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "1",
+      "skill": "6+",
+      "S": 3,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

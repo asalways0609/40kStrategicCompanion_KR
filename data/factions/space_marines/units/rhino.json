@@ -4,14 +4,15 @@
     "slug": "rhino",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Rhino",
   "en": "Rhino",
   "pts": 100,
-  "base": "32mm",
+  "base": "Use model",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 9,
@@ -22,11 +23,42 @@
     "OC": 2
   },
   "keywords": [
-    "비클",
-    "제국"
+    "차량",
+    "전용 수송",
+    "FRAME",
+    "제국",
+    "연막",
+    "수송"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "VEHICLE",
+    "DEDICATED TRANSPORT",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "TRANSPORT"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 사격 갑판 2 (Firing Deck 2)",
+      "enDesc": "Deadly Demise D3, Firing Deck 2"
+    },
+    {
+      "ko": "Veiling Smoke (Once per phase, per unit)",
+      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 연막탄(Smokescreen) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
+      "enDesc": "You can target this unit with the Smokescreen stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_veiling_smoke_once_per_phase",
+      "ko": "Veiling Smoke (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "You can target this unit with the Smokescreen stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase.",
+      "enDesc": "You can target this unit with the Smokescreen stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
   "weapons": [
     {
       "name": "Hunter-killer Missile",
@@ -34,7 +66,7 @@
       "range": "48\"",
       "A": "1",
       "skill": "2+",
-      "S": "14",
+      "S": 14,
       "AP": "-3",
       "D": "D3+3",
       "abilities": [
@@ -47,11 +79,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -60,11 +92,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "6",
+      "S": 6,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

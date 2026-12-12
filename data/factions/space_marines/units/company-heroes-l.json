@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "id": "Company Heroes L",
+    "slug": "company-heroes-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Company Heroes L",
+  "en": "Company Heroes L",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "KEYWORDS – ALL MODELS: INFANTRY",
+    "폭발물",
+    "제국",
+    "TACTICUS ANCIENT: ANCIENT",
+    "CHARACTER COMPANY CHAMPION: CHAMPION"
+  ],
+  "enKeywords": [
+    "KEYWORDS – ALL MODELS: INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS Ancient: ANCIENT",
+    "CHARACTER Company Champion: CHAMPION"
+  ],
+  "abilities": [
+    {
+      "ko": "Raise the Banner",
+      "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
+    },
+    {
+      "ko": "Command Squad",
+      "desc": "이 유닛을 목표로 한 공격의 상처 굴림에 -1 페널티가 적용됩니다.",
+      "enDesc": "Attacks that target this unit have -1 to wound rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Master-crafted Bolt Pistol",
+      "enName": "Master-crafted Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Bolt Rifle",
+      "enName": "Master-crafted Bolt Rifle",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Master-crafted Heavy Bolter",
+      "enName": "Master-crafted Heavy Bolter",
+      "range": "36\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "Rapid Fire 2",
+        "Heavy",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Combat Knife",
+      "enName": "Combat Knife",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 6,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "Precision"
+      ]
+    }
+  ]
+}

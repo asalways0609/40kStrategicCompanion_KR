@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Chaplain on Bike",
+    "id": "Chaplain On Bike",
     "slug": "chaplain-on-bike",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Chaplain on Bike",
-  "en": "Chaplain on Bike",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Chaplain On Bike",
+  "en": "Chaplain On Bike",
+  "pts": 75,
+  "base": "90 x 52mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 6,
@@ -22,10 +23,45 @@
     "OC": 2
   },
   "keywords": [
-    "제국"
+    "기승",
+    "CHAPLAIN",
+    "캐릭터",
+    "폭발물",
+    "IMPERIUM , RAVENWING"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "MOUNTED",
+    "CHAPLAIN",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Litany of Hate",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
+      "enDesc": "This unit’s melee attacks have [Lance] ."
+    },
+    {
+      "ko": "Catechism of Fire",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] .",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_catechism_of_fire",
+      "ko": "Catechism of Fire",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] .",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] ."
+    }
+  ],
   "weapons": [
     {
       "name": "Absolvor Bolt Pistol",
@@ -33,7 +69,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
@@ -46,12 +82,12 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2",
-        "TWIN-LINKED"
+        "Twin-linked",
+        "Rapid Fire 2"
       ]
     },
     {
@@ -60,13 +96,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
         "CLEAVE 1"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

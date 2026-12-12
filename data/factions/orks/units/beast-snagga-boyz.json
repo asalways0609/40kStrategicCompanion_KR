@@ -4,7 +4,7 @@
     "slug": "beast-snagga-boyz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Beast Snagga Boyz",
   "en": "Beast Snagga Boyz",
@@ -12,19 +12,35 @@
   "base": "32mm",
   "defaultModels": 10,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
     "Sv": "5+",
-    "InSv": "-",
+    "InSv": "6+",
     "W": 1,
     "Ld": "7+",
     "OC": 2
   },
   "keywords": [
-    "오크"
+    "보병",
+    "전투열",
+    "비스트 스나가",
+    "MOB"
   ],
-  "abilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "BATTLELINE",
+    "BEAST SNAGGA",
+    "MOB"
+  ],
+  "abilities": [
+    {
+      "ko": "Mobbed",
+      "desc": "돌격 이동 종료 시 교전 중인 적 MONSTER / VEHICLE 유닛은 -1(이 유닛이 13기 이상이면 -2) 페널티로 전투 충격 굴림을 합니다.",
+      "enDesc": "When this unit ends a charge move , each enemy MONSTER / VEHICLE unit engaged with this unit makes a battle-shock roll : With -1 to that battle-shock roll . Or: With -2 to that battle-shock roll if this unit has 13+ models."
+    }
+  ],
   "activatedAbilities": [],
   "weapons": [
     {
@@ -33,12 +49,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -47,7 +63,7 @@
       "range": "18\"",
       "A": "3",
       "skill": "5+",
-      "S": "6",
+      "S": 6,
       "AP": "0",
       "D": "2",
       "abilities": [
@@ -60,7 +76,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": []
@@ -71,12 +87,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "1",
-      "abilities": [
-        "HUNTER: MONSTER/VEHICLE"
-      ]
+      "abilities": []
     },
     {
       "name": "Power Snappa",
@@ -84,13 +98,12 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "ANTI-MONSTER/VEHICLE 4+"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

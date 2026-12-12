@@ -4,7 +4,7 @@
     "slug": "deff-dread",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "데프 드레드",
   "en": "Deff Dread",
@@ -12,40 +12,128 @@
   "base": "60mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
-  "damageThreshold": 3,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 9,
     "Sv": "2+",
-    "InSv": "-",
+    "InSv": "6+",
     "W": 8,
     "Ld": "7+",
     "OC": 3
   },
   "keywords": [
-    "기체",
-    "보행체",
-    "오크"
+    "차량",
+    "워커"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "WALKER"
   ],
   "abilities": [
     {
-      "ko": "공포 유발",
-      "desc": "돌격 후 6\" 내 적 전투충격.",
-      "enDesc": "Battle-shock within 6\"."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "Dread ’Ard",
+      "desc": "이 유닛을 목표로 한 공격의 피해량(D)이 1 감소합니다 (-1 D).",
+      "enDesc": "Attacks that target this unit have -1 D ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "드레드 클로",
-      "enName": "Dread Klaw",
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Skorcha",
+      "enName": "Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Extra Klaw",
+      "enName": "Extra Klaw",
       "range": "Melee",
-      "A": "4",
+      "A": "1",
       "skill": "3+",
       "S": 12,
       "AP": "-2",
       "D": "3",
-      "abilities": []
+      "abilities": [
+        "Extra Attacks"
+      ]
+    },
+    {
+      "name": "Dread Klaws",
+      "enName": "Dread Klaws",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "CLEAVE 1"
+      ]
     }
   ]
 }

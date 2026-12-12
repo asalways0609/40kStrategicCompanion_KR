@@ -4,7 +4,7 @@
     "slug": "incursor-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "인커서 스쿼드",
   "en": "Incursor Squad",
@@ -12,8 +12,9 @@
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
-    "M": "6\"",
+    "M": "8\"",
     "T": 4,
     "Sv": "3+",
     "InSv": "-",
@@ -24,36 +25,76 @@
   "keywords": [
     "보병",
     "폭발물",
-    "연막탄",
+    "제국",
     "포보스",
-    "제국"
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS",
+    "SMOKE"
   ],
   "abilities": [
     {
-      "ko": "정찰 6\" (Scouts 6\")",
-      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 6\" 일반 이동.",
-      "enDesc": "Scouts 6\" pre-battle move."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "정찰병 6\" (Scouts 6\")",
+      "enDesc": "Scouts 6\""
     },
     {
-      "ko": "다중 스펙트럼 배열 (Multi-spectrum Array)",
-      "desc": "사격 명중한 적 1유닛에 아군 사격 명중 +1 부여.",
-      "enDesc": "After shooting, mark 1 enemy hit: friendly units get +1 to Hit vs that target."
+      "ko": "Divinator-class Auspexes (Once per phase, per unit)",
+      "desc": "아군 사격 페이즈에, , when a friendly ADEPTUS ASTARTES unit is selected to shoot , you can use this ability. If you do, select one visible enemy unit within 18\" of this unit. That unit is scanned : While a unit is scanned , ranged attacks that target that unit can 명중 굴림 1 리롤.",
+      "enDesc": "In your Shooting phase , when a friendly ADEPTUS ASTARTES unit is selected to shoot , you can use this ability. If you do, select one visible enemy unit within 18\" of this unit. That unit is scanned : While a unit is scanned , ranged attacks that target that unit can re-roll hit rolls of 1."
+    },
+    {
+      "ko": "Haywire Mine (Once per battle, per unit)",
+      "desc": "아군 사격 페이즈에, , you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: That enemy unit suffers D3 mortal wounds . Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds .",
+      "enDesc": "In your Shooting phase , you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: That enemy unit suffers D3 mortal wounds . Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_divinator_class_auspexes_onc",
+      "ko": "Divinator-class Auspexes (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , when a friendly ADEPTUS ASTARTES unit is selected to shoot , you can use this ability. If you do, select one visible enemy unit within 18\" of this unit. That unit is scanned : While a unit is scanned , ranged attacks that target that unit can 명중 굴림 1 리롤.",
+      "enDesc": "In your Shooting phase , when a friendly ADEPTUS ASTARTES unit is selected to shoot , you can use this ability. If you do, select one visible enemy unit within 18\" of this unit. That unit is scanned : While a unit is scanned , ranged attacks that target that unit can re-roll hit rolls of 1."
+    },
+    {
+      "id": "ab_haywire_mine_once_per_battle",
+      "ko": "Haywire Mine (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 사격 페이즈에, , you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: That enemy unit suffers D3 mortal wounds . Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds .",
+      "enDesc": "In your Shooting phase , you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: That enemy unit suffers D3 mortal wounds . Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds ."
+    }
+  ],
   "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
     {
       "name": "오큘러스 볼트 카빈",
       "enName": "Occulus Bolt Carbine",
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "기동 사격",
-        "엄폐 무시"
+        "Ignores Cover",
+        "ASSAULT"
       ]
     },
     {
@@ -62,11 +103,11 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "연타 1"
+        "Sustained Hits 1"
       ]
     }
   ]

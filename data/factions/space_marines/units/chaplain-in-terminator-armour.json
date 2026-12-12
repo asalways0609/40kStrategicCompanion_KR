@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Chaplain in Terminator Armour",
+    "id": "Chaplain In Terminator Armour",
     "slug": "chaplain-in-terminator-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Chaplain in Terminator Armour",
-  "en": "Chaplain in Terminator Armour",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Chaplain In Terminator Armour",
+  "en": "Chaplain In Terminator Armour",
+  "pts": 75,
+  "base": "50mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -22,18 +23,39 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CHAPLAIN",
+    "캐릭터",
+    "제국",
+    "TERMINATOR , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHAPLAIN",
+    "CHARACTER",
+    "IMPERIUM",
+    "TERMINATOR , DEATHWING"
   ],
   "abilities": [
     {
-      "ko": "광신적인 불굴 (Zealous Fortitude)",
-      "desc": "이 유닛은 모탈 운드에 대해 고통을 잊는 자(Feel No Pain) 4+를 가집니다.",
-      "enDesc": "This unit has Feel No Pain 4+ against | mortal wounds."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "유물 방패 (Relic Shield)",
-      "desc": "이 모델은 상처(W) +1 보너스를 가집니다.",
-      "enDesc": "This model has +1 W."
+      "ko": "Litany of Hate",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
+      "enDesc": "This unit’s melee attacks have [Lance] ."
+    },
+    {
+      "ko": "Zealous Fortitude",
+      "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against mortal wounds .",
+      "enDesc": "This unit has Feel No Pain 4+ against mortal wounds ."
+    },
+    {
+      "ko": "Relic Shield",
+      "desc": "이 모델의 체력(W)이 +1 증가합니다.",
+      "enDesc": "This model has +1 W ."
     }
   ],
   "activatedAbilities": [],
@@ -44,11 +66,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -57,13 +79,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
         "CLEAVE 1"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

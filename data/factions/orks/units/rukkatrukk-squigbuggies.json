@@ -4,14 +4,15 @@
     "slug": "rukkatrukk-squigbuggies",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Rukkatrukk Squigbuggies",
   "en": "Rukkatrukk Squigbuggies",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 85,
+  "base": "150 x 95mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 7,
@@ -22,21 +23,25 @@
     "OC": 3
   },
   "keywords": [
-    "비클",
+    "차량",
     "폭발물",
-    "스피드 프리크",
-    "오크"
+    "스피드 프리크"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "EXPLOSIVES",
+    "SPEED FREEKS"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "치명적 최후 (Deadly Demise) 1",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
       "enDesc": "Deadly Demise 1"
     },
     {
       "ko": "스퀴그 탄막 (Squig Barrage)",
       "desc": "아군 사격 페이즈에 스퀴그 런처에 명중한 적 유닛(MONSTER/VEHICLE 제외)에게 스퀴그 마커를 부여해 이동/돌격 페널티를 줍니다.",
-      "enDesc": "In your Shooting phase, when this unit has shot, select one enemy unit (excluding MONSTER/ VEHICLE units) hit by this unit's Squig Launchas weapons. That enemy unit is covered in Squigs until the start of your next turn * While a unit is covered in Squigs, that unit's attacks have -1 to hit rolls"
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit (excluding MONSTER / VEHICLE units) hit by this unit’s Squig Launchas weapons. That enemy unit is covered in Squigs until the start of your next turn: While a unit is covered in Squigs , that unit’s attacks have -1 to hit rolls ."
     }
   ],
   "activatedAbilities": [
@@ -55,12 +60,12 @@
       "range": "12\"",
       "A": "2",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "ASSAULT",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -69,11 +74,11 @@
       "range": "24\"",
       "A": "D6+6",
       "skill": "4+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "IGNORES COVER"
+        "Ignores Cover"
       ]
     },
     {
@@ -82,13 +87,12 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "7",
+      "S": 7,
       "AP": "-1",
       "D": "2",
       "abilities": [
         "CLEAVE 1"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

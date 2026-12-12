@@ -49,10 +49,8 @@
       "enDesc": "[BLAST X]: +X Attacks per 5 models in target unit."
     },
     "근접 사격": {
-      "en": "Close-quarters",
-      "cat": "무기 능력",
-      "koDesc": "[근접 사격]: 교전 상태에서도 교전 중인 적 유닛에 사격 가능.",
-      "enDesc": "[CLOSE-QUARTERS]: Can shoot while within Engagement Range."
+      "en": "Close-Quarters",
+      "koDesc": "교전 범위(Engagement Range) 내 적에게도 사격할 수 있으며, 12\" 이내 근접 교전 시 활용됩니다."
     },
     "치명적 최후": {
       "en": "Deadly Demise X",
@@ -250,6 +248,14 @@
       "koDesc": "전술 하차(3\", 일반/급속 이동 가능), 신속 하차(3\", 수송기 이동 후 하차·돌격 불가), 전투 하차(6\", 위험 굴림·전투충격·돌격 불가), 비상 하차(18.05, 수송기 파괴 시 6\"·위험 굴림·전투충격·돌격 불가).",
       "koRaw": "18.04 하차 이동 (놓는 거리: 신속/전술 3\", 전투 6\"):\n• 신속 하차: 수송 모델이 이번 페이즈에 일반/진입 이동을 수행했다면 선택. 3\" 내 배치, 이번 턴 돌격 선언 불가 (진입 이동 제약 동일 적용).\n• 전술 하차: 수송 모델이 대기/미이동 상태라면 선택. 3\" 내 배치 후 일반 또는 급속 이동 수행 가능.\n• 전투 하차: 위 둘에 해당하지 않을 때 선택. 모델마다 위험 굴림 수행, 6\" 내 배치(수송기와 교전 중인 적과 교전 배치 가능), 하차 후 전투충격 상태 및 돌격 불가.\n18.05 비상 하차 이동: 방금 파괴된 수송 모델에서 하차. 모델마다 위험 굴림 후 6\" 내 최대한 가깝게 배치(불가 시 파괴), 전투충격 상태 및 돌격 불가.",
       "enDesc": "18.04 Disembark: Tactical (3\", can move), Rapid (3\", if Transport moved/arrived, no charge), Combat (6\", Hazardous tests, Battle-shocked, no charge). 18.05 Emergency: 6\" on destroyed Transport, Hazardous, Battle-shocked, no charge."
+    },
+    "절단": {
+      "en": "Cleave",
+      "koDesc": "11판 무기 키워드: 치명적 상처 또는 장갑 관통 관련 추가 타격 효과를 부여합니다."
+    },
+    "전장 투입": {
+      "en": "Ingress",
+      "koDesc": "예비대(Strategic Reserves / Deep Strike)에서 전장으로 진입하는 이동입니다."
     }
   },
   "PHASE_CORE_ACTIONS": {

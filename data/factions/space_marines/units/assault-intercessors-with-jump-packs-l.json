@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "id": "Assault Intercessors With Jump Packs L",
+    "slug": "assault-intercessors-with-jump-packs-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Assault Intercessors With Jump Packs L",
+  "en": "Assault Intercessors With Jump Packs L",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "비행",
+    "제국",
+    "점프 팩",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "FLY",
+    "IMPERIUM",
+    "JUMP PACK",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deep Strike"
+    },
+    {
+      "ko": "Hammer of Wrath",
+      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 4+마다 적에게 모탈 운드 1점을 입힙니다.",
+      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. For each model in this unit engaged with that enemy unit, roll one D6: On a 4+, that enemy unit suffers 1 mortal wound ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Hand Flamer",
+      "enName": "Hand Flamer",
+      "range": "9\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

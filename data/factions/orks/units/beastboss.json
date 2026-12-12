@@ -4,14 +4,15 @@
     "slug": "beastboss",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Beastboss",
   "en": "Beastboss",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 85,
+  "base": "50mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 6,
@@ -23,19 +24,42 @@
   },
   "keywords": [
     "보병",
-    "비스트 스내거",
+    "비스트 스나가",
     "캐릭터",
-    "워보스",
-    "오크"
+    "WARBOSS"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BEAST SNAGGA",
+    "CHARACTER",
+    "WARBOSS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "고통을 잊는 자 6+ (Feel No Pain 6+), 지휘관 (Leader)",
+      "enDesc": "Feel No Pain 6+, Leader"
+    },
+    {
+      "ko": "Keep Huntin’! (Once per battle round, per army)",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+    },
+    {
       "ko": "이거 피해봐! (Dodge Dis!)",
       "desc": "이 유닛의 공격은 명중 굴림 +1 보너스를 받습니다.",
-      "enDesc": "This unit's attacks have +1 to hit rolls."
+      "enDesc": "This unit’s attacks have +1 to hit rolls ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_keep_huntin_once_per_battle_",
+      "ko": "Keep Huntin’! (Once per battle round, per army)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+    }
+  ],
   "weapons": [
     {
       "name": "Shoota",
@@ -43,12 +67,12 @@
       "range": "18\"",
       "A": "2",
       "skill": "4+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
       ]
     },
     {
@@ -57,13 +81,12 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "SUSTAINED HITS 2: MONSTER/VEHICLE"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

@@ -1,0 +1,193 @@
+{
+  "_meta": {
+    "id": "Dreadnought",
+    "slug": "dreadnought",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Dreadnought",
+  "en": "Dreadnought",
+  "pts": 135,
+  "base": "60mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 9,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 8,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "워커",
+    "차량",
+    "연막",
+    "IMPERIUM , DEATHWING"
+  ],
+  "enKeywords": [
+    "WALKER",
+    "VEHICLE",
+    "SMOKE",
+    "IMPERIUM , DEATHWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "Wisdom of the Ancients",
+      "desc": "While a friendly ADEPTUS ASTARTES INFANTRY unit is within 6\" of this model, that unit’s attacks can 명중 굴림 1 리롤.",
+      "enDesc": "While a friendly ADEPTUS ASTARTES INFANTRY unit is within 6\" of this model, that unit’s attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Assault Cannon",
+      "enName": "Assault Cannon",
+      "range": "24\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Heavy Plasma Cannon - Standard",
+      "enName": "Heavy Plasma Cannon - Standard",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "BLAST 1",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Heavy Plasma Cannon - Supercharge",
+      "enName": "Heavy Plasma Cannon - Supercharge",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "Hazardous",
+        "BLAST 1",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Missile Launcher - Frag",
+      "enName": "Missile Launcher - Frag",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Missile Launcher - Krak",
+      "enName": "Missile Launcher - Krak",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Lascannon",
+      "enName": "Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Crushing Feet",
+      "enName": "Crushing Feet",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Dreadnought Fist",
+      "enName": "Dreadnought Fist",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    }
+  ]
+}

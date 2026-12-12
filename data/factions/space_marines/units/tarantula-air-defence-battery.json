@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "id": "Tarantula Air Defence Battery",
+    "slug": "tarantula-air-defence-battery",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Tarantula Air Defence Battery",
+  "en": "Tarantula Air Defence Battery",
+  "pts": 70,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "-",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 0
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "Sentry Programming (Once per phase, per unit)",
+      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_sentry_programming_once_per_",
+      "ko": "Sentry Programming (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Tarantula Air Defence Missiles",
+      "enName": "Tarantula Air Defence Missiles",
+      "range": "48\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 7,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Anti-Fly 2+"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "1",
+      "skill": "4+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

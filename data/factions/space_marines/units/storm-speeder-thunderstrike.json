@@ -4,7 +4,7 @@
     "slug": "storm-speeder-thunderstrike",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "스톰 스피더 썬더스트라이크",
   "en": "Storm Speeder Thunderstrike",
@@ -12,7 +12,7 @@
   "base": "90mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
-  "damageThreshold": 4,
+  "damageThreshold": 0,
   "stats": {
     "M": "14\"",
     "T": 9,
@@ -23,60 +23,91 @@
     "OC": 3
   },
   "keywords": [
-    "기체",
+    "차량",
     "비행",
-    "제국"
+    "FRAME",
+    "제국",
+    "SPEEDER , RAVENWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FLY",
+    "FRAME",
+    "IMPERIUM",
+    "SPEEDER , RAVENWING"
   ],
   "abilities": [
     {
-      "ko": "심층 타격 (Deep Strike)",
-      "desc": "적 8\" 초과 거리 예비대 진입.",
-      "enDesc": "Deep Strike."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deadly Demise D3, Deep Strike"
     },
     {
       "ko": "썬더스트라이크 (Thunderstrike)",
       "desc": "사격 명중한 적 괴수/기체에 아군 타격 굴림 +1 부여.",
-      "enDesc": "After shooting, mark 1 MONSTER/VEHICLE hit: friendly units get +1 to Wound vs it."
+      "enDesc": "This unit’s ranged attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls ."
+    },
+    {
+      "ko": "Shattered Defences",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP ."
     }
   ],
-  "activatedAbilities": [],
-  "weapons": [
+  "activatedAbilities": [
     {
-      "name": "썬더스트라이크 라스-탈론",
-      "enName": "Thunderstrike Las-talon",
-      "range": "36\"",
-      "A": "2",
-      "skill": "2+",
-      "S": 10,
-      "AP": "-3",
-      "D": "D6+1",
-      "abilities": []
-    },
+      "id": "ab_shattered_defences",
+      "ko": "Shattered Defences",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP ."
+    }
+  ],
+  "weapons": [
     {
       "name": "스톰퓨리 미사일 런처",
       "enName": "Stormfury Missile Launcher",
       "range": "48\"",
-      "A": "1",
-      "skill": "2+",
-      "S": 12,
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
       "AP": "-3",
-      "D": "D6+1",
-      "abilities": [
-        "특화"
-      ]
+      "D": "D3+3",
+      "abilities": []
     },
     {
       "name": "썬더스트라이크 이카루스 로켓 포드",
       "enName": "Thunderstrike Icarus Rocket Pod",
       "range": "24\"",
-      "A": "D3",
-      "skill": "2+",
-      "S": 8,
+      "A": "6",
+      "skill": "3+",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "특화"
+        "Anti-Fly 2+"
       ]
+    },
+    {
+      "name": "썬더스트라이크 라스-탈론",
+      "enName": "Thunderstrike Las-talon",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
     }
   ]
 }

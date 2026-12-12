@@ -1,0 +1,129 @@
+{
+  "_meta": {
+    "id": "Razorback",
+    "slug": "razorback",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Razorback",
+  "en": "Razorback",
+  "pts": 95,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 10,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "전용 수송",
+    "수송",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "DEDICATED TRANSPORT",
+    "TRANSPORT",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3)",
+      "enDesc": "Deadly Demise D3"
+    },
+    {
+      "ko": "Fire Support",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_fire_support",
+      "ko": "Fire Support",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Twin-linked",
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Twin Lascannon",
+      "enName": "Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

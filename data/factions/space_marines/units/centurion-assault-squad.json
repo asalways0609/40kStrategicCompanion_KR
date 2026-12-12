@@ -1,0 +1,106 @@
+{
+  "_meta": {
+    "id": "Centurion Assault Squad",
+    "slug": "centurion-assault-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Centurion Assault Squad",
+  "en": "Centurion Assault Squad",
+  "pts": 150,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "4\"",
+    "T": 7,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "CENTURION",
+    "제국"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CENTURION",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "Annihilator Protocols",
+      "desc": "이 유닛이 MONSTER / VEHICLE / FORTIFICATION 유닛을 대상으로 하는 백병전 공격은 [SUSTAINED HITS 2]를 가집니다.",
+      "enDesc": "This unit’s melee attacks that target a MONSTER / VEHICLE / FORTIFICATION unit have [SUSTAINED HITS 2] ."
+    },
+    {
+      "ko": "Centurion Assault Launcher",
+      "desc": "착용자는 EXPLOSIVES 키워드를 얻습니다.",
+      "enDesc": "The bearer has the EXPLOSIVES keyword."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Centurion Bolters",
+      "enName": "Centurion Bolters",
+      "range": "24\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 3",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Twin Flamer",
+      "enName": "Twin Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Twin-linked",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Twin Meltagun",
+      "enName": "Twin Meltagun",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Siege Drills",
+      "enName": "Siege Drills",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    }
+  ]
+}

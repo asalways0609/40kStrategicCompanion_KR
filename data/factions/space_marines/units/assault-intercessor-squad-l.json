@@ -1,0 +1,149 @@
+{
+  "_meta": {
+    "id": "Assault Intercessor Squad L",
+    "slug": "assault-intercessor-squad-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Assault Intercessor Squad L",
+  "en": "Assault Intercessor Squad L",
+  "pts": 85,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "전투열",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BATTLELINE",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "Targeted Intercession",
+      "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 S and AP .",
+      "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have +1 S and AP ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Hand Flamer",
+      "enName": "Hand Flamer",
+      "range": "9\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Thunder Hammer",
+      "enName": "Thunder Hammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    }
+  ]
+}

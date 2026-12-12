@@ -4,14 +4,15 @@
     "slug": "battlewagon",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Battlewagon",
   "en": "Battlewagon",
   "pts": 100,
-  "base": "32mm",
+  "base": "Use model",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 6,
   "stats": {
     "M": "10\"",
     "T": 11,
@@ -22,22 +23,27 @@
     "OC": 5
   },
   "keywords": [
-    "비클",
+    "차량",
     "FRAME",
     "수송",
-    "WAGON",
-    "오크"
+    "WAGON"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "TRANSPORT",
+    "WAGON"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "손상 (Damaged) 6, 치명적 최후 (Deadly Demise) D6, 사격 갑판 (Firing Deck) 11",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6), 사격 갑판 11 (Firing Deck 11)",
       "enDesc": "Damaged 6, Deadly Demise D6, Firing Deck 11"
     },
     {
       "ko": "이동식 요새 (Mobile Fortress)",
       "desc": "이 유닛을 대상으로 하는 원거리 공격은 피해량(D)이 -1 감소합니다.",
-      "enDesc": "Ranged attacks that target this unit have -1 D."
+      "enDesc": "Ranged attacks that target this unit have -1 D ."
     }
   ],
   "activatedAbilities": [],
@@ -48,21 +54,21 @@
       "range": "36\"",
       "A": "3",
       "skill": "5+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
-      "name": "Crushin' Bulk",
-      "enName": "Crushin' Bulk",
+      "name": "Crushin’ Bulk",
+      "enName": "Crushin’ Bulk",
       "range": "Melee",
       "A": "6",
       "skill": "3+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": [
@@ -70,32 +76,31 @@
       ]
     },
     {
-      "name": "Grabbin' Klaw",
-      "enName": "Grabbin' Klaw",
+      "name": "Grabbin’ Klaw",
+      "enName": "Grabbin’ Klaw",
       "range": "Melee",
       "A": "2",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
-      "name": "Wreckin' Ball",
-      "enName": "Wreckin' Ball",
+      "name": "Wreckin’ Ball",
+      "enName": "Wreckin’ Ball",
       "range": "Melee",
       "A": "1",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "0",
       "D": "D6",
       "abilities": [
         "CLEAVE 2",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     }
-  ],
-  "damageThreshold": 6
+  ]
 }

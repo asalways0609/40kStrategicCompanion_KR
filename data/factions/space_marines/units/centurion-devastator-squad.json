@@ -1,0 +1,124 @@
+{
+  "_meta": {
+    "id": "Centurion Devastator Squad",
+    "slug": "centurion-devastator-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Centurion Devastator Squad",
+  "en": "Centurion Devastator Squad",
+  "pts": 175,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "4\"",
+    "T": 7,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "보병",
+    "CENTURION",
+    "제국"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CENTURION",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "Decimator Protocols",
+      "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤. Or: This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll hit rolls .",
+      "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1. Or: This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll hit rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Centurion Bolters",
+      "enName": "Centurion Bolters",
+      "range": "24\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 3",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Centurion Missile Launcher",
+      "enName": "Centurion Missile Launcher",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Grav-cannon",
+      "enName": "Grav-cannon",
+      "range": "24\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Anti-Vehicle 2+"
+      ]
+    },
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Twin-linked",
+        "Sustained Hits 1",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Lascannon",
+      "enName": "Twin Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Centurion Fists",
+      "enName": "Centurion Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

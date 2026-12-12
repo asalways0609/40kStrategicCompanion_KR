@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "id": "Redemptor DreadnoughtL",
+    "slug": "redemptor-dreadnoughtl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Redemptor DreadnoughtL",
+  "en": "Redemptor DreadnoughtL",
+  "pts": 100,
+  "base": "90mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "6+",
+    "OC": 4
+  },
+  "keywords": [
+    "차량",
+    "드레드노트",
+    "제국",
+    "WALKER , DEATHWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "DREADNOUGHT",
+    "IMPERIUM",
+    "WALKER , DEATHWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3)",
+      "enDesc": "Damaged 4, Deadly Demise D3"
+    },
+    {
+      "ko": "Duty Eternal",
+      "desc": "이 유닛의 T보다 높은 S로 이 유닛을 공격할 때 상처 굴림에 -1 페널티가 적용됩니다.",
+      "enDesc": "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Fragstorm Grenade Launchers",
+      "enName": "Fragstorm Grenade Launchers",
+      "range": "18\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Heavy Onslaught Gatling Cannon",
+      "enName": "Heavy Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "12",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE",
+        "SUSTAINED HITS 2: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Icarus Rocket Pod",
+      "enName": "Icarus Rocket Pod",
+      "range": "24\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Anti-Fly 2+"
+      ]
+    },
+    {
+      "name": "Macro Plasma Incinerator - Standard",
+      "enName": "Macro Plasma Incinerator - Standard",
+      "range": "36\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Macro Plasma Incinerator - Supercharge",
+      "enName": "Macro Plasma Incinerator - Supercharge",
+      "range": "36\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-4",
+      "D": "3",
+      "abilities": [
+        "BLAST 1",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Storm Bolters",
+      "enName": "Storm Bolters",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 4"
+      ]
+    },
+    {
+      "name": "Redemptor Fist",
+      "enName": "Redemptor Fist",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    }
+  ]
+}

@@ -4,14 +4,15 @@
     "slug": "zodgrod-wortsnagga",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Zodgrod Wortsnagga",
   "en": "Zodgrod Wortsnagga",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 50,
+  "base": "50mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,9 +23,29 @@
     "OC": 1
   },
   "keywords": [
-    "오크"
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "RUNTHERD"
   ],
-  "abilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "RUNTHERD"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Super Runts",
+      "desc": "이 유닛은 열광(riled up) 상태가 되며, Scavenged Shivs 무기의 A, WS, S가 각각 +1 향상됩니다.",
+      "enDesc": "This unit is riled up . This unit’s Scavenged Shivs weapons have +1 A , WS and S ."
+    }
+  ],
   "activatedAbilities": [],
   "weapons": [
     {
@@ -33,7 +54,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -48,11 +69,10 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

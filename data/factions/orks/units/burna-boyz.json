@@ -1,0 +1,128 @@
+{
+  "_meta": {
+    "id": "Burna Boyz",
+    "slug": "burna-boyz",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Burna Boyz",
+  "en": "Burna Boyz",
+  "pts": 60,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 1,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병"
+  ],
+  "enKeywords": [
+    "INFANTRY"
+  ],
+  "abilities": [
+    {
+      "ko": "Pyromaniaks",
+      "desc": "This unit’s attacks that target a unit within 6\" of this unit can 상처 굴림 1 리롤.",
+      "enDesc": "This unit’s attacks that target a unit within 6\" of this unit can re-roll wound rolls of 1."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Burna",
+      "enName": "Burna",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Gun Stock and Fists",
+      "enName": "Gun Stock and Fists",
+      "range": "Melee",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Cuttin' Flames",
+      "enName": "Cuttin' Flames",
+      "range": "Melee",
+      "A": "2",
+      "skill": "4+",
+      "S": 4,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

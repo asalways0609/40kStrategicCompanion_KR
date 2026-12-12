@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "id": "Mastodon",
+    "slug": "mastodon",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Mastodon",
+  "en": "Mastodon",
+  "pts": 540,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 10,
+  "stats": {
+    "M": "9\"",
+    "T": 14,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 30,
+    "Ld": "6+",
+    "OC": 12
+  },
+  "keywords": [
+    "차량",
+    "타이타닉",
+    "수송",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "TITANIC",
+    "TRANSPORT",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 10 (Damaged 10), 치명적 최후 2D6 (Deadly Demise 2D6)",
+      "enDesc": "Damaged 10, Deadly Demise 2D6"
+    },
+    {
+      "ko": "Inviolable Transport",
+      "desc": "이 유닛에 할당된 공격의 피해량(D)이 1 감소합니다 (-1 D).",
+      "enDesc": "Attacks allocated to this unit have -1 D ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Lascannon",
+      "enName": "Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Siege Melta Array",
+      "enName": "Siege Melta Array",
+      "range": "24\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Skyreaper Battery",
+      "enName": "Skyreaper Battery",
+      "range": "48\"",
+      "A": "8",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Anti-Fly 4+"
+      ]
+    },
+    {
+      "name": "Volkite Culverin",
+      "enName": "Volkite Culverin",
+      "range": "36\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

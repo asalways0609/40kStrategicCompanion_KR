@@ -4,7 +4,7 @@
     "slug": "boyz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "보이즈",
   "en": "Boyz",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 10,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,20 +24,162 @@
   },
   "keywords": [
     "보병",
-    "전열",
-    "떼거리",
+    "전투열",
     "폭발물",
-    "보이즈"
+    "MOB"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BATTLELINE",
+    "EXPLOSIVES",
+    "MOB"
   ],
   "abilities": [
     {
-      "ko": "좋은 건 챙겨 놔",
-      "desc": "지휘 페이즈 종료 시 목표물 확보(Sticky).",
-      "enDesc": "Controlled objectives remain secured."
+      "ko": "Ammo Runts (Once per battle, per unit)",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+    },
+    {
+      "ko": "Tide of Muscle",
+      "desc": "백병전 페이즈에, , if this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: [Lethal Hits] .",
+      "enDesc": "In the Fight phase , if this unit made a charge move this turn, this unit’s melee attacks have [Lethal Hits] ."
+    },
+    {
+      "ko": "Never Too Busy to Fight",
+      "desc": "교전 중이어도 행동(Action)을 시작할 수 있습니다.",
+      "enDesc": "Being engaged does not prevent this unit from being eligible to start an action ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_ammo_runts_once_per_battle_p",
+      "ko": "Ammo Runts (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+    }
+  ],
   "weapons": [
+    {
+      "name": "Big Shoota",
+      "enName": "Big Shoota",
+      "range": "36\"",
+      "A": "3",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Burna",
+      "enName": "Burna",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Kombi-rokkit - Busta Rokkit",
+      "enName": "Kombi-rokkit - Busta Rokkit",
+      "range": "24\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Kombi-rokkit - Shoota",
+      "enName": "Kombi-rokkit - Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Kombi-skorcha - Shoota",
+      "enName": "Kombi-skorcha - Shoota",
+      "range": "18\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Kombi-skorcha - Skorcha",
+      "enName": "Kombi-skorcha - Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Kustom Shoota",
+      "enName": "Kustom Shoota",
+      "range": "18\"",
+      "A": "4",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
     {
       "name": "슈타",
       "enName": "Shoota",
@@ -47,7 +190,35 @@
       "AP": "0",
       "D": "1",
       "abilities": [
-        "속사 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Big Choppa",
+      "enName": "Big Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2"
       ]
     },
     {
@@ -56,9 +227,31 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "-1",
       "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Kustom Choppa",
+      "enName": "Kustom Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
       "abilities": []
     }
   ]

@@ -4,14 +4,15 @@
     "slug": "hunta-rig",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Hunta Rig",
   "en": "Hunta Rig",
   "pts": 100,
-  "base": "32mm",
+  "base": "170 x 109mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 6,
   "stats": {
     "M": "10\"",
     "T": 10,
@@ -22,40 +23,48 @@
     "OC": 5
   },
   "keywords": [
-    "비클",
-    "오크"
+    "괴물",
+    "비스트 스나가",
+    "수송",
+    "WAGON"
+  ],
+  "enKeywords": [
+    "MONSTER",
+    "BEAST SNAGGA",
+    "TRANSPORT",
+    "WAGON"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "Feel No Pain 5+, 사격 갑판 (Firing Deck) 11 /",
-      "enDesc": "Feel No Pain 5+, Firing Deck 11 /"
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6), 고통을 잊는 자 5+ (Feel No Pain 5+), 사격 갑판 11 (Firing Deck 11)",
+      "enDesc": "Damaged 6, Deadly Demise D6, Feel No Pain 5+, Firing Deck 11"
     },
     {
       "ko": "만재 도살 (Fully Loaded Butchery)",
       "desc": "이 유닛의 부차 보이즈(Butcha Boyz) 무기는 탑승한 모델 수당 +2 A(최대 +22 A)를 얻습니다.",
-      "enDesc": "This unit's Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A)."
+      "enDesc": "This unit’s Butcha Boyz weapon has +2 A for each model embarked within this unit (to a maximum of +22 A )."
     },
     {
       "ko": "트램플스퀴그 돌진 (Tramplasquig Charge)",
       "desc": "이 유닛을 대상으로 분쇄 충격(Crushing Impact) 스트라타젬을 사용할 때 비용이 -1 CP 감소합니다.",
-      "enDesc": "When you target this unit with the Crushing Impact stratagem, that use is -1 CP."
+      "enDesc": "When you target this unit with the Crushing Impact stratagem , that use is -1 CP."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "'Eavy Lobba",
-      "enName": "'Eavy Lobba",
+      "name": "’Eavy Lobba",
+      "enName": "’Eavy Lobba",
       "range": "48\"",
       "A": "3",
       "skill": "5+",
-      "S": "6",
+      "S": 6,
       "AP": "0",
       "D": "2",
       "abilities": [
         "BLAST 2",
-        "INDIRECT FIRE"
+        "Indirect Fire"
       ]
     },
     {
@@ -64,7 +73,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
       "abilities": [
@@ -77,12 +86,11 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "ANTI-MONSTER/VEHICLE 4+",
-        "EXTRA ATTACKS"
+        "ANTI-MONSTER/VEHICLE 4+"
       ]
     },
     {
@@ -91,12 +99,12 @@
       "range": "Melee",
       "A": "4",
       "skill": "4+",
-      "S": "8",
+      "S": 8,
       "AP": "-1",
       "D": "3",
       "abilities": [
-        "EXTRA ATTACKS",
-        "LANCE"
+        "Extra Attacks",
+        "Lance"
       ]
     },
     {
@@ -105,14 +113,13 @@
       "range": "Melee",
       "A": "6",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "CLEAVE 1",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     }
-  ],
-  "damageThreshold": 6
+  ]
 }

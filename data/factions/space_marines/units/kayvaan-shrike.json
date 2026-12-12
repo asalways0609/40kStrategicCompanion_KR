@@ -4,14 +4,15 @@
     "slug": "kayvaan-shrike",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Kayvaan Shrike",
   "en": "Kayvaan Shrike",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 95,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 4,
@@ -22,18 +23,44 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "비행",
+    "제국",
+    "점프 팩",
+    "포보스",
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "FLY",
+    "IMPERIUM",
+    "JUMP PACK",
+    "PHOBOS",
+    "SMOKE"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader), 단독 작전병 (Lone Operative) }",
-      "enDesc": "Deep Strike, Leader, Lone Operative }"
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader), 단독 작전병 (Lone Operative)",
+      "enDesc": "Deep Strike, Leader, Lone Operative"
     },
     {
-      "ko": "레이븐스파이어의 메아리",
-      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대로 올릴 수 있습니다.",
-      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+      "ko": "Trifold Path of Shadow",
+      "desc": "이 유닛은 은신(Stealth)과 탐지 거리 -3\" 효과를 가집니다.",
+      "enDesc": "This unit has: Stealth . -3\" detection range ."
+    },
+    {
+      "ko": "Echo of the Ravenspire",
+      "desc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }
   ],
   "activatedAbilities": [
@@ -52,28 +79,27 @@
       "range": "18\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "CLOSE-QUARTERS",
-        "PRECISION"
+        "Precision",
+        "CLOSE-QUARTERS"
       ]
     },
     {
-      "name": "Raven's Talons",
-      "enName": "Raven's Talons",
+      "name": "Raven’s Talons",
+      "enName": "Raven’s Talons",
       "range": "Melee",
       "A": "7",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "PRECISION",
-        "TWIN-LINKED"
+        "Precision",
+        "Twin-linked"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

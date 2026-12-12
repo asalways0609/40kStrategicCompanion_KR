@@ -1,0 +1,124 @@
+{
+  "_meta": {
+    "id": "Land SpeederL",
+    "slug": "land-speederl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Land SpeederL",
+  "en": "Land SpeederL",
+  "pts": 105,
+  "base": "105 x 70mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "14\"",
+    "T": 8,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 9,
+    "Ld": "6+",
+    "OC": 3
+  },
+  "keywords": [
+    "차량",
+    "비행",
+    "FRAME",
+    "제국",
+    "SPEEDER , RAVENWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FLY",
+    "FRAME",
+    "IMPERIUM",
+    "SPEEDER , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deep Strike"
+    },
+    {
+      "ko": "Purgation Run",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn.",
+      "enDesc": "In your Shooting phase , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_purgation_run",
+      "ko": "Purgation Run",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn.",
+      "enDesc": "In your Shooting phase , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Onslaught Gatling Cannon",
+      "enName": "Onslaught Gatling Cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Pyrecannon",
+      "enName": "Pyrecannon",
+      "range": "12\"",
+      "A": "4",
+      "skill": "-",
+      "S": 6,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Stormfury Missile Launcher",
+      "enName": "Stormfury Missile Launcher",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Armoured Impact",
+      "enName": "Armoured Impact",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

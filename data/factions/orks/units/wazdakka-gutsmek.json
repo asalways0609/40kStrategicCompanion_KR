@@ -4,14 +4,15 @@
     "slug": "wazdakka-gutsmek",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Wazdakka Gutsmek",
   "en": "Wazdakka Gutsmek",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 200,
+  "base": "120 x 92mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "14\"",
     "T": 8,
@@ -22,22 +23,78 @@
     "OC": 3
   },
   "keywords": [
-    "기병",
-    "비클",
+    "기승",
+    "차량",
     "캐릭터",
     "에픽 히어로",
+    "연막",
+    "스피드 프리크"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "VEHICLE",
+    "CHARACTER",
+    "EPIC HERO",
     "SMOKE",
-    "SPEED FREEKS E",
-    "오크"
+    "SPEED FREEKS"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "치명적 최후 (Deadly Demise) D3, 딥 스트라이크 (Deep Strike),",
-      "enDesc": "Deadly Demise D3, Deep Strike,"
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 딥 스트라이크 (Deep Strike), 단독 작전병 (Lone Operative)",
+      "enDesc": "Deadly Demise D3, Deep Strike, Lone Operative"
+    },
+    {
+      "ko": "Turbo Engine",
+      "desc": "이 유닛이 전진 또는 후퇴 이동을 해도 돌격을 선언할 수 있습니다.",
+      "enDesc": "When this unit is selected to make an advance / fall-back move , that move does not prevent this unit from being eligible to declare a charge ."
+    },
+    {
+      "ko": "Shokk Attack Engine",
+      "desc": "아군 지휘 페이즈에, , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "enDesc": "In your Command phase , if this unit is unengaged , you can place this unit in strategic reserves ."
+    },
+    {
+      "ko": "Pulse Jet",
+      "desc": "아군 이동 페이즈에, , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move .",
+      "enDesc": "In your Movement phase , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move ."
+    },
+    {
+      "ko": "Full Throttle",
+      "desc": "아군 지휘 페이즈에, , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase.",
+      "enDesc": "In your Command phase , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_turbo_engine",
+      "ko": "Turbo Engine",
+      "resetType": "round",
+      "desc": "When this unit is selected to make an advance / fall-back move , that move does not prevent this unit from being eligible to declare a charge .",
+      "enDesc": "When this unit is selected to make an advance / fall-back move , that move does not prevent this unit from being eligible to declare a charge ."
+    },
+    {
+      "id": "ab_shokk_attack_engine",
+      "ko": "Shokk Attack Engine",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "enDesc": "In your Command phase , if this unit is unengaged , you can place this unit in strategic reserves ."
+    },
+    {
+      "id": "ab_pulse_jet",
+      "ko": "Pulse Jet",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move .",
+      "enDesc": "In your Movement phase , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move ."
+    },
+    {
+      "id": "ab_full_throttle",
+      "ko": "Full Throttle",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase.",
+      "enDesc": "In your Command phase , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase."
+    }
+  ],
   "weapons": [
     {
       "name": "Grabba Dragga",
@@ -45,12 +102,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
         "ASSAULT",
-        "PRECISION"
+        "Precision"
       ]
     },
     {
@@ -59,13 +116,13 @@
       "range": "24\"",
       "A": "12",
       "skill": "4+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "ASSAULT",
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "SUSTAINED HITS 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Sustained Hits 1"
       ]
     },
     {
@@ -74,25 +131,25 @@
       "range": "Melee",
       "A": "3",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "CLEAVE 1",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
-      "name": "Fixit's Wrench",
-      "enName": "Fixit's Wrench",
+      "name": "Fixit’s Wrench",
+      "enName": "Fixit’s Wrench",
       "range": "Melee",
       "A": "1",
       "skill": "4+",
-      "S": "3",
+      "S": 3,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -101,14 +158,13 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
         "CLEAVE 2",
-        "LANCE"
+        "Lance"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

@@ -4,14 +4,15 @@
     "slug": "wardens-of-ultramar",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Wardens of Ultramar",
   "en": "Wardens of Ultramar",
-  "pts": 100,
+  "pts": 115,
   "base": "32mm",
-  "defaultModels": 4,
+  "defaultModels": 6,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 3,
@@ -22,13 +23,34 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "KEYWORDS – ALL MODELS: INFANTRY",
+    "에픽 히어로",
+    "폭발물",
+    "제국",
+    "TACTICUS DAINAL KOMELIUS: PSYKER"
+  ],
+  "enKeywords": [
+    "KEYWORDS – ALL MODELS: INFANTRY",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS Dainal Komelius: PSYKER"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
       "ko": "군기를 높여라 (Raise the Banner)",
       "desc": "아군 이동 페이즈 종료 시 이 유닛이 목표물을 점령 중이라면 해당 목표물을 확보(Sticky) 상태로 만듭니다.",
-      "enDesc": "At the end of your Movement phase, if this unit is ... controlling an objective, that objective is secured. ~» Strategium Command: When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES cs units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in » Strategic reserves"
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
+    },
+    {
+      "ko": "Strategium Command",
+      "desc": "When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in 전략 예비대 (Strategic Reserves) , regardless of how many units are already in 전략 예비대 (Strategic Reserves) .",
+      "enDesc": "When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves , regardless of how many units are already in strategic reserves ."
     }
   ],
   "activatedAbilities": [],
@@ -39,7 +61,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "4",
+      "S": 4,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -52,12 +74,12 @@
       "range": "12\"",
       "A": "3",
       "skill": "3+",
-      "S": "4",
+      "S": 4,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "BLAST 1",
-        "PSYCHIC"
+        "PSYCHIC",
+        "BLAST 1"
       ]
     },
     {
@@ -66,12 +88,12 @@
       "range": "24\"",
       "A": "1",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "HEAVY",
-        "RAPID FIRE 1"
+        "Heavy",
+        "Rapid Fire 1"
       ]
     },
     {
@@ -80,12 +102,12 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "ASSAULT",
-        "RAPID FIRE 1"
+        "Rapid Fire 1"
       ]
     },
     {
@@ -94,7 +116,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -107,7 +129,7 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
@@ -118,7 +140,7 @@
       "range": "Melee",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
@@ -131,11 +153,11 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "PRECISION"
+        "Precision"
       ]
     },
     {
@@ -144,22 +166,21 @@
       "range": "Melee",
       "A": "4",
       "skill": "2+",
-      "S": "4",
+      "S": 4,
       "AP": "-2",
       "D": "1",
       "abilities": []
     },
     {
-      "name": "Ultramarlan Combat Weapons",
-      "enName": "Ultramarlan Combat Weapons",
+      "name": "Ultramarian Combat Weapons",
+      "enName": "Ultramarian Combat Weapons",
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

@@ -4,14 +4,15 @@
     "slug": "painboy",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Painboy",
   "en": "Painboy",
-  "pts": 100,
+  "pts": 45,
   "base": "32mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,8 +24,11 @@
   },
   "keywords": [
     "보병",
-    "캐릭터",
-    "오크"
+    "캐릭터"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER"
   ],
   "abilities": [
     {
@@ -35,12 +39,12 @@
     {
       "ko": "거친 외과술 (Crude Surgery)",
       "desc": "아군 지휘 페이즈에 이 유닛은 체력을 3 회복합니다.",
-      "enDesc": "In your Command phase, this unit heals 3 wounds."
+      "enDesc": "In your Command phase , this unit heals 3 wounds."
     },
     {
-      "ko": "저 빨간 부품 잡아! (Catch Dat Red Bit)",
-      "desc": "전투당 1회, 거친 외과술(Crude Surgery) 사용 시 회복량에 D3을 추가로 더합니다.",
-      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used."
+      "ko": "Catch Dat Red Bit (Once per battle, per unit)",
+      "desc": "이 모델이 Crude Surgery 능력을 사용할 때 회복하는 상처 수에 D3를 추가할 수 있습니다(Grot Orderly 토큰 소모).",
+      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed . Place a Grot Orderly token next to the unit, removing it when this ability is used."
     }
   ],
   "activatedAbilities": [
@@ -61,31 +65,30 @@
   ],
   "weapons": [
     {
-      "name": "'Urty Syringe",
-      "enName": "'Urty Syringe",
+      "name": "’Urty Syringe",
+      "enName": "’Urty Syringe",
       "range": "Melee",
       "A": "1",
       "skill": "3+",
-      "S": "2",
+      "S": 2,
       "AP": "0",
       "D": "D6",
       "abilities": [
-        "ANTI-INFANTRY 4+",
+        "anti-infantry 4+",
         "DEVASTATING WOUNDS: INFANTRY",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
-      "name": "Dok's Toolz",
-      "enName": "Dok's Toolz",
+      "name": "Dok’s Toolz",
+      "enName": "Dok’s Toolz",
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

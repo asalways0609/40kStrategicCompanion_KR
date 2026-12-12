@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Kor'sarro Khan",
+    "id": "Kor’sarro Khan",
     "slug": "kor-sarro-khan",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kor'sarro Khan",
-  "en": "Kor'sarro Khan",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Kor’sarro Khan",
+  "en": "Kor’sarro Khan",
+  "pts": 80,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,9 +23,40 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "제국",
+    "택티쿠스"
   ],
-  "abilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Trophy Taker",
+      "desc": "This unit’s attacks that target a CHARACTER unit can: 명중 굴림 1 리롤 상처 굴림 1 리롤.",
+      "enDesc": "This unit’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1 Re-roll wound rolls of 1."
+    },
+    {
+      "ko": "For the Khan!",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [ASSAULT] 이 유닛의 백병전 공격은 다음을 얻습니다: [LANCE] .",
+      "enDesc": "This unit’s ranged attacks have [ASSAULT] This unit’s melee attacks have [LANCE] ."
+    }
+  ],
   "activatedAbilities": [],
   "weapons": [
     {
@@ -33,13 +65,13 @@
       "range": "18\"",
       "A": "2",
       "skill": "3+",
-      "S": "4",
+      "S": 4,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "ANTI-INFANTRY 4+",
+        "DEVASTATING WOUNDS: INFANTRY",
         "CLOSE-QUARTERS",
-        "DEVASTATING WOUNDS: INFANTRY"
+        "anti-infantry 4+"
       ]
     },
     {
@@ -48,7 +80,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -61,15 +93,14 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-3",
       "D": "2",
       "abilities": [
-        "ANTI-CHARACTER 5+",
-        "DEVASTATING WOUNDS",
-        "PRECISION"
+        "Anti-Character 5+",
+        "Precision",
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

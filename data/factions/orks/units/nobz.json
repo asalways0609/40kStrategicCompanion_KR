@@ -4,14 +4,15 @@
     "slug": "nobz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Nobz",
   "en": "Nobz",
   "pts": 100,
-  "base": "32mm",
+  "base": "40mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,23 +23,28 @@
     "OC": 1
   },
   "keywords": [
-    "오크"
+    "보병",
+    "폭발물"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES"
   ],
   "abilities": [
     {
       "ko": "비켜라! (Get Out da Way!)",
       "desc": "돌격 이동 중 MONSTER/VEHICLE을 제외한 다른 모델들을 통과해 이동할 수 있습니다.",
-      "enDesc": "While making a charge move, this unit can move through models (excluding MONSTER/VEHICLE models)."
+      "enDesc": "While making a charge move , this unit can move through models (excluding MONSTER / VEHICLE models)."
     },
     {
-      "ko": "탄약 런트 (Ammo Runts)",
-      "desc": "전투당 1회, 아군 사격 페이즈에 사격 대상으로 선택될 때 사용하면 이 유닛의 원거리 공격은 명중 굴림 +1을 얻습니다.",
-      "enDesc": "|n your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+      "ko": "Ammo Runts (Once per battle, per unit)",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
     },
     {
       "ko": "쌍둥이 크럼파 (Paired Krumpas)",
       "desc": "이 모델의 커스텀 크럼파(Kustom Krumpa) 무기로 하는 공격은 명중 굴림과 상처 굴림을 모두 리롤합니다.",
-      "enDesc": "Attacks. made with this model’s Kustom Krumpa weapon can re-roll hit rolls and wound rolls."
+      "enDesc": "Attacks made with this model’s Kustom Krumpa weapon can re-roll hit rolls and wound rolls ."
     }
   ],
   "activatedAbilities": [
@@ -57,12 +63,12 @@
       "range": "18\"",
       "A": "3",
       "skill": "-",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "BLAST 2",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -71,11 +77,11 @@
       "range": "18\"",
       "A": "8",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -84,7 +90,7 @@
       "range": "24\"",
       "A": "1",
       "skill": "5+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": []
@@ -95,12 +101,12 @@
       "range": "18\"",
       "A": "2",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 1"
       ]
     },
     {
@@ -109,12 +115,12 @@
       "range": "18\"",
       "A": "4",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
@@ -123,7 +129,7 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "7",
+      "S": 7,
       "AP": "-1",
       "D": "2",
       "abilities": [
@@ -136,7 +142,7 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -147,11 +153,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

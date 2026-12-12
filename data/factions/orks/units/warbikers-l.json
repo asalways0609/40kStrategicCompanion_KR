@@ -1,0 +1,108 @@
+{
+  "_meta": {
+    "id": "Warbikers L",
+    "slug": "warbikers-l",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Warbikers L",
+  "en": "Warbikers L",
+  "pts": 75,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "6+",
+    "W": 3,
+    "Ld": "7+",
+    "OC": 2
+  },
+  "keywords": [
+    "기승",
+    "폭발물",
+    "스피드 프리크"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "EXPLOSIVES",
+    "SPEED FREEKS"
+  ],
+  "abilities": [
+    {
+      "ko": "High-speed Carnage",
+      "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다:: +1 S and D .",
+      "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have: +1 S and D ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Dual Kombi-rokkit - Dakkagun",
+      "enName": "Dual Kombi-rokkit - Dakkagun",
+      "range": "18\"",
+      "A": "6",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Dual Kombi-rokkit - Busta Rokkit",
+      "enName": "Dual Kombi-rokkit - Busta Rokkit",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "ASSAULT"
+      ]
+    },
+    {
+      "name": "Dual Dakkagun",
+      "enName": "Dual Dakkagun",
+      "range": "18\"",
+      "A": "6",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Kustom Choppa",
+      "enName": "Kustom Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

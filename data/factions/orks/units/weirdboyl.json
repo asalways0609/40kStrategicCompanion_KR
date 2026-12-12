@@ -1,0 +1,104 @@
+{
+  "_meta": {
+    "id": "WeirdboyL",
+    "slug": "weirdboyl",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "WeirdboyL",
+  "en": "WeirdboyL",
+  "pts": 60,
+  "base": "50mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "-",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "사이커"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "PSYKER"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 지원 (Support)",
+      "enDesc": "Deadly Demise D3, Support"
+    },
+    {
+      "ko": "Da Jump (psychic level 1, once per army, per battle round)",
+      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Place this unit in 전략 예비대 (Strategic Reserves) . This unit has 딥 스트라이크 (Deep Strike) .",
+      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Place this unit in strategic reserves . This unit has Deep Strike ."
+    },
+    {
+      "ko": "Warpath (psychic level 1)",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks can 상처 굴림 1 리롤. 이 유닛의 백병전 공격은 다음을 얻습니다: [Psychic] .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks can re-roll wound rolls of 1. This unit’s melee attacks have [Psychic] ."
+    },
+    {
+      "ko": "Waaagh! Energy (psyker level 1)",
+      "desc": "이 모델은 상단 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
+      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section (see above)."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_da_jump_psychic_level_1_once",
+      "ko": "Da Jump (psychic level 1, once per army, per battle round)",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Place this unit in 전략 예비대 (Strategic Reserves) . This unit has 딥 스트라이크 (Deep Strike) .",
+      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Place this unit in strategic reserves . This unit has Deep Strike ."
+    },
+    {
+      "id": "ab_warpath_psychic_level_1",
+      "ko": "Warpath (psychic level 1)",
+      "resetType": "round",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks can 상처 굴림 1 리롤. 이 유닛의 백병전 공격은 다음을 얻습니다: [Psychic] .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks can re-roll wound rolls of 1. This unit’s melee attacks have [Psychic] ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Power Vomit",
+      "enName": "Power Vomit",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "BLAST 1",
+        "Hazardous",
+        "PSYCHIC",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Copper Staff",
+      "enName": "Copper Staff",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "PSYCHIC"
+      ]
+    }
+  ]
+}

@@ -4,14 +4,15 @@
     "slug": "wartrakks",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Wartrakks",
   "en": "Wartrakks",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 70,
+  "base": "105 x 70mm",
   "defaultModels": 1,
-  "isVehicleOrMonster": true,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 6,
@@ -22,16 +23,23 @@
     "OC": 3
   },
   "keywords": [
-    "비클",
-    "기병",
-    "스피드 프리크",
-    "오크"
+    "기승",
+    "스피드 프리크"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "SPEED FREEKS"
   ],
   "abilities": [
     {
       "ko": "스피드놉 지원 (Speednob Support)",
       "desc": "아군 SPEED FREEKS 유닛(WARTRAKK 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
-      "enDesc": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative. Bust ’Em: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]"
+      "enDesc": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative ."
+    },
+    {
+      "ko": "Bust ’Em",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: Friendly SPEED FREEKS units’ attacks that target a busted unit have [Lethal Hits] .",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: Friendly SPEED FREEKS units’ attacks that target a busted unit have [Lethal Hits] ."
     }
   ],
   "activatedAbilities": [
@@ -50,12 +58,12 @@
       "range": "18\"",
       "A": "4",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
@@ -64,7 +72,7 @@
       "range": "24\"",
       "A": "D3+3",
       "skill": "5+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": []
@@ -75,11 +83,10 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

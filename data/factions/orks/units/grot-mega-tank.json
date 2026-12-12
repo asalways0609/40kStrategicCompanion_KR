@@ -1,0 +1,159 @@
+{
+  "_meta": {
+    "id": "Grot Mega-tank",
+    "slug": "grot-mega-tank",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Grot Mega-tank",
+  "en": "Grot Mega-tank",
+  "pts": 110,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 4,
+  "stats": {
+    "M": "8\"",
+    "T": 9,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 12,
+    "Ld": "8+",
+    "OC": 4
+  },
+  "keywords": [
+    "FRAME",
+    "그롯",
+    "차량"
+  ],
+  "enKeywords": [
+    "FRAME",
+    "GROTS",
+    "VEHICLE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 손상 4 (Damaged 4)",
+      "enDesc": "Deadly Demise D3, Damaged 4"
+    },
+    {
+      "ko": "Bizarrely Resilient",
+      "desc": "이 유닛을 목표로 한 공격의 관통력(AP)이 1 약화됩니다 (-1 AP).",
+      "enDesc": "Attacks that target this unit have -1 AP ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Dual Big Shoota",
+      "enName": "Dual Big Shoota",
+      "range": "36\"",
+      "A": "6",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 4"
+      ]
+    },
+    {
+      "name": "Dual Grotzooka",
+      "enName": "Dual Grotzooka",
+      "range": "18\"",
+      "A": "D3+3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Ignores Cover",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Mega-tank Weapons",
+      "enName": "Mega-tank Weapons",
+      "range": "18\"",
+      "A": "10",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 10"
+      ]
+    },
+    {
+      "name": "Dual Kustom Mega-blasta",
+      "enName": "Dual Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Dual Rokkit Launcha - Blasta",
+      "enName": "Dual Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Dual Rokkit Launcha - Busta",
+      "enName": "Dual Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Dual Skorcha",
+      "enName": "Dual Skorcha",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

@@ -4,14 +4,15 @@
     "slug": "suboden-khan",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Suboden Khan",
   "en": "Suboden Khan",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 105,
+  "base": "90 x 52mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 6,
@@ -22,55 +23,72 @@
     "OC": 2
   },
   "keywords": [
+    "기승",
+    "CAPTAIN",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
     "제국"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "IMPERIUM"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Spear of Chogoris",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls .",
+      "enDesc": "This unit’s ranged attacks have [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls ."
+    },
+    {
       "ko": "숙련된 기수 (Skilled Riders)",
       "desc": "이 유닛은 MOBILE 키워드(전진/후퇴 후 기동 보너스)를 가집니다.",
-      "enDesc": "This unit has MOBILE es"
+      "enDesc": "This unit has MOBILE ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_spear_of_chogoris",
+      "ko": "Spear of Chogoris",
+      "resetType": "round",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls .",
+      "enDesc": "This unit’s ranged attacks have [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls ."
+    }
+  ],
   "weapons": [
+    {
+      "name": "Onslaught gatling cannon",
+      "enName": "Onslaught gatling cannon",
+      "range": "24\"",
+      "A": "8",
+      "skill": "2+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
     {
       "name": "Heavy Bolt Pistol",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS"
-      ]
-    },
-    {
-      "name": "Onslaught Gatling Cannon",
-      "enName": "Onslaught Gatling Cannon",
-      "range": "24\"",
-      "A": "8",
-      "skill": "2+",
-      "S": "5",
-      "AP": "-1",
-      "D": "1",
-      "abilities": [
-        "DEVASTATING WOUNDS: non-MONSTER/VEHICLE"
-      ]
-    },
-    {
-      "name": "Power Sword",
-      "enName": "Power Sword",
-      "range": "Melee",
-      "A": "3",
-      "skill": "2+",
-      "S": "5",
-      "AP": "-2",
-      "D": "1",
-      "abilities": [
-        "EXTRA ATTACKS",
-        "SUSTAINED HITS 1: non-MONSTER/VEHICLE"
       ]
     },
     {
@@ -79,14 +97,27 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-3",
       "D": "2",
       "abilities": [
         "ANTI-MONSTER/VEHICLE 4+",
-        "LANCE"
+        "Lance"
+      ]
+    },
+    {
+      "name": "Power Sword",
+      "enName": "Power Sword",
+      "range": "Melee",
+      "A": "3",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "SUSTAINED HITS 1: non- MONSTER/VEHICLE",
+        "Extra Attacks"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

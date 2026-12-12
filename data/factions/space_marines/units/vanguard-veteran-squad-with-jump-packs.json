@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Vanguard Veteran Squad with Jump Packs",
+    "id": "Vanguard Veteran Squad With Jump Packs",
     "slug": "vanguard-veteran-squad-with-jump-packs",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Vanguard Veteran Squad with Jump Packs",
-  "en": "Vanguard Veteran Squad with Jump Packs",
+  "ko": "Vanguard Veteran Squad With Jump Packs",
+  "en": "Vanguard Veteran Squad With Jump Packs",
   "pts": 100,
   "base": "32mm",
-  "defaultModels": 5,
+  "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 5,
@@ -22,13 +23,36 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "폭발물",
+    "비행",
+    "제국",
+    "점프 팩",
+    "TACTICUS , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "FLY",
+    "IMPERIUM",
+    "JUMP PACK",
+    "TACTICUS , DEATHWING"
   ],
   "abilities": [
     {
-      "ko": "선봉대 강습 (Vanguard Assault)",
-      "desc": "이 턴에 돌격 이동을 했다면 백병전 공격 횟수(A) +1을 얻습니다. (Combat Shield 장비 시 5+ 무적 세이브)",
-      "enDesc": "|f this unit made a charge move this turn, this unit’s melee attacks have +1A | =i Fey combat Shield: This mode! has 5+ InSv 2 ae 2"
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deep Strike"
+    },
+    {
+      "ko": "Vanguard Assault",
+      "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A .",
+      "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have +1 A ."
+    },
+    {
+      "ko": "Combat Shield",
+      "desc": "이 모델은 5+ 무적 세이브(InSv)를 가집니다.",
+      "enDesc": "This model has 5+ InSv ."
     }
   ],
   "activatedAbilities": [],
@@ -39,7 +63,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -47,12 +71,12 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
-      "enName": "Plasma Pistol - Standard",
+      "name": "Plasma pistol - Standard",
+      "enName": "Plasma pistol - Standard",
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "1",
       "abilities": [
@@ -60,17 +84,17 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
-      "enName": "Plasma Pistol - Supercharge",
+      "name": "Plasma pistol - Supercharge",
+      "enName": "Plasma pistol - Supercharge",
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "8",
+      "S": 8,
       "AP": "-3",
       "D": "2",
       "abilities": [
-        "CLOSE-QUARTERS",
-        "HAZARDOUS"
+        "Hazardous",
+        "CLOSE-QUARTERS"
       ]
     },
     {
@@ -79,7 +103,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -90,7 +114,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -101,12 +125,12 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "CLEAVE 1",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -115,13 +139,12 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

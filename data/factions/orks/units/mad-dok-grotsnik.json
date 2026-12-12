@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "id": "Mad Dok Grotsnik",
+    "slug": "mad-dok-grotsnik",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Mad Dok Grotsnik",
+  "en": "Mad Dok Grotsnik",
+  "pts": 65,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "5+",
+    "InSv": "5+",
+    "W": 4,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "캐릭터",
+    "에픽 히어로",
+    "보병",
+    "PAINBOY"
+  ],
+  "enKeywords": [
+    "CHARACTER",
+    "EPIC HERO",
+    "INFANTRY",
+    "PAINBOY"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader), 고통을 잊는 자 5+ (Feel No Pain 5+)",
+      "enDesc": "Leader, Feel No Pain 5+"
+    },
+    {
+      "ko": "One Scalpel Short of a Medpack",
+      "desc": "이 유닛이 후퇴(Fall Back) 이동을 해도 같은 턴에 돌격을 선언할 수 있습니다.",
+      "enDesc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge ."
+    },
+    {
+      "ko": "Mad Dok",
+      "desc": "아군 지휘 페이즈에, , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit.",
+      "enDesc": "In your Command phase , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_one_scalpel_short_of_a_medpa",
+      "ko": "One Scalpel Short of a Medpack",
+      "resetType": "round",
+      "desc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge .",
+      "enDesc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge ."
+    },
+    {
+      "id": "ab_mad_dok",
+      "ko": "Mad Dok",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit.",
+      "enDesc": "In your Command phase , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Slugga",
+      "enName": "Slugga",
+      "range": "12\"",
+      "A": "1",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "'Urty Syringe",
+      "enName": "'Urty Syringe",
+      "range": "Melee",
+      "A": "1",
+      "skill": "3+",
+      "S": 2,
+      "AP": "0",
+      "D": "D6",
+      "abilities": [
+        "anti-infantry 4+",
+        "DEVASTATING WOUNDS: INFANTRY",
+        "Extra Attacks",
+        "Precision"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "id": "Darnath Lysander",
+    "slug": "darnath-lysander",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Darnath Lysander",
+  "en": "Darnath Lysander",
+  "pts": 160,
+  "base": "50mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "4+",
+    "W": 7,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "에픽 히어로",
+    "제국",
+    "터미네이터"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "IMPERIUM",
+    "TERMINATOR"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
+    },
+    {
+      "ko": "Rampart (Once per battle, per army)",
+      "desc": "아무 페이즈 시작 시, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
+      "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
+    },
+    {
+      "ko": "Icon of Obstinacy",
+      "desc": "이 유닛을 목표로 한 공격의 명중 굴림에 -1 페널티가 적용됩니다.",
+      "enDesc": "Attacks that target this unit have -1 to hit rolls ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_rampart_once_per_battle_per_",
+      "ko": "Rampart (Once per battle, per army)",
+      "resetType": "battle",
+      "desc": "아무 페이즈 시작 시, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
+      "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Fist of Dorn",
+      "enName": "Fist of Dorn",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 10,
+      "AP": "-3",
+      "D": "3",
+      "abilities": [
+        "Devastating Wounds",
+        "CLEAVE 1"
+      ]
+    }
+  ]
+}

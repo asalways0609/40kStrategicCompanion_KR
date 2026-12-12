@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Ancient in Terminator Armour",
+    "id": "Ancient In Terminator Armour",
     "slug": "ancient-in-terminator-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Ancient in Terminator Armour",
-  "en": "Ancient in Terminator Armour",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Ancient In Terminator Armour",
+  "en": "Ancient In Terminator Armour",
+  "pts": 75,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -22,7 +23,18 @@
     "OC": 2
   },
   "keywords": [
-    "제국"
+    "보병",
+    "ANCIENT",
+    "캐릭터",
+    "제국",
+    "TERMINATOR , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "ANCIENT",
+    "CHARACTER",
+    "IMPERIUM",
+    "TERMINATOR , DEATHWING"
   ],
   "abilities": [
     {
@@ -31,9 +43,14 @@
       "enDesc": "Deep Strike, Support"
     },
     {
-      "ko": "군기는 결코 쓰러지지 않는다",
-      "desc": "이 유닛이 목표물 범위 내에 있는 동안, 유닛의 T보다 높은 S의 공격은 상처 굴림 -1을 받습니다.",
-      "enDesc": "While this unit is within range of an objective, attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
+      "ko": "Raise the Banner",
+      "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
+    },
+    {
+      "ko": "Never Shall the Standard Fall",
+      "desc": "이 유닛이 목표물 범위 내에 있는 동안, , attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls .",
+      "enDesc": "While this unit is within range of an objective , attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
     }
   ],
   "activatedAbilities": [],
@@ -44,11 +61,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -57,11 +74,10 @@
       "range": "Melee",
       "A": "5",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

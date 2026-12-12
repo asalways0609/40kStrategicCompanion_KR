@@ -4,14 +4,15 @@
     "slug": "reiver-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Reiver Squad",
   "en": "Reiver Squad",
-  "pts": 100,
+  "pts": 85,
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 4,
@@ -22,28 +23,44 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "폭발물",
+    "제국",
+    "포보스",
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS",
+    "SMOKE"
   ],
   "abilities": [
     {
-      "ko": "공포 부대 (오라)",
-      "desc": "이 유닛 3\" 이내의 적 모델은 OC가 -1 감소합니다.",
-      "enDesc": "While an enemy model is within 3\" of this | unit, that enemy model has -1 OC"
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "정찰병 6\" (Scouts 6\")",
+      "enDesc": "Scouts 6\""
+    },
+    {
+      "ko": "Terror Troops (Aura)",
+      "desc": "이 유닛 3\" 이내에 있는 적 모델은 목표 확보력(OC)이 1 감소합니다 (-1 OC).",
+      "enDesc": "While an enemy model is within 3\" of this unit, that enemy model has -1 OC ."
     },
     {
       "ko": "두려운 강습 (Fearsome Assault)",
       "desc": "백병전 페이즈 시작 시 이 유닛과 교전 중인 적 유닛들은 전투충격 판정 굴림에 -1 페널티를 받습니다.",
-      "enDesc": "At the start of the Fight phase, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS"
+      "enDesc": "At the start of the Fight phase , each enemy unit engaged with a unit with this ability makes a battle-shock roll , with -1 to that battle-shock roll ."
     },
     {
       "ko": "그래플 런처 (Grapnel Launchers)",
       "desc": "이동 시 모든 모델을 통과할 수 있고 수직 이동 거리를 무시합니다.",
-      "enDesc": "When this unit makes a move, this € unit can: “ * Move through all types of model ~ oe * Ignore all vertical distance for the purposes of how far this ; unit has moved »s"
+      "enDesc": "When this unit makes a move, this unit can: Move through all types of model . Ignore all vertical distance for the purposes of how far this unit has moved."
     },
     {
       "ko": "그라브 슈트 (Grav-chutes)",
       "desc": "이 유닛은 딥 스트라이크(Deep Strike)를 가집니다.",
-      "enDesc": "This unit has Deep Strike."
+      "enDesc": "This unit has Deep Strike ."
     }
   ],
   "activatedAbilities": [
@@ -62,12 +79,12 @@
       "range": "18\"",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "ASSAULT",
-        "PRECISION"
+        "Precision",
+        "ASSAULT"
       ]
     },
     {
@@ -76,12 +93,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "PRECISION"
+        "Precision"
       ]
     },
     {
@@ -90,13 +107,12 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "PRECISION"
+        "Precision"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

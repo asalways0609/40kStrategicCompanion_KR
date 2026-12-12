@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Librarian in Terminator Armour",
+    "id": "Librarian In Terminator Armour",
     "slug": "librarian-in-terminator-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Librarian in Terminator Armour",
-  "en": "Librarian in Terminator Armour",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Librarian In Terminator Armour",
+  "en": "Librarian In Terminator Armour",
+  "pts": 80,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -22,16 +23,55 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "제국",
+    "사이커",
+    "TERMINATOR , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "IMPERIUM",
+    "PSYKER",
+    "TERMINATOR , DEATHWING"
   ],
   "abilities": [
     {
-      "ko": "라이브러리안 (사이커 레벨 1)",
-      "desc": "사이킥 능력 보유. (Psychic Hood: 사이킥 공격에 대해 고통을 잊는 자 4+)",
-      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section (see left). = Psychic Hood (Psychic): This unit has Feel No Pain 4+ against psychic attacks."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Leader"
+    },
+    {
+      "ko": "Might of Heroes (psychic level 1)",
+      "desc": "백병전 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 백병전 공격은 다음을 얻습니다: +2 S .",
+      "enDesc": "In the Fight phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have +2 S ."
+    },
+    {
+      "ko": "Thunderous Force (psychic level 1)",
+      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 원거리 공격은 다음을 얻습니다: +6\" R .",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s ranged attacks have +6\" R ."
+    },
+    {
+      "ko": "Librarian (psyker level 1)",
+      "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
+      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
+    },
+    {
+      "ko": "Psychic Hood (Psychic)",
+      "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks .",
+      "enDesc": "This unit has Feel No Pain 4+ against psychic attacks ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_thunderous_force_psychic_lev",
+      "ko": "Thunderous Force (psychic level 1)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 원거리 공격은 다음을 얻습니다: +6\" R .",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s ranged attacks have +6\" R ."
+    }
+  ],
   "weapons": [
     {
       "name": "Smite - Focused Witchfire",
@@ -39,13 +79,13 @@
       "range": "24\"",
       "A": "D3+3",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "DEVASTATING WOUNDS",
-        "HAZARDOUS",
-        "PSYCHIC"
+        "Devastating Wounds",
+        "PSYCHIC",
+        "Hazardous"
       ]
     },
     {
@@ -54,7 +94,7 @@
       "range": "24\"",
       "A": "D6",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
@@ -67,11 +107,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -80,13 +120,12 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "PSYCHIC"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

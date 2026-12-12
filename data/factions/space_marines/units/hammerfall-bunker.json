@@ -1,0 +1,124 @@
+{
+  "_meta": {
+    "id": "Hammerfall Bunker",
+    "slug": "hammerfall-bunker",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Hammerfall Bunker",
+  "en": "Hammerfall Bunker",
+  "pts": 175,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 5,
+  "stats": {
+    "M": "-",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 14,
+    "Ld": "6+",
+    "OC": 0
+  },
+  "keywords": [
+    "차량",
+    "요새",
+    "FRAME",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FORTIFICATION",
+    "FRAME",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D6 (Deadly Demise D6), 손상 5 (Damaged 5)",
+      "enDesc": "Deadly Demise D6, Damaged 5"
+    },
+    {
+      "ko": "Ceramite Cover",
+      "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
+      "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
+    },
+    {
+      "ko": "Defensive Array (Once per phase, per unit)",
+      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소합니다.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
+    },
+    {
+      "ko": "Fortification",
+      "desc": "적 유닛이 FORTIFICATION 유닛과만 교전 중일 때: 원거리 공격의 표적이 될 수 있으며([CLOSE-QUARTERS] 제외 명중 -1), 전투 충격이 아니면 후퇴 시 위험(Hazard) 판정을 자동 통과합니다.",
+      "enDesc": "While an enemy unit is engaged with only FORTIFICATION units: That enemy unit can be selected as a target of ranged attacks. When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks). When that enemy unit is selected to make a fall-back move , if that enemy unit is not battle-shocked , hazard rolls made for that enemy unit are automatically passed."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_defensive_array_once_per_pha",
+      "ko": "Defensive Array (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "You can target this unit with the Fire Overwatch stratagem regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Hammerfall Heavy Bolter Array",
+      "enName": "Hammerfall Heavy Bolter Array",
+      "range": "36\"",
+      "A": "6",
+      "skill": "4+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Sustained Hits 1",
+        "Rapid Fire 2",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Hammerfall Heavy Flamer Array",
+      "enName": "Hammerfall Heavy Flamer Array",
+      "range": "12\"",
+      "A": "6",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Twin-linked",
+        "Torrent",
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Hammerfall Missile Launcher - Superfrag",
+      "enName": "Hammerfall Missile Launcher - Superfrag",
+      "range": "48\"",
+      "A": "7",
+      "skill": "4+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Hammerfall Missile Launcher - Superkrak",
+      "enName": "Hammerfall Missile Launcher - Superkrak",
+      "range": "48\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": []
+    }
+  ]
+}

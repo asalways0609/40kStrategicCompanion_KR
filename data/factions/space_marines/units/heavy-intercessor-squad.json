@@ -4,14 +4,15 @@
     "slug": "heavy-intercessor-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "헤비 인터세서 스쿼드",
   "en": "Heavy Intercessor Squad",
-  "pts": 100,
-  "base": "40mm",
+  "pts": 115,
+  "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -23,20 +24,40 @@
   },
   "keywords": [
     "보병",
-    "전열",
+    "전투열",
     "폭발물",
-    "제국",
-    "그라비스"
+    "그라비스",
+    "제국"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BATTLELINE",
+    "EXPLOSIVES",
+    "GRAVIS",
+    "IMPERIUM"
   ],
   "abilities": [
     {
       "ko": "적 앞에서도 굴하지 않는 (Unyielding in the Face of the Foe)",
       "desc": "이 유닛이 목표물을 점령하고 있는 동안 세이브(Sv) 굴림에 +1 보너스를 얻습니다.",
-      "enDesc": "While this unit is controlling an objective, this unit has +1 to save rolls."
+      "enDesc": "While this unit is controlling an objective , this unit has +1 to save rolls ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
+    {
+      "name": "볼트 피스톨",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
     {
       "name": "헤비 볼트 라이플",
       "enName": "Heavy Bolt Rifle",
@@ -47,8 +68,8 @@
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "기동 사격",
-        "중화기"
+        "Heavy",
+        "Rapid Fire 1"
       ]
     },
     {
@@ -56,35 +77,23 @@
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
-      "skill": "4+",
+      "skill": "3+",
       "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "중화기",
-        "연타 1"
+        "Heavy",
+        "Sustained Hits 1",
+        "Rapid Fire 2"
       ]
     },
     {
-      "name": "볼트 피스톨",
-      "enName": "Bolt Pistol",
-      "range": "12\"",
-      "A": "1",
-      "skill": "3+",
-      "S": 4,
-      "AP": "0",
-      "D": "1",
-      "abilities": [
-        "근접 사격"
-      ]
-    },
-    {
-      "name": "클로즈 컴뱃 웨폰",
-      "enName": "Close Combat Weapon",
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []

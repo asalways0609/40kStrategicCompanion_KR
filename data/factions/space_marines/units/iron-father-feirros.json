@@ -4,7 +4,7 @@
     "slug": "iron-father-feirros",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "아이언 파더 페이로스",
   "en": "Iron Father Feirros",
@@ -12,6 +12,7 @@
   "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -26,9 +27,14 @@
     "캐릭터",
     "에픽 히어로",
     "그라비스",
-    "테크마린",
-    "제국",
-    "아이언 핸즈"
+    "제국"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "GRAVIS",
+    "IMPERIUM"
   ],
   "abilities": [
     {
@@ -39,7 +45,17 @@
     {
       "ko": "대장간의 대가 (Master of the Forge)",
       "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ADEPTUS ASTARTES VEHICLE 모델 1기를 선택합니다: ① 해당 VEHICLE 모델은 체력을 3 회복합니다. ② 다음 아군 이동 페이즈 시작 시까지 해당 VEHICLE 모델의 공격은 BS/WS 및 명중 굴림 페널티 수정치를 무시합니다.",
-      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals 3 wounds; That VEHICLE model's attacks can ignore modifiers to BS/WS and Hit rolls until the start of your next Movement phase."
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals 3 wounds. That VEHICLE model’s attacks can ignore modifiers to the following until the start of your next Movement phase: BS . Hit rolls and wound rolls ."
+    },
+    {
+      "ko": "Rites of Tempering",
+      "desc": "이 유닛의 T보다 높은 S로 이 유닛을 공격할 때 상처 굴림에 -1 페널티가 적용됩니다.",
+      "enDesc": "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
+    },
+    {
+      "ko": "Iron Father",
+      "desc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has 단독 작전병 (Lone Operative)",
+      "enDesc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative"
     }
   ],
   "activatedAbilities": [
@@ -47,35 +63,38 @@
       "id": "ab_master_of_the_forge",
       "ko": "대장간의 대가 (Master of the Forge)",
       "resetType": "round",
-      "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 체력 3 회복 및 다음 이동 페이즈까지 BS/WS·명중 수정치 무시.",
-      "enDesc": "Heal 3 wounds on friendly VEHICLE within 3\" and ignore BS/WS & Hit modifiers."
+      "phaseTrigger": "movement",
+      "targetType": "friendly_vehicle",
+      "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 1기 선택: 체력 3 회복 및 다음 이동 페이즈까지 BS/WS·명중 수정치 무시.",
+      "enDesc": "In your Movement phase, select one friendly ADEPTUS ASTARTES VEHICLE within 3\": heal 3 wounds & ignore BS/WS and Hit roll modifiers."
     }
   ],
   "weapons": [
-    {
-      "name": "고르곤의 분노",
-      "enName": "Gorgon's Wrath",
-      "range": "36\"",
-      "A": "3",
-      "skill": "2+",
-      "S": 5,
-      "AP": "-1",
-      "D": "2",
-      "abilities": [
-        "연타 2"
-      ]
-    },
     {
       "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Gorgon’s Wrath",
+      "enName": "Gorgon’s Wrath",
+      "range": "36\"",
+      "A": "3",
+      "skill": "2+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 2"
       ]
     },
     {
@@ -83,7 +102,7 @@
       "enName": "Harrowhand",
       "range": "Melee",
       "A": "6",
-      "skill": "2+",
+      "skill": "3+",
       "S": 7,
       "AP": "-2",
       "D": "2",
@@ -94,12 +113,12 @@
       "enName": "Medusan Manipuli",
       "range": "Melee",
       "A": "2",
-      "skill": "2+",
-      "S": 8,
+      "skill": "3+",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "추가타"
+        "Extra Attacks"
       ]
     }
   ]

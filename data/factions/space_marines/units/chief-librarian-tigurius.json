@@ -4,14 +4,15 @@
     "slug": "chief-librarian-tigurius",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Chief Librarian Tigurius",
   "en": "Chief Librarian Tigurius",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 115,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,16 +23,64 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "사이커",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "PSYKER",
+    "TACTICUS"
   ],
   "abilities": [
     {
-      "ko": "치프 라이브러리안 (사이커 레벨 3)",
-      "desc": "사이킥 능력 보유. (Hood of Hellfire: 사이킥 공격 및 모탈 운드에 대해 고통을 잊는 자 4+)",
-      "enDesc": "This model has the psychic 2 abilities listed in the Psychic Abilities section (see left) 2g Hood of Hellfire (Psychic): This unit has Feel No Pain 4+ against psychic attacks and mortal wounds jake"
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Prescience (psychic level 2)",
+      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn.",
+      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn."
+    },
+    {
+      "ko": "Telepathic Assault (psychic level 1)",
+      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds .",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds ."
+    },
+    {
+      "ko": "Chief Librarian (psyker level 3)",
+      "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
+      "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
+    },
+    {
+      "ko": "Hood of Hellfire (Psychic)",
+      "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks and mortal wounds .",
+      "enDesc": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_prescience_psychic_level_2",
+      "ko": "Prescience (psychic level 2)",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn.",
+      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn."
+    },
+    {
+      "id": "ab_telepathic_assault_psychic_l",
+      "ko": "Telepathic Assault (psychic level 1)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds .",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds ."
+    }
+  ],
   "weapons": [
     {
       "name": "Bolt Pistol",
@@ -39,7 +88,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -47,17 +96,17 @@
       ]
     },
     {
-      "name": "Storm of the Emperor's Wrath",
-      "enName": "Storm of the Emperor's Wrath",
+      "name": "Storm of the Emperor’s Wrath",
+      "enName": "Storm of the Emperor’s Wrath",
       "range": "18\"",
       "A": "D3+6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "BLAST 1",
-        "PSYCHIC"
+        "PSYCHIC",
+        "BLAST 1"
       ]
     },
     {
@@ -66,13 +115,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "PSYCHIC"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "id": "Big Mek",
+    "slug": "big-mek",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Big Mek",
+  "en": "Big Mek",
+  "pts": 100,
+  "base": "50mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 6,
+    "Ld": "7+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "폭발물"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "More Dakka",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
+      "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
+    },
+    {
+      "ko": "Shokk-boosta",
+      "desc": "아군 이동 페이즈에, , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit.",
+      "enDesc": "In your Movement phase , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_shokk_boosta",
+      "ko": "Shokk-boosta",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit.",
+      "enDesc": "In your Movement phase , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Traktor Blasta",
+      "enName": "Traktor Blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 6,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": [
+        "Anti-Fly 2+"
+      ]
+    },
+    {
+      "name": "Drilla",
+      "enName": "Drilla",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

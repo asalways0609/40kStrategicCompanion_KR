@@ -1,0 +1,141 @@
+{
+  "_meta": {
+    "id": "Typhon",
+    "slug": "typhon",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Typhon",
+  "en": "Typhon",
+  "pts": 320,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 6,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 18,
+    "Ld": "6+",
+    "OC": 6
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
+      "enDesc": "Damaged 6, Deadly Demise D6"
+    },
+    {
+      "ko": "Sunderer of Fortresses",
+      "desc": "이 유닛의 원거리 공격은 VEHICLE 대상 시 +1 S/+1 D, FORTIFICATION 대상 시 +2 S/+2 D를 얻습니다.",
+      "enDesc": "This unit’s ranged attacks that: Target a VEHICLE unit have +1 S and D . Target a FORTIFICATION unit have +2 S and D ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Dreadhammer Siege Cannon",
+      "enName": "Dreadhammer Siege Cannon",
+      "range": "24\"",
+      "A": "D6+6",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Lascannon",
+      "enName": "Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

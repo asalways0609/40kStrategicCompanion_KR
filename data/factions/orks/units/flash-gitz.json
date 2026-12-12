@@ -4,7 +4,7 @@
     "slug": "flash-gitz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Flash Gitz",
   "en": "Flash Gitz",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,14 +24,17 @@
   },
   "keywords": [
     "보병",
-    "폭발물",
-    "오크"
+    "폭발물"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES"
   ],
   "abilities": [
     {
       "ko": "먼저 줍는 놈이 임자 (Finderz Keeperz)",
       "desc": "아군 사격 페이즈에 이 유닛이 목표물 범위 내에 있거나, 공격 대상이 목표물 범위 내에 있다면 이 유닛의 원거리 공격은 AP -1 추가 개선을 얻습니다.",
-      "enDesc": "In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 AP: * This unit is within range of an objective. A * The target of that attack is within range of an objective"
+      "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 AP : This unit is within range of an objective . The target of that attack is within range of an objective ."
     }
   ],
   "activatedAbilities": [
@@ -49,12 +53,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "4+",
-      "S": "9",
+      "S": 9,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "HAZARDOUS",
-        "MELTA 2"
+        "Hazardous",
+        "Melta 2"
       ]
     },
     {
@@ -63,12 +67,12 @@
       "range": "24\"",
       "A": "3",
       "skill": "4+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "SUSTAINED HITS 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Sustained Hits 1"
       ]
     },
     {
@@ -77,11 +81,11 @@
       "range": "36\"",
       "A": "2",
       "skill": "4+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "HAZARDOUS"
+        "Hazardous"
       ]
     },
     {
@@ -90,11 +94,10 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

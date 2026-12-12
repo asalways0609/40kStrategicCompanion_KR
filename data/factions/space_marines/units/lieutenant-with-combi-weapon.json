@@ -1,19 +1,20 @@
 {
   "_meta": {
-    "id": "Lieutenant with Combi-weapon",
+    "id": "Lieutenant With Combi-weapon",
     "slug": "lieutenant-with-combi-weapon",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "콤비웨폰 루테넌트",
-  "en": "Lieutenant with Combi-weapon",
-  "pts": 70,
+  "ko": "Lieutenant With Combi-weapon",
+  "en": "Lieutenant With Combi-weapon",
+  "pts": 85,
   "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
-    "M": "6\"",
+    "M": "8\"",
     "T": 4,
     "Sv": "3+",
     "InSv": "-",
@@ -25,8 +26,17 @@
     "보병",
     "캐릭터",
     "폭발물",
+    "제국",
     "포보스",
-    "제국"
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS",
+    "SMOKE"
   ],
   "abilities": [
     {
@@ -35,47 +45,73 @@
       "enDesc": "Feel No Pain 5+, Infiltrators, Lone Operative, Stealth"
     },
     {
-      "ko": "우선 표적 식별 (Priority Target Identified)",
-      "desc": "전투당 1회, 아군 지휘 페이즈에 시야에 보이는 지형(Terrain feature) 1개를 식별 상태로 지정합니다. 해당 지형과 관련된 아군 유닛의 공격/전투 효율을 강화합니다.",
-      "enDesc": "Once per battle, per unit: In your Command phase, you can use this ability. If you do, select one visible terrain feature to be identified."
+      "ko": "Priority Target Identified (Once per battle, per unit)",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range .",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range ."
+    },
+    {
+      "ko": "Evade and Survive (Once per phase, per unit)",
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D3+3\" 일반 이동을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\"."
     }
   ],
   "activatedAbilities": [
     {
-      "id": "ab_priority_target",
-      "ko": "우선 표적 식별 (Priority Target Identified)",
+      "id": "ab_priority_target_identified_o",
+      "ko": "Priority Target Identified (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "전투당 1회, 아군 지휘 페이즈에 시야 내 지형 1개 식별 지정.",
-      "enDesc": "Once per battle in Command phase, select one visible terrain feature."
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range .",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range ."
+    },
+    {
+      "id": "ab_evade_and_survive_once_per_p",
+      "ko": "Evade and Survive (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\".",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\"."
     }
   ],
   "weapons": [
     {
-      "name": "콤비-웨폰",
-      "enName": "Combi-weapon",
+      "name": "Combi-weapon - Bolter",
+      "enName": "Combi-weapon - Bolter",
       "range": "24\"",
-      "A": "1",
-      "skill": "3+",
-      "S": 4,
-      "AP": "0",
-      "D": "1",
+      "A": "2",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
       "abilities": [
-        "특화",
-        "치명타",
-        "속사 1"
+        "Rapid Fire 1",
+        "ASSAULT"
       ]
     },
     {
-      "name": "페어드 컴뱃 블레이드",
-      "enName": "Paired Combat Blades",
-      "range": "Melee",
-      "A": "5",
-      "skill": "2+",
-      "S": 4,
+      "name": "Combi-weapon - Flamer",
+      "enName": "Combi-weapon - Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "연타 1"
+        "Torrent",
+        "ASSAULT",
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Paired Combat Blades",
+      "enName": "Paired Combat Blades",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Sustained Hits 1"
       ]
     }
   ]

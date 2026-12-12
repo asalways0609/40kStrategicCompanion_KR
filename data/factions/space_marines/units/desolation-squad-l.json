@@ -1,0 +1,126 @@
+{
+  "_meta": {
+    "id": "Desolation Squad L",
+    "slug": "desolation-squad-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Desolation Squad L",
+  "en": "Desolation Squad L",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "Targeter Optics",
+      "desc": "이 유닛이 시야에 보이는 적 유닛을 대상으로 하는 원거리 공격은 [Ignores Cover]를 가집니다.",
+      "enDesc": "This unit’s ranged attacks that target a visible enemy unit have [Ignores Cover] ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Castellan Launcher",
+      "enName": "Castellan Launcher",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Superfrag Rocket Launcher",
+      "enName": "Superfrag Rocket Launcher",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Superkrak Rocket Launcher",
+      "enName": "Superkrak Rocket Launcher",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Vengor Launcher",
+      "enName": "Vengor Launcher",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "BLAST 1",
+        "Indirect Fire",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Ceramite Fists",
+      "enName": "Ceramite Fists",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

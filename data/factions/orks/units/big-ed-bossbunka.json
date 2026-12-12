@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Big'ed Bossbunka",
+    "id": "Big’ed Bossbunka",
     "slug": "big-ed-bossbunka",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big'ed Bossbunka",
-  "en": "Big'ed Bossbunka",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Big’ed Bossbunka",
+  "en": "Big’ed Bossbunka",
+  "pts": 135,
+  "base": "Use model",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "-",
     "T": 10,
@@ -22,29 +23,37 @@
     "OC": 0
   },
   "keywords": [
-    "비클",
-    "오크"
+    "차량",
+    "요새",
+    "FRAME",
+    "수송"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FORTIFICATION",
+    "FRAME",
+    "TRANSPORT"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "치명적 최후 (Deadly Demise) D3, 사격 갑판 (Firing Deck) 11",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 사격 갑판 11 (Firing Deck 11)",
       "enDesc": "Deadly Demise D3, Firing Deck 11"
     },
     {
-      "ko": "시끌벅적한 탑승자 (Raucous Occupants)",
-      "desc": "이 모델이 아군 홈 목표물 범위 내에 있는 동안, 이 모델에 탑승한 모델들의 OC를 이 모델의 OC에 더합니다.",
-      "enDesc": "While this model is within range of your home objective, add the OC of models embarked within this model to this model's OC."
+      "ko": "Raucous Occupants",
+      "desc": "이 모델이 아군 홈 목표 범위 내에 있는 동안, 탑승 중인 모델들의 OC를 이 모델의 OC에 합산합니다.",
+      "enDesc": "While this model is within range of your home objective , add the OC of models embarked within this model to this model’s OC ."
     },
     {
-      "ko": "요새 (Fortification)",
-      "desc": "적 유닛이 요새(FORTIFICATION) 유닛과만 교전 중일 때도 원거리 공격의 대상으로 선택할 수 있으며, 해당 적 유닛을 사격할 때 [엄폐 무시] 및 명중 굴림 -1이 적용되지 않습니다.",
-      "enDesc": "While an enemy unit is engaged with only FORTIFICATION units * That enemy unit can be selected as a target of ranged attacks. * When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks). = When that enemy unit is selected to make a fall-back move, if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked, hazard rolls made for that enemy unit are automatically passed."
+      "ko": "Fortification",
+      "desc": "적 유닛이 FORTIFICATION 유닛과만 교전 중일 때: 원거리 공격의 표적이 될 수 있으며([Close-quarters] 제외 명중 -1), 전투 충격이 아니면 후퇴 시 위험(Hazard) 판정을 자동 통과합니다.",
+      "enDesc": "While an enemy unit is engaged with only FORTIFICATION units: That enemy unit can be selected as a target of ranged attacks. When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [Close-quarters] attacks). When that enemy unit is selected to make a fall-back move , if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked , hazard rolls made for that enemy unit are automatically passed."
     },
     {
-      "ko": "엉성한 엄폐 (Ramshackle Cover)",
-      "desc": "이 유닛 때문에 공격 모델의 시야에서 완전히 보이지 않는 유닛이 공격받을 때, 해당 대상은 엄폐의 이점을 얻습니다.",
-      "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack"
+      "ko": "Ramshackle Cover",
+      "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
+      "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
     }
   ],
   "activatedAbilities": [],
@@ -55,12 +64,12 @@
       "range": "36\"",
       "A": "3",
       "skill": "5+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
@@ -69,7 +78,7 @@
       "range": "24\"",
       "A": "3",
       "skill": "5+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
@@ -82,11 +91,10 @@
       "range": "18\"",
       "A": "1",
       "skill": "5+",
-      "S": "12",
+      "S": 12,
       "AP": "-3",
       "D": "3",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

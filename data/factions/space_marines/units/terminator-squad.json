@@ -4,17 +4,18 @@
     "slug": "terminator-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "터미네이터 스쿼드",
   "en": "Terminator Squad",
   "pts": 170,
-  "base": "40mm",
+  "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
-    "T": 5,
+    "T": 6,
     "Sv": "2+",
     "InSv": "4+",
     "W": 3,
@@ -24,18 +25,28 @@
   "keywords": [
     "보병",
     "제국",
-    "터미네이터"
+    "TERMINATOR , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "IMPERIUM",
+    "TERMINATOR , DEATHWING"
   ],
   "abilities": [
     {
-      "ko": "심층 타격 (Deep Strike)",
-      "desc": "적 8\" 초과 거리 예비대 진입.",
-      "enDesc": "Deep Strike."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deep Strike"
+    },
+    {
+      "ko": "Teleport Homer (Once per battle, per unit)",
+      "desc": "전투 시작 시 전장에 이 유닛의 텔레포트 호머 토큰 1개를 배치할 수 있습니다. 이 유닛에 신속 진입(Rapid Ingress) 스트라타젬을 사용할 때 해당 토큰을 소모하면 비용이 1 CP 감소하며, 토큰 3\" 이내이자 적 유닛 8\" 초과 지점에 배치해야 합니다. 적이 토큰 1\" 이내에서 이동을 마치면 토큰은 제거됩니다.",
+      "enDesc": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do: When you target this unit with the Rapid Ingress stratagem , you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem , this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
     },
     {
       "ko": "불굴의 분노 (Fury of the First)",
       "desc": "지정 표적 공격 시 명중 +1.",
-      "enDesc": "+1 to Hit rolls vs marked target."
+      "enDesc": "This unit’s attacks that target a unit within 9\" of this unit have +1 AP ."
     }
   ],
   "activatedAbilities": [
@@ -49,30 +60,90 @@
   ],
   "weapons": [
     {
-      "name": "스톰 볼터",
-      "enName": "Storm Bolter",
-      "range": "24\"",
-      "A": "2",
-      "skill": "3+",
-      "S": 4,
-      "AP": "0",
-      "D": "1",
-      "abilities": [
-        "속사 2"
-      ]
-    },
-    {
       "name": "어썰트 캐논",
       "enName": "Assault Cannon",
       "range": "24\"",
       "A": "6",
       "skill": "3+",
       "S": 6,
-      "AP": "0",
+      "AP": "-2",
       "D": "1",
       "abilities": [
-        "치명타"
+        "Sustained Hits 1"
       ]
+    },
+    {
+      "name": "Cyclone Missile Launcher - Frag",
+      "enName": "Cyclone Missile Launcher - Frag",
+      "range": "36\"",
+      "A": "8",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Cyclone Missile Launcher - Krak",
+      "enName": "Cyclone Missile Launcher - Krak",
+      "range": "36\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "스톰 볼터",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Chainfist - Standard",
+      "enName": "Chainfist - Standard",
+      "range": "Melee",
+      "A": "2",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Chainfist - Hunter",
+      "enName": "Chainfist - Hunter",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
     },
     {
       "name": "파워 피스트",
@@ -83,6 +154,17 @@
       "S": 8,
       "AP": "-2",
       "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "1",
       "abilities": []
     }
   ]

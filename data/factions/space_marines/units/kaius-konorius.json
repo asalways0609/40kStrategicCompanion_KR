@@ -4,14 +4,15 @@
     "slug": "kaius-konorius",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Kaius Konorius",
   "en": "Kaius Konorius",
   "pts": 100,
-  "base": "32mm",
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,13 +23,34 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "TACTICUS"
   ],
   "abilities": [
     {
-      "ko": "칼가의 투사 (Calgar's Champion)",
-      "desc": "CHARACTER 유닛을 대상으로 하는 이 모델의 공격은 명중 굴림 1과 상처 굴림 1을 리롤합니다.",
-      "enDesc": "This model's attacks that target a CHARACTER unit can = Re-roll hit rolls of 1 * Re-roll wound rolls of 1"
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
+      "ko": "Veteran Bodyguard",
+      "desc": "While this model is attached to a unit, other CHARACTER models in this unit have 고통을 잊는 자 4+ (Feel No Pain 4+) .",
+      "enDesc": "While this model is attached to a unit, other CHARACTER models in this unit have Feel No Pain 4+ ."
+    },
+    {
+      "ko": "Calgar’s Champion",
+      "desc": "This model’s attacks that target a CHARACTER unit can: 명중 굴림 1 리롤. 상처 굴림 1 리롤.",
+      "enDesc": "This model’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
     }
   ],
   "activatedAbilities": [],
@@ -39,7 +61,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -52,11 +74,11 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "3",
       "abilities": [
-        "PRECISION"
+        "Precision"
       ]
     },
     {
@@ -65,13 +87,12 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-3",
       "D": "2",
       "abilities": [
         "CLEAVE 2"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

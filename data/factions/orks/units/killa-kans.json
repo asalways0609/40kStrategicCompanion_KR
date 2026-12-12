@@ -4,14 +4,15 @@
     "slug": "killa-kans",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Killa Kans",
   "en": "Killa Kans",
   "pts": 100,
-  "base": "32mm",
+  "base": "60mm",
   "defaultModels": 3,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 7,
@@ -22,19 +23,25 @@
     "OC": 2
   },
   "keywords": [
-    "비클",
-    "오크"
+    "차량",
+    "그롯",
+    "워커"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "GROTS",
+    "WALKER"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "치명적 최후 (Deadly Demise) 1",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
       "enDesc": "Deadly Demise 1"
     },
     {
       "ko": "심술궂은 폭주 (Spiteful Power Trip)",
       "desc": "T 7+ 모델이 없는 유닛을 대상으로 하는 이 유닛의 공격은 명중 굴림 +1을 얻습니다.",
-      "enDesc": "This unit's attacks that target a unit that has no models with a T of 7+ have +1 to hit rolls."
+      "enDesc": "This unit’s attacks that target a unit that has no models with a T of 7+ have +1 to hit rolls ."
     }
   ],
   "activatedAbilities": [],
@@ -45,13 +52,13 @@
       "range": "24\"",
       "A": "4",
       "skill": "4+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "BLAST 1",
-        "IGNORES COVER",
-        "SUSTAINED HITS 1"
+        "Ignores Cover",
+        "Sustained Hits 1"
       ]
     },
     {
@@ -60,7 +67,7 @@
       "range": "24\"",
       "A": "2",
       "skill": "4+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": []
@@ -71,12 +78,12 @@
       "range": "12\"",
       "A": "3",
       "skill": "-",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "BLAST 2",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -85,11 +92,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "3",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

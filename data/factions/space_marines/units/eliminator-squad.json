@@ -4,16 +4,17 @@
     "slug": "eliminator-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "엘리미네이터 스쿼드",
   "en": "Eliminator Squad",
   "pts": 85,
-  "base": "40mm",
+  "base": "32mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
-    "M": "6\"",
+    "M": "8\"",
     "T": 4,
     "Sv": "3+",
     "InSv": "-",
@@ -24,52 +25,110 @@
   "keywords": [
     "보병",
     "폭발물",
+    "제국",
     "포보스",
-    "제국"
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS",
+    "SMOKE"
   ],
   "abilities": [
     {
-      "ko": "침투조 (Infiltrators)",
-      "desc": "적 배치 구역/모델 8\" 초과 위치 선배치.",
-      "enDesc": "Infiltrators."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "침투병 (Infiltrators), 은신 (Stealth)",
+      "enDesc": "Infiltrators, Stealth"
     },
     {
-      "ko": "은폐 (Stealth)",
-      "desc": "원거리 공격 시 항상 엄폐 효과 적용.",
-      "enDesc": "Stealth."
+      "ko": "Chameleoline Cloaks",
+      "desc": "이 유닛의 탐지 거리(Detection Range)가 3\" 감소합니다 (-3\").",
+      "enDesc": "This unit has -3\" detection range ."
     },
     {
-      "ko": "표식 사격 (Mark the Target)",
-      "desc": "고정 시 원거리 무기에 [치명타] 부여.",
-      "enDesc": "If Remained Stationary, ranged weapons gain [DEVASTATING WOUNDS]."
+      "ko": "Special-issue Optics and Ammunition",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one of the following: 이 유닛의 원거리 공격은 다음을 얻습니다: [Ignores Cover] . Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one of the following: This unit’s ranged attacks have [Ignores Cover] . Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot."
     }
   ],
-  "activatedAbilities": [],
-  "weapons": [
+  "activatedAbilities": [
     {
-      "name": "라스 퓨질",
-      "enName": "Las Fusil",
-      "range": "36\"",
-      "A": "1",
-      "skill": "3+",
-      "S": 9,
-      "AP": "-3",
-      "D": "D6",
-      "abilities": [
-        "중화기"
+      "id": "ab_special_optics",
+      "ko": "특수 조준경과 탄약 (Special-issue Optics)",
+      "resetType": "round",
+      "phaseTrigger": "shooting",
+      "desc": "사격 선택 시 원거리 무기에 [엄폐 무시] 부여 또는 24\" 내 적 유닛 탐지 거리 +6\" 적용.",
+      "enDesc": "Select [Ignores Cover] for ranged attacks OR +6\" detection range to one enemy unit within 24\".",
+      "choices": [
+        {
+          "id": "ignores_cover",
+          "label": "[엄폐 무시] 부여",
+          "weaponTag": "IGNORES COVER"
+        },
+        {
+          "id": "detect_plus6",
+          "label": "적 탐지거리 +6\"",
+          "weaponTag": ""
+        }
       ]
-    },
+    }
+  ],
+  "weapons": [
     {
       "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Bolt Sniper Rifle",
+      "enName": "Bolt Sniper Rifle",
+      "range": "36\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Heavy",
+        "Precision"
+      ]
+    },
+    {
+      "name": "Instigator Bolt Carbine",
+      "enName": "Instigator Bolt Carbine",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2",
+        "Precision"
+      ]
+    },
+    {
+      "name": "라스 퓨질",
+      "enName": "Las Fusil",
+      "range": "36\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Heavy"
       ]
     },
     {
@@ -78,7 +137,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []

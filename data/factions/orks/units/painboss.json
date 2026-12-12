@@ -4,14 +4,15 @@
     "slug": "painboss",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Painboss",
   "en": "Painboss",
   "pts": 100,
-  "base": "32mm",
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,18 +24,45 @@
   },
   "keywords": [
     "보병",
-    "비스트 스내거",
-    "캐릭터",
-    "오크"
+    "비스트 스나가",
+    "캐릭터"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BEAST SNAGGA",
+    "CHARACTER"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
+      "ko": "Push Dat Bit Back In (Once per battle, per unit)",
+      "desc": "아군 지휘 페이즈에, , select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used.",
+      "enDesc": "In your Command phase , select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used."
+    },
+    {
       "ko": "강인한 바이오닉스 (Hardy Bioniks)",
       "desc": "이 유닛의 T보다 높은 S의 공격을 받을 때 상처 굴림 -1을 적용합니다. MOUNTED 유닛에 합류 시 돌격/전진 제약이 완화됩니다.",
-      "enDesc": "Attacks that target this unit with aS greater than this unit's T have -1 to wound rolls. Runnin’ wiv da Herd: While this model is attached to a MOUNTED unit, this model: = Does not have INFANTRY. * Has MOBILE and MOUNTED. * Has +4\"M."
+      "enDesc": "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
+    },
+    {
+      "ko": "Runnin’ wiv da Herd",
+      "desc": "이 모델이 MOUNTED 유닛에 합류해 있는 동안 INFANTRY 키워드를 잃고 MOBILE과 MOUNTED 키워드를 얻으며 이동력(M)이 +4\" 증가합니다.",
+      "enDesc": "While this model is attached to a MOUNTED unit, this model: Does not have INFANTRY . Has MOBILE and MOUNTED . Has +4\" M ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_push_dat_bit_back_in_once_pe",
+      "ko": "Push Dat Bit Back In (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 지휘 페이즈에, , select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used.",
+      "enDesc": "In your Command phase , select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used."
+    }
+  ],
   "weapons": [
     {
       "name": "Beast Snagga Klaw",
@@ -42,13 +70,12 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "ANTI-MONSTER/VEHICLE 4+"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

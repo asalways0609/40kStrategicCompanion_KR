@@ -1,0 +1,187 @@
+{
+  "_meta": {
+    "id": "Falchion",
+    "slug": "falchion",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Falchion",
+  "en": "Falchion",
+  "pts": 420,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 8,
+  "stats": {
+    "M": "9\"",
+    "T": 13,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 24,
+    "Ld": "6+",
+    "OC": 8
+  },
+  "keywords": [
+    "차량",
+    "타이타닉",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "TITANIC",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D6+2 (Deadly Demise D6+2), 손상 8 (Damaged 8)",
+      "enDesc": "Deadly Demise D6+2, Damaged 8"
+    },
+    {
+      "ko": "Titan-killer",
+      "desc": "이 유닛의 Twin Falchion Volcano Cannon으로 MONSTER / VEHICLE 유닛을 사격할 때 [DEVASTATING WOUNDS]가 적용됩니다.",
+      "enDesc": "This unit’s Twin Falchion Volcano Cannon ranged attacks that target a MONSTER / VEHICLE unit have [DEVASTATING WOUNDS] ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Laser Destroyer",
+      "enName": "Laser Destroyer",
+      "range": "72\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D6+3",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Quad Lascannon",
+      "enName": "Quad Lascannon",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Twin-linked",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Twin Falchion Volcano Cannon",
+      "enName": "Twin Falchion Volcano Cannon",
+      "range": "120\"",
+      "A": "D3+1",
+      "skill": "3+",
+      "S": 24,
+      "AP": "-4",
+      "D": "12",
+      "abilities": [
+        "BLAST 1",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Twin Heavy Flamer",
+      "enName": "Twin Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Twin-linked",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

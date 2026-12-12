@@ -4,17 +4,18 @@
     "slug": "techmarine",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "테크마린",
   "en": "Techmarine",
   "pts": 55,
-  "base": "32mm",
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
-    "T": 4,
+    "T": 5,
     "Sv": "2+",
     "InSv": "-",
     "W": 4,
@@ -24,19 +25,32 @@
   "keywords": [
     "보병",
     "캐릭터",
-    "테크마린",
-    "제국"
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
       "ko": "테크마린 (Techmarine)",
       "desc": "이 모델이 아군 ADEPTUS ASTARTES VEHICLE 유닛 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
-      "enDesc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this unit has Lone Operative."
+      "enDesc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative ."
     },
     {
       "ko": "옴니시아의 축복 (Blessings of the Omnissiah)",
       "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ADEPTUS ASTARTES VEHICLE 모델 1기를 선택합니다: ① 해당 VEHICLE 모델은 체력을 D3 회복합니다. ② 다음 아군 이동 페이즈 시작 시까지 해당 VEHICLE 모델의 공격은 명중 굴림 및 상처 굴림 페널티 수정치를 무시합니다.",
-      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals D3 wounds; That VEHICLE model's attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase."
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals D3 wounds. That VEHICLE model’s attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase."
     }
   ],
   "activatedAbilities": [
@@ -44,8 +58,10 @@
       "id": "ab_blessings_omnissiah",
       "ko": "옴니시아의 축복 (Blessings of the Omnissiah)",
       "resetType": "round",
-      "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 체력 D3 회복 및 다음 이동 페이즈까지 명중·상처 수정치 무시.",
-      "enDesc": "Heal D3 wounds on friendly VEHICLE within 3\" and ignore Hit/Wound modifiers."
+      "phaseTrigger": "movement",
+      "targetType": "friendly_vehicle",
+      "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 1기 선택: 체력 D3 회복 및 다음 이동 페이즈까지 명중·상처 수정치 무시.",
+      "enDesc": "In your Movement phase, select one friendly ADEPTUS ASTARTES VEHICLE within 3\": heal D3 wounds & ignore Hit and Wound roll modifiers."
     }
   ],
   "weapons": [
@@ -58,27 +74,29 @@
       "S": 5,
       "AP": "-1",
       "D": "2",
-      "abilities": []
+      "abilities": [
+        "Sustained Hits 1"
+      ]
     },
     {
       "name": "그라브 피스톨",
       "enName": "Grav-pistol",
       "range": "12\"",
-      "A": "1",
+      "A": "2",
       "skill": "2+",
-      "S": 4,
+      "S": 2,
       "AP": "-1",
-      "D": "2",
+      "D": "3",
       "abilities": [
-        "근접 사격",
-        "특화"
+        "Anti-Vehicle 2+",
+        "CLOSE-QUARTERS"
       ]
     },
     {
       "name": "옴니시아 파워 액스 & 서보 암",
       "enName": "Omnissian Power Axe and Servo-arm",
       "range": "Melee",
-      "A": "4",
+      "A": "5",
       "skill": "3+",
       "S": 6,
       "AP": "-2",

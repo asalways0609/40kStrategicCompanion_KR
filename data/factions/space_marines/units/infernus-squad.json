@@ -4,7 +4,7 @@
     "slug": "infernus-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Infernus Squad",
   "en": "Infernus Squad",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,13 +23,22 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
       "ko": "엄폐물에서 몰아내기 (Driven from Cover)",
       "desc": "아군 사격 페이즈에 이 유닛이 명중시킨 적 유닛을 대상으로 하는 아군 ADEPTUS ASTARTES 유닛의 원거리 공격은 [엄폐 무시]를 얻습니다.",
-      "enDesc": "In your Shooting phase, when this unit has ‘ a shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER]"
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
     }
   ],
   "activatedAbilities": [
@@ -47,7 +57,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -60,12 +70,12 @@
       "range": "12\"",
       "A": "3",
       "skill": "-",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "BLAST 1",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -74,11 +84,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

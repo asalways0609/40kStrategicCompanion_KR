@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "id": "Firestrike Servo-turretsL",
+    "slug": "firestrike-servo-turretsl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Firestrike Servo-turretsL",
+  "en": "Firestrike Servo-turretsL",
+  "pts": 80,
+  "base": "80mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "5\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "차량",
+    "ARTILLERY",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "ARTILLERY",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 해결 동안 비수정 명중 4+로 적중하고 다른 유닛의 사용을 막지 않습니다.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_sentinel_protocols_once_per_",
+      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "resetType": "round",
+      "desc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Twin Firestrike Autocannon",
+      "enName": "Twin Firestrike Autocannon",
+      "range": "48\"",
+      "A": "4",
+      "skill": "2+",
+      "S": 9,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Twin-linked",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Firestrike Las-talon",
+      "enName": "Twin Firestrike Las-talon",
+      "range": "36\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Hovering Bulk",
+      "enName": "Hovering Bulk",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

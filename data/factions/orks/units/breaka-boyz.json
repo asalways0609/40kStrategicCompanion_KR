@@ -4,7 +4,7 @@
     "slug": "breaka-boyz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Breaka Boyz",
   "en": "Breaka Boyz",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,17 +24,33 @@
   },
   "keywords": [
     "보병",
-    "폭발물",
-    "오크"
+    "폭발물"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES"
   ],
   "abilities": [
     {
+      "ko": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used."
+    },
+    {
       "ko": "전리품 사냥꾼 (Trophy Hunters)",
       "desc": "이 유닛은 돌격 굴림 +1 보너스를 받습니다.",
-      "enDesc": "This unit has +1 to charge rolls."
+      "enDesc": "This unit has +1 to charge rolls ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_bomb_squigs_once_per_turn_tw",
+      "ko": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used."
+    }
+  ],
   "weapons": [
     {
       "name": "Rokkit Pistol",
@@ -41,35 +58,11 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
         "CLOSE-QUARTERS"
-      ]
-    },
-    {
-      "name": "Choppa",
-      "enName": "Choppa",
-      "range": "Melee",
-      "A": "4",
-      "skill": "3+",
-      "S": "5",
-      "AP": "-1",
-      "D": "1",
-      "abilities": []
-    },
-    {
-      "name": "Knucklebustas",
-      "enName": "Knucklebustas",
-      "range": "Melee",
-      "A": "4",
-      "skill": "3+",
-      "S": "5",
-      "AP": "-2",
-      "D": "2",
-      "abilities": [
-        "ANTI-MONSTER/VEHICLE 4+"
       ]
     },
     {
@@ -78,7 +71,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -89,11 +82,33 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Choppa",
+      "enName": "Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Knucklebustas",
+      "enName": "Knucklebustas",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
       "abilities": [
-        "HUNTER: MONSTER/VEHICLE"
+        "ANTI-MONSTER/VEHICLE 4+"
       ]
     },
     {
@@ -102,14 +117,13 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "DEVASTATING WOUNDS",
-        "HAZARDOUS"
+        "Devastating Wounds",
+        "Hazardous"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

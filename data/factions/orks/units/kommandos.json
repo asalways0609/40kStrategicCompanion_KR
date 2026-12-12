@@ -4,14 +4,15 @@
     "slug": "kommandos",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "코만도스",
   "en": "Kommandos",
-  "pts": 120,
+  "pts": 125,
   "base": "32mm",
   "defaultModels": 10,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -24,28 +25,109 @@
   "keywords": [
     "보병",
     "폭발물",
-    "연막탄",
-    "오크"
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "SMOKE"
   ],
   "abilities": [
     {
-      "ko": "정찰 6\" (Scouts 6\")",
-      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 6\" 일반 이동.",
-      "enDesc": "Scouts 6\" pre-battle move."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "침투병 (Infiltrators), 은신 (Stealth)",
+      "enDesc": "Infiltrators, Stealth"
     },
     {
-      "ko": "침투조 (Infiltrators)",
-      "desc": "적 배치 구역/모델 8\" 초과 위치에 선배치 가능.",
-      "enDesc": "Infiltrators."
+      "ko": "Found ’Em!",
+      "desc": "아군 이동 페이즈에, , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you.",
+      "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you."
     },
     {
-      "ko": "은폐 (Hidden)",
-      "desc": "고밀도 지형 내 은폐 효과 적용.",
-      "enDesc": "Hidden in Dense terrain."
+      "ko": "Taktikal Know-wotz",
+      "desc": "전투 대형 선언 단계에서 이 유닛을 초기 병력 5기씩 두 유닛으로 분할할 수 있으며, 어느 쪽이 Bomb Squig과 Found ’Em! 능력을 가질지 선택합니다.",
+      "enDesc": "In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability."
+    },
+    {
+      "ko": "Nowhere to Hide",
+      "desc": "This unit’s attacks that target a hidden unit have 명중 굴림 +1 .",
+      "enDesc": "This unit’s attacks that target a hidden unit have +1 to hit rolls ."
+    },
+    {
+      "ko": "Bomb Squig (Once per battle, per unit)",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_found_em",
+      "ko": "Found ’Em!",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you.",
+      "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you."
+    },
+    {
+      "id": "ab_bomb_squig_once_per_battle_p",
+      "ko": "Bomb Squig (Once per battle, per unit)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used."
+    }
+  ],
   "weapons": [
+    {
+      "name": "Burna",
+      "enName": "Burna",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Kustom Shoota",
+      "enName": "Kustom Shoota",
+      "range": "18\"",
+      "A": "4",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "5+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
     {
       "name": "스럭가",
       "enName": "Slugga",
@@ -56,8 +138,33 @@
       "AP": "0",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
+    },
+    {
+      "name": "Big Choppa",
+      "enName": "Big Choppa",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    },
+    {
+      "name": "Breacha Ram",
+      "enName": "Breacha Ram",
+      "range": "Melee",
+      "A": "2",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
     },
     {
       "name": "초파",
@@ -65,9 +172,20 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "-1",
       "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "2",
       "abilities": []
     }
   ]

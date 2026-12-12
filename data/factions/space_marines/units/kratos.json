@@ -1,0 +1,292 @@
+{
+  "_meta": {
+    "id": "Kratos",
+    "slug": "kratos",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Kratos",
+  "en": "Kratos",
+  "pts": 240,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 6,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 18,
+    "Ld": "6+",
+    "OC": 6
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
+      "enDesc": "Damaged 6, Deadly Demise D6"
+    },
+    {
+      "ko": "Line-breaker",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_line_breaker",
+      "ko": "Line-breaker",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Autocannon",
+      "enName": "Autocannon",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Damnatus",
+      "enName": "Combi-weapon - Damnatus",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Infernus",
+      "enName": "Combi-weapon - Infernus",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Purgatus",
+      "enName": "Combi-weapon - Purgatus",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Havoc Launcher",
+      "enName": "Havoc Launcher",
+      "range": "48\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Kratos Battle Cannon - Blast",
+      "enName": "Kratos Battle Cannon - Blast",
+      "range": "36\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Kratos Battle Cannon - Piercing",
+      "enName": "Kratos Battle Cannon - Piercing",
+      "range": "36\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 18,
+      "AP": "-4",
+      "D": "D3+6",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Lascannon",
+      "enName": "Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Melta Blast-gun",
+      "enName": "Melta Blast-gun",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Twin Boltgun",
+      "enName": "Twin Boltgun",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Twin-linked",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Volkite Caliver",
+      "enName": "Volkite Caliver",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Volkite Cardanelle",
+      "enName": "Volkite Cardanelle",
+      "range": "36\"",
+      "A": "9",
+      "skill": "3+",
+      "S": 9,
+      "AP": "0",
+      "D": "3",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Volkite Culverin",
+      "enName": "Volkite Culverin",
+      "range": "36\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 6,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "_meta": {
+    "id": "CaptainL",
+    "slug": "captainl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "CaptainL",
+  "en": "CaptainL",
+  "pts": 90,
+  "base": "40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 5,
+    "Sv": "3+",
+    "InSv": "4+",
+    "W": 5,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Strategic Acumen",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "ko": "Finest Hour (Once per battle, per unit)",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] ."
+    },
+    {
+      "ko": "Relic Shield",
+      "desc": "이 모델의 체력(W)이 +1 증가합니다.",
+      "enDesc": "This model has +1 W ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_strategic_acumen",
+      "ko": "Strategic Acumen",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "id": "ab_finest",
+      "ko": "최고의 전사 (Finest Hour)",
+      "resetType": "battle",
+      "desc": "전투당 1회 백병전 페이즈 시작 시 선언: 백병전 A +3 및 [치명타] 부여.",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Heavy Bolt Pistol",
+      "enName": "Heavy Bolt Pistol",
+      "range": "18\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Bolter",
+      "enName": "Master-crafted Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 1",
+        "ASSAULT"
+      ]
+    },
+    {
+      "name": "Neo-volkite Pistol",
+      "enName": "Neo-volkite Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 5,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "Hazardous",
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Power Weapon",
+      "enName": "Master-crafted Power Weapon",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 6,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "5",
+      "skill": "2+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    }
+  ]
+}

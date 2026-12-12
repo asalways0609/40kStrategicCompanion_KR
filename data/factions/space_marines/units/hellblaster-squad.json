@@ -4,7 +4,7 @@
     "slug": "hellblaster-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "헬블라스터 스쿼드",
   "en": "Hellblaster Squad",
@@ -12,9 +12,10 @@
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
-    "T": 4,
+    "T": 5,
     "Sv": "3+",
     "InSv": "-",
     "W": 2,
@@ -24,8 +25,14 @@
   "keywords": [
     "보병",
     "폭발물",
-    "택티쿠스",
-    "제국"
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
@@ -37,23 +44,50 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "플라즈마 인시너레이터",
-      "enName": "Plasma Incinerator",
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Incinerator - Standard",
+      "enName": "Plasma Incinerator - Standard",
       "range": "24\"",
       "A": "2",
       "skill": "3+",
       "S": 7,
       "AP": "-2",
-      "D": "1",
+      "D": "2",
       "abilities": [
-        "기동 사격",
-        "중화기",
-        "위험"
+        "Rapid Fire 1",
+        "ASSAULT"
       ]
     },
     {
-      "name": "플라즈마 피스톨",
-      "enName": "Plasma Pistol",
+      "name": "Plasma Incinerator - Supercharge",
+      "enName": "Plasma Incinerator - Supercharge",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "ASSAULT",
+        "Rapid Fire 1",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
       "skill": "3+",
@@ -61,8 +95,21 @@
       "AP": "-2",
       "D": "1",
       "abilities": [
-        "근접 사격",
-        "위험"
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Hazardous"
       ]
     },
     {
@@ -71,7 +118,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []

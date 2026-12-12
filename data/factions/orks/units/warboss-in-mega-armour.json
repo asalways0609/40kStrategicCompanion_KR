@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Warboss in Mega Armour",
+    "id": "Warboss In Mega Armour",
     "slug": "warboss-in-mega-armour",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Warboss in Mega Armour",
-  "en": "Warboss in Mega Armour",
+  "ko": "Warboss In Mega Armour",
+  "en": "Warboss In Mega Armour",
   "pts": 100,
-  "base": "32mm",
+  "base": "50mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 7,
@@ -25,11 +26,40 @@
     "보병",
     "캐릭터",
     "메가 아머",
-    "워보스",
-    "오크"
+    "WARBOSS"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "MEGA ARMOUR",
+    "WARBOSS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Krushin’ Impetus",
+      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 3+마다 적에게 모탈 운드 1점을 입힙니다.",
+      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. If you do, roll one D6 for each model in this unit engaged with that enemy unit: For each 3+, that enemy unit suffers 1 mortal wound ."
+    },
+    {
+      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_intimidating_motivation_once",
+      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+    }
+  ],
   "weapons": [
     {
       "name": "Big Shoota",
@@ -37,27 +67,26 @@
       "range": "36\"",
       "A": "3",
       "skill": "4+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
-      "name": "'Uge Choppa",
-      "enName": "'Uge Choppa",
+      "name": "’Uge Choppa",
+      "enName": "’Uge Choppa",
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
       "abilities": [
         "CLEAVE 2"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

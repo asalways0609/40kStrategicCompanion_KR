@@ -4,14 +4,15 @@
     "slug": "stompa",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Stompa",
   "en": "Stompa",
   "pts": 100,
-  "base": "32mm",
+  "base": "Use model",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 10,
   "stats": {
     "M": "10\"",
     "T": 14,
@@ -22,17 +23,47 @@
     "OC": 12
   },
   "keywords": [
-    "비클",
-    "오크"
+    "차량",
+    "FRAME",
+    "타이타닉",
+    "TOWERING",
+    "수송",
+    "워커"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "TITANIC",
+    "TOWERING",
+    "TRANSPORT",
+    "WALKER"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 10 (Damaged 10), 치명적 최후 2D6 (Deadly Demise 2D6), 초중형 워커 (Super-heavy Walker)",
+      "enDesc": "Damaged 10, Deadly Demise 2D6, Super-heavy Walker"
+    },
+    {
+      "ko": "Idol of Belligerence",
+      "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn."
+    },
+    {
       "ko": "와아아아! 토템 (Waaagh! Effigy)",
       "desc": "이 유닛은 흥분 상태(Riled up)입니다.",
-      "enDesc": "This unit is riled up."
+      "enDesc": "This unit is riled up ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_idol_of_belligerence",
+      "ko": "Idol of Belligerence",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn."
+    }
+  ],
   "weapons": [
     {
       "name": "Big Shoota",
@@ -40,12 +71,12 @@
       "range": "36\"",
       "A": "3",
       "skill": "5+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
@@ -54,7 +85,7 @@
       "range": "72\"",
       "A": "12",
       "skill": "5+",
-      "S": "14",
+      "S": 14,
       "AP": "-3",
       "D": "D6+2",
       "abilities": [
@@ -67,12 +98,12 @@
       "range": "12\"",
       "A": "3",
       "skill": "-",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "BLAST 2",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -81,12 +112,12 @@
       "range": "24\"",
       "A": "30",
       "skill": "5+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "SUSTAINED HITS 1"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Sustained Hits 1"
       ]
     },
     {
@@ -95,11 +126,11 @@
       "range": "12\"",
       "A": "3D6+3",
       "skill": "-",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -108,13 +139,12 @@
       "range": "Melee",
       "A": "6",
       "skill": "3+",
-      "S": "24",
+      "S": 24,
       "AP": "-4",
       "D": "10",
       "abilities": [
         "CLEAVE 4"
       ]
     }
-  ],
-  "damageThreshold": 10
+  ]
 }

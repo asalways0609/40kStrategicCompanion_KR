@@ -1,0 +1,174 @@
+{
+  "_meta": {
+    "id": "Land Raider Excelsior",
+    "slug": "land-raider-excelsior",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Land Raider Excelsior",
+  "en": "Land Raider Excelsior",
+  "pts": 250,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 5,
+  "stats": {
+    "M": "10\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "5+",
+    "W": 16,
+    "Ld": "6+",
+    "OC": 5
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "수송",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "TRANSPORT",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D6 (Deadly Demise D6), 손상 5 (Damaged 5)",
+      "enDesc": "Deadly Demise D6, Damaged 5"
+    },
+    {
+      "ko": "Rites of Battle",
+      "desc": "배틀 라운드당 1회, 이 능력을 가진 아군 유닛 1개가 스트라타젬의 대상이 될 때 해당 스트라타젬 비용을 1 CP 감소시킬 수 있습니다.",
+      "enDesc": "Once per battle round , one unit from your army with this ability can use it when it is targeted with a stratagem . If it does, reduce the cost of that stratagem by 1 CP."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_rites",
+      "ko": "전투의 의식 (Rites of Battle)",
+      "resetType": "round",
+      "desc": "배틀 라운드당 1회, 이 유닛 대상 스트라타젬 비용 -1 CP.",
+      "enDesc": "Once per battle round , one unit from your army with this ability can use it when it is targeted with a stratagem . If it does, reduce the cost of that stratagem by 1 CP."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Combi-weapon - Damnatus",
+      "enName": "Combi-weapon - Damnatus",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Infernus",
+      "enName": "Combi-weapon - Infernus",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Torrent",
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Purgatus",
+      "enName": "Combi-weapon - Purgatus",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Godhammer Lascannon",
+      "enName": "Godhammer Lascannon",
+      "range": "48\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Grav-cannon",
+      "enName": "Grav-cannon",
+      "range": "24\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Anti-Vehicle 2+"
+      ]
+    },
+    {
+      "name": "Hunter-killer Missile",
+      "enName": "Hunter-killer Missile",
+      "range": "48\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": [
+        "ONE SHOT"
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "enName": "Multi-melta",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 3"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Armoured Tracks",
+      "enName": "Armoured Tracks",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

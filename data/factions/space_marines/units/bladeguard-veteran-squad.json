@@ -4,17 +4,18 @@
     "slug": "bladeguard-veteran-squad",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "블레이드가드 베테랑 스쿼드",
   "en": "Bladeguard Veteran Squad",
   "pts": 90,
-  "base": "40mm",
+  "base": "32mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
-    "T": 4,
+    "T": 5,
     "Sv": "3+",
     "InSv": "4+",
     "W": 3,
@@ -25,16 +26,30 @@
     "보병",
     "폭발물",
     "제국",
-    "택티쿠스"
+    "TACTICUS , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS , DEATHWING"
   ],
   "abilities": [
     {
-      "ko": "블레이드가드 (Bladeguard)",
-      "desc": "백병전 페이즈에 명중 1 재굴림 또는 특수방호 1 재굴림 선택.",
-      "enDesc": "Re-roll Hit rolls of 1 or Saving throws of 1 in Fight phase."
+      "ko": "Bladeguard (Once per turn, per unit)",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, or when an enemy unit targets this unit, you can select one of the following: 이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 . Or: Attacks that target this unit have -1 to hit rolls .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following: This unit’s melee attacks have +1 to hit rolls . Or: Attacks that target this unit have -1 to hit rolls ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_bladeguard_once_per_turn_per",
+      "ko": "Bladeguard (Once per turn, per unit)",
+      "resetType": "round",
+      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, or when an enemy unit targets this unit, you can select one of the following: 이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 . Or: Attacks that target this unit have -1 to hit rolls .",
+      "enDesc": "In the Fight phase , when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following: This unit’s melee attacks have +1 to hit rolls . Or: Attacks that target this unit have -1 to hit rolls ."
+    }
+  ],
   "weapons": [
     {
       "name": "헤비 볼트 피스톨",
@@ -42,16 +57,57 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": 4,
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS"
       ]
     },
     {
-      "name": "마스터-크래프티드 파워 웨폰",
-      "enName": "Master-crafted Power Weapon",
+      "name": "Neo-volkite Pistol",
+      "enName": "Neo-volkite Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "Hazardous",
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Master-crafted Power Sword",
+      "enName": "Master-crafted Power Sword",
       "range": "Melee",
       "A": "4",
       "skill": "3+",

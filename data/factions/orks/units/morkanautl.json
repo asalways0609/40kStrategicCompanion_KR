@@ -1,0 +1,152 @@
+{
+  "_meta": {
+    "id": "MorkanautL",
+    "slug": "morkanautl",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "MorkanautL",
+  "en": "MorkanautL",
+  "pts": 100,
+  "base": "170 x 109mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 7,
+  "stats": {
+    "M": "9\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "5+",
+    "W": 20,
+    "Ld": "7+",
+    "OC": 8
+  },
+  "keywords": [
+    "차량",
+    "타이타닉",
+    "TOWERING",
+    "수송",
+    "워커"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "TITANIC",
+    "TOWERING",
+    "TRANSPORT",
+    "WALKER"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 7 (Damaged 7), 치명적 최후 D6 (Deadly Demise D6), 초중형 워커 (Super-heavy Walker)",
+      "enDesc": "Damaged 7, Deadly Demise D6, Super-heavy Walker"
+    },
+    {
+      "ko": "Gut Hatch",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
+    },
+    {
+      "ko": "Big an’ Shooty",
+      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_gut_hatch",
+      "ko": "Gut Hatch",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
+    },
+    {
+      "id": "ab_big_an_shooty",
+      "ko": "Big an’ Shooty",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Dual Big Shoota",
+      "enName": "Dual Big Shoota",
+      "range": "36\"",
+      "A": "6",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 4"
+      ]
+    },
+    {
+      "name": "Kustom Mega-blasta",
+      "enName": "Kustom Mega-blasta",
+      "range": "24\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Kustom Mega-zappa",
+      "enName": "Kustom Mega-zappa",
+      "range": "36\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 12,
+      "AP": "-2",
+      "D": "4",
+      "abilities": [
+        "BLAST 1",
+        "Hazardous"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Blasta",
+      "enName": "Rokkit Launcha - Blasta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Rokkit Launcha - Busta",
+      "enName": "Rokkit Launcha - Busta",
+      "range": "24\"",
+      "A": "2",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Klaw of Mork",
+      "enName": "Klaw of Mork",
+      "range": "Melee",
+      "A": "5",
+      "skill": "3+",
+      "S": 18,
+      "AP": "-3",
+      "D": "6",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    }
+  ]
+}

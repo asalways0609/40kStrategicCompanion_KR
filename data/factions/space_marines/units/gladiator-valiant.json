@@ -4,14 +4,15 @@
     "slug": "gladiator-valiant",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Gladiator Valiant",
   "en": "Gladiator Valiant",
   "pts": 100,
-  "base": "32mm",
+  "base": "100mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 4,
   "stats": {
     "M": "10\"",
     "T": 10,
@@ -22,14 +23,27 @@
     "OC": 3
   },
   "keywords": [
-    "비클",
-    "제국"
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3)",
+      "enDesc": "Damaged 4, Deadly Demise D3"
+    },
+    {
       "ko": "우선 표적 포착 (Priority Target Acquisition)",
       "desc": "12\" 이내의 유닛을 대상으로 하는 이 유닛의 원거리 공격은 힘(S) +1을 얻습니다.",
-      "enDesc": "This unit's ranged attacks that target a dl unit within 12\" of this unit have +1 S."
+      "enDesc": "This unit’s ranged attacks that target a unit within 12\" of this unit have +1 S ."
     }
   ],
   "activatedAbilities": [],
@@ -40,11 +54,11 @@
       "range": "24\"",
       "A": "6",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 6"
+        "Rapid Fire 6"
       ]
     },
     {
@@ -53,11 +67,11 @@
       "range": "18\"",
       "A": "2",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "MELTA 3"
+        "Melta 3"
       ]
     },
     {
@@ -66,11 +80,11 @@
       "range": "36\"",
       "A": "2",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "D3+3",
       "abilities": [
-        "TWIN-LINKED"
+        "Twin-linked"
       ]
     },
     {
@@ -79,11 +93,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "6",
+      "S": 6,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 4
+  ]
 }

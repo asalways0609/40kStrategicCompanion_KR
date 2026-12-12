@@ -365,7 +365,15 @@ const STORAGE_KEY = "wh40k_11ed_companion_v3";
 let uidCounter = 1;
 
 function makeUnitInstance(factionKey, dsKey, models, opts = {}) {
-  const ds = FACTIONS[factionKey]?.datasheets[dsKey];
+  const dss = FACTIONS[factionKey]?.datasheets || {};
+  let resolvedKey = dsKey;
+  if (!dss[resolvedKey] && dsKey) {
+    const low = dsKey.toLowerCase();
+    const found = Object.keys(dss).find(k => k.toLowerCase() === low);
+    if (found) resolvedKey = found;
+  }
+  const ds = dss[resolvedKey];
+  dsKey = resolvedKey;
   const baseModels = models || (ds ? ds.defaultModels : 5);
   const maxWounds = ds ? ds.stats.W : 2;
   return {
@@ -486,10 +494,21 @@ function escapeHtml(s) { return String(s||"").replace(/&/g,"&amp;").replace(/</g
 function highlightKeywords(text) {
   if (!text) return "";
   let safe = escapeHtml(text);
-  const keys = Object.keys(KEYWORDS).sort((a,b) => b.length - a.length);
+  const aliasPairs = [];
+  Object.keys(KEYWORDS).forEach(kw => {
+    aliasPairs.push([kw, kw]);
+    const en = KEYWORDS[kw]?.en;
+    if (en) {
+      const cleanEn = en.split('/')[0].replace(/\s*\d+\+?$/, '').trim();
+      if (cleanEn.length >= 4) aliasPairs.push([cleanEn, kw]);
+    }
+  });
+  aliasPairs.sort((a, b) => b[0].length - a[0].length);
   const tokens = [];
-  keys.forEach(kw => {
-    const re = new RegExp(`(${kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'g');
+  aliasPairs.forEach(([pattern, kw]) => {
+    const isAscii = /^[A-Za-z0-9\s-]+$/.test(pattern);
+    const esc = pattern.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(isAscii ? `\\b(${esc})\\b` : `(${esc})`, isAscii ? 'gi' : 'g');
     safe = safe.replace(re, m => {
       const idx = tokens.length;
       tokens.push(`<button type="button" onclick="openKeywordPopover(event, '${kw}')" class="kw-link">${m}</button>`);
@@ -896,6 +915,47 @@ function computeUnitState(unit, roster = []) {
     statReasons.Sv.push("스트라타젬 [경멸의 갑주]: 받는 공격의 관통(AP) 1 악화 (실질 방호 +1)");
     notes.push("경멸의 갑주: 받는 AP 1 악화");
   }
+  // Passive Feel No Pain detection (unit + paired leader)
+  const fnpSources = [
+    ...(ds?.abilities || []).map(a => `${a.ko}: ${a.enDesc || a.desc}`),
+    ...(pairing.leader ? (FACTIONS[pairing.leader.factionKey]?.datasheets[pairing.leader.dsKey]?.abilities || []).map(a => `[리더] ${a.ko}: ${a.enDesc || a.desc}`) : [])
+  ];
+  fnpSources.forEach(txt => {
+    const m = txt.match(/Feel No Pain\s*(\d\+)/i);
+    if (m && !notes.some(n => n.includes(`Feel No Pain ${m[1]}`))) {
+      notes.push(`불굴 / 고통을 잊는 자 ${m[1]} (Feel No Pain ${m[1]}): 피해 할당 시 주사위 ${m[1]} 이상이면 무효화`);
+    }
+  });
+
+  // Passive Shrouding from paired Phobos Librarian onto Bodyguard unit
+  if (pairing.role === "bodyguard" && pairing.leader) {
+    const lds = FACTIONS[pairing.leader.factionKey]?.datasheets[pairing.leader.dsKey];
+    const shrouding = (lds?.abilities || []).find(a => /Shrouding|은폐의 장막/i.test(`${a.ko} ${a.enDesc}`));
+    if (shrouding) {
+      notes.push(`은폐의 장막 (Shrouding) [리더 ${pairing.leader.name}]: 적 공격 대상으로 지정 시 사이킥 판정(1이면 전투충격) 후 페이즈 종료까지 명중 굴림 -1`);
+    }
+  }
+
+  // Choice-based activated abilities (e.g. Cold and Calculating, Special-issue Optics)
+  (ds?.activatedAbilities || []).forEach(ab => {
+    if (unit.activatedState?.[ab.id] && ab.choices) {
+      const chId = unit.activatedChoices?.[ab.id];
+      const ch = ab.choices.find(c => c.id === chId) || ab.choices[0];
+      if (ch) notes.push(`[선택 활성] ${ab.ko}: ${ch.label}`);
+    }
+  });
+
+  // Incoming buffs from friendly characters targeting this unit (e.g. Master of the Forge, Blessings of the Omnissiah)
+  (roster || []).forEach(src => {
+    if (!src || src.destroyed) return;
+    const sds = FACTIONS[src.factionKey]?.datasheets[src.dsKey];
+    (sds?.activatedAbilities || []).forEach(ab => {
+      if (src.activatedState?.[ab.id] && src.activatedTargets?.[ab.id] === unit.uid) {
+        notes.push(`[아군 버프 · ${src.name}] ${ab.ko}: ${ab.desc}`);
+      }
+    });
+  });
+
   unit.activeEffects.forEach(e => notes.push(`[${e.duration==='turn'?'턴 지속':'1회성'}] ${e.name}: ${e.desc}`));
   return { ds, base, modM: `${modM}"`, modSv: base.Sv, modInSv, modOC, hitMod, needsBS, isDamaged, statReasons, notes };
 }
@@ -1513,6 +1573,18 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
       if (!(w.abilities||[]).some(a => a.includes("치명"))) extraAbs.push("치명적 피해");
       buffTags.push("Finest Hour (+3A, 치명타)");
     }
+    (eff.ds?.activatedAbilities || []).forEach(ab => {
+      if (u.activatedState?.[ab.id] && ab.choices) {
+        if (ab.id === "ab_special_optics" && !isRanged) return;
+        const chId = u.activatedChoices?.[ab.id];
+        const ch = ab.choices.find(c => c.id === chId);
+        if (ch) {
+          if (ch.weaponTag) extraAbs.push(ch.weaponTag);
+          if (Array.isArray(ch.weaponTags)) ch.weaponTags.forEach(t => extraAbs.push(t));
+          buffTags.push(ch.label);
+        }
+      }
+    });
     if (isMelee && isActivatedAbilityActiveNow(u, "ab_biggest") && state.waaaghActive) {
       addA += 4;
       wReasonsA.push("가장 거대한 몸집 활성: 백병전 A +4");
@@ -1704,8 +1776,12 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
         const isBiggest = ab.id === "ab_biggest";
         const isThievin = ab.id === "ab_thievin";
         const isHomer = ab.id === "ab_homer";
-        const condBlink = !isOn && ((isFinest && curPhase.id === "fight") || (isBiggest && curPhase.id === "fight" && state.waaaghActive) || (isThievin && curPhase.id === "command" && isOwnTurn) || (isHomer && curPhase.id === "movement" && !isOwnTurn && u.inReserves));
+        const phaseMatchGlow = !isOn && ab.phaseTrigger && ab.phaseTrigger === curPhase.id && isOwnTurn;
+        const condBlink = !isOn && (phaseMatchGlow || (isFinest && curPhase.id === "fight") || (isBiggest && curPhase.id === "fight" && state.waaaghActive) || (isThievin && curPhase.id === "command" && isOwnTurn) || (isHomer && curPhase.id === "movement" && !isOwnTurn && u.inReserves));
         const abDisabled = !isOn && ((isFinest && curPhase.id !== "fight") || (isBiggest && (!state.waaaghActive || curPhase.id !== "fight")));
+        const friendlyVehicles = ab.targetType === "friendly_vehicle" ? (roster || []).filter(v => !v.destroyed && v.isVehicleOrMonster) : [];
+        const selTarget = u.activatedTargets?.[ab.id] || "";
+        const selChoice = u.activatedChoices?.[ab.id] || "";
         return `
           <div class="bg-slate-950 text-slate-100 border ${condBlink ? 'card-glow-border' : (isOn && (ab.resetType==='round' || isActivatedAbilityActiveNow(u, ab.id)) ? 'card-soft-blink' : (isOn?'border-amber-500/60':'border-slate-700'))} rounded-lg p-2 space-y-1 ${(!abTurn.usableNow || abDisabled) && !isOn ? 'opacity-65' : ''}">
             <div class="flex items-center justify-between gap-2">
@@ -1718,6 +1794,21 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
               </div>
               <button type="button" ${abDisabled ? 'disabled' : ''} onclick="toggleActivatedAbility('${u.uid}','${ab.id}')" class="px-2.5 py-1 rounded text-[11px] font-extrabold shrink-0 ${isOn?(ab.resetType==='battle'?'bg-slate-800 text-rose-300':'bg-amber-500 text-slate-950'):(abDisabled?'bg-slate-800 text-slate-500 cursor-not-allowed':'bg-emerald-600 text-white')}">${isOn?(ab.resetType==='battle'?'사용 완료':(ab.id==='ab_rites' && u.ritesDiscountUsedRound===state.battleRound?'할인 적용 ✓':'활성 ON')):(abDisabled?'조건 미충족':'활성화')}</button>
             </div>
+            ${ab.choices ? `
+              <div class="flex flex-wrap gap-1 pt-0.5">
+                ${ab.choices.map(ch => `
+                  <button type="button" onclick="selectActivatedChoice('${u.uid}','${ab.id}','${ch.id}')" class="px-2 py-0.5 rounded text-[10px] font-bold border transition ${isOn && selChoice===ch.id ? 'bg-amber-400 text-slate-950 border-amber-200' : 'bg-slate-900 text-slate-300 border-slate-700 hover:border-amber-400'}">${escapeHtml(ch.label)}</button>
+                `).join("")}
+              </div>
+            ` : ''}
+            ${ab.targetType === "friendly_vehicle" ? `
+              <div class="pt-0.5">
+                <select onchange="setActivatedAbilityTarget('${u.uid}','${ab.id}',this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-[10px] text-sky-200 font-bold">
+                  <option value="">-- 버프 받을 아군 차량(VEHICLE) 선택 --</option>
+                  ${friendlyVehicles.map(v => `<option value="${v.uid}" ${selTarget===v.uid?'selected':''}>${escapeHtml(getUnitDisplayInfo(roster, v).label)}</option>`).join("")}
+                </select>
+              </div>
+            ` : ''}
             <details class="text-[10px] text-slate-300">
               <summary class="cursor-pointer text-amber-400">상세 규칙 &amp; 원문</summary>
               <p class="mt-1">${highlightKeywords(ab.desc)}</p>
@@ -2111,14 +2202,20 @@ function renderPartB() {
 
             // Strategic Reserves highlight (1R if unit has R1 rule, else 2R+)
             const r1Allowed = canUnitArriveRound1(unit, unitDs);
-            const reserveHighlight = act.isReserveAction && unit?.inReserves && (r1Allowed ? state.battleRound >= 1 : state.battleRound >= 2);
+            const hasDeepStrike = (unitDs?.abilities || []).some(a => /Deep Strike|딥 스트라이크/i.test(`${a.ko} ${a.enDesc} ${a.desc}`));
+            const reserveHighlight = act.isReserveAction && unit?.inReserves && (hasDeepStrike || r1Allowed ? state.battleRound >= 1 : state.battleRound >= 2);
             const reserveWaitingR1 = act.isReserveAction && unit?.inReserves && !r1Allowed && state.battleRound === 1;
 
             // Cross-phase organic rule badges (NOT heavily dimmed so rule exceptions remain readable)
             let phaseNote = "";
             let cardAccent = "border-slate-700 hover:border-amber-400";
             if (isMoveChecked) cardAccent = "border-sky-400 bg-sky-950/30";
-            if (reserveHighlight) cardAccent = "border-amber-400 bg-amber-950/30 ring-1 ring-amber-400/50";
+            if (reserveHighlight) {
+              cardAccent = hasDeepStrike
+                ? "card-glow-border bg-amber-950/40 ring-1 ring-amber-400"
+                : "border-amber-400 bg-amber-950/30 ring-1 ring-amber-400/50";
+              if (hasDeepStrike) phaseNote = '<span class="px-1.5 py-0.5 rounded bg-amber-500/30 border border-amber-300 text-amber-100 text-[9px] font-extrabold">⚡ Deep Strike 예비대 배치 가능</span>';
+            }
 
             if (curPhase.id === "shooting" && mt) {
               if (mt === "advance") {
@@ -2415,19 +2512,18 @@ function renderPartB() {
 
   const buffsListHtml = `
     <div class="space-y-2">
-      <div class="bg-slate-900/95 border border-slate-700 rounded-xl p-2 space-y-2">
-        <div class="flex items-center justify-between gap-2">
-          <button type="button" onclick="window._statusPickerOpen=!window._statusPickerOpen; renderPartB();" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/50 text-amber-300 text-xs font-extrabold transition">
-            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
-            <span>상태 · 버프/디버프 선택 (${activeStatusLabels.length})</span>
-            <i data-lucide="${window._statusPickerOpen?'chevron-up':'chevron-down'}" class="w-3.5 h-3.5"></i>
-          </button>
-          <div class="flex-1 min-w-0 flex items-center justify-end gap-1 overflow-x-auto no-scrollbar">
-            ${activeStatusLabels.map(lbl => `<span class="shrink-0 px-1.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-bold">${escapeHtml(lbl)}</span>`).join("")}
-          </div>
-        </div>
-        ${window._statusPickerOpen ? `
-          <div class="pt-2 border-t border-slate-800 space-y-1.5">
+      <button type="button" onclick="window._statusPickerOpen=!window._statusPickerOpen; renderPartB();" class="w-full flex items-center justify-between gap-2 px-2.5 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500/30 border border-amber-400/50 text-amber-300 text-[11px] font-extrabold transition">
+        <span class="inline-flex items-center gap-1.5 shrink-0">
+          <i data-lucide="sliders-horizontal" class="w-3 h-3"></i>
+          <span>상태 · 버프/디버프 선택 (${activeStatusLabels.length})</span>
+        </span>
+        <span class="flex items-center gap-1 min-w-0 overflow-x-auto no-scrollbar">
+          ${activeStatusLabels.map(lbl => `<span class="shrink-0 px-1.5 py-0.2 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[9px] font-bold">${escapeHtml(lbl)}</span>`).join("")}
+          <i data-lucide="${window._statusPickerOpen?'chevron-up':'chevron-down'}" class="w-3.5 h-3.5 shrink-0"></i>
+        </span>
+      </button>
+      ${window._statusPickerOpen ? `
+        <div class="bg-slate-900/95 border border-slate-700 rounded-xl p-2 space-y-1.5">
             <div class="text-[10px] text-slate-400 font-semibold">클릭하여 ON/OFF · 버튼을 꾹 누르면 코어 룰 원문 설명</div>
             <div class="flex flex-wrap gap-1.5">
               ${unit.statuses?.moveType ? `<button type="button" onclick="setUnitMoveType('${unit.uid}','${unit.statuses.moveType}')" class="px-2 py-1 rounded-lg border text-[11px] font-bold bg-sky-500/25 border-sky-300 text-sky-100">${MOVE_TYPE_LABELS[unit.statuses.moveType] || unit.statuses.moveType} ✕</button>` : ''}
@@ -2449,7 +2545,6 @@ function renderPartB() {
             </div>
           </div>
         ` : ''}
-      </div>
       ${(eff.ds?.abilities||[]).map(ab=>`<details open class="bg-slate-900/90 border border-slate-800 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-white">${escapeHtml(ab.ko)}</summary><p class="text-[11px] text-slate-300 mt-1">${highlightKeywords(ab.desc)}</p>${ab.enDesc?`<p class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(ab.enDesc)}</p>`:''}</details>`).join("")}
       ${unit.enhancement ? (() => {
         const eo = getEnhancementObj(unit.factionKey, detKey, unit.enhancement);
@@ -4230,8 +4325,42 @@ function toggleActivatedAbility(uid,abId) {
   u.activatedState[abId]=!u.activatedState[abId];
   u.activatedPhaseKey = u.activatedPhaseKey || {};
   const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
-  if (u.activatedState[abId]) u.activatedPhaseKey[abId] = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
-  else delete u.activatedPhaseKey[abId];
+  if (u.activatedState[abId]) {
+    u.activatedPhaseKey[abId] = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
+    const ds = FACTIONS[u.factionKey]?.datasheets[u.dsKey];
+    const ab = (ds?.activatedAbilities || []).find(a => a.id === abId);
+    if (ab?.choices && !u.activatedChoices?.[abId]) {
+      u.activatedChoices = u.activatedChoices || {};
+      u.activatedChoices[abId] = ab.choices[0].id;
+    }
+  } else {
+    delete u.activatedPhaseKey[abId];
+  }
+  saveState(); renderPartB();
+}
+function selectActivatedChoice(uid, abId, choiceId) {
+  const u = findUnit(uid); if (!u) return;
+  u.activatedChoices = u.activatedChoices || {};
+  u.activatedChoices[abId] = choiceId;
+  u.activatedState[abId] = true;
+  u.activatedPhaseKey = u.activatedPhaseKey || {};
+  const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+  u.activatedPhaseKey[abId] = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
+  saveState(); renderPartB();
+}
+function setActivatedAbilityTarget(uid, abId, targetUid) {
+  const u = findUnit(uid); if (!u) return;
+  u.activatedTargets = u.activatedTargets || {};
+  if (targetUid) {
+    u.activatedTargets[abId] = targetUid;
+    u.activatedState[abId] = true;
+    u.activatedPhaseKey = u.activatedPhaseKey || {};
+    const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+    u.activatedPhaseKey[abId] = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
+  } else {
+    delete u.activatedTargets[abId];
+    u.activatedState[abId] = false;
+  }
   saveState(); renderPartB();
 }
 function claimWarlordCP(team) {

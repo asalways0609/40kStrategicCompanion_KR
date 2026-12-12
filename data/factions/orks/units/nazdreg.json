@@ -4,14 +4,15 @@
     "slug": "nazdreg",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Nazdreg",
   "en": "Nazdreg",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 165,
+  "base": "60mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 7,
@@ -25,18 +26,54 @@
     "보병",
     "캐릭터",
     "에픽 히어로",
-    "MEGAARMOUR",
-    "워보스",
-    "오크"
+    "메가 아머",
+    "WARBOSS"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "MEGA ARMOUR",
+    "WARBOSS"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
       "desc": "딥 스트라이크 (Deep Strike), 지휘관 (Leader)",
       "enDesc": "Deep Strike, Leader"
+    },
+    {
+      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+    },
+    {
+      "ko": "Nazdreg’s Know-wotz",
+      "desc": "This unit has 딥 스트라이크 (Deep Strike) . 이 유닛의 원거리 공격은 다음을 얻습니다: [Ignores Cover] .",
+      "enDesc": "This unit has Deep Strike . This unit’s ranged attacks have [Ignores Cover] ."
+    },
+    {
+      "ko": "Supreme Kunnin’ (Once per phase, per army)",
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D6\" 일반 이동(또는 열광(riled up) 상태면 최대 5\" 일반 이동)을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\"."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_intimidating_motivation_once",
+      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+    },
+    {
+      "id": "ab_supreme_kunnin_once_per_phas",
+      "ko": "Supreme Kunnin’ (Once per phase, per army)",
+      "resetType": "round",
+      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\".",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\"."
+    }
+  ],
   "weapons": [
     {
       "name": "Kustom Blasta X - Gatler",
@@ -44,11 +81,11 @@
       "range": "24\"",
       "A": "6",
       "skill": "4+",
-      "S": "9",
+      "S": 9,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "HAZARDOUS"
+        "Hazardous"
       ]
     },
     {
@@ -57,12 +94,12 @@
       "range": "18\"",
       "A": "4",
       "skill": "4+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 2"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 2"
       ]
     },
     {
@@ -71,12 +108,12 @@
       "range": "12\"",
       "A": "3",
       "skill": "-",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "BLAST 1",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
@@ -85,12 +122,12 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "CLEAVE 1",
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -99,14 +136,13 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "12",
+      "S": 12,
       "AP": "-2",
       "D": "3",
       "abilities": [
         "CLEAVE 1",
-        "TWIN-LINKED"
+        "Twin-linked"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

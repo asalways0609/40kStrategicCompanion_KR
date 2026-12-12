@@ -4,14 +4,15 @@
     "slug": "ghazghkull-thraka",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Ghazghkull Thraka",
   "en": "Ghazghkull Thraka",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 290,
+  "base": "80mm",
   "defaultModels": 1,
-  "isVehicleOrMonster": true,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 10,
@@ -22,80 +23,102 @@
     "OC": 4
   },
   "keywords": [
-    "비클",
     "보병",
     "캐릭터",
-    "EPICHERO",
+    "에픽 히어로",
     "폭발물",
-    "워보스",
-    "오크"
+    "WARBOSS"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "WARBOSS"
   ],
   "abilities": [
     {
-      "ko": "위대한 와아아아!의 예언자 (오라)",
-      "desc": "이 유닛 6\" 이내의 아군 ORKS 유닛은 백병전 공격 시 명중 굴림 +1 및 상처 굴림 +1을 얻습니다.",
-      "enDesc": "While a friendly ORKS unit is within 6\" of this unit, that unit's melee attacks have: = +1 to hit rolls | = +] to wound rolls"
+      "ko": "Da Grand Warlord's Ladz",
+      "desc": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has 단독 작전병 (Lone Operative) .",
+      "enDesc": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has Lone Operative ."
+    },
+    {
+      "ko": "Makari, Hoist Dat Banner! (Once per battle, per army)",
+      "desc": "아군 이동 페이즈에, , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",
+      "enDesc": "In your Movement phase , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used."
+    },
+    {
+      "ko": "Prophet of da Great Waaagh! (Aura)",
+      "desc": "While a friendly ORKS unit is within 6\" of this unit, that unit’s melee attacks have: 명중 굴림 +1 . 상처 굴림 +1 .",
+      "enDesc": "While a friendly ORKS unit is within 6\" of this unit, that unit’s melee attacks have: +1 to hit rolls . +1 to wound rolls ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_makari_hoist_dat_banner_once",
+      "ko": "Makari, Hoist Dat Banner! (Once per battle, per army)",
+      "resetType": "battle",
+      "desc": "아군 이동 페이즈에, , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",
+      "enDesc": "In your Movement phase , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used."
+    }
+  ],
   "weapons": [
     {
-      "name": "Mork's Roar - Aimed",
-      "enName": "Mork's Roar - Aimed",
+      "name": "Mork’s Roar - Aimed",
+      "enName": "Mork’s Roar - Aimed",
       "range": "36\"",
       "A": "12",
       "skill": "5+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "LETHAL HITS: non-MONSTER/VEHICLE",
-        "RAPID FIRE 4"
+        "LETHAL HITS: non- MONSTER/VEHICLE",
+        "Rapid Fire 4"
       ]
     },
     {
-      "name": "Mork's Roar - Point Blank",
-      "enName": "Mork's Roar - Point Blank",
+      "name": "Mork’s Roar - Point Blank",
+      "enName": "Mork’s Roar - Point Blank",
       "range": "9\"",
       "A": "2D6+2",
       "skill": "-",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "TORRENT"
+        "Torrent"
       ]
     },
     {
-      "name": "Adamantine 'Eadbutt",
-      "enName": "Adamantine 'Eadbutt",
+      "name": "Adamantine ’Eadbutt",
+      "enName": "Adamantine ’Eadbutt",
       "range": "Melee",
       "A": "1",
       "skill": "2+",
-      "S": "14",
+      "S": 14,
       "AP": "-2",
       "D": "D3+3",
       "abilities": [
-        "DEVASTATING WOUNDS",
-        "EXTRA ATTACKS",
-        "PRECISION"
+        "Devastating Wounds",
+        "Extra Attacks",
+        "Precision"
       ]
     },
     {
-      "name": "Gork's Klaw",
-      "enName": "Gork's Klaw",
+      "name": "Gork’s Klaw",
+      "enName": "Gork’s Klaw",
       "range": "Melee",
       "A": "7",
       "skill": "2+",
-      "S": "14",
+      "S": 14,
       "AP": "-3",
       "D": "4",
       "abilities": [
         "CLEAVE 2",
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

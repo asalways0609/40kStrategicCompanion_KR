@@ -4,15 +4,15 @@
     "slug": "impulsor",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "임펄서",
   "en": "Impulsor",
   "pts": 70,
-  "base": "Hull",
+  "base": "100mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
-  "damageThreshold": 4,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 9,
@@ -23,54 +23,99 @@
     "OC": 2
   },
   "keywords": [
-    "기체",
-    "수송",
+    "차량",
     "전용 수송",
-    "제국"
+    "FRAME",
+    "제국",
+    "수송"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "DEDICATED TRANSPORT",
+    "FRAME",
+    "IMPERIUM",
+    "TRANSPORT"
   ],
   "abilities": [
     {
-      "ko": "갑판 사격 6 (Firing Deck 6)",
-      "desc": "탑승 모델 최대 6개의 원거리 무기 발사 가능.",
-      "enDesc": "Firing Deck 6."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 사격 갑판 7 (Firing Deck 7)",
+      "enDesc": "Deadly Demise D3, Firing Deck 7"
     },
     {
-      "ko": "강습 차량 (Assault Vehicle)",
-      "desc": "이 수송 차량이 전진/이동한 뒤에도 탑승 유닛이 하차할 수 있습니다.",
-      "enDesc": "Units can disembark after this Transport has Advanced/Moved."
+      "ko": "Rapid Disembarkation",
+      "desc": "아군 이동 페이즈에, , when this unit ends an advance move , units embarked within this unit can make a shock disembark move .",
+      "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move ."
     },
     {
-      "ko": "치명적 최후 D3",
-      "desc": "파괴 시 D6=6이면 6\" 내 D3 치명상.",
-      "enDesc": "Deadly Demise D3."
+      "ko": "Orbital Comms Array",
+      "desc": "이 유닛은 정찰(Scouts) 6\" 능력을 가집니다.",
+      "enDesc": "This unit has Scouts 6\" ."
+    },
+    {
+      "ko": "Shield Dome",
+      "desc": "이 유닛은 5+ 무적 세이브(InSv)를 가집니다.",
+      "enDesc": "This unit has 5+ InSv ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_rapid_disembarkation",
+      "ko": "Rapid Disembarkation",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit ends an advance move , units embarked within this unit can make a shock disembark move .",
+      "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move ."
+    }
+  ],
   "weapons": [
     {
-      "name": "벨리카투스 미사일 어레이",
-      "enName": "Bellicatus Missile Array",
+      "name": "Bellicatus Missile Array - Frag",
+      "enName": "Bellicatus Missile Array - Frag",
       "range": "48\"",
-      "A": "D6",
+      "A": "4",
       "skill": "3+",
       "S": 4,
-      "AP": "0",
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "폭발"
+        "BLAST 1"
       ]
+    },
+    {
+      "name": "Bellicatus Missile Array - Icarus",
+      "enName": "Bellicatus Missile Array - Icarus",
+      "range": "48\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Anti-Fly 2+"
+      ]
+    },
+    {
+      "name": "Bellicatus Missile Array - Krak",
+      "enName": "Bellicatus Missile Array - Krak",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": []
     },
     {
       "name": "프래그스톰 유탄 발사기",
       "enName": "Fragstorm Grenade Launchers",
       "range": "18\"",
-      "A": "D6",
+      "A": "6",
       "skill": "3+",
       "S": 4,
-      "AP": "0",
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "폭발"
+        "BLAST 2"
       ]
     },
     {
@@ -80,10 +125,36 @@
       "A": "3",
       "skill": "3+",
       "S": 4,
-      "AP": "0",
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "속사 3"
+        "Rapid Fire 3"
+      ]
+    },
+    {
+      "name": "Ironhail Skytalon Array",
+      "enName": "Ironhail Skytalon Array",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 6"
+      ]
+    },
+    {
+      "name": "Storm Bolters",
+      "enName": "Storm Bolters",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 4"
       ]
     },
     {

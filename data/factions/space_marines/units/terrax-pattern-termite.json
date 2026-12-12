@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "id": "Terrax-pattern Termite",
+    "slug": "terrax-pattern-termite",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Terrax-pattern Termite",
+  "en": "Terrax-pattern Termite",
+  "pts": 200,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 5,
+  "stats": {
+    "M": "8\"",
+    "T": 10,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 14,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "차량",
+    "수송",
+    "전용 수송",
+    "FRAME",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "TRANSPORT",
+    "DEDICATED TRANSPORT",
+    "FRAME",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 5 (Damaged 5), 치명적 최후 D3 (Deadly Demise D3), 딥 스트라이크 (Deep Strike)",
+      "enDesc": "Damaged 5, Deadly Demise D3, Deep Strike"
+    },
+    {
+      "ko": "Termite Assault",
+      "desc": "This unit must start the battle in 전략 예비대 (Strategic Reserves) . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units.",
+      "enDesc": "This unit must start the battle in strategic reserves . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Combi-weapon - Damnatus",
+      "enName": "Combi-weapon - Damnatus",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Infernus",
+      "enName": "Combi-weapon - Infernus",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Purgatus",
+      "enName": "Combi-weapon - Purgatus",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Heavy Flamer",
+      "enName": "Heavy Flamer",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 2",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Terrax Melta Cutter",
+      "enName": "Terrax Melta Cutter",
+      "range": "12\"",
+      "A": "5",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Twin Volkite Charger",
+      "enName": "Twin Volkite Charger",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "2",
+      "abilities": [
+        "Twin-linked",
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Termite Drill",
+      "enName": "Termite Drill",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 14,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": []
+    }
+  ]
+}

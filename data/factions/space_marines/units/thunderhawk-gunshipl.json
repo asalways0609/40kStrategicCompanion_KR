@@ -1,0 +1,150 @@
+{
+  "_meta": {
+    "id": "Thunderhawk GunshipL",
+    "slug": "thunderhawk-gunshipl",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Thunderhawk GunshipL",
+  "en": "Thunderhawk GunshipL",
+  "pts": 100,
+  "base": "Unique",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 10,
+  "stats": {
+    "M": "14\"",
+    "T": 12,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 30,
+    "Ld": "6+",
+    "OC": 0
+  },
+  "keywords": [
+    "차량",
+    "비행",
+    "타이타닉",
+    "제국",
+    "TRANSPORT , RAVENWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FLY",
+    "TITANIC",
+    "IMPERIUM",
+    "TRANSPORT , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D6+2 (Deadly Demise D6+2), 손상 10 (Damaged 10), Hover",
+      "enDesc": "Deadly Demise D6+2, Damaged 10, Hover"
+    },
+    {
+      "ko": "Aerial Assault",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has 딥 스트라이크 (Deep Strike) .",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has Deep Strike ."
+    },
+    {
+      "ko": "Thunderhawk Cluster Bombs",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound .",
+      "enDesc": "In your Movement phase , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_aerial_assault",
+      "ko": "Aerial Assault",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has 딥 스트라이크 (Deep Strike) .",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has Deep Strike ."
+    },
+    {
+      "id": "ab_thunderhawk_cluster_bombs",
+      "ko": "Thunderhawk Cluster Bombs",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound .",
+      "enDesc": "In your Movement phase , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Lascannon",
+      "enName": "Lascannon",
+      "range": "48\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-3",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Hellstrike Missile Battery",
+      "enName": "Hellstrike Missile Battery",
+      "range": "72\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Anti-Fly 4+"
+      ]
+    },
+    {
+      "name": "Thunderhawk Heavy Cannon",
+      "enName": "Thunderhawk Heavy Cannon",
+      "range": "48\"",
+      "A": "10",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Turbo-laser Destructor",
+      "enName": "Turbo-laser Destructor",
+      "range": "96\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 20,
+      "AP": "-4",
+      "D": "D6+6",
+      "abilities": [
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Twin Heavy Bolter",
+      "enName": "Twin Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Twin-linked",
+        "Sustained Hits 1"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "6",
+      "skill": "4+",
+      "S": 8,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

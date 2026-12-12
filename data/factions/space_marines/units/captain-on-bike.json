@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Captain on Bike",
+    "id": "Captain On Bike",
     "slug": "captain-on-bike",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain on Bike",
-  "en": "Captain on Bike",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Captain On Bike",
+  "en": "Captain On Bike",
+  "pts": 110,
+  "base": "90 x 52mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 6,
@@ -22,10 +23,45 @@
     "OC": 2
   },
   "keywords": [
-    "제국"
+    "기승",
+    "CAPTAIN",
+    "캐릭터",
+    "폭발물",
+    "IMPERIUM , RAVENWING"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "MOUNTED",
+    "CAPTAIN",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Strategic Acumen",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "ko": "Into the Fray",
+      "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: [cleave 1] .",
+      "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have [cleave 1] ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_strategic_acumen",
+      "ko": "Strategic Acumen",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    }
+  ],
   "weapons": [
     {
       "name": "Heavy Bolt Pistol",
@@ -33,7 +69,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -46,7 +82,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "1",
       "abilities": [
@@ -59,12 +95,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "8",
+      "S": 8,
       "AP": "-3",
       "D": "2",
       "abilities": [
         "CLOSE-QUARTERS",
-        "HAZARDOUS"
+        "Hazardous"
       ]
     },
     {
@@ -73,13 +109,13 @@
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
+        "Twin-linked",
         "ASSAULT",
-        "RAPID FIRE 2",
-        "TWIN-LINKED"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -88,7 +124,7 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -99,13 +135,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "3+",
-      "S": "8",
+      "S": 8,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

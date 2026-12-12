@@ -4,7 +4,7 @@
     "slug": "victrix-honour-guard",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Victrix Honour Guard",
   "en": "Victrix Honour Guard",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,10 +23,45 @@
     "OC": 2
   },
   "keywords": [
-    "제국"
+    "KEYWORDS – ALL MODELS: INFANTRY",
+    "제국",
+    "TACTICUS CHAPTER ANCIENT: ANCIENT",
+    "EPIC HERO CHAPTER CHAMPION: CHAMPION",
+    "에픽 히어로"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "KEYWORDS – ALL MODELS: INFANTRY",
+    "IMPERIUM",
+    "TACTICUS Chapter Ancient: ANCIENT",
+    "EPIC HERO Chapter Champion: CHAMPION",
+    "EPIC HERO"
+  ],
+  "abilities": [
+    {
+      "ko": "Glory of Ultramar",
+      "desc": "상대 사격 페이즈에 적 사격으로 이 유닛의 모델이 파괴되면 최대 D6\" 돌진(Surge) 이동을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Shooting phase , when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6\"."
+    },
+    {
+      "ko": "Honour Guard of Macragge",
+      "desc": "이 유닛을 목표로 한 공격의 상처 굴림에 -1 페널티가 적용됩니다.",
+      "enDesc": "Attacks that target this unit have -1 to wound rolls ."
+    },
+    {
+      "ko": "Banner of Macragge",
+      "desc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (전투당 1회(아미당)) 이 유닛이 백병전 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A and S .",
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (Once per battle, per army) When this unit is selected to fight , you can use this ability. If you do, this unit’s melee attacks have +1 A and S ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_banner_of_macragge",
+      "ko": "Banner of Macragge",
+      "resetType": "battle",
+      "desc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (전투당 1회(아미당)) 이 유닛이 백병전 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A and S .",
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (Once per battle, per army) When this unit is selected to fight , you can use this ability. If you do, this unit’s melee attacks have +1 A and S ."
+    }
+  ],
   "weapons": [
     {
       "name": "Master-crafted Bolt Carbine",
@@ -33,12 +69,12 @@
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "ASSAULT",
-        "RAPID FIRE 1"
+        "Rapid Fire 1",
+        "ASSAULT"
       ]
     },
     {
@@ -47,12 +83,12 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "PRECISION",
-        "TWIN-LINKED"
+        "Twin-linked",
+        "Precision"
       ]
     },
     {
@@ -61,11 +97,10 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

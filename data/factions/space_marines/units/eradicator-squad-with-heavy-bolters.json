@@ -4,7 +4,7 @@
     "slug": "eradicator-squad-with-heavy-bolters",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Eradicator Squad with Heavy Bolters",
   "en": "Eradicator Squad with Heavy Bolters",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -22,10 +23,33 @@
     "OC": 1
   },
   "keywords": [
+    "보병",
+    "폭발물",
+    "그라비스",
     "제국"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "GRAVIS",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "Overlapping Destruction",
+      "desc": "아군 사격 페이즈에, , you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1] .",
+      "enDesc": "In your Shooting phase , you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1] ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_overlapping_destruction",
+      "ko": "Overlapping Destruction",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에, , you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1] .",
+      "enDesc": "In your Shooting phase , you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1] ."
+    }
+  ],
   "weapons": [
     {
       "name": "Bolt Pistol",
@@ -33,7 +57,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -46,13 +70,13 @@
       "range": "36\"",
       "A": "3",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "HEAVY",
-        "RAPID FIRE 2",
-        "SUSTAINED HITS 1"
+        "Sustained Hits 1",
+        "Rapid Fire 2",
+        "Heavy"
       ]
     },
     {
@@ -61,11 +85,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

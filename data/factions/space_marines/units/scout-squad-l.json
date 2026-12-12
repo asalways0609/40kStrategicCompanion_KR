@@ -1,0 +1,176 @@
+{
+  "_meta": {
+    "id": "Scout Squad L",
+    "slug": "scout-squad-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Scout Squad L",
+  "en": "Scout Squad L",
+  "pts": 65,
+  "base": "32mm",
+  "defaultModels": 5,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "6\"",
+    "T": 4,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 2,
+    "Ld": "6+",
+    "OC": 1
+  },
+  "keywords": [
+    "보병",
+    "폭발물",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "SMOKE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "침투병 (Infiltrators), 정찰병 6\" (Scouts 6\")",
+      "enDesc": "Infiltrators, Scouts 6\""
+    },
+    {
+      "ko": "Flexible Asset",
+      "desc": "이 유닛이 전진(Advance) 또는 후퇴(Fall Back) 이동을 해도 행동(Action)을 시작할 수 있습니다.",
+      "enDesc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_flexible_asset",
+      "ko": "Flexible Asset",
+      "resetType": "round",
+      "desc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action .",
+      "enDesc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action ."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Boltgun",
+      "enName": "Boltgun",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Heavy Bolter",
+      "enName": "Heavy Bolter",
+      "range": "36\"",
+      "A": "3",
+      "skill": "4+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Rapid Fire 2",
+        "Sustained Hits 1",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Missile Launcher - Frag",
+      "enName": "Missile Launcher - Frag",
+      "range": "48\"",
+      "A": "4",
+      "skill": "4+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Missile Launcher - Krak",
+      "enName": "Missile Launcher - Krak",
+      "range": "48\"",
+      "A": "1",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "D3+3",
+      "abilities": []
+    },
+    {
+      "name": "Shotgun",
+      "enName": "Shotgun",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Sniper Rifle",
+      "enName": "Sniper Rifle",
+      "range": "36\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "Heavy",
+        "Precision"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Combat Knife",
+      "enName": "Combat Knife",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

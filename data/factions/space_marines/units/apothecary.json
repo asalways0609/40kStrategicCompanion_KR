@@ -4,14 +4,15 @@
     "slug": "apothecary",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Apothecary",
   "en": "Apothecary",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 45,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,13 +23,27 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "캐릭터",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
       "ko": "나르테시움 (Narthecium)",
       "desc": "아군 지휘 페이즈에 이 유닛은 체력을 D3+1 회복합니다.",
-      "enDesc": "in your Command phase, this unit heals D3+1 wounds ee"
+      "enDesc": "In your Command phase , this unit heals D3+1 wounds."
     }
   ],
   "activatedAbilities": [
@@ -47,7 +62,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
@@ -60,11 +75,11 @@
       "range": "Melee",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-4",
       "D": "2",
       "abilities": [
-        "EXTRA ATTACKS"
+        "Extra Attacks"
       ]
     },
     {
@@ -73,11 +88,10 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

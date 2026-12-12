@@ -1,0 +1,309 @@
+{
+  "_meta": {
+    "id": "Scout Bike Squad",
+    "slug": "scout-bike-squad",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Scout Bike Squad",
+  "en": "Scout Bike Squad",
+  "pts": 75,
+  "base": "32mm",
+  "defaultModels": 3,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 5,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 3,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "기승",
+    "폭발물",
+    "제국",
+    "SMOKE , RAVENWING"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "SMOKE , RAVENWING"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "정찰병 9\" (Scouts 9\")",
+      "enDesc": "Scouts 9\""
+    },
+    {
+      "ko": "Outflank",
+      "desc": "이 유닛이 진입(Ingress) 이동을 할 때 상대 배치 구역 내에도 배치할 수 있습니다.",
+      "enDesc": "When this unit makes an ingress move , it can be set up within your opponent’s deployment zone."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Boltgun",
+      "enName": "Boltgun",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Damnatus",
+      "enName": "Combi-weapon - Damnatus",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Infernus",
+      "enName": "Combi-weapon - Infernus",
+      "range": "12\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "BLAST 1",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Combi-weapon - Purgatus",
+      "enName": "Combi-weapon - Purgatus",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Grav-pistol",
+      "enName": "Grav-pistol",
+      "range": "12\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 2,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Anti-Vehicle 2+",
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Grenade Launcher - Frag",
+      "enName": "Grenade Launcher - Frag",
+      "range": "24\"",
+      "A": "4",
+      "skill": "4+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Grenade Launcher - Krak",
+      "enName": "Grenade Launcher - Krak",
+      "range": "24\"",
+      "A": "1",
+      "skill": "4+",
+      "S": 10,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Hand Flamer",
+      "enName": "Hand Flamer",
+      "range": "9\"",
+      "A": "3",
+      "skill": "-",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Torrent"
+      ]
+    },
+    {
+      "name": "Inferno Pistol",
+      "enName": "Inferno Pistol",
+      "range": "9\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "D3+2",
+      "abilities": [
+        "CLOSE-QUARTERS",
+        "Melta 2"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Standard",
+      "enName": "Plasma Pistol - Standard",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 7,
+      "AP": "-2",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Plasma Pistol - Supercharge",
+      "enName": "Plasma Pistol - Supercharge",
+      "range": "12\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "Hazardous",
+        "CLOSE-QUARTERS"
+      ]
+    },
+    {
+      "name": "Shotgun",
+      "enName": "Shotgun",
+      "range": "18\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Storm Bolter",
+      "enName": "Storm Bolter",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "Twin Boltgun",
+      "enName": "Twin Boltgun",
+      "range": "24\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 1",
+        "Twin-linked"
+      ]
+    },
+    {
+      "name": "Combat Knife",
+      "enName": "Combat Knife",
+      "range": "Melee",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Power Fist",
+      "enName": "Power Fist",
+      "range": "Melee",
+      "A": "2",
+      "skill": "3+",
+      "S": 8,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Power Weapon",
+      "enName": "Power Weapon",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-2",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Thunder Hammer",
+      "enName": "Thunder Hammer",
+      "range": "Melee",
+      "A": "3",
+      "skill": "4+",
+      "S": 8,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Devastating Wounds"
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "enName": "Chainsword",
+      "range": "Melee",
+      "A": "4",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

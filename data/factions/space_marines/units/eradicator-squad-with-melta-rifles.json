@@ -4,7 +4,7 @@
     "slug": "eradicator-squad-with-melta-rifles",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Eradicator Squad with Melta Rifles",
   "en": "Eradicator Squad with Melta Rifles",
@@ -12,6 +12,7 @@
   "base": "32mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
     "T": 6,
@@ -27,11 +28,17 @@
     "그라비스",
     "제국"
   ],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "GRAVIS",
+    "IMPERIUM"
+  ],
   "abilities": [
     {
       "ko": "완전 섬멸 (Total Obliteration)",
       "desc": "이 유닛의 원거리 공격은 피해량(D) 굴림을 리롤할 수 있습니다.",
-      "enDesc": "This unit's ranged attacks can re-roll 3+2 damage rolls )3+2 ae"
+      "enDesc": "This unit’s ranged attacks can re-roll damage rolls ."
     }
   ],
   "activatedAbilities": [],
@@ -42,7 +49,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -55,11 +62,11 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "MELTA 2"
+        "Melta 2"
       ]
     },
     {
@@ -68,12 +75,11 @@
       "range": "18\"",
       "A": "1",
       "skill": "2+",
-      "S": "12",
+      "S": 12,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "HUNTER: MONSTER/VEHICLE",
-        "MELTA 2"
+        "Melta 2"
       ]
     },
     {
@@ -82,11 +88,11 @@
       "range": "18\"",
       "A": "2",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "MELTA 3"
+        "Melta 3"
       ]
     },
     {
@@ -95,12 +101,11 @@
       "range": "18\"",
       "A": "2",
       "skill": "2+",
-      "S": "12",
+      "S": 12,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "HUNTER: MONSTER/VEHICLE",
-        "MELTA 3"
+        "Melta 3"
       ]
     },
     {
@@ -109,11 +114,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Big Mek with Shokk Attack Gun",
+    "id": "Big Mek With Shokk Attack Gun",
     "slug": "big-mek-with-shokk-attack-gun",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big Mek with Shokk Attack Gun",
-  "en": "Big Mek with Shokk Attack Gun",
+  "ko": "Big Mek With Shokk Attack Gun",
+  "en": "Big Mek With Shokk Attack Gun",
   "pts": 100,
-  "base": "32mm",
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -23,10 +24,15 @@
   },
   "keywords": [
     "보병",
-    "BIGMEK",
+    "BIG MEK",
     "캐릭터",
-    "폭발물",
-    "오크"
+    "폭발물"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "BIG MEK",
+    "CHARACTER",
+    "EXPLOSIVES"
   ],
   "abilities": [
     {
@@ -35,14 +41,14 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "더 많은 다카! (More Dakka)",
-      "desc": "이 유닛의 원거리 공격은 [엄폐 무시]를 얻으며, 흥분 상태(Riled up)라면 [지속 명중 1]도 추가로 얻습니다.",
-      "enDesc": "This unit's ranged attacks have: * [IGNORES COVER]. * If this unit is riled up, [SUSTAINED HITS 1]"
+      "ko": "More Dakka",
+      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
+      "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
     },
     {
-      "ko": "지원 쇼카 (Support Shokka)",
-      "desc": "이 모델이 아군 ORKS INFANTRY 유닛(BIG MEK WITH SHOKK ATTACK GUN 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
-      "enDesc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative."
+      "ko": "Support Shokka",
+      "desc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has 단독 작전병 (Lone Operative) .",
+      "enDesc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative ."
     }
   ],
   "activatedAbilities": [],
@@ -53,25 +59,24 @@
       "range": "60\"",
       "A": "D3+3",
       "skill": "5+",
-      "S": "12",
+      "S": 12,
       "AP": "-4",
       "D": "D6+1",
       "abilities": [
         "BLAST 1",
-        "HEAVY"
+        "Heavy"
       ]
     },
     {
-      "name": "Big Mek's Toolz",
-      "enName": "Big Mek's Toolz",
+      "name": "Big Mek’s Toolz",
+      "enName": "Big Mek’s Toolz",
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

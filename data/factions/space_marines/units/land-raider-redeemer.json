@@ -4,14 +4,15 @@
     "slug": "land-raider-redeemer",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Land Raider Redeemer",
   "en": "Land Raider Redeemer",
   "pts": 100,
-  "base": "32mm",
+  "base": "Use model",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 6,
   "stats": {
     "M": "12\"",
     "T": 12,
@@ -22,17 +23,47 @@
     "OC": 5
   },
   "keywords": [
-    "비클",
-    "제국"
+    "차량",
+    "폭발물",
+    "FRAME",
+    "제국",
+    "연막",
+    "TRANSPORT , DEATHWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "EXPLOSIVES",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "TRANSPORT , DEATHWING"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
+      "enDesc": "Damaged 6, Deadly Demise D6"
+    },
+    {
+      "ko": "Assault Ramp",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
+    },
+    {
       "ko": "기계령의 진노 (Wrath of the Machine Spirit)",
       "desc": "12\" 이내의 유닛을 대상으로 하는 이 유닛의 원거리 공격은 [치명적 상처: 비-MONSTER/VEHICLE]을 얻습니다.",
-      "enDesc": "This unit's ranged a, attacks that target a unit within 12\" of this unit have [DEVASTATING WOUNDS: non-MONSTER/VEHICLE] Al"
+      "enDesc": "This unit’s ranged attacks that target a unit within 12\" of this unit have [Devastating Wounds: non- Monster/vehicle] ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_assault_ramp",
+      "ko": "Assault Ramp",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
+    }
+  ],
   "weapons": [
     {
       "name": "Flamestorm Cannon",
@@ -40,12 +71,12 @@
       "range": "12\"",
       "A": "4",
       "skill": "-",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "BLAST 2",
-        "TORRENT"
+        "Torrent",
+        "BLAST 2"
       ]
     },
     {
@@ -54,7 +85,7 @@
       "range": "48\"",
       "A": "1",
       "skill": "2+",
-      "S": "14",
+      "S": 14,
       "AP": "-3",
       "D": "D3+3",
       "abilities": [
@@ -67,11 +98,11 @@
       "range": "18\"",
       "A": "2",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-3",
       "D": "D3+2",
       "abilities": [
-        "MELTA 3"
+        "Melta 3"
       ]
     },
     {
@@ -80,11 +111,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -93,12 +124,12 @@
       "range": "24\"",
       "A": "6",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-2",
       "D": "1",
       "abilities": [
-        "SUSTAINED HITS 1",
-        "TWIN-LINKED"
+        "Sustained Hits 1",
+        "Twin-linked"
       ]
     },
     {
@@ -107,11 +138,10 @@
       "range": "Melee",
       "A": "6",
       "skill": "4+",
-      "S": "8",
+      "S": 8,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 6
+  ]
 }

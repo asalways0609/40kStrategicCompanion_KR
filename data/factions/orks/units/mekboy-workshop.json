@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "id": "Mekboy Workshop",
+    "slug": "mekboy-workshop",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Mekboy Workshop",
+  "en": "Mekboy Workshop",
+  "pts": 80,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "-",
+    "T": 9,
+    "Sv": "4+",
+    "InSv": "-",
+    "W": 10,
+    "Ld": "7+",
+    "OC": 0
+  },
+  "keywords": [
+    "요새",
+    "FRAME",
+    "차량"
+  ],
+  "enKeywords": [
+    "FORTIFICATION",
+    "FRAME",
+    "VEHICLE"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "Workshop",
+      "desc": "배치 시 모든 파츠가 서로 1\" 이내의 단일 그룹으로 배치되어야 합니다. 이동 페이즈 종료 시 6\" 이내의 아군 ORKS VEHICLE은 각각 D3 상처를 회복합니다(유닛당 턴 1회).",
+      "enDesc": "When this unit is set up, all parts of it must be set up in a single group, in which each part is within 1\" of another part. At the end of the Movement phase , each friendly ORKS VEHICLE within 6\" of this unit heals D3 wounds. Each friendly ORKS VEHICLE unit can only be affected by this ability once per turn."
+    },
+    {
+      "ko": "Fortification",
+      "desc": "적 유닛이 FORTIFICATION 유닛과만 교전 중일 때: 원거리 공격의 표적이 될 수 있으며([CLOSE-QUARTERS] 제외 명중 -1), 전투 충격이 아니면 후퇴 시 위험(Hazard) 판정을 자동 통과합니다.",
+      "enDesc": "While an enemy unit is engaged with only FORTIFICATION units: That enemy unit can be selected as a target of ranged attacks. When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks). When that enemy unit is selected to make a fall-back move , if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked , hazard rolls made for that enemy unit are automatically passed."
+    },
+    {
+      "ko": "Ramshackle Cover",
+      "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
+      "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_workshop",
+      "ko": "Workshop",
+      "resetType": "round",
+      "desc": "When this unit is set up, all parts of it must be set up in a single group, in which each part is within 1\" of another part. At the end of the Movement phase , each friendly ORKS VEHICLE within 6\" of this unit heals D3 wounds. Each friendly ORKS VEHICLE unit can only be affected by this ability once per turn.",
+      "enDesc": "When this unit is set up, all parts of it must be set up in a single group, in which each part is within 1\" of another part. At the end of the Movement phase , each friendly ORKS VEHICLE within 6\" of this unit heals D3 wounds. Each friendly ORKS VEHICLE unit can only be affected by this ability once per turn."
+    }
+  ],
+  "weapons": []
+}

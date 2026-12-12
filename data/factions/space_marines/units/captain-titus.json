@@ -4,14 +4,15 @@
     "slug": "captain-titus",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Captain Titus",
   "en": "Captain Titus",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 115,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,18 +23,43 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
-      "ko": "의로운 분노 (Righteous Fury)",
-      "desc": "전투당 1회, 백병전 페이즈에 선언 시 이 유닛의 백병전 공격은 S +1을 얻고, 전투 후 D3 체력을 회복하거나 적 유닛 파괴 시 추가 효과를 얻습니다.",
-      "enDesc": "In the Fight phase you can use this ability. If you do, this unit's melee attacks have +1 Samm when this unit has fought: * This unit heals D3 wounds. = Or If this unit destroyed an enemy model this phase, this unt heals 203 wounds."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "고통을 잊는 자 5+ (Feel No Pain 5+), 지휘관 (Leader)",
+      "enDesc": "Feel No Pain 5+, Leader"
+    },
+    {
+      "ko": "Press the Attack",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다:: [Sustained Hits 1: non- Monster/vehicle] . Or: If the assault doctrine is active for this unit, [Sustained Hits 1] .",
+      "enDesc": "This unit’s melee attacks have: [Sustained Hits 1: non- Monster/vehicle] . Or: If the assault doctrine is active for this unit, [Sustained Hits 1] ."
+    },
+    {
+      "ko": "Righteous Fury (Once per battle, per army)",
+      "desc": "백병전 페이즈에, , you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 S , and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds.",
+      "enDesc": "In the Fight phase , you can use this ability. If you do, this unit’s melee attacks have +1 S , and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds."
     },
     {
       "ko": "울트라마의 명예 (Honour of Ultramar)",
       "desc": "백병전 페이즈에 이 모델이 파괴될 때 아직 싸우지 않았다면 D6을 굴려 2+이면 전장에 남아 싸운 뒤 제거됩니다.",
-      "enDesc": "In the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase roll one D6: * Ona 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
+      "enDesc": "In the fight phase , when this model is destroyed , if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
     }
   ],
   "activatedAbilities": [
@@ -52,7 +78,7 @@
       "range": "12\"",
       "A": "1",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -65,13 +91,13 @@
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
         "ASSAULT",
-        "HEAVY",
-        "RAPID FIRE 1"
+        "Rapid Fire 1",
+        "Heavy"
       ]
     },
     {
@@ -80,13 +106,12 @@
       "range": "Melee",
       "A": "8",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "ANTI-non-MONSTER/VEHICLE 2+"
+        "ANTI- non- MONSTER/VEHICLE 2+"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

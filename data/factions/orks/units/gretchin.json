@@ -4,29 +4,44 @@
     "slug": "gretchin",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "그레친",
   "en": "Gretchin",
-  "pts": 40,
+  "pts": 45,
   "base": "25mm",
-  "defaultModels": 11,
+  "defaultModels": 10,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 2,
-    "Sv": "7+",
+    "Sv": "6+",
     "InSv": "-",
     "W": 1,
     "Ld": "8+",
-    "OC": 2
+    "OC": 1
   },
   "keywords": [
     "보병",
-    "그로츠",
-    "오크"
+    "그롯"
   ],
-  "abilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "GROTS"
+  ],
+  "abilities": [
+    {
+      "ko": "Downtrodden",
+      "desc": "수송 정원 계산 시 그레친 모델 2기(올림)가 모델 1기 분량의 공간만 차지합니다.",
+      "enDesc": "For the purposes of transport capacity , each 2 Gretchin models (rounding up) take up the space of 1 model."
+    },
+    {
+      "ko": "Thievin’ Scavengers",
+      "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
+    }
+  ],
   "activatedAbilities": [
     {
       "id": "ab_thievin",
@@ -47,8 +62,19 @@
       "AP": "0",
       "D": "1",
       "abilities": [
-        "근접 사격"
+        "CLOSE-QUARTERS"
       ]
+    },
+    {
+      "name": "Scavenged Shivs",
+      "enName": "Scavenged Shivs",
+      "range": "Melee",
+      "A": "1",
+      "skill": "5+",
+      "S": 2,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
     }
   ]
 }

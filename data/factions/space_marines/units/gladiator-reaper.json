@@ -4,14 +4,15 @@
     "slug": "gladiator-reaper",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Gladiator Reaper",
   "en": "Gladiator Reaper",
   "pts": 100,
-  "base": "32mm",
+  "base": "100mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 4,
   "stats": {
     "M": "10\"",
     "T": 10,
@@ -22,14 +23,27 @@
     "OC": 3
   },
   "keywords": [
-    "비클",
-    "제국"
+    "차량",
+    "FRAME",
+    "제국",
+    "연막"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 D3 (Deadly Demise D3), 손상 4 (Damaged 4)",
+      "enDesc": "Deadly Demise D3, Damaged 4"
+    },
+    {
       "ko": "수확의 기록 (Reaping Tally)",
       "desc": "MONSTER/VEHICLE이 아닌 유닛을 대상으로 하는 이 유닛의 원거리 공격은 AP -1 추가 개선을 얻습니다.",
-      "enDesc": "This unit's ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 AP"
+      "enDesc": "This unit’s ranged attacks that target a unit (excluding MONSTER / VEHICLE units) have +1 AP ."
     }
   ],
   "activatedAbilities": [],
@@ -40,11 +54,11 @@
       "range": "24\"",
       "A": "12",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "RAPID FIRE 12"
+        "Rapid Fire 12"
       ]
     },
     {
@@ -53,13 +67,13 @@
       "range": "24\"",
       "A": "12",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "DEVASTATING WOUNDS: non-MONSTER/VEHICLE",
-        "SUSTAINED HITS 2: non-MONSTER/VEHICLE",
-        "TWIN-LINKED"
+        "SUSTAINED HITS 2: non- MONSTER/VEHICLE",
+        "Twin-linked",
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -68,11 +82,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "6",
+      "S": 6,
       "AP": "0",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 4
+  ]
 }

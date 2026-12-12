@@ -4,17 +4,18 @@
     "slug": "caanok-var",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "카녹 바르",
   "en": "Caanok Var",
   "pts": 100,
-  "base": "40mm",
+  "base": "50mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "5\"",
-    "T": 5,
+    "T": 6,
     "Sv": "2+",
     "InSv": "4+",
     "W": 6,
@@ -23,11 +24,19 @@
   },
   "keywords": [
     "보병",
+    "CAPTAIN",
     "캐릭터",
     "에픽 히어로",
-    "터미네이터",
     "제국",
-    "아이언 핸즈"
+    "터미네이터"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "IMPERIUM",
+    "TERMINATOR"
   ],
   "abilities": [
     {
@@ -38,12 +47,12 @@
     {
       "ko": "냉혹하고 계산적인 (Cold and Calculating)",
       "desc": "아군 사격 페이즈 또는 백병전 페이즈에 이 유닛이 공격 대상으로 선택될 때 다음 중 하나를 선택합니다: ① [치명적 명중: MONSTER/VEHICLE], ② [지속 명중 1: 비-MONSTER/VEHICLE], ③ 이 유닛에 전술 교리(Tactical Doctrine)가 활성화되어 있다면 ①과 ②를 모두 적용합니다.",
-      "enDesc": "In your Shooting phase or the Fight phase when this unit is selected to attack, you can select one of the following: [LETHAL HITS: MONSTER/VEHICLE]; or [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; or if the Tactical Doctrine is active for this unit, [LETHAL HITS: MONSTER/VEHICLE] and [SUSTAINED HITS 1: non-MONSTER/VEHICLE]."
+      "enDesc": "In your Shooting phase or the Fight phase , when this unit is selected to attack , you can select one of the following for this unit’s attacks to have: [Lethal Hits: Monster/Vehicle] . Or: [Sustained Hits 1: non- Monster/Vehicle] . Or: If the tactical doctrine is active for this unit, [Lethal Hits: Monster/Vehicle] and [Sustained Hits 1: non- Monster/Vehicle] ."
     },
     {
       "ko": "세레브렉스 로직 엔진 (Cerebrex Logic Engine)",
       "desc": "전투 대형 선언(Declare Battle Formations) 단계에서 아군 ADEPTUS ASTARTES INFANTRY 유닛 1개를 선택하면, 해당 유닛은 정찰병 6\"(Scouts 6\")를 얻습니다.",
-      "enDesc": "In the Declare Battle Formations step, you can select one friendly ADEPTUS ASTARTES INFANTRY unit. That unit has Scouts 6\"."
+      "enDesc": "In the Declare Battle Formations step, you can select one friendly ADEPTUS ASTARTES INFANTRY unit. That unit has Scouts 6\" ."
     }
   ],
   "activatedAbilities": [
@@ -51,8 +60,29 @@
       "id": "ab_cold_calculating",
       "ko": "냉혹하고 계산적인 (Cold and Calculating)",
       "resetType": "round",
-      "desc": "사격/백병전 선택 시 선언: [치명타: MONSTER/VEHICLE] 또는 [지속 명중 1: 비-MONSTER/VEHICLE] (전술 교리 활성 시 둘 다 적용).",
-      "enDesc": "Select [LETHAL HITS: MONSTER/VEHICLE] or [SUSTAINED HITS 1: non-MONSTER/VEHICLE] (or both with Tactical Doctrine)."
+      "phaseTrigger": "shooting",
+      "desc": "사격/백병전 선택 시 [치명적 명중: MONSTER/VEHICLE] 또는 [지속 명중 1: 비-MONSTER/VEHICLE] 선택 (전술 교리 활성 시 둘 다 적용).",
+      "enDesc": "Select [Lethal Hits: Monster/Vehicle] or [Sustained Hits 1: non-Monster/Vehicle] (or both if Tactical Doctrine is active).",
+      "choices": [
+        {
+          "id": "lethal",
+          "label": "치명타 (M/V)",
+          "weaponTag": "LETHAL HITS: MONSTER/VEHICLE"
+        },
+        {
+          "id": "sustained",
+          "label": "지속명중1 (비-M/V)",
+          "weaponTag": "SUSTAINED HITS 1: non-MONSTER/VEHICLE"
+        },
+        {
+          "id": "both",
+          "label": "전술교리: 둘 다",
+          "weaponTags": [
+            "LETHAL HITS: MONSTER/VEHICLE",
+            "SUSTAINED HITS 1: non-MONSTER/VEHICLE"
+          ]
+        }
+      ]
     }
   ],
   "weapons": [
@@ -62,11 +92,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": 4,
-      "AP": "0",
+      "S": 5,
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "속사 2"
+        "Rapid Fire 2"
       ]
     },
     {
@@ -76,8 +106,8 @@
       "A": "5",
       "skill": "2+",
       "S": 8,
-      "AP": "-2",
-      "D": "3",
+      "AP": "-3",
+      "D": "2",
       "abilities": [
         "CLEAVE 1"
       ]

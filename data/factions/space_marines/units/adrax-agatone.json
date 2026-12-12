@@ -4,14 +4,15 @@
     "slug": "adrax-agatone",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Adrax Agatone",
   "en": "Adrax Agatone",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 90,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,18 +23,38 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "에픽 히어로",
+    "폭발물",
+    "제국",
+    "택티쿠스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EPIC HERO",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
       "ko": "화염쇄도자의 군주 (Lord of the Pyroclasts)",
       "desc": "이 유닛과 교전 중인 적 유닛은 OC가 -1 감소합니다.",
-      "enDesc": "While an enemy unit is engaged with this unit, that enemy unit has -1 OC"
+      "enDesc": "While an enemy unit is engaged with this unit, that enemy unit has -1 OC ."
     },
     {
       "ko": "모루를 향하여 (Unto the Anvil)",
       "desc": "이 유닛의 백병전 공격은 상처 굴림 1을 리롤하며, 어썰트 교리(Assault Doctrine)가 활성화되어 있다면 모든 상처 굴림을 리롤합니다.",
-      "enDesc": "This unit's melee attacks can = Re-roll wound rolls of 1 * Or Ifthe assault doctrine is active for this unit, re-roll wound rolls."
+      "enDesc": "This unit’s melee attacks can: Re-roll wound rolls of 1. Or: If the assault doctrine is active for this unit, re-roll wound rolls ."
     }
   ],
   "activatedAbilities": [],
@@ -44,12 +65,12 @@
       "range": "12\"",
       "A": "D6+3",
       "skill": "-",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "CLOSE-QUARTERS",
-        "TORRENT"
+        "Torrent",
+        "CLOSE-QUARTERS"
       ]
     },
     {
@@ -58,13 +79,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "2+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "DEVASTATING WOUNDS"
+        "Devastating Wounds"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

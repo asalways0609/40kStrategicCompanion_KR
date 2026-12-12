@@ -4,14 +4,15 @@
     "slug": "deffkoptas",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Deffkoptas",
   "en": "Deffkoptas",
   "pts": 100,
-  "base": "32mm",
+  "base": "75 x 42mm",
   "defaultModels": 3,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 6,
@@ -22,11 +23,16 @@
     "OC": 2
   },
   "keywords": [
-    "기병",
+    "기승",
     "폭발물",
     "비행",
-    "스피드 프리크",
-    "오크"
+    "스피드 프리크"
+  ],
+  "enKeywords": [
+    "MOUNTED",
+    "EXPLOSIVES",
+    "FLY",
+    "SPEED FREEKS"
   ],
   "abilities": [
     {
@@ -37,12 +43,12 @@
     {
       "ko": "하늘에서의 죽음 (Deff from Above)",
       "desc": "아군 사격 페이즈에 이 유닛이 이번 턴 전장 투입(Ingress) 이동을 했다면 원거리 공격에 명중 굴림 +1을 얻습니다.",
-      "enDesc": "in your Shooting phase, if this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls."
+      "enDesc": "In your Shooting phase , if this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls ."
     },
     {
-      "ko": "공중 기동 (Aerial Manoeuvre)",
-      "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대(Strategic Reserves)로 올릴 수 있습니다.",
-      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+      "ko": "Aerial Manoover",
+      "desc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }
   ],
   "activatedAbilities": [
@@ -68,7 +74,7 @@
       "range": "24\"",
       "A": "2",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
@@ -81,11 +87,11 @@
       "range": "24\"",
       "A": "2",
       "skill": "5+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "LETHAL HITS"
+        "Lethal Hits"
       ]
     },
     {
@@ -94,12 +100,12 @@
       "range": "24\"",
       "A": "3",
       "skill": "5+",
-      "S": "9",
+      "S": 9,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "HAZARDOUS",
-        "LETHAL HITS"
+        "Hazardous",
+        "Lethal Hits"
       ]
     },
     {
@@ -108,12 +114,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -122,25 +128,24 @@
       "range": "Melee",
       "A": "3",
       "skill": "4+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": []
     },
     {
-      "name": "Spinnin' Blades",
-      "enName": "Spinnin' Blades",
+      "name": "Spinnin’ Blades",
+      "enName": "Spinnin’ Blades",
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
         "CLEAVE 1",
-        "HAZARDOUS"
+        "Hazardous"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

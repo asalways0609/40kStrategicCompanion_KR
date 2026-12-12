@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "id": "Drop Pod L",
+    "slug": "drop-pod-l",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Drop Pod L",
+  "en": "Drop Pod L",
+  "pts": 100,
+  "base": "32mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "-",
+    "T": 7,
+    "Sv": "3+",
+    "InSv": "-",
+    "W": 8,
+    "Ld": "6+",
+    "OC": "-"
+  },
+  "keywords": [
+    "차량",
+    "전용 수송",
+    "FRAME",
+    "제국",
+    "수송"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "DEDICATED TRANSPORT",
+    "FRAME",
+    "IMPERIUM",
+    "TRANSPORT"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1), 딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deadly Demise 1, Deep Strike"
+    },
+    {
+      "ko": "Drop Pod Assault",
+      "desc": "This unit must start the battle in 전략 예비대 (Strategic Reserves) . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units.",
+      "enDesc": "This unit must start the battle in strategic reserves . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units."
+    },
+    {
+      "ko": "Deployment Complete",
+      "desc": "이 유닛이 배치되고 탑승 유닛이 모두 하차한 뒤에는 더 이상 유닛이 탑승할 수 없습니다.",
+      "enDesc": "When this unit is set up and all units embarked within it have disembarked, units cannot embark within this unit."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": []
+}

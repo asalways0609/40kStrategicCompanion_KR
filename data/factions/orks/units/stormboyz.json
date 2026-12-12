@@ -4,14 +4,15 @@
     "slug": "stormboyz",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Stormboyz",
   "en": "Stormboyz",
-  "pts": 100,
+  "pts": 70,
   "base": "32mm",
   "defaultModels": 5,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "12\"",
     "T": 5,
@@ -22,10 +23,38 @@
     "OC": 1
   },
   "keywords": [
-    "오크"
+    "보병",
+    "폭발물",
+    "비행",
+    "점프 팩"
   ],
-  "abilities": [],
-  "activatedAbilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "EXPLOSIVES",
+    "FLY",
+    "JUMP PACK"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike)",
+      "enDesc": "Deep Strike"
+    },
+    {
+      "ko": "Rokkit Charge",
+      "desc": "이 유닛이 백병전 대상으로 선택될 때, , if this unit made a charge move this turn, you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다:: +1 A and S . [Hazardous] .",
+      "enDesc": "When this unit is selected to fight , if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: +1 A and S . [Hazardous] ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_rokkit_charge",
+      "ko": "Rokkit Charge",
+      "resetType": "round",
+      "desc": "이 유닛이 백병전 대상으로 선택될 때, , if this unit made a charge move this turn, you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다:: +1 A and S . [Hazardous] .",
+      "enDesc": "When this unit is selected to fight , if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: +1 A and S . [Hazardous] ."
+    }
+  ],
   "weapons": [
     {
       "name": "Slugga",
@@ -33,12 +62,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -47,7 +76,7 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": []
@@ -58,7 +87,7 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
@@ -69,11 +98,10 @@
       "range": "Melee",
       "A": "3",
       "skill": "3+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

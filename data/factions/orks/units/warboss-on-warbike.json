@@ -1,0 +1,114 @@
+{
+  "_meta": {
+    "id": "Warboss on Warbike",
+    "slug": "warboss-on-warbike",
+    "faction": "orks",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Warboss on Warbike",
+  "en": "Warboss on Warbike",
+  "pts": 75,
+  "base": "100 x 40mm",
+  "defaultModels": 1,
+  "isVehicleOrMonster": false,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "12\"",
+    "T": 6,
+    "Sv": "4+",
+    "InSv": "5+",
+    "W": 7,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "캐릭터",
+    "폭발물",
+    "기승",
+    "스피드 프리크"
+  ],
+  "enKeywords": [
+    "CHARACTER",
+    "EXPLOSIVES",
+    "MOUNTED",
+    "SPEED FREEKS"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지휘관 (Leader)",
+      "enDesc": "Leader"
+    },
+    {
+      "ko": "Get Back in Da Race",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
+    },
+    {
+      "ko": "Speedboss",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
+      "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
+    }
+  ],
+  "activatedAbilities": [
+    {
+      "id": "ab_get_back_in_da_race",
+      "ko": "Get Back in Da Race",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Dual Dakkagun",
+      "enName": "Dual Dakkagun",
+      "range": "18\"",
+      "A": "6",
+      "skill": "5+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "ASSAULT",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Killsaw",
+      "enName": "Killsaw",
+      "range": "Melee",
+      "A": "6",
+      "skill": "3+",
+      "S": 12,
+      "AP": "-2",
+      "D": "3",
+      "abilities": []
+    },
+    {
+      "name": "Power Klaw",
+      "enName": "Power Klaw",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 12,
+      "AP": "-2",
+      "D": "2",
+      "abilities": []
+    },
+    {
+      "name": "Big Choppa",
+      "enName": "Big Choppa",
+      "range": "Melee",
+      "A": "6",
+      "skill": "2+",
+      "S": 9,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "CLEAVE 2"
+      ]
+    }
+  ]
+}

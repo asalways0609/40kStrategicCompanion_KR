@@ -4,7 +4,7 @@
     "slug": "invictor-tactical-warsuit",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "인빅터 택티컬 워슈트",
   "en": "Invictor Tactical Warsuit",
@@ -14,8 +14,8 @@
   "isVehicleOrMonster": true,
   "damageThreshold": 4,
   "stats": {
-    "M": "8\"",
-    "T": 8,
+    "M": "10\"",
+    "T": 9,
     "Sv": "3+",
     "InSv": "-",
     "W": 12,
@@ -23,10 +23,16 @@
     "OC": 4
   },
   "keywords": [
-    "기체",
-    "보행체",
+    "차량",
+    "제국",
     "포보스",
-    "제국"
+    "워커"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "IMPERIUM",
+    "PHOBOS",
+    "WALKER"
   ],
   "abilities": [
     {
@@ -37,23 +43,22 @@
     {
       "ko": "전진 강습 워슈트 (Forward Assault Warsuit)",
       "desc": "1배틀 라운드 시작 시 적 유닛 1개를 표적(Mark)으로 지정합니다. 표적을 공격할 때 상처 굴림 1을 리롤하며, 표적이 파괴될 때마다 새로운 적 유닛 1개를 표적으로 지정합니다.",
-      "enDesc": "At the start of the first battle round you can select one enemy unit to be this unit's mark: This unit's attacks that target this unit's mark can re-roll wound rolls of 1. Each time this unit's mark is destroyed, select one enemy unit to be this unit's mark."
+      "enDesc": "At the start of the first battle round , you can select one enemy unit to be this unit’s mark : This unit’s attacks that target this unit’s mark can re-roll wound rolls of 1. Each time this unit’s mark is destroyed , select one enemy unit to be this unit’s mark ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "인센디움 캐논",
-      "enName": "Incendium Cannon",
-      "range": "12\"",
-      "A": "D6+3",
-      "skill": "N/A",
-      "S": 6,
+      "name": "Fragstorm Grenade Launcher",
+      "enName": "Fragstorm Grenade Launcher",
+      "range": "18\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 4,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "화염방사",
-        "엄폐 무시"
+        "BLAST 1"
       ]
     },
     {
@@ -66,7 +71,48 @@
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "연타 1"
+        "Sustained Hits 1",
+        "Rapid Fire 2"
+      ]
+    },
+    {
+      "name": "인센디움 캐논",
+      "enName": "Incendium Cannon",
+      "range": "12\"",
+      "A": "4",
+      "skill": "-",
+      "S": 6,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Torrent",
+        "BLAST 2"
+      ]
+    },
+    {
+      "name": "Ironhail Heavy Stubbers",
+      "enName": "Ironhail Heavy Stubbers",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 4,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 6"
+      ]
+    },
+    {
+      "name": "Twin Ironhail Autocannon",
+      "enName": "Twin Ironhail Autocannon",
+      "range": "48\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-1",
+      "D": "3",
+      "abilities": [
+        "Twin-linked"
       ]
     },
     {
@@ -75,7 +121,7 @@
       "range": "Melee",
       "A": "5",
       "skill": "3+",
-      "S": 14,
+      "S": 12,
       "AP": "-2",
       "D": "3",
       "abilities": []

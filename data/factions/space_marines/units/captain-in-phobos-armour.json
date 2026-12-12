@@ -1,17 +1,18 @@
 {
   "_meta": {
-    "id": "Captain in Phobos Armour",
+    "id": "Captain In Phobos Armour",
     "slug": "captain-in-phobos-armour",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain in Phobos Armour",
-  "en": "Captain in Phobos Armour",
-  "pts": 100,
-  "base": "32mm",
+  "ko": "Captain In Phobos Armour",
+  "en": "Captain In Phobos Armour",
+  "pts": 75,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 4,
@@ -22,43 +23,81 @@
     "OC": 1
   },
   "keywords": [
-    "제국"
+    "보병",
+    "CAPTAIN",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "포보스"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "CAPTAIN",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "PHOBOS"
   ],
   "abilities": [
     {
       "ko": "코어 어빌리티 (Core)",
-      "desc": "딥 스트라이크 (Deep Strike), 침투병 (Infiltrators), 지휘관 (Leader), 정찰병 (Scouts) 6",
-      "enDesc": "Deep Strike, Infiltrators, Leader, Scouts 6"
+      "desc": "딥 스트라이크 (Deep Strike), 침투병 (Infiltrators), 지휘관 (Leader), 정찰병 6\" (Scouts 6\"), 은신 (Stealth)",
+      "enDesc": "Deep Strike, Infiltrators, Leader, Scouts 6\", Stealth"
+    },
+    {
+      "ko": "Strategic Acumen",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+    },
+    {
+      "ko": "Tactical Fluidity (Once per battle round, per unit)",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\".",
+      "enDesc": "In your Shooting phase , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
     }
   ],
-  "activatedAbilities": [],
-  "weapons": [
+  "activatedAbilities": [
     {
-      "name": "Bolt Pistol",
-      "enName": "Bolt Pistol",
-      "range": "12\"",
-      "A": "1",
-      "skill": "2+",
-      "S": "5",
-      "AP": "-1",
-      "D": "1",
-      "abilities": [
-        "CLOSE-QUARTERS"
-      ]
+      "id": "ab_strategic_acumen",
+      "ko": "Strategic Acumen",
+      "resetType": "round",
+      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     },
+    {
+      "id": "ab_tactical_fluidity_once_per_b",
+      "ko": "Tactical Fluidity (Once per battle round, per unit)",
+      "resetType": "battle",
+      "desc": "아군 사격 페이즈에, , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\".",
+      "enDesc": "In your Shooting phase , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
+    }
+  ],
+  "weapons": [
     {
       "name": "Instigator Bolt Carbine",
       "enName": "Instigator Bolt Carbine",
       "range": "24\"",
       "A": "2",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": [
         "ASSAULT",
-        "PRECISION",
-        "RAPID FIRE 1"
+        "Precision",
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Bolt Pistol",
+      "enName": "Bolt Pistol",
+      "range": "12\"",
+      "A": "1",
+      "skill": "2+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "CLOSE-QUARTERS"
       ]
     },
     {
@@ -67,14 +106,13 @@
       "range": "Melee",
       "A": "6",
       "skill": "2+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "PRECISION",
-        "SUSTAINED HITS 1"
+        "Precision",
+        "Sustained Hits 1"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

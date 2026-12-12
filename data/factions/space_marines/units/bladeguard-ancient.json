@@ -4,14 +4,15 @@
     "slug": "bladeguard-ancient",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Bladeguard Ancient",
   "en": "Bladeguard Ancient",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 70,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,18 +23,36 @@
     "OC": 3
   },
   "keywords": [
-    "제국"
+    "보병",
+    "ANCIENT",
+    "캐릭터",
+    "폭발물",
+    "제국",
+    "TACTICUS , DEATHWING"
+  ],
+  "enKeywords": [
+    "INFANTRY",
+    "ANCIENT",
+    "CHARACTER",
+    "EXPLOSIVES",
+    "IMPERIUM",
+    "TACTICUS , DEATHWING"
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
       "ko": "군기를 높여라 (Raise the Banner)",
       "desc": "아군 이동 페이즈 종료 시 이 유닛이 목표물을 점령 중이라면 해당 목표물을 확보(Sticky) 상태로 만듭니다.",
-      "enDesc": "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured"
+      "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
     },
     {
       "ko": "전설적인 위업 (Deeds of Legend)",
       "desc": "이 유닛이 목표물 범위 내에 있는 동안 백병전 공격 횟수(A) +1을 얻습니다.",
-      "enDesc": "While this unit is within range of an objective, this unit’s melee attacks have +1 A."
+      "enDesc": "While this unit is within range of an objective , this unit’s melee attacks have +1 A ."
     }
   ],
   "activatedAbilities": [],
@@ -44,7 +63,7 @@
       "range": "18\"",
       "A": "1",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-1",
       "D": "1",
       "abilities": [
@@ -57,11 +76,10 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "5",
+      "S": 5,
       "AP": "-2",
       "D": "2",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

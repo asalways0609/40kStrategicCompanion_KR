@@ -4,14 +4,15 @@
     "slug": "big-mek-dakkarig",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Big Mek Dakkarig",
   "en": "Big Mek Dakkarig",
   "pts": 100,
-  "base": "32mm",
+  "base": "90mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
+  "damageThreshold": 0,
   "stats": {
     "M": "8\"",
     "T": 8,
@@ -22,17 +23,32 @@
     "OC": 3
   },
   "keywords": [
-    "비클",
-    "BIGMEK",
+    "차량",
+    "BIG MEK",
     "캐릭터",
-    "워커",
-    "오크"
+    "워커"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "BIG MEK",
+    "CHARACTER",
+    "WALKER"
   ],
   "abilities": [
     {
-      "ko": "저 녀석들! (Dem Gitz!)",
-      "desc": "아군 사격 페이즈에 이 유닛의 블리츠캐논(Blitzkannon)이 MONSTER/VEHICLE이 아닌 유닛을 사격할 때 공격 횟수(A) +6을 얻습니다.",
-      "enDesc": "In your Shooting phase, if this unit's Blitzkannon on targets a unit (excluding MONSTER/VEHICLE units), that 90n has +6 A. COMPOSITION Big Mek Dakkarig model model is equipped with: 1 Blitzkannon; 1 Multi-busta Launcha; mpy Feet TION KEYWORDS: 4d"
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "치명적 최후 1 (Deadly Demise 1)",
+      "enDesc": "Deadly Demise 1"
+    },
+    {
+      "ko": "Even More Dakka",
+      "desc": "If this unit is riled up , 이 유닛의 원거리 공격은 다음을 얻습니다: [Sustained Hits 1] .",
+      "enDesc": "If this unit is riled up , this unit’s ranged attacks have [Sustained Hits 1] ."
+    },
+    {
+      "ko": "Blitz Dem Gitz!",
+      "desc": "아군 사격 페이즈에, , if this unit’s Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A .",
+      "enDesc": "In your Shooting phase , if this unit’s Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A ."
     }
   ],
   "activatedAbilities": [
@@ -51,12 +67,12 @@
       "range": "24\"",
       "A": "8",
       "skill": "4+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "IGNORES COVER",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "Ignores Cover",
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -65,12 +81,12 @@
       "range": "24\"",
       "A": "6",
       "skill": "5+",
-      "S": "10",
+      "S": 10,
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "IGNORES COVER",
-        "LETHAL HITS"
+        "Ignores Cover",
+        "Lethal Hits"
       ]
     },
     {
@@ -79,11 +95,10 @@
       "range": "Melee",
       "A": "4",
       "skill": "3+",
-      "S": "6",
+      "S": 6,
       "AP": "-1",
       "D": "1",
       "abilities": []
     }
-  ],
-  "damageThreshold": 0
+  ]
 }

@@ -4,15 +4,15 @@
     "slug": "repulsor-executioner",
     "faction": "space_marines",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "리펄서 엑시큐셔너",
   "en": "Repulsor Executioner",
   "pts": 260,
-  "base": "Hull",
+  "base": "100mm",
   "defaultModels": 1,
   "isVehicleOrMonster": true,
-  "damageThreshold": 5,
+  "damageThreshold": 6,
   "stats": {
     "M": "10\"",
     "T": 12,
@@ -23,10 +23,18 @@
     "OC": 5
   },
   "keywords": [
-    "기체",
-    "연막탄",
-    "수송",
-    "제국"
+    "차량",
+    "FRAME",
+    "제국",
+    "연막",
+    "TRANSPORT , DEATHWING"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "TRANSPORT , DEATHWING"
   ],
   "abilities": [
     {
@@ -37,23 +45,34 @@
     {
       "ko": "처형자 (Executioner)",
       "desc": "이 유닛이 반감 병력(Half-strength) 미만이 아닌 적 유닛을 대상으로 하는 원거리 공격은 명중 굴림 +1 보너스를 얻습니다.",
-      "enDesc": "This unit's ranged attacks that target a unit not below half-strength have +1 to hit rolls."
+      "enDesc": "This unit’s ranged attacks that target a unit not below half-strength have +1 to hit rolls ."
     }
   ],
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "마크로 플라즈마 인시너레이터",
-      "enName": "Macro Plasma Incinerator",
-      "range": "36\"",
-      "A": "D6+1",
+      "name": "디펜시브 어레이",
+      "enName": "Defensive Array",
+      "range": "24\"",
+      "A": "18",
       "skill": "3+",
-      "S": 9,
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": []
+    },
+    {
+      "name": "Heavy Laser Destroyer",
+      "enName": "Heavy Laser Destroyer",
+      "range": "72\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 16,
       "AP": "-4",
-      "D": "3",
+      "D": "D6+4",
       "abilities": [
-        "폭발",
-        "위험"
+        "Devastating Wounds",
+        "Heavy"
       ]
     },
     {
@@ -63,10 +82,38 @@
       "A": "12",
       "skill": "3+",
       "S": 6,
-      "AP": "0",
+      "AP": "-1",
       "D": "1",
       "abilities": [
-        "치명타"
+        "SUSTAINED HITS 2: non- MONSTER/VEHICLE",
+        "DEVASTATING WOUNDS: non- MONSTER/VEHICLE"
+      ]
+    },
+    {
+      "name": "Macro Plasma Incinerator - Standard",
+      "enName": "Macro Plasma Incinerator - Standard",
+      "range": "36\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-3",
+      "D": "2",
+      "abilities": [
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Macro Plasma Incinerator - Supercharge",
+      "enName": "Macro Plasma Incinerator - Supercharge",
+      "range": "36\"",
+      "A": "D3+3",
+      "skill": "3+",
+      "S": 10,
+      "AP": "-4",
+      "D": "3",
+      "abilities": [
+        "Hazardous",
+        "BLAST 1"
       ]
     },
     {
@@ -79,21 +126,9 @@
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "연타 1",
-        "쌍열"
-      ]
-    },
-    {
-      "name": "디펜시브 어레이",
-      "enName": "Defensive Array",
-      "range": "24\"",
-      "A": "4",
-      "skill": "3+",
-      "S": 4,
-      "AP": "0",
-      "D": "1",
-      "abilities": [
-        "속사 4"
+        "Sustained Hits 1",
+        "Rapid Fire 2",
+        "Twin-linked"
       ]
     },
     {

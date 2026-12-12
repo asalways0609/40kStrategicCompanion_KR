@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "id": "Rapier Carrier",
+    "slug": "rapier-carrier",
+    "faction": "space_marines",
+    "verified": true,
+    "source": "wahapedia_wh40k11ed"
+  },
+  "ko": "Rapier Carrier",
+  "en": "Rapier Carrier",
+  "pts": 90,
+  "base": "Use model",
+  "defaultModels": 1,
+  "isVehicleOrMonster": true,
+  "damageThreshold": 0,
+  "stats": {
+    "M": "3\"",
+    "T": 6,
+    "Sv": "2+",
+    "InSv": "-",
+    "W": 6,
+    "Ld": "6+",
+    "OC": 2
+  },
+  "keywords": [
+    "차량",
+    "FRAME",
+    "ARTILLERY",
+    "제국"
+  ],
+  "enKeywords": [
+    "VEHICLE",
+    "FRAME",
+    "ARTILLERY",
+    "IMPERIUM"
+  ],
+  "abilities": [
+    {
+      "ko": "Powerful Volley",
+      "desc": "이 유닛이 정지(Stationary) 상태로 유지한 턴에는 [HEAVY] 특성을 가진 원거리 공격이 [LETHAL HITS]도 얻습니다.",
+      "enDesc": "In a turn this unit remained stationary , ranged attacks that have [HEAVY] also have [LETHAL HITS] ."
+    }
+  ],
+  "activatedAbilities": [],
+  "weapons": [
+    {
+      "name": "Boltgun",
+      "enName": "Boltgun",
+      "range": "24\"",
+      "A": "1",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "1",
+      "abilities": [
+        "Rapid Fire 1"
+      ]
+    },
+    {
+      "name": "Graviton Cannon",
+      "enName": "Graviton Cannon",
+      "range": "36\"",
+      "A": "3",
+      "skill": "3+",
+      "S": 6,
+      "AP": "-2",
+      "D": "2",
+      "abilities": [
+        "BLAST 2",
+        "Anti-Vehicle 2+",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Laser Destroyer",
+      "enName": "Laser Destroyer",
+      "range": "72\"",
+      "A": "2",
+      "skill": "3+",
+      "S": 14,
+      "AP": "-3",
+      "D": "D6+3",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Quad Heavy Bolter",
+      "enName": "Quad Heavy Bolter",
+      "range": "36\"",
+      "A": "6",
+      "skill": "3+",
+      "S": 5,
+      "AP": "-1",
+      "D": "2",
+      "abilities": [
+        "Sustained Hits 1",
+        "Rapid Fire 2",
+        "Twin-linked",
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Quad Launcher - Shatter Shells",
+      "enName": "Quad Launcher - Shatter Shells",
+      "range": "24\"",
+      "A": "4",
+      "skill": "3+",
+      "S": 9,
+      "AP": "-2",
+      "D": "3",
+      "abilities": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Quad Launcher - Thunderfire Shells",
+      "enName": "Quad Launcher - Thunderfire Shells",
+      "range": "60\"",
+      "A": "D3+6",
+      "skill": "3+",
+      "S": 5,
+      "AP": "0",
+      "D": "1",
+      "abilities": [
+        "Indirect Fire",
+        "Heavy",
+        "BLAST 1"
+      ]
+    },
+    {
+      "name": "Armoured Hull",
+      "enName": "Armoured Hull",
+      "range": "Melee",
+      "A": "2",
+      "skill": "3+",
+      "S": 4,
+      "AP": "0",
+      "D": "1",
+      "abilities": []
+    }
+  ]
+}

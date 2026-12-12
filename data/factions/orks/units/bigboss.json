@@ -4,14 +4,15 @@
     "slug": "bigboss",
     "faction": "orks",
     "verified": true,
-    "source": "11th_codex"
+    "source": "wahapedia_wh40k11ed"
   },
   "ko": "Bigboss",
   "en": "Bigboss",
-  "pts": 100,
-  "base": "32mm",
+  "pts": 50,
+  "base": "40mm",
   "defaultModels": 1,
   "isVehicleOrMonster": false,
+  "damageThreshold": 0,
   "stats": {
     "M": "6\"",
     "T": 5,
@@ -22,9 +23,25 @@
     "OC": 1
   },
   "keywords": [
-    "오크"
+    "보병",
+    "캐릭터"
   ],
-  "abilities": [],
+  "enKeywords": [
+    "INFANTRY",
+    "CHARACTER"
+  ],
+  "abilities": [
+    {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "지원 (Support)",
+      "enDesc": "Support"
+    },
+    {
+      "ko": "Sumfin’ to Prove",
+      "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
+      "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
+    }
+  ],
   "activatedAbilities": [],
   "weapons": [
     {
@@ -33,12 +50,12 @@
       "range": "12\"",
       "A": "1",
       "skill": "5+",
-      "S": "4",
+      "S": 4,
       "AP": "0",
       "D": "1",
       "abilities": [
         "CLOSE-QUARTERS",
-        "LETHAL HITS: non-MONSTER/VEHICLE"
+        "LETHAL HITS: non- MONSTER/VEHICLE"
       ]
     },
     {
@@ -47,13 +64,12 @@
       "range": "Melee",
       "A": "5",
       "skill": "3+",
-      "S": "7",
+      "S": 7,
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "PRECISION"
+        "Precision"
       ]
     }
-  ],
-  "damageThreshold": 0
+  ]
 }
