@@ -51,7 +51,7 @@
     },
     {
       "ko": "Force Dome (psychic level 1) (특수 능력)",
-      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has 4+ InSv until the start of your next turn.",
+      "desc": "아군 이동 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 다음 턴 시작까지 4+ 무적 세이브(InSv).",
       "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has 4+ InSv until the start of your next turn."
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "ko": "사이킥 후드 (Psychic Hood) (Psychic)",
-      "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks .",
+      "desc": "이 유닛은 [Psychic] 공격에 대해 Feel No Pain 4+를 가집니다.",
       "enDesc": "This unit has Feel No Pain 4+ against psychic attacks ."
     }
   ],

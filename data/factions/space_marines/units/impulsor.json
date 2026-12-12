@@ -44,7 +44,7 @@
     },
     {
       "ko": "Rapid Disembarkation (특수 능력)",
-      "desc": "아군 이동 페이즈에, , when this unit ends an advance move , units embarked within this unit can make a shock disembark move .",
+      "desc": "아군 이동 페이즈 전진 이동 종료 시 탑승 중인 유닛들이 충격 하차(Shock Disembark) 이동을 할 수 있습니다.",
       "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move ."
     },
     {

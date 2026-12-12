@@ -46,7 +46,7 @@
     },
     {
       "ko": "Vanguard Assault (특수 능력)",
-      "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A .",
+      "desc": "이번 턴에 돌격 이동을 했다면 이 유닛의 백병전 공격은 +1 A를 얻습니다.",
       "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have +1 A ."
     },
     {

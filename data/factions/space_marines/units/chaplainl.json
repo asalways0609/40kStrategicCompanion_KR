@@ -49,7 +49,7 @@
     },
     {
       "ko": "Spiritual Leader (Once per battle round, per unit) (특수 능력)",
-      "desc": "아무 페이즈 시작 시, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked .",
+      "desc": "아무 페이즈 시작 시 라운드당 1회 6\" 내 전투 충격 상태인 아군 ADEPTUS ASTARTES 1개의 전투 충격을 해제합니다.",
       "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked ."
     }
   ],

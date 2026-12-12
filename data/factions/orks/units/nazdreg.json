@@ -44,12 +44,12 @@
     },
     {
       "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
-      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     },
     {
       "ko": "Nazdreg’s Know-wotz (특수 능력)",
-      "desc": "This unit has 딥 스트라이크 (Deep Strike) . 이 유닛의 원거리 공격은 다음을 얻습니다: [Ignores Cover] .",
+      "desc": "이 유닛은 Deep Strike를 가지며, 원거리 공격은 [Ignores Cover]를 얻습니다.",
       "enDesc": "This unit has Deep Strike . This unit’s ranged attacks have [Ignores Cover] ."
     },
     {

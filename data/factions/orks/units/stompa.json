@@ -46,7 +46,7 @@
     },
     {
       "ko": "호전성의 우상 (Idol of Belligerence)",
-      "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn.",
+      "desc": "아군 이동 페이즈에 탑승 유닛이 하차할 때 다음 아군 턴 시작까지 열광(riled up) 상태가 됩니다.",
       "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn."
     },
     {

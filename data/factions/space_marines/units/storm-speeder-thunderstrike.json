@@ -49,7 +49,7 @@
     },
     {
       "ko": "Shattered Defences (특수 능력)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP .",
+      "desc": "아군 사격 페이즈에 명중한 적 MONSTER / VEHICLE 1개를 지정해, 아군 ADEPTUS ASTARTES의 원거리 공격 AP를 +1 향상시킵니다.",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP ."
     }
   ],

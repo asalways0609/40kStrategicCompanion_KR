@@ -42,7 +42,7 @@
     },
     {
       "ko": "Siege Shield (특수 능력)",
-      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [BLAST] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.",
+      "desc": "아군 사격 시 근접 사격(Close-quarters) 사용: 교전 적 사격 시 BS 및 명중 수정치 무시, [Blast] 특성 해제 선택 가능.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [BLAST] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit."
     }
   ],

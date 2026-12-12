@@ -49,7 +49,7 @@
     },
     {
       "ko": "화염의 교리문답 (Catechism of Fire)",
-      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] .",
+      "desc": "아군 사격 선택 시 시야의 적 1개를 지정하면, 해당 적을 향한 원거리 공격이 [Devastating Wounds]를 얻습니다.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] ."
     }
   ],

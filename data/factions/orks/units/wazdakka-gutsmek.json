@@ -51,17 +51,17 @@
     },
     {
       "ko": "Shokk Attack Engine (특수 능력)",
-      "desc": "아군 지휘 페이즈에, , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "desc": "아군 지휘 페이즈에 비교전 상태라면 이 유닛을 전략 예비대로 회수할 수 있습니다.",
       "enDesc": "In your Command phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     },
     {
       "ko": "Pulse Jet (특수 능력)",
-      "desc": "아군 이동 페이즈에, , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move .",
+      "desc": "아군 이동 페이즈에 비교전 상태라면 펄스 제트(Pulse Jet) 이동을 수행할 수 있습니다.",
       "enDesc": "In your Movement phase , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move ."
     },
     {
       "ko": "전속력 (Full Throttle)",
-      "desc": "아군 지휘 페이즈에, , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase.",
+      "desc": "아군 지휘 페이즈에 Throttlerokkit Shokka Engine 능력 중 1개를 선택해 다음 지휘 페이즈까지 적용합니다.",
       "enDesc": "In your Command phase , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase."
     }
   ],

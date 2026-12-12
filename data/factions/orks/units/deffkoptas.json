@@ -47,7 +47,7 @@
     },
     {
       "ko": "공중 기동 (Aerial Manoover)",
-      "desc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "desc": "상대 백병전 페이즈 종료 시 비교전 상태라면 이 유닛을 전략 예비대로 회수할 수 있습니다.",
       "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }
   ],

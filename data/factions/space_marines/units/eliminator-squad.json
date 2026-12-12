@@ -49,7 +49,7 @@
     },
     {
       "ko": "특수 조준경과 탄약 (Special-issue Optics and Ammunition)",
-      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one of the following: 이 유닛의 원거리 공격은 다음을 얻습니다: [Ignores Cover] . Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot.",
+      "desc": "아군 사격 선택 시 선택: 원거리 공격 [Ignores Cover] 부여 또는 24\" 내 적 1개 사격 종료까지 탐지 거리 +6\".",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one of the following: This unit’s ranged attacks have [Ignores Cover] . Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot."
     }
   ],

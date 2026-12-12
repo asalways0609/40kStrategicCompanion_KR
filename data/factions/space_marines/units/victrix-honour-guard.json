@@ -49,7 +49,7 @@
     },
     {
       "ko": "마크라그의 군기 (Banner of Macragge)",
-      "desc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (전투당 1회(아미당)) 이 유닛이 백병전 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A and S .",
+      "desc": "아군 이동 페이즈 종료 시 목표를 점령 중이면 확보(Secured)됩니다. 또한 배틀당 1회 백병전 선택 시 근접 공격에 +1 A 및 +1 S를 얻습니다.",
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (Once per battle, per army) When this unit is selected to fight , you can use this ability. If you do, this unit’s melee attacks have +1 A and S ."
     }
   ],

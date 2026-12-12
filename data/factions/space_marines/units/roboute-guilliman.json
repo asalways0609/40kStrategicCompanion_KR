@@ -51,12 +51,12 @@
     },
     {
       "ko": "Primarch of the XIII (Aura) (특수 능력)",
-      "desc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: 명중 굴림 1 리롤. 상처 굴림 1 리롤.",
+      "desc": "이 유닛 6\" 이내의 아군 ADEPTUS ASTARTES 유닛은 명중 굴림 1 및 상처 굴림 1을 재굴림할 수 있습니다.",
       "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
     },
     {
       "ko": "코덱스의 저자 (Author of the Codex)",
-      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase .",
+      "desc": "아군 이동 페이즈에 12\" 내 시야의 아군 ADEPTUS ASTARTES 1개를 선택해 다음 지휘 페이즈까지 추가 전투 교리 1종을 활성화합니다.",
       "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase ."
     },
     {

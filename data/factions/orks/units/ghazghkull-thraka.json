@@ -39,17 +39,17 @@
   "abilities": [
     {
       "ko": "대군주의 녀석들 (Da Grand Warlord's Ladz)",
-      "desc": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has 단독 작전병 (Lone Operative) .",
+      "desc": "다른 아군 ORKS INFANTRY 유닛 3\" 이내에 있는 동안 Lone Operative를 얻습니다.",
       "enDesc": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has Lone Operative ."
     },
     {
       "ko": "Makari, Hoist Dat Banner! (Once per battle, per army) (특수 능력)",
-      "desc": "아군 이동 페이즈에, , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",
+      "desc": "아군 이동 페이즈에 배틀당 1회(토큰) 현재 배틀 라운드 수 이하의 아군 ORKS 유닛들을 다음 턴까지 열광(riled up) 상태로 만듭니다.",
       "enDesc": "In your Movement phase , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used."
     },
     {
       "ko": "Prophet of da Great Waaagh! (Aura) (특수 능력)",
-      "desc": "While a friendly ORKS unit is within 6\" of this unit, that unit’s melee attacks have: 명중 굴림 +1 . 상처 굴림 +1 .",
+      "desc": "이 유닛 6\" 이내의 아군 ORKS 유닛의 백병전 공격은 명중 굴림 +1 및 상처 굴림 +1을 얻습니다.",
       "enDesc": "While a friendly ORKS unit is within 6\" of this unit, that unit’s melee attacks have: +1 to hit rolls . +1 to wound rolls ."
     }
   ],

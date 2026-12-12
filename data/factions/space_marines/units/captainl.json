@@ -44,12 +44,12 @@
     },
     {
       "ko": "Strategic Acumen (특수 능력)",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     },
     {
       "ko": "최고의 시간 (Finest Hour) (Once per battle, per unit)",
-      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] .",
+      "desc": "백병전 선택 시 배틀당 1회 사용: 이 모델의 백병전 공격이 +3 A 및 [Devastating Wounds]를 얻습니다.",
       "enDesc": "In the Fight phase , when this unit is selected to fight , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] ."
     },
     {

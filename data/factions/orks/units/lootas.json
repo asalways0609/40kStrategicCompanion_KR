@@ -31,7 +31,7 @@
   "abilities": [
     {
       "ko": "저건 우리 전리품이다 (Dat's Our Loot)",
-      "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤. This unit’s ranged attacks that target a unit within range of an objective can re-roll hit rolls .",
+      "desc": "원거리 공격 명중 굴림 1 재굴림(목표 범위 내 적 공격 시 모든 명중 굴림 재굴림).",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1. This unit’s ranged attacks that target a unit within range of an objective can re-roll hit rolls ."
     }
   ],

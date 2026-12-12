@@ -40,7 +40,7 @@
     },
     {
       "ko": "Push Dat Bit Back In (Once per battle, per unit) (특수 능력)",
-      "desc": "아군 지휘 페이즈에, , select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used.",
+      "desc": "아군 지휘 페이즈에 배틀당 1회(토큰) 6\" 내 아군 BEAST SNAGGA 1개의 상처 3점을 회복시킵니다.",
       "enDesc": "In your Command phase , select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit heals 3 wounds. Place a Grot Orderly token next to the unit, removing it when this ability is used."
     },
     {

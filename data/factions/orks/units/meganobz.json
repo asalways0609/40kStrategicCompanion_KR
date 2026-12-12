@@ -40,7 +40,7 @@
     },
     {
       "ko": "크럼핑 타임 (Krumpin’ Time)",
-      "desc": "백병전 페이즈에, , if this unit is riled up , this unit has 명중 굴림 +1 .",
+      "desc": "백병전 페이즈에 열광(riled up) 상태라면 명중 굴림 +1을 얻습니다.",
       "enDesc": "In the Fight phase , if this unit is riled up , this unit has +1 to hit rolls ."
     }
   ],

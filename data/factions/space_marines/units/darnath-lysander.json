@@ -46,7 +46,7 @@
     },
     {
       "ko": "Rampart (Once per battle, per army) (특수 능력)",
-      "desc": "아무 페이즈 시작 시, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
+      "desc": "아무 페이즈 시작 시 배틀당 1회(아미당) 사용: 페이즈 종료까지 이 모델은 2+ 무적 세이브(InSv)를 얻습니다.",
       "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
     },
     {

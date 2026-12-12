@@ -44,12 +44,12 @@
     },
     {
       "ko": "옴니-스크램블러 (Omni-scramblers)",
-      "desc": "아군 사격 페이즈에, , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range .",
+      "desc": "아군 사격 페이즈에 18\" 내 시야의 적 1개를 탐지(Detected) 상태로 만들어 탐지 거리 +3\"를 적용합니다.",
       "enDesc": "In your Shooting phase , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range ."
     },
     {
       "ko": "Helix Gauntlet (특수 능력)",
-      "desc": "아군 지휘 페이즈에, , this unit heals D3 wounds.",
+      "desc": "아군 지휘 페이즈에 이 유닛은 상처 D3점을 회복합니다.",
       "enDesc": "In your Command phase , this unit heals D3 wounds."
     }
   ],

@@ -54,7 +54,7 @@
     },
     {
       "ko": "아이언 파더 (Iron Father)",
-      "desc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has 단독 작전병 (Lone Operative)",
+      "desc": "아군 ADEPTUS ASTARTES VEHICLE 유닛 3\" 이내에 있는 동안 Lone Operative를 얻습니다.",
       "enDesc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative"
     }
   ],

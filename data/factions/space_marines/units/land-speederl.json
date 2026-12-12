@@ -44,7 +44,7 @@
     },
     {
       "ko": "Purgation Run (특수 능력)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn.",
+      "desc": "아군 사격 페이즈에 사격 후 최대 D6\" 일반 이동을 할 수 있습니다(단, 턴 종료까지 돌격 선언 불가).",
       "enDesc": "In your Shooting phase , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn."
     }
   ],

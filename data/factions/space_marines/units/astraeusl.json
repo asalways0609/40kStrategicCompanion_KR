@@ -42,7 +42,7 @@
     },
     {
       "ko": "Suppression Fire (특수 능력)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls .",
+      "desc": "아군 사격 페이즈에 Twin Macro-accelerator Cannon에 명중한 적 1개를 다음 턴까지 제압(Suppressed, 명중 굴림 -1) 상태로 만듭니다.",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls ."
     }
   ],

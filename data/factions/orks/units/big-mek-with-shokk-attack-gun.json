@@ -42,12 +42,12 @@
     },
     {
       "ko": "More Dakka (특수 능력)",
-      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
+      "desc": "이 유닛의 원거리 공격은 [Ignores Cover]를 얻으며, 열광(riled up) 상태면 [Sustained Hits 1]도 얻습니다.",
       "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
     },
     {
       "ko": "Support Shokka (특수 능력)",
-      "desc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has 단독 작전병 (Lone Operative) .",
+      "desc": "아군 ORKS INFANTRY 유닛(쇼크 어택 건 빅 멕 제외) 3\" 이내에 있는 동안 Lone Operative를 얻습니다.",
       "enDesc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative ."
     }
   ],

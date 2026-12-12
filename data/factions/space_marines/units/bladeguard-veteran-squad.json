@@ -37,7 +37,7 @@
   "abilities": [
     {
       "ko": "블레이드가드 (Bladeguard) (Once per turn, per unit)",
-      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, or when an enemy unit targets this unit, you can select one of the following: 이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 . Or: Attacks that target this unit have -1 to hit rolls .",
+      "desc": "백병전 선택 또는 피격 시 턴당 1회 선택: 백병전 명중 굴림 +1 또는 이 유닛을 노린 공격 명중 굴림 -1.",
       "enDesc": "In the Fight phase , when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following: This unit’s melee attacks have +1 to hit rolls . Or: Attacks that target this unit have -1 to hit rolls ."
     }
   ],

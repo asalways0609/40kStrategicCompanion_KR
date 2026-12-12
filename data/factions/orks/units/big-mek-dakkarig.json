@@ -42,12 +42,12 @@
     },
     {
       "ko": "더 많은 다카 (Even More Dakka)",
-      "desc": "If this unit is riled up , 이 유닛의 원거리 공격은 다음을 얻습니다: [Sustained Hits 1] .",
+      "desc": "열광(riled up) 상태인 동안 이 유닛의 원거리 공격은 [Sustained Hits 1]을 얻습니다.",
       "enDesc": "If this unit is riled up , this unit’s ranged attacks have [Sustained Hits 1] ."
     },
     {
       "ko": "저 녀석들을 들이받아! (Blitz Dem Gitz!)",
-      "desc": "아군 사격 페이즈에, , if this unit’s Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A .",
+      "desc": "아군 사격 페이즈에 Blitzkannon이 MONSTER / VEHICLE이 아닌 적을 사격할 때 +6 A를 얻습니다.",
       "enDesc": "In your Shooting phase , if this unit’s Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A ."
     }
   ],

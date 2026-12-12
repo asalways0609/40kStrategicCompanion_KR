@@ -44,12 +44,12 @@
     },
     {
       "ko": "Kunnin’ Infiltrator (특수 능력)",
-      "desc": "At the end of your opponent’s Fight phase , if each model in this unit is hidden and unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
+      "desc": "상대 백병전 페이즈 종료 시 이 유닛의 모든 모델이 은신(Hidden) 및 비교전 상태라면 전략 예비대로 회수할 수 있습니다.",
       "enDesc": "At the end of your opponent’s Fight phase , if each model in this unit is hidden and unengaged , you can place this unit in strategic reserves ."
     },
     {
       "ko": "그림자 속의 죽음 (Deff from the Shadows) (First battle round onwards)",
-      "desc": "At the end of your opponent’s Movement phase , if this unit is in 전략 예비대 (Strategic Reserves) , this unit can make an ingress move .",
+      "desc": "상대 이동 페이즈 종료 시 전략 예비대에 있다면 진입(Ingress) 이동을 할 수 있습니다.",
       "enDesc": "At the end of your opponent’s Movement phase , if this unit is in strategic reserves , this unit can make an ingress move ."
     }
   ],

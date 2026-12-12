@@ -35,7 +35,7 @@
   "abilities": [
     {
       "ko": "데시메이터 프로토콜 (Decimator Protocols)",
-      "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤. Or: This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll hit rolls .",
+      "desc": "원거리 공격 명중 굴림 1 재굴림(목표 범위 내 적 공격 시 모든 명중 굴림 재굴림).",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1. Or: This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll hit rolls ."
     }
   ],

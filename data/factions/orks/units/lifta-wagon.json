@@ -40,7 +40,7 @@
     },
     {
       "ko": "클수록 더 잘 떨어진다 (Da Bigger Dey Are, Da Better Dey Drop)",
-      "desc": "아군 사격 페이즈에, , when this unit’s Lifta-droppa destroys an enemy MONSTER / VEHICLE model with Deadly Demise , that enemy model suffers a Deadly Demise on a roll of 3+, instead of a 6.",
+      "desc": "아군 사격 페이즈에 Lifta-droppa로 Deadly Demise를 가진 적 MONSTER/VEHICLE을 파괴하면 6 대신 3+에서 폭발이 발동합니다.",
       "enDesc": "In your Shooting phase , when this unit’s Lifta-droppa destroys an enemy MONSTER / VEHICLE model with Deadly Demise , that enemy model suffers a Deadly Demise on a roll of 3+, instead of a 6."
     }
   ],

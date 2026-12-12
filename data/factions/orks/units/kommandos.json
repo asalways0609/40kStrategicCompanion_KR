@@ -40,7 +40,7 @@
     },
     {
       "ko": "찾았다! (Found ’Em!)",
-      "desc": "아군 이동 페이즈에, , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you.",
+      "desc": "아군 이동 페이즈에 12\" 내 적 1개를 지정해 턴 종료까지 탐지 거리를 +3\" 증가시킵니다.",
       "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you."
     },
     {
@@ -50,12 +50,12 @@
     },
     {
       "ko": "Nowhere to Hide (특수 능력)",
-      "desc": "This unit’s attacks that target a hidden unit have 명중 굴림 +1 .",
+      "desc": "은신(Hidden) 상태의 적을 공격할 때 명중 굴림 +1을 얻습니다.",
       "enDesc": "This unit’s attacks that target a hidden unit have +1 to hit rolls ."
     },
     {
       "ko": "폭탄 스퀴그 (Bomb Squig) (Once per battle, per unit)",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used.",
+      "desc": "아군 이동 페이즈 일반 이동 종료 시 배틀당 1회(토큰) 12\" 내 시야 적 1개에 1D6: 3+면 D3 모탈 운드.",
       "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used."
     }
   ],

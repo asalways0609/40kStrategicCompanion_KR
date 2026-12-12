@@ -44,12 +44,12 @@
     },
     {
       "ko": "저 장갑 좀 고쳐 (Fix Dat Armour Up) (Once per battle, per unit)",
-      "desc": "아군 지휘 페이즈에, , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",
+      "desc": "아군 지휘 페이즈에 배틀당 1회(토큰) 이 유닛은 상처 3점을 회복합니다.",
       "enDesc": "In your Command phase , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used."
     },
     {
       "ko": "More Dakka (특수 능력)",
-      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
+      "desc": "이 유닛의 원거리 공격은 [Ignores Cover]를 얻으며, 열광(riled up) 상태면 [Sustained Hits 1]도 얻습니다.",
       "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
     },
     {

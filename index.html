@@ -978,7 +978,19 @@ function computeUnitState(unit, roster = []) {
 
   let modM = parseInt(base.M) || 6, modInSv = base.InSv, modOC = base.OC, hitMod = 0;
   const statReasons = { M: [], T: [], Sv: [], InSv: [], W: [], Ld: [], OC: [] };
-  const notes = [];
+  const stratNotes = [];
+  const selfNotes = [];
+  const externalNotes = [];
+  const notes = selfNotes;
+
+  const unitTeam = (state.myRoster || []).some(x => x.uid === unit.uid) ? "me" : ((state.oppRoster || []).some(x => x.uid === unit.uid) ? "opp" : (state.viewTeam || "me"));
+  const teamDets = typeof getTeamDetachments === "function" ? getTeamDetachments(unitTeam).map(d => d.id) : [];
+  const hasDet = (id) => teamDets.includes(id);
+  const unitKws = [...(ds?.enKeywords || []), ...(ds?.keywords || [])].map(k => String(k).toUpperCase());
+  const hasKw = (kw) => unitKws.includes(String(kw).toUpperCase());
+  const unitNameUpper = `${ds?.en || ""} ${ds?.ko || ""}`.toUpperCase();
+  const hasUnitOrKw = (kw) => hasKw(kw) || unitNameUpper.includes(String(kw).toUpperCase());
+  const mt = unit.statuses?.moveType || "";
 
   const pairing = roster.length ? getUnitPairing(roster, unit) : { leader: null, bodyguard: null, role: "solo" };
   const enhSourceUnit = pairing.leader || unit;
@@ -1057,12 +1069,112 @@ function computeUnitState(unit, roster = []) {
     else if (/Bizarrely Resilient/i.test(t)) notes.push("[고유 능력] 기묘할 정도로 질긴 (Bizarrely Resilient): 피격 시 공격 AP 1 약화 (-1 AP)");
   });
 
-  // Passive Shrouding from paired Phobos Librarian onto Bodyguard unit
+  // Detachment Rule reflections onto unit stats and notes
+  if (unit.factionKey === "space_marines") {
+    if (hasDet("stormlance") && (hasKw("MOUNTED") || hasKw("SPEEDER"))) {
+      modM += 2;
+      statReasons.M.push('디태치먼트 [Stormlance Task Force]: MOUNTED/SPEEDER 이동력 +2"');
+      selfNotes.push('[디태치먼트 · Stormlance] MOUNTED/SPEEDER 이동력(M) +2" 적용');
+    }
+    if (hasDet("gravis_linebreaker") && hasKw("GRAVIS")) {
+      if (mt === "normal") {
+        hitMod += 1;
+        selfNotes.push('[디태치먼트 · Gravis Linebreaker] 일반 이동 적용: 원거리 [Heavy] 제거, 명중 굴림 +1');
+      } else {
+        selfNotes.push('[디태치먼트 · Gravis Linebreaker] 일반 이동 시 원거리 [Heavy] 제거 및 명중 굴림 +1');
+      }
+    }
+    if (hasDet("gravis_siege") && hasKw("GRAVIS")) {
+      selfNotes.push('[디태치먼트 · Gravis Siege] 목표 범위 내 있을 때 S > T 공격에 대해 상처 굴림 -1');
+    }
+    if (hasDet("terminator_storm") && hasKw("TERMINATOR")) {
+      selfNotes.push('[디태치먼트 · Terminator Storm] 돌격(Charge) 굴림 +1');
+    }
+    if (hasDet("tacticus_attack") && hasKw("TACTICUS")) {
+      selfNotes.push('[디태치먼트 · Tacticus Attack] 전진(Advance) 굴림 재굴림 가능');
+    }
+    if (hasDet("tacticus_firestorm") && hasKw("TACTICUS")) {
+      selfNotes.push('[디태치먼트 · Tacticus Firestorm] 최대 사거리 내에서도 [Rapid Fire] 보너스 적용');
+    }
+    if (hasDet("ironstorm") && hasKw("VEHICLE") && !hasKw("WALKER")) {
+      selfNotes.push('[디태치먼트 · Ironstorm] 원거리 공격 시 명중 1개 & 상처 1개 재굴림 가능');
+    }
+    if (hasDet("ironclad") && hasKw("DREADNOUGHT")) {
+      selfNotes.push('[디태치먼트 · Ironclad] 공격 시 명중 굴림 1 재굴림 가능');
+    }
+    if (hasDet("phobos_shadow") && (hasKw("PHOBOS") || hasKw("SCOUT SQUAD"))) {
+      selfNotes.push('[디태치먼트 · Phobos Shadow] 사격 후 은신 유지 또는 최대 D6" 일반 이동(돌격 불가)');
+    }
+    if (hasDet("phobos_shock") && hasKw("PHOBOS")) {
+      selfNotes.push('[디태치먼트 · Phobos Shock] 이동 페이즈 종료 시 은신 상태면 턴 종료까지 상처 굴림 1 재굴림');
+    }
+    if (hasDet("gauntlet") && hasKw("TRANSPORT")) {
+      selfNotes.push('[디태치먼트 · Gauntlet] 사격 명중 적 Assailed 지정 → 하차 유닛 공격 시 [Sustained Hits 1]');
+    }
+    if (hasDet("deathwatch_support") && hasKw("KILL TEAM")) {
+      if (state.activeDoctrine === "devastator") selfNotes.push('[디태치먼트 · Deathwatch] 푸로르 전술(파괴자 교리): [SUSTAINED HITS 1] 적용');
+      else if (state.activeDoctrine === "tactical") selfNotes.push('[디태치먼트 · Deathwatch] 말레우스 전술(전술 교리): [LETHAL HITS] 적용');
+      else if (state.activeDoctrine === "assault") selfNotes.push('[디태치먼트 · Deathwatch] 푸르가투스 전술(강습 교리): 9" 이내 대상 [PRECISION] 적용');
+      else selfNotes.push('[디태치먼트 · Deathwatch] 활성 교리에 따라 Sustained Hits 1 / Lethal Hits / Precision 획득');
+    }
+  } else if (unit.factionKey === "orks") {
+    if (hasDet("war_horde")) {
+      selfNotes.push('[디태치먼트 · War Horde] 백병전 공격 [Sustained Hits 1] 적용');
+    }
+    if (hasDet("green_tide")) {
+      if (hasUnitOrKw("BOYZ")) selfNotes.push('[디태치먼트 · Green Tide] BOYZ 백병전 공격 [Sustained Hits 1] 적용');
+      if (hasKw("INFANTRY")) selfNotes.push('[디태치먼트 · Green Tide] 돌격 이동 턴 백병전 공격 [Lethal Hits: 비-MONSTER/VEHICLE]');
+    }
+    if (hasDet("bully_boyz") && (hasUnitOrKw("MEGANOBZ") || hasUnitOrKw("NOBZ"))) {
+      selfNotes.push('[디태치먼트 · Bully Boyz] 백병전 공격 [Sustained Hits 1] 적용');
+    }
+    if (hasDet("taktikal_brigade")) {
+      if (hasUnitOrKw("STORMBOYZ")) selfNotes.push('[디태치먼트 · Taktikal Brigade] BATTLELINE 키워드 획득 · 후퇴 후 돌격 선언 가능');
+      else if (hasUnitOrKw("BOYZ") || hasUnitOrKw("KOMMANDOS")) selfNotes.push('[디태치먼트 · Taktikal Brigade] 후퇴 이동 후 돌격 선언 가능');
+    }
+    if (hasDet("dread_mob") && hasKw("WALKER") && !hasKw("TITANIC")) {
+      selfNotes.push('[디태치먼트 · Dread Mob] 사격/백병전 시 1D6(또는 2D6+위험): 1-2(+1A) / 3-4(+2S) / 5-6(+1AP)');
+    }
+    if (hasDet("kult_of_speed")) {
+      if (hasUnitOrKw("WARBIKERS")) selfNotes.push('[디태치먼트 · Kult of Speed] BATTLELINE 키워드 획득');
+      if (hasKw("SPEED FREEKS")) selfNotes.push('[디태치먼트 · Kult of Speed] 전진/후퇴 시 원거리 [Assault] 획득 및 돌격 선언 가능');
+    }
+    if (hasDet("da_big_hunt") && hasKw("BEAST SNAGGA")) {
+      selfNotes.push('[디태치먼트 · Da Big Hunt] MONSTER / VEHICLE 대상 공격 시 AP +1 향상');
+    }
+    if (hasDet("madcap_meks") && (hasUnitOrKw("BIG MEK") || hasUnitOrKw("MEK GUNZ") || hasUnitOrKw("MORKANAUT") || hasUnitOrKw("WAZBOM BLASTAJET"))) {
+      selfNotes.push('[디태치먼트 · Madcap Meks] 단일 적 집중 사격 시 1D6 표 적용 (4: +1 명중, 6: 적 T -1 등)');
+    }
+    if (hasDet("wurrband") && hasKw("PSYKER")) {
+      const psyBonus = 1 + Math.floor((unit.currentModels || ds?.defaultModels || 1) / 5);
+      selfNotes.push(`[디태치먼트 · Wurrband] [Psychic] 공격 S +${psyBonus} (기본 +1, 5기당 +1) · 모크의 포효 / 폭력의 환영`);
+    }
+    if (hasDet("runt_swarm") && hasUnitOrKw("GRETCHIN")) {
+      selfNotes.push('[디태치먼트 · Runt Swarm] BATTLELINE 키워드 획득 · 전진/후퇴 후 행동(Action) 시작 가능');
+    }
+    if (hasDet("wreckas") && (hasUnitOrKw("BREAKA BOYZ") || hasUnitOrKw("FLASH GITZ") || hasUnitOrKw("TANKBUSTAS"))) {
+      selfNotes.push('[디태치먼트 · Wreckas] 본인 또는 목표 적이 목표 범위 내에 있을 때 사격 명중 굴림 1 재굴림');
+    }
+    if (hasDet("brute_bosses") && hasUnitOrKw("WARBOSS")) {
+      selfNotes.push('[디태치먼트 · Brute Bosses] 이번 페이즈 미전투 시 파괴될 때 3+(열광 시 +1)로 전장에 남아 싸운 뒤 제거');
+    }
+    if (hasDet("shoota_boyz") && hasKw("INFANTRY")) {
+      selfNotes.push('[디태치먼트 · Shoota Boyz] 모든 원거리 무기 [Assault] 획득 · 열광 상태 시 사거리 +3"');
+    }
+    if (hasDet("flyboyz") && (hasKw("AIRCRAFT") || hasUnitOrKw("DEFFKOPTAS"))) {
+      selfNotes.push('[디태치먼트 · Flyboyz] AIRCRAFT 예비대 포인트 제한 제외 · 열광 상태 시 원거리 명중 굴림 +1');
+    }
+    if (hasDet("blitz_brigade") && hasUnitOrKw("WAGON")) {
+      selfNotes.push('[디태치먼트 · Blitz Brigade] 돌격 굴림 재굴림 가능 · 전진 굴림 6 고정 가능');
+    }
+  }
+
+  // Passive Shrouding from paired Phobos Librarian onto Bodyguard unit (external from Leader)
   if (pairing.role === "bodyguard" && pairing.leader) {
     const lds = FACTIONS[pairing.leader.factionKey]?.datasheets[pairing.leader.dsKey];
     const shrouding = (lds?.abilities || []).find(a => /Shrouding|은폐의 장막/i.test(`${a.ko} ${a.enDesc}`));
     if (shrouding) {
-      notes.push(`은폐의 장막 (Shrouding) [리더 ${pairing.leader.name}]: 적 공격 대상으로 지정 시 사이킥 판정(1이면 전투충격) 후 페이즈 종료까지 명중 굴림 -1`);
+      externalNotes.push(`[아군 리더 · ${pairing.leader.name}] 은폐의 장막 (Shrouding): 적 공격 대상으로 지정 시 사이킥 판정(1이면 전투충격) 후 페이즈 종료까지 명중 굴림 -1`);
     }
   }
 
@@ -1071,23 +1183,26 @@ function computeUnitState(unit, roster = []) {
     if (unit.activatedState?.[ab.id] && ab.choices) {
       const chId = unit.activatedChoices?.[ab.id];
       const ch = ab.choices.find(c => c.id === chId) || ab.choices[0];
-      if (ch) notes.push(`[선택 활성] ${ab.ko}: ${ch.label}`);
+      if (ch) selfNotes.push(`[선택 활성] ${ab.ko}: ${ch.label}`);
     }
   });
 
-  // Incoming buffs from friendly characters targeting this unit (e.g. Master of the Forge, Blessings of the Omnissiah)
+  // Incoming buffs/debuffs from other units (friendly or enemy) targeting this unit
   (roster || []).forEach(src => {
-    if (!src || src.destroyed) return;
+    if (!src || src.destroyed || src.uid === unit.uid) return;
     const sds = FACTIONS[src.factionKey]?.datasheets[src.dsKey];
     (sds?.activatedAbilities || []).forEach(ab => {
       if (src.activatedState?.[ab.id] && src.activatedTargets?.[ab.id] === unit.uid) {
-        notes.push(`[아군 버프 · ${src.name}] ${ab.ko}: ${ab.desc}`);
+        externalNotes.push(`[아군 부여 · ${src.name}] ${ab.ko}: ${ab.desc}`);
       }
     });
   });
 
-  unit.activeEffects.forEach(e => notes.push(`[${e.duration==='turn'?'턴 지속':'1회성'}] ${e.name}: ${e.desc}`));
-  return { ds, base, modM: `${modM}"`, modSv: base.Sv, modInSv, modOC, hitMod, needsBS, isDamaged, statReasons, notes };
+  (unit.activeEffects || []).forEach(e => {
+    stratNotes.push(`[스트라타젬 · ${e.duration==='turn'?'턴 지속':(e.duration==='phase'?'페이즈':'1회성')}] ${e.name}: ${e.desc}`);
+  });
+  const allNotes = [...stratNotes, ...selfNotes, ...externalNotes];
+  return { ds, base, modM: `${modM}"`, modSv: base.Sv, modInSv, modOC, hitMod, needsBS, isDamaged, statReasons, notes: allNotes, stratNotes, selfNotes, externalNotes, hasDet, hasKw, hasUnitOrKw };
 }
 
 // ============================================================================
@@ -1686,10 +1801,64 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
     const buffTags = [];
     const wReasonsA = [], wReasonsS = [], wReasonsHit = [];
 
-    const isWarHordeFight = curPhaseId === "fight" && isMelee && u.factionKey === "orks" && getTeamDetachments(team).some(d => d.id === "war_horde");
-    if (isWarHordeFight) {
+    const detIds = getTeamDetachments(team).map(d => d.id);
+    const hasDetW = (id) => detIds.includes(id);
+    const hasKwW = (kw) => eff.hasKw ? eff.hasKw(kw) : false;
+    const hasUnitKwW = (kw) => eff.hasUnitOrKw ? eff.hasUnitOrKw(kw) : false;
+
+    if (isMelee && u.factionKey === "orks" && hasDetW("war_horde")) {
       if (!(w.abilities||[]).some(a => a.includes("연타"))) extraAbs.push("연타 1");
-      buffTags.push("+[연타 1] (Get Stuck In)");
+      buffTags.push("+[연타 1] (War Horde)");
+    }
+    if (isMelee && u.factionKey === "orks" && hasDetW("green_tide")) {
+      if (hasUnitKwW("BOYZ")) {
+        if (!(w.abilities||[]).some(a => a.includes("연타"))) extraAbs.push("연타 1");
+        buffTags.push("+[연타 1] (Green Tide)");
+      }
+      if (hasKwW("INFANTRY") && u.statuses?.moveType === "charge") {
+        extraAbs.push("치명적 명중(비-M/V)");
+        buffTags.push("[치명타: 비-M/V]");
+      }
+    }
+    if (isMelee && u.factionKey === "orks" && hasDetW("bully_boyz") && (hasUnitKwW("MEGANOBZ") || hasUnitKwW("NOBZ"))) {
+      if (!(w.abilities||[]).some(a => a.includes("연타"))) extraAbs.push("연타 1");
+      buffTags.push("+[연타 1] (Bully Boyz)");
+    }
+    if (u.factionKey === "orks" && hasDetW("da_big_hunt") && hasKwW("BEAST SNAGGA")) {
+      buffTags.push("vs M/V +1 AP (Da Big Hunt)");
+    }
+    if (u.factionKey === "orks" && hasDetW("wurrband") && hasKwW("PSYKER") && (w.abilities||[]).some(a => /Psychic|사이킥/i.test(a))) {
+      const psyBonus = 1 + Math.floor((u.currentModels || eff.ds?.defaultModels || 1) / 5);
+      addS += psyBonus;
+      wReasonsS.push(`디태치먼트 [Wurrband]: [Psychic] 무기 S +${psyBonus}`);
+      buffTags.push(`Wurrband (+${psyBonus}S)`);
+    }
+    if (isRanged && u.factionKey === "orks" && hasDetW("shoota_boyz") && hasKwW("INFANTRY")) {
+      if (!(w.abilities||[]).some(a => /기동 사격|assault/i.test(a))) extraAbs.push("기동 사격");
+      buffTags.push("+[기동 사격] (Shoota Boyz)");
+    }
+    if (isRanged && u.factionKey === "orks" && hasDetW("kult_of_speed") && hasKwW("SPEED FREEKS") && (u.statuses?.moveType === "advance" || (u.statuses?.moveType||"").startsWith("fallback"))) {
+      if (!(w.abilities||[]).some(a => /기동 사격|assault/i.test(a))) extraAbs.push("기동 사격");
+      buffTags.push("+[기동 사격] (Kult of Speed)");
+    }
+    if (u.factionKey === "space_marines" && hasDetW("deathwatch_support") && hasKwW("KILL TEAM")) {
+      if (state.activeDoctrine === "devastator") {
+        if (!(w.abilities||[]).some(a => a.includes("연타"))) extraAbs.push("연타 1");
+        buffTags.push("푸로르: +[연타 1]");
+      } else if (state.activeDoctrine === "tactical") {
+        if (!(w.abilities||[]).some(a => a.includes("치명"))) extraAbs.push("치명적 명중");
+        buffTags.push("말레우스: +[치명타]");
+      } else if (state.activeDoctrine === "assault") {
+        if (!(w.abilities||[]).some(a => a.includes("정밀"))) extraAbs.push('정밀 타격(9" 이내)');
+        buffTags.push('푸르가투스: +[정밀(9")]');
+      }
+    }
+    if (isRanged && u.factionKey === "space_marines" && hasDetW("tacticus_firestorm") && hasKwW("TACTICUS") && (w.abilities||[]).some(a => /속사|rapid fire/i.test(a))) {
+      buffTags.push("전 사거리 Rapid Fire");
+    }
+    if (isRanged && u.factionKey === "space_marines" && hasDetW("gravis_linebreaker") && hasKwW("GRAVIS") && u.statuses?.moveType === "normal") {
+      wReasonsHit.push("디태치먼트 [Gravis Linebreaker]: 일반 이동 시 원거리 명중 +1 ([Heavy] 제거)");
+      buffTags.push("Linebreaker (+1명중, -Heavy)");
     }
     if (isMelee && u.factionKey === "orks" && state.waaaghActive) {
       addA += 1; addS += 1;
@@ -1756,9 +1925,10 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
 
     const mt = u.statuses?.moveType || "";
     const isShoot = curPhaseId === "shooting";
-    const abs = (w.abilities || []).join(" ").toLowerCase();
+    const isGravisLinebreakerNormal = isRanged && u.factionKey === "space_marines" && hasDetW("gravis_linebreaker") && hasKwW("GRAVIS") && mt === "normal";
+    const abs = [...(w.abilities || []), ...extraAbs].join(" ").toLowerCase();
     const isAssault = abs.includes("기동 사격") || abs.includes("assault");
-    const isHeavy = abs.includes("중화기") || abs.includes("heavy");
+    const isHeavy = !isGravisLinebreakerNormal && (abs.includes("중화기") || abs.includes("heavy"));
     let wTag = "";
     if (isShoot && isRanged) {
       if (mt === "advance" && u.factionKey === "space_marines" && state.activeDoctrine === "devastator") {
@@ -1772,7 +1942,7 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
       }
     }
     const bTag = buffTags.length ? `<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 border border-amber-500 text-amber-950 text-[9px] font-extrabold">${escapeHtml(buffTags.join(" · "))}</span>` : "";
-    const kwList = [...(w.abilities||[]), ...extraAbs];
+    const kwList = [...(w.abilities||[]), ...extraAbs].filter(a => !(isGravisLinebreakerNormal && /중화기|heavy/i.test(a)));
     const kwHtml = kwList.length ? ` <span class="font-bold text-[#3b441b] text-[10px]">${kwList.map(a => highlightKeywords(`[${a}]`)).join(" ")}</span>` : "";
     const wName = u.showEn ? escapeHtml(w.enName || w.name) : escapeHtml(w.name);
 
@@ -2654,53 +2824,72 @@ function renderPartB() {
     unit.statuses?.plunging ? "내려쏘기" : ""
   ].filter(Boolean);
 
+  const buffFilter = window._buffFilterTab || "all";
+  const showSelfBuffs = (buffFilter === "all" || buffFilter === "self");
+  const showExtBuffs = (buffFilter === "all" || buffFilter === "external");
+  const selfBuffCount = (eff.ds?.abilities?.length || 0) + (unit.enhancement ? 1 : 0) + (leaderEnhObj ? 1 : 0) + (eff.selfNotes?.length || 0);
+  const externalBuffCount = (eff.externalNotes?.length || 0);
+  const stratBuffCount = (eff.stratNotes?.length || 0);
+
+  const statusMenuHtml = window._statusPickerOpen ? `
+    <div class="bg-slate-900/98 border border-amber-400/50 rounded-xl p-2.5 space-y-1.5 shadow-xl mb-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-[10px] text-amber-300 font-bold">유닛 상태 선택 · 꾹 누르면 코어 룰 원문</span>
+        <button type="button" onclick="window._statusPickerOpen=false; renderPartB();" class="text-[10px] text-slate-400 hover:text-white px-1.5 py-0.5 rounded bg-slate-800">닫기</button>
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        ${unit.statuses?.moveType ? `<button type="button" onclick="setUnitMoveType('${unit.uid}','${unit.statuses.moveType}')" class="px-2 py-1 rounded-lg border text-[11px] font-bold bg-sky-500/25 border-sky-300 text-sky-100">${MOVE_TYPE_LABELS[unit.statuses.moveType] || unit.statuses.moveType} ✕</button>` : ''}
+        ${[
+          ["cover", "엄폐 (적 BS -1)", "bg-amber-400 text-slate-950"],
+          ["battleShocked", "전투충격 (OC '-')", "bg-amber-300 text-slate-950"],
+          ["hitMinus1", "명중 -1", "bg-orange-400 text-slate-950"],
+          ["plunging", "내려쏘기", "bg-cyan-400 text-slate-950"]
+        ].map(([sk, label, activeCls]) => `
+          <button type="button"
+            onpointerdown="startStatusLongPress(event, '${unit.uid}', '${sk}')"
+            onpointerup="endStatusLongPress(event)"
+            onpointerleave="endStatusLongPress(event)"
+            onpointercancel="endStatusLongPress(event)"
+            oncontextmenu="event.preventDefault();"
+            onclick="handleStatusClick(event, '${unit.uid}', '${sk}')"
+            class="status-lp-btn select-none px-2.5 py-1 rounded-lg text-[11px] font-bold transition ${unit.statuses[sk] ? activeCls : 'bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-700'}">${label}</button>
+        `).join("")}
+      </div>
+    </div>
+  ` : '';
+
   const buffsListHtml = `
     <div class="space-y-2">
-      <button type="button" onclick="window._statusPickerOpen=!window._statusPickerOpen; renderPartB();" class="w-full flex items-center justify-between gap-2 px-2.5 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500/30 border border-amber-400/50 text-amber-300 text-[11px] font-extrabold transition">
-        <span class="inline-flex items-center gap-1.5 shrink-0">
-          <i data-lucide="sliders-horizontal" class="w-3 h-3"></i>
-          <span>상태 · 버프/디버프 선택 (${activeStatusLabels.length})</span>
-        </span>
-        <span class="flex items-center gap-1 min-w-0 overflow-x-auto no-scrollbar">
-          ${activeStatusLabels.map(lbl => `<span class="shrink-0 px-1.5 py-0.2 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[9px] font-bold">${escapeHtml(lbl)}</span>`).join("")}
-          <i data-lucide="${window._statusPickerOpen?'chevron-up':'chevron-down'}" class="w-3.5 h-3.5 shrink-0"></i>
-        </span>
-      </button>
-      ${window._statusPickerOpen ? `
-        <div class="bg-slate-900/95 border border-slate-700 rounded-xl p-2 space-y-1.5">
-            <div class="text-[10px] text-slate-400 font-semibold">클릭하여 ON/OFF · 버튼을 꾹 누르면 코어 룰 원문 설명</div>
-            <div class="flex flex-wrap gap-1.5">
-              ${unit.statuses?.moveType ? `<button type="button" onclick="setUnitMoveType('${unit.uid}','${unit.statuses.moveType}')" class="px-2 py-1 rounded-lg border text-[11px] font-bold bg-sky-500/25 border-sky-300 text-sky-100">${MOVE_TYPE_LABELS[unit.statuses.moveType] || unit.statuses.moveType} ✕</button>` : ''}
-              ${[
-                ["cover", "엄폐 (적 BS -1)", "bg-amber-400 text-slate-950"],
-                ["battleShocked", "전투충격 (OC '-')", "bg-amber-300 text-slate-950"],
-                ["hitMinus1", "명중 -1", "bg-orange-400 text-slate-950"],
-                ["plunging", "내려쏘기", "bg-cyan-400 text-slate-950"]
-              ].map(([sk, label, activeCls]) => `
-                <button type="button"
-                  onpointerdown="startStatusLongPress(event, '${unit.uid}', '${sk}')"
-                  onpointerup="endStatusLongPress(event)"
-                  onpointerleave="endStatusLongPress(event)"
-                  onpointercancel="endStatusLongPress(event)"
-                  oncontextmenu="event.preventDefault();"
-                  onclick="handleStatusClick(event, '${unit.uid}', '${sk}')"
-                  class="status-lp-btn select-none px-2.5 py-1 rounded-lg text-[11px] font-bold transition ${unit.statuses[sk] ? activeCls : 'bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-700'}">${label}</button>
-              `).join("")}
-            </div>
-          </div>
-        ` : ''}
-      ${(eff.ds?.abilities||[]).map(ab=>`<details open class="bg-slate-900/90 border border-slate-800 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-white">${escapeHtml(ab.ko)}</summary><p class="text-[11px] text-slate-300 mt-1">${highlightKeywords(ab.desc)}</p>${ab.enDesc?`<p class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(ab.enDesc)}</p>`:''}</details>`).join("")}
-      ${unit.enhancement ? (() => {
-        const eo = getEnhancementObj(unit.factionKey, detKey, unit.enhancement);
-        return `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">인핸스먼트: ${escapeHtml(unit.enhancement)}${eo?.detachmentName ? ` <span class="text-amber-300 font-semibold">[${escapeHtml(eo.detachmentName)}]</span>` : ''}</summary>${eo?`<p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(eo.desc)}</p>${eo.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(eo.enDesc)}</p>`:''}`:''}</details>`;
-      })() : ''}
-      ${leaderEnhObj ? `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">[리더] 인핸스먼트: ${escapeHtml(pairing.leader.enhancement)}</summary><p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(leaderEnhObj.desc)}</p>${leaderEnhObj.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(leaderEnhObj.enDesc)}</p>`:''}</details>` : ''}
-      ${eff.notes.map(n=>`<div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-2.5 text-xs font-semibold text-amber-200">${highlightKeywords(n)}</div>`).join("")}
-      ${(!(eff.ds?.abilities||[]).length && !unit.enhancement && !leaderEnhObj && !eff.notes.length) ? `<p class="text-[11px] text-slate-400 py-3 text-center">현재 적용 중인 패시브 및 버프/디버프가 없습니다.</p>` : ''}
+      ${statusMenuHtml}
+      ${(eff.stratNotes || []).map(n=>`<div class="bg-amber-500/20 border border-amber-400/60 rounded-xl p-2.5 text-xs font-bold text-amber-100 shadow-sm">${highlightKeywords(n)}</div>`).join("")}
+      ${showSelfBuffs ? `
+        ${(eff.ds?.abilities||[]).map(ab=>`<details open class="bg-slate-900/90 border border-slate-800 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-white">${escapeHtml(ab.ko)}</summary><p class="text-[11px] text-slate-300 mt-1">${highlightKeywords(ab.desc)}</p>${ab.enDesc?`<p class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(ab.enDesc)}</p>`:''}</details>`).join("")}
+        ${unit.enhancement ? (() => {
+          const eo = getEnhancementObj(unit.factionKey, detKey, unit.enhancement);
+          return `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">인핸스먼트: ${escapeHtml(unit.enhancement)}${eo?.detachmentName ? ` <span class="text-amber-300 font-semibold">[${escapeHtml(eo.detachmentName)}]</span>` : ''}</summary>${eo?`<p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(eo.desc)}</p>${eo.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(eo.enDesc)}</p>`:''}`:''}</details>`;
+        })() : ''}
+        ${leaderEnhObj ? `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">[리더] 인핸스먼트: ${escapeHtml(pairing.leader.enhancement)}</summary><p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(leaderEnhObj.desc)}</p>${leaderEnhObj.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(leaderEnhObj.enDesc)}</p>`:''}</details>` : ''}
+        ${(eff.selfNotes || []).map(n=>`<div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-2.5 text-xs font-semibold text-emerald-200">${highlightKeywords(n)}</div>`).join("")}
+      ` : ''}
+      ${showExtBuffs ? `
+        ${(eff.externalNotes || []).map(n=>`<div class="bg-sky-500/15 border border-sky-400/40 rounded-xl p-2.5 text-xs font-semibold text-sky-200">${highlightKeywords(n)}</div>`).join("")}
+      ` : ''}
+      ${((!stratBuffCount) && !(showSelfBuffs && selfBuffCount) && !(showExtBuffs && externalBuffCount)) ? `<p class="text-[11px] text-slate-400 py-3 text-center">${buffFilter==='external' ? '다른 유닛으로부터 부여받은 효과가 없습니다.' : '현재 적용 중인 패시브 및 버프/디버프가 없습니다.'}</p>` : ''}
     </div>
   `;
 
-  const buffCount = (eff.ds?.abilities?.length || 0) + (unit.enhancement ? 1 : 0) + (leaderEnhObj ? 1 : 0) + eff.notes.length;
+  const buffFilterButtonsHtml = `
+    <div class="grid grid-cols-2 gap-2">
+      <button type="button" onclick="window._buffFilterTab = (window._buffFilterTab==='self'?'all':'self'); renderPartB();" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold border transition ${buffFilter==='self' ? 'bg-emerald-500 text-slate-950 border-emerald-400' : 'bg-slate-900 hover:bg-slate-800 text-emerald-300 border-slate-700'}">
+        유닛 자체 능력 (${selfBuffCount})
+      </button>
+      <button type="button" onclick="window._buffFilterTab = (window._buffFilterTab==='external'?'all':'external'); renderPartB();" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold border transition ${buffFilter==='external' ? 'bg-sky-500 text-slate-950 border-sky-400' : 'bg-slate-900 hover:bg-slate-800 text-sky-300 border-slate-700'}">
+        타 유닛 부여 효과 (${externalBuffCount})
+      </button>
+    </div>
+  `;
+
+  const buffCount = stratBuffCount + selfBuffCount + externalBuffCount;
 
   const splitPanels = `
     <div class="${isDesktopDrawer ? 'hidden' : 'hidden lg:grid'} grid-cols-2 gap-4 items-start">
@@ -2713,11 +2902,24 @@ function renderPartB() {
       </div>
 
       <div class="bg-[#111827] border border-slate-800 rounded-2xl p-3.5">
-        <button onclick="state.collapse.passives=!state.collapse.passives; saveState(); renderPartB();" class="w-full flex items-center justify-between text-xs font-bold text-emerald-400">
-          <span>적용 중인 패시브 및 버프/디버프 (${buffCount})</span>
-          <i data-lucide="${state.collapse.passives?'chevron-down':'chevron-up'}" class="w-4 h-4"></i>
-        </button>
-        <div class="${state.collapse.passives?'hidden':'mt-3 max-h-96 overflow-y-auto pr-1'}">${buffsListHtml}</div>
+        <div class="w-full flex items-center justify-between gap-2 text-xs font-bold text-emerald-400">
+          <button type="button" onclick="state.collapse.passives=!state.collapse.passives; saveState(); renderPartB();" class="flex-1 text-left">
+            <span>적용 중인 패시브 및 버프/디버프 (${buffCount})</span>
+          </button>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" onclick="window._statusPickerOpen=!window._statusPickerOpen; renderPartB();" class="px-2 py-0.5 rounded bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/60 text-amber-200 text-[11px] font-extrabold flex items-center gap-1 transition">
+              <i data-lucide="sliders-horizontal" class="w-3 h-3"></i>
+              <span>유닛상태${activeStatusLabels.length ? ` (${activeStatusLabels.length})` : ''}</span>
+            </button>
+            <button type="button" onclick="state.collapse.passives=!state.collapse.passives; saveState(); renderPartB();" class="p-0.5">
+              <i data-lucide="${state.collapse.passives?'chevron-down':'chevron-up'}" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+        <div class="${state.collapse.passives?'hidden':'mt-3 space-y-2.5'}">
+          <div class="max-h-80 overflow-y-auto pr-1">${buffsListHtml}</div>
+          ${buffFilterButtonsHtml}
+        </div>
       </div>
     </div>
 
@@ -2732,11 +2934,24 @@ function renderPartB() {
                 ? `${curPhase.ko} 스트라타젬 · ${isOwnTurn?'내 턴':'상대 턴'} (${usableStratCount}/${phaseStrats.length})`
                 : `적용 중인 패시브 및 버프/디버프 (${buffCount})`}
             </span>
-            <button type="button" onclick="closeBottomDrawer()" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold flex items-center gap-1"><i data-lucide="x" class="w-3.5 h-3.5"></i><span>닫기</span></button>
+            <div class="flex items-center gap-1.5 shrink-0">
+              ${window._bottomDrawerTab==='buffs' ? `
+                <button type="button" onclick="window._statusPickerOpen=!window._statusPickerOpen; renderPartB();" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/60 text-amber-200 text-xs font-extrabold flex items-center gap-1 transition">
+                  <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+                  <span>유닛상태${activeStatusLabels.length ? ` (${activeStatusLabels.length})` : ''}</span>
+                </button>
+              ` : ''}
+              <button type="button" onclick="closeBottomDrawer()" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold flex items-center gap-1"><i data-lucide="x" class="w-3.5 h-3.5"></i><span>닫기</span></button>
+            </div>
           </div>
           <div class="p-3 overflow-y-auto flex-1">
             ${window._bottomDrawerTab==='strats' ? stratsListHtml : buffsListHtml}
           </div>
+          ${window._bottomDrawerTab==='buffs' ? `
+            <div class="px-3 py-2 border-t border-slate-800 bg-slate-950/95 shrink-0">
+              ${buffFilterButtonsHtml}
+            </div>
+          ` : ''}
         </div>
       ` : ''}
 

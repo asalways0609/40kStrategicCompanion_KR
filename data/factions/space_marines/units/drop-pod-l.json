@@ -44,7 +44,7 @@
     },
     {
       "ko": "드롭 포드 강습 (Drop Pod Assault)",
-      "desc": "This unit must start the battle in 전략 예비대 (Strategic Reserves) . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units.",
+      "desc": "전략 예비대에서 시작하며 1라운드 이동 페이즈에 진입 이동 가능. 배치 시 탑승 유닛은 전원 적 8\" 초과 위치로 하차/강습 하차해야 합니다.",
       "enDesc": "This unit must start the battle in strategic reserves . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units."
     },
     {

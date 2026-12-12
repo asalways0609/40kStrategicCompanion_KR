@@ -47,7 +47,7 @@
     },
     {
       "ko": "가장 큰 폭발 (Da Biggest Boom)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll .",
+      "desc": "아군 사격 페이즈에 Tank Kannon에 명중한 적 3\" 내 다른 적(MONSTER/VEHICLE 제외)들에게 전투 충격 판정을 강제합니다.",
       "enDesc": "In your Shooting phase , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll ."
     }
   ],

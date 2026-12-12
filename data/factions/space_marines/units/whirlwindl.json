@@ -42,7 +42,7 @@
     },
     {
       "ko": "Punishing Bombardment (특수 능력)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy INFANTRY unit hit by Whirlwind Vengeance Launcher attacks. That enemy unit makes a battle-shock roll .",
+      "desc": "아군 사격 페이즈에 Whirlwind Vengeance Launcher에 명중한 적 INFANTRY 1개에게 전투 충격 판정을 강제합니다.",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy INFANTRY unit hit by Whirlwind Vengeance Launcher attacks. That enemy unit makes a battle-shock roll ."
     }
   ],

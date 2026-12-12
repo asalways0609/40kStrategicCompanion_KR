@@ -33,17 +33,17 @@
   "abilities": [
     {
       "ko": "Rokkit Barrage (특수 능력)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll , with -1 to that battle-shock roll .",
+      "desc": "아군 사격 페이즈에 명중한 적 1개에게 -1 페널티로 전투 충격 판정을 강제합니다.",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll , with -1 to that battle-shock roll ."
     },
     {
       "ko": "폭탄 스퀴그 (Bomb Squigs) (Once per turn, twice per battle, per unit)",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
+      "desc": "아군 이동 페이즈 일반 이동 종료 시 배틀당 2회(턴 1회, 토큰) 12\" 내 시야 적 1개에 1D6: 3+면 D3 모탈 운드.",
       "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used."
     },
     {
       "ko": "Pulsa Rokkit (Once per battle, per unit) (특수 능력)",
-      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one enemy MONSTER / VEHICLE unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have: +1 AP [LETHAL HITS]",
+      "desc": "아군 사격 선택 시 배틀당 1회 24\" 내 적 MONSTER / VEHICLE 1개를 지정해 +1 AP 및 [LETHAL HITS]를 얻습니다.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one enemy MONSTER / VEHICLE unit within 24\" of this unit. If you do. this unit’s attacks that target that unit have: +1 AP [LETHAL HITS]"
     }
   ],

@@ -46,7 +46,7 @@
     },
     {
       "ko": "화력 지원 (Fire Support)",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls .",
+      "desc": "아군 사격 페이즈에 명중한 적 1개를 지정해, 이번 턴 이 수송기에서 하차한 아군 ADEPTUS ASTARTES의 상처 굴림을 재굴림합니다.",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls ."
     }
   ],

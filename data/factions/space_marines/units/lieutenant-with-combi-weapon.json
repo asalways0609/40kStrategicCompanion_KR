@@ -46,7 +46,7 @@
     },
     {
       "ko": "Priority Target Identified (Once per battle, per unit) (특수 능력)",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range .",
+      "desc": "아군 지휘 페이즈에 배틀당 1회 시야의 지형 1개를 식별(Identified) 상태로 만들어, 그 안의 적에게 탐지 거리 +3\"를 적용합니다.",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range ."
     },
     {

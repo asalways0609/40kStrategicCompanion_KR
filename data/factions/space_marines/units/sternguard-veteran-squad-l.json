@@ -37,7 +37,7 @@
   "abilities": [
     {
       "ko": "Veteran Marksmen (특수 능력)",
-      "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤.",
+      "desc": "이 유닛의 원거리 공격은 명중 굴림 1을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1."
     }
   ],

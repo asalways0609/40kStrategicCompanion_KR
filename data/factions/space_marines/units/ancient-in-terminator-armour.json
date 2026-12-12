@@ -49,7 +49,7 @@
     },
     {
       "ko": "Never Shall the Standard Fall (특수 능력)",
-      "desc": "이 유닛이 목표물 범위 내에 있는 동안, , attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls .",
+      "desc": "이 유닛이 목표 범위 내에 있는 동안, 자신의 T보다 높은 S로 공격받을 때 상처 굴림 -1 페널티가 적용됩니다.",
       "enDesc": "While this unit is within range of an objective , attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
     }
   ],
