@@ -41,32 +41,28 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 D6+2 (Deadly Demise D6+2), 손상 10 (Damaged 10), Hover",
       "enDesc": "Deadly Demise D6+2, Damaged 10, Hover"
-    },
-    {
-      "ko": "공중 강습 (Aerial Assault)",
-      "desc": "아군 이동 페이즈 일반 이동 종료 시 탑승 유닛 전원 Deep Strike 보유 시 강습 하차(Assault Disembark) 이동 가능.",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has Deep Strike ."
-    },
-    {
-      "ko": "Thunderhawk Cluster Bombs (특수 능력)",
-      "desc": "아군 이동 페이즈에 일반/전진 이동으로 통과한 적 1개를 지정해 6D6을 굴려 3+마다 1 모탈 운드를 입힙니다.",
-      "enDesc": "In your Movement phase , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_aerial_assault",
-      "ko": "Aerial Assault",
+      "ko": "공중 강습 (Aerial Assault)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has 딥 스트라이크 (Deep Strike) .",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has Deep Strike ."
+      "desc": "아군 이동 페이즈 일반 이동 종료 시 탑승 유닛 전원 Deep Strike 보유 시 강습 하차(Assault Disembark) 이동 가능.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has Deep Strike .",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     },
     {
       "id": "ab_thunderhawk_cluster_bombs",
-      "ko": "Thunderhawk Cluster Bombs",
+      "ko": "썬더호크 집속탄 (Thunderhawk Cluster Bombs)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound .",
-      "enDesc": "In your Movement phase , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound ."
+      "desc": "아군 이동 페이즈에 일반/전진 이동으로 통과한 적 1개를 지정해 6D6을 굴려 3+마다 1 모탈 운드를 입힙니다.",
+      "enDesc": "In your Movement phase , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -43,16 +43,6 @@
       "enDesc": "Deadly Demise D3, Firing Deck 7"
     },
     {
-      "ko": "Rapid Disembarkation (특수 능력)",
-      "desc": "아군 이동 페이즈 전진 이동 종료 시 탑승 중인 유닛들이 충격 하차(Shock Disembark) 이동을 할 수 있습니다.",
-      "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move ."
-    },
-    {
-      "ko": "궤도 통신 배열 (Orbital Comms Array)",
-      "desc": "이 유닛은 정찰(Scouts) 6\" 능력을 가집니다.",
-      "enDesc": "This unit has Scouts 6\" ."
-    },
-    {
       "ko": "실드 돔 (Shield Dome)",
       "desc": "이 유닛은 5+ 무적 세이브(InSv)를 가집니다.",
       "enDesc": "This unit has 5+ InSv ."
@@ -61,10 +51,23 @@
   "activatedAbilities": [
     {
       "id": "ab_rapid_disembarkation",
-      "ko": "Rapid Disembarkation",
+      "ko": "신속 하차 (Rapid Disembarkation)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when this unit ends an advance move , units embarked within this unit can make a shock disembark move .",
-      "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move ."
+      "desc": "아군 이동 페이즈 전진 이동 종료 시 탑승 중인 유닛들이 충격 하차(Shock Disembark) 이동을 할 수 있습니다.",
+      "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move .",
+      "phaseTrigger": "movement",
+      "duration": "phase"
+    },
+    {
+      "id": "ab_orbital_comms_array",
+      "ko": "궤도 통신 배열 (Orbital Comms Array)",
+      "resetType": "round",
+      "desc": "이 유닛은 정찰(Scouts) 6\" 능력을 가집니다.",
+      "enDesc": "This unit has Scouts 6\" .",
+      "targetScope": "friendly",
+      "targetMulti": true,
+      "phaseTrigger": "command",
+      "duration": "aura"
     }
   ],
   "weapons": [

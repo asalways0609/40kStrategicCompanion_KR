@@ -39,20 +39,17 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "딥 스트라이크 (Deep Strike)",
       "enDesc": "Deep Strike"
-    },
-    {
-      "ko": "Rokkit Charge (특수 능력)",
-      "desc": "이번 턴 돌격 이동 후 백병전 선택 시 사용 가능: 백병전 공격에 +1 A, +1 S 및 [Hazardous]를 얻습니다.",
-      "enDesc": "When this unit is selected to fight , if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: +1 A and S . [Hazardous] ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_rokkit_charge",
-      "ko": "Rokkit Charge",
+      "ko": "로킷 돌격 (Rokkit Charge)",
       "resetType": "round",
-      "desc": "이 유닛이 백병전 대상으로 선택될 때, , if this unit made a charge move this turn, you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다:: +1 A and S . [Hazardous] .",
-      "enDesc": "When this unit is selected to fight , if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: +1 A and S . [Hazardous] ."
+      "desc": "이번 턴 돌격 이동 후 백병전 선택 시 사용 가능: 백병전 공격에 +1 A, +1 S 및 [Hazardous]를 얻습니다.",
+      "enDesc": "When this unit is selected to fight , if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: +1 A and S . [Hazardous] .",
+      "phaseTrigger": "charge",
+      "duration": "phase"
     }
   ],
   "weapons": [

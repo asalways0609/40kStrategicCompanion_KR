@@ -41,32 +41,26 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "손상 7 (Damaged 7), 치명적 최후 D6 (Deadly Demise D6), 초중형 워커 (Super-heavy Walker)",
       "enDesc": "Damaged 7, Deadly Demise D6, Super-heavy Walker"
-    },
-    {
-      "ko": "배 해치 (Gut Hatch)",
-      "desc": "아군 이동 페이즈 일반 이동 종료 시 탑승 중인 유닛들이 강습 하차(Assault Disembark) 이동을 할 수 있습니다.",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
-    },
-    {
-      "ko": "크고 총질 잘하는 (Big an’ Shooty)",
-      "desc": "아군 사격 페이즈에 이 유닛의 원거리 공격은 명중 굴림 1을 재굴림할 수 있습니다.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_gut_hatch",
-      "ko": "Gut Hatch",
+      "ko": "배 해치 (Gut Hatch)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
+      "desc": "아군 이동 페이즈 일반 이동 종료 시 탑승 중인 유닛들이 강습 하차(Assault Disembark) 이동을 할 수 있습니다.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     },
     {
       "id": "ab_big_an_shooty",
-      "ko": "Big an’ Shooty",
+      "ko": "크고 총질 잘하는 (Big an’ Shooty)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
+      "desc": "아군 사격 페이즈에 이 유닛의 원거리 공격은 명중 굴림 1을 재굴림할 수 있습니다.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

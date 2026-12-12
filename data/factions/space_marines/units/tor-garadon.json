@@ -48,20 +48,19 @@
       "ko": "공성 대장 (Siege Captain)",
       "desc": "이 모델이 FORTIFICATION / MONSTER / VEHICLE 유닛을 공격할 때 S, AP, D가 각각 +2 향상됩니다.",
       "enDesc": "This model’s attacks that target a FORTIFICATION / MONSTER / VEHICLE unit have +2 S , AP and D ."
-    },
-    {
-      "ko": "시그넘 배열 (Signum Array)",
-      "desc": "아군 사격 페이즈에 18\" 이내 시야의 적 유닛 1개를 선택하면 해당 적은 엄폐 이점을 얻을 수 없습니다.",
-      "enDesc": "In your Shooting phase , you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_signum_array",
-      "ko": "Signum Array",
+      "ko": "시그넘 배열 (Signum Array)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover.",
-      "enDesc": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover."
+      "desc": "아군 사격 페이즈에 18\" 이내 시야의 적 유닛 1개를 선택하면 해당 적은 엄폐 이점을 얻을 수 없습니다.",
+      "enDesc": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover.",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -53,11 +53,6 @@
       "enDesc": "Deep Strike, Lone Operative, Stealth"
     },
     {
-      "ko": "그림자의 대가 (Master of Shadows)",
-      "desc": "아군 지휘 페이즈에 아군 ADEPTUS ASTARTES INFANTRY 유닛 하나를 선택해 다음 지휘 페이즈까지 돌격 굴림 리롤을 부여합니다.",
-      "enDesc": "In your Command phase , you can select one friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase."
-    },
-    {
       "ko": "블랙윙 망토 (Blackwing Mantle) (Once per phase, per army)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 영웅적 개입(Heroic Intervention) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
       "enDesc": "You can target this unit with the Heroic Intervention stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
@@ -66,10 +61,14 @@
   "activatedAbilities": [
     {
       "id": "ab_master_of_shadows",
-      "ko": "Master of Shadows",
+      "ko": "그림자의 대가 (Master of Shadows)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, you can select one 2 friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase",
-      "enDesc": "in your Command phase, you can select one 2 friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase"
+      "desc": "아군 지휘 페이즈에 아군 ADEPTUS ASTARTES INFANTRY 유닛 하나를 선택해 다음 지휘 페이즈까지 돌격 굴림 리롤을 부여합니다.",
+      "enDesc": "in your Command phase, you can select one 2 friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "command",
+      "duration": "next_command"
     }
   ],
   "weapons": [

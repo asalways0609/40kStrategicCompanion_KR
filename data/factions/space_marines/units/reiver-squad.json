@@ -43,16 +43,6 @@
       "enDesc": "Scouts 6\""
     },
     {
-      "ko": "공포 부대 (Terror Troops) (Aura)",
-      "desc": "이 유닛 3\" 이내에 있는 적 모델은 목표 확보력(OC)이 1 감소합니다 (-1 OC).",
-      "enDesc": "While an enemy model is within 3\" of this unit, that enemy model has -1 OC ."
-    },
-    {
-      "ko": "두려운 강습 (Fearsome Assault)",
-      "desc": "백병전 페이즈 시작 시 이 유닛과 교전 중인 적 유닛들은 전투충격 판정 굴림에 -1 페널티를 받습니다.",
-      "enDesc": "At the start of the Fight phase , each enemy unit engaged with a unit with this ability makes a battle-shock roll , with -1 to that battle-shock roll ."
-    },
-    {
       "ko": "그래플 런처 (Grapnel Launchers)",
       "desc": "이동 시 모든 모델을 통과할 수 있고 수직 이동 거리를 무시합니다.",
       "enDesc": "When this unit makes a move, this unit can: Move through all types of model . Ignore all vertical distance for the purposes of how far this unit has moved."
@@ -66,10 +56,23 @@
   "activatedAbilities": [
     {
       "id": "ab_fearsome_assault",
-      "ko": "Fearsome Assault",
+      "ko": "두려운 강습 (Fearsome Assault)",
       "resetType": "round",
-      "desc": "백병전 페이즈 시작 시, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS",
-      "enDesc": "At the start of the Fight phase, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS"
+      "desc": "백병전 페이즈 시작 시 이 유닛과 교전 중인 적 유닛들은 전투충격 판정 굴림에 -1 페널티를 받습니다.",
+      "enDesc": "At the start of the Fight phase, each enemy unit ae engaged with a unit with this ability makes a battle-shock roll, with -1 to that battle-shock roll pS",
+      "phaseTrigger": "fight",
+      "duration": "phase"
+    },
+    {
+      "id": "ab_terror_troops_aura",
+      "ko": "공포 부대 (Terror Troops) (Aura)",
+      "resetType": "round",
+      "desc": "이 유닛 3\" 이내에 있는 적 모델은 목표 확보력(OC)이 1 감소합니다 (-1 OC).",
+      "enDesc": "While an enemy model is within 3\" of this unit, that enemy model has -1 OC .",
+      "targetScope": "enemy",
+      "targetMulti": true,
+      "phaseTrigger": "command",
+      "duration": "aura"
     }
   ],
   "weapons": [

@@ -43,7 +43,9 @@
       "ko": "먼저 줍는 놈이 임자 (Finderz Keeperz)",
       "resetType": "round",
       "desc": "아군 사격 페이즈에 이 유닛이 목표물 범위 내에 있거나, 공격 대상이 목표물 범위 내에 있다면 이 유닛의 원거리 공격은 AP -1 추가 개선을 얻습니다.",
-      "enDesc": "In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 AP: * This unit is within range of an objective. A * The target of that attack is within range of an objective"
+      "enDesc": "In your Shooting phase, if any of the following apply, this unit’s ranged attacks have +1 AP: * This unit is within range of an objective. A * The target of that attack is within range of an objective",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -69,7 +69,9 @@
       "ko": "레이븐스파이어의 메아리",
       "resetType": "round",
       "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대로 올릴 수 있습니다.",
-      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.",
+      "phaseTrigger": "fight",
+      "duration": "phase"
     }
   ],
   "weapons": [

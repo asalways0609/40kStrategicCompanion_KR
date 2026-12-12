@@ -50,16 +50,6 @@
       "enDesc": "The assault doctrine , devastator doctrine and tactical doctrine are active for this unit."
     },
     {
-      "ko": "Primarch of the XIII (Aura) (특수 능력)",
-      "desc": "이 유닛 6\" 이내의 아군 ADEPTUS ASTARTES 유닛은 명중 굴림 1 및 상처 굴림 1을 재굴림할 수 있습니다.",
-      "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
-    },
-    {
-      "ko": "코덱스의 저자 (Author of the Codex)",
-      "desc": "아군 이동 페이즈에 12\" 내 시야의 아군 ADEPTUS ASTARTES 1개를 선택해 다음 지휘 페이즈까지 추가 전투 교리 1종을 활성화합니다.",
-      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase ."
-    },
-    {
       "ko": "아스타르테스의 지도자 (Leader of Astartes)",
       "desc": "아군 ADEPTUS ASTARTES INFANTRY 유닛 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
       "enDesc": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative ."
@@ -68,10 +58,39 @@
   "activatedAbilities": [
     {
       "id": "ab_author_of_the_codex",
-      "ko": "Author of the Codex",
+      "ko": "코덱스의 저자 (Author of the Codex)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase .",
-      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase ."
+      "desc": "아군 이동 페이즈에 12\" 내 시야의 아군 ADEPTUS ASTARTES 1개를 선택해 다음 지휘 페이즈까지 추가 전투 교리 1종을 활성화합니다.",
+      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase .",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "next_command",
+      "choices": [
+        {
+          "id": "devastator",
+          "label": "데바스테이터 교리 (Devastator)"
+        },
+        {
+          "id": "tactical",
+          "label": "전술 교리 (Tactical)"
+        },
+        {
+          "id": "assault",
+          "label": "강습 교리 (Assault)"
+        }
+      ]
+    },
+    {
+      "id": "ab_13_primarch_of_the_xiii_aura",
+      "ko": "제13군단의 프라이마크 (Primarch of the XIII) (Aura)",
+      "resetType": "round",
+      "desc": "이 유닛 6\" 이내의 아군 ADEPTUS ASTARTES 유닛은 명중 굴림 1 및 상처 굴림 1을 재굴림할 수 있습니다.",
+      "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.",
+      "targetScope": "friendly",
+      "targetMulti": true,
+      "phaseTrigger": "any",
+      "duration": "aura"
     }
   ],
   "weapons": [

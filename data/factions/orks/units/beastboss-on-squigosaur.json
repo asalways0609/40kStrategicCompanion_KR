@@ -41,16 +41,6 @@
       "enDesc": "Feel No Pain 5+"
     },
     {
-      "ko": "우레 같은 쇄도 (Thundering Stampede) (Aura)",
-      "desc": "이 유닛 6\" 이내의 아군 BEAST SNAGGA 유닛은 돌격 굴림에 +1 보너스를 얻습니다.",
-      "enDesc": "Friendly BEAST SNAGGA units within 6\" of this unit have +1 to charge rolls ."
-    },
-    {
-      "ko": "계속 사냥해! (Keep Huntin’!) (Once per battle round, per army)",
-      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 BEAST SNAGGA 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
-    },
-    {
       "ko": "사냥의 대장 (Boss of da Hunt)",
       "desc": "아군 BEAST SNAGGA 유닛(MONSTER CHARACTER 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
       "enDesc": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative ."
@@ -59,10 +49,25 @@
   "activatedAbilities": [
     {
       "id": "ab_thundering_stampede_aura",
-      "ko": "Thundering Stampede (Aura)",
+      "ko": "우레 같은 쇄도 (Thundering Stampede) (Aura)",
       "resetType": "battle",
-      "desc": "Friendly BEAST SNAGGA units within 6\" of this unit have +1 to charge rolls. Keep Huntin’! (전투당 1회, round, per army): 아군 이동 페이즈에, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: * sno longer 전투충격 상태 * Is riled up until the start of your next turn",
-      "enDesc": "Friendly BEAST SNAGGA units within 6\" of this unit have +1 to charge rolls. Keep Huntin’! (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: * sno longer battle-shocked * Is riled up until the start of your next turn"
+      "desc": "이 유닛 6\" 이내의 아군 BEAST SNAGGA 유닛은 돌격 굴림에 +1 보너스를 얻습니다.",
+      "enDesc": "Friendly BEAST SNAGGA units within 6\" of this unit have +1 to charge rolls. Keep Huntin’! (Once per battle round, per army): In your Movement phase, at the start or end of this unit's move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: * sno longer battle-shocked * Is riled up until the start of your next turn",
+      "targetScope": "friendly",
+      "targetMulti": true,
+      "phaseTrigger": "charge",
+      "duration": "aura"
+    },
+    {
+      "id": "ab_keep_huntin_once_per_battle_",
+      "ko": "계속 사냥해! (Keep Huntin’!) (Once per battle round, per army)",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 BEAST SNAGGA 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     }
   ],
   "weapons": [

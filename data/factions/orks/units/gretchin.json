@@ -48,7 +48,9 @@
       "ko": "도둑질 (Thievin' Scavengers)",
       "resetType": "round",
       "desc": "라운드당 1회 지휘 페이즈 시작 시 목표물 위에서 4+ 시 +1 CP.",
-      "enDesc": "Start of Command phase on objective: 4+ for +1CP."
+      "enDesc": "Start of Command phase on objective: 4+ for +1CP.",
+      "phaseTrigger": "command",
+      "duration": "phase"
     }
   ],
   "weapons": [

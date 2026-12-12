@@ -43,17 +43,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6, Feel No Pain 5+"
     },
     {
-      "ko": "야수의 냄새 (Beastscent) (psychic level 1)",
-      "desc": "아군 이동 페이즈 하차 시(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 턴 종료까지 하차 유닛의 MONSTER/VEHICLE 대상 상처 굴림 +1.",
-      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn."
-    },
-    {
-      "ko": "Warpath (psychic level 1) (특수 능력)",
-      "desc": "백병전 선택 시(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 백병전 공격 [Lethal Hits] 및 [Psychic] 부여.",
-      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have [Lethal Hits] and [Psychic] ."
-    },
-    {
-      "ko": "Wurrboy (psyker level 1) (특수 능력)",
+      "ko": "워보이 (사이커 Lv1)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     }
@@ -61,17 +51,21 @@
   "activatedAbilities": [
     {
       "id": "ab_beastscent_psychic_level_1",
-      "ko": "Beastscent (psychic level 1)",
+      "ko": "야수의 냄새 (Beastscent) (psychic level 1)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have 상처 굴림 +1 until the end of the turn.",
-      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn."
+      "desc": "아군 이동 페이즈 하차 시(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 턴 종료까지 하차 유닛의 MONSTER/VEHICLE 대상 상처 굴림 +1.",
+      "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn.",
+      "phaseTrigger": "movement",
+      "duration": "turn"
     },
     {
       "id": "ab_warpath_psychic_level_1",
-      "ko": "Warpath (psychic level 1)",
+      "ko": "전쟁의 길 (Warpath) (사이킥 Lv1)",
       "resetType": "round",
-      "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 백병전 공격은 다음을 얻습니다: [Lethal Hits] and [Psychic] .",
-      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have [Lethal Hits] and [Psychic] ."
+      "desc": "백병전 선택 시(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 백병전 공격 [Lethal Hits] 및 [Psychic] 부여.",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have [Lethal Hits] and [Psychic] .",
+      "phaseTrigger": "fight",
+      "duration": "phase"
     }
   ],
   "weapons": [

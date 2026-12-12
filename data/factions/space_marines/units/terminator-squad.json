@@ -55,7 +55,8 @@
       "ko": "텔레포트 호머 (Teleport Homer)",
       "resetType": "battle",
       "desc": "전투당 1회, 0 CP로 신속 진입 사용.",
-      "enDesc": "Once per battle, 0CP Rapid Ingress within 3\" of Homer token."
+      "enDesc": "Once per battle, 0CP Rapid Ingress within 3\" of Homer token.",
+      "duration": "phase"
     }
   ],
   "weapons": [

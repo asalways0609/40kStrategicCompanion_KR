@@ -43,12 +43,12 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Meteoric Descent (특수 능력)",
+      "ko": "유성 강하 (Meteoric Descent)",
       "desc": "이번 턴에 진입(Ingress) 이동을 했다면 이 유닛의 원거리 공격은 명중 굴림 +1을 얻습니다.",
       "enDesc": "If this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls ."
     },
     {
-      "ko": "Parabolic Jetleap (특수 능력)",
+      "ko": "포물선 제트 도약 (Parabolic Jetleap)",
       "desc": "상대 백병전 페이즈 종료 시 비교전 상태라면 이 유닛을 전략 예비대로 회수할 수 있습니다.",
       "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }

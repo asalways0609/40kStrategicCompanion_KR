@@ -42,14 +42,21 @@
       "ko": "가장 화려한 기츠 (Flashiest Gitz)",
       "desc": "이 유닛의 원거리 공격은 명중 굴림을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls ."
-    },
-    {
-      "ko": "엄청 빛나는 탄약 (Ded Glowy Ammo)",
-      "desc": "이 모델 6\" 이내의 적 유닛은 내구력(T)이 1 감소합니다 (-1 T).",
-      "enDesc": "Enemy units within 6\" of this model have -1 T ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_ded_glowy_ammo",
+      "ko": "엄청 빛나는 탄약 (Ded Glowy Ammo)",
+      "resetType": "round",
+      "desc": "이 모델 6\" 이내의 적 유닛은 내구력(T)이 1 감소합니다 (-1 T).",
+      "enDesc": "Enemy units within 6\" of this model have -1 T .",
+      "targetScope": "enemy",
+      "targetMulti": true,
+      "phaseTrigger": "shooting",
+      "duration": "aura"
+    }
+  ],
   "weapons": [
     {
       "name": "Da Rippa - 일반",

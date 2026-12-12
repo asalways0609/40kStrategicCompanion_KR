@@ -45,17 +45,7 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "시간의 장막 (Veil of Time) (psychic level 1)",
-      "desc": "전진 이동 선택 시(비-전투 충격 상태), 사이킥 굴림(1D6)을 할 수 있습니다. 1이 나오면 전투 충격 상태가 되며, 전진 굴림 결과를 6으로 변경할 수 있습니다.",
-      "enDesc": "When this unit is selected to make an advance move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit can change that advance roll to a 6."
-    },
-    {
-      "ko": "Force Dome (psychic level 1) (특수 능력)",
-      "desc": "아군 이동 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 다음 턴 시작까지 4+ 무적 세이브(InSv).",
-      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has 4+ InSv until the start of your next turn."
-    },
-    {
-      "ko": "Librarian (psyker level 1) (특수 능력)",
+      "ko": "라이브러리안 (사이커 Lv1)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
@@ -68,17 +58,20 @@
   "activatedAbilities": [
     {
       "id": "ab_veil_of_time_psychic_level_1",
-      "ko": "Veil of Time (psychic level 1)",
+      "ko": "시간의 장막 (Veil of Time) (psychic level 1)",
       "resetType": "round",
-      "desc": "When this unit is selected to make an advance move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit can change that advance roll to a 6.",
-      "enDesc": "When this unit is selected to make an advance move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit can change that advance roll to a 6."
+      "desc": "전진 이동 선택 시(비-전투 충격 상태), 사이킥 굴림(1D6)을 할 수 있습니다. 1이 나오면 전투 충격 상태가 되며, 전진 굴림 결과를 6으로 변경할 수 있습니다.",
+      "enDesc": "When this unit is selected to make an advance move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit can change that advance roll to a 6.",
+      "duration": "phase"
     },
     {
       "id": "ab_force_dome_psychic_level_1",
-      "ko": "Force Dome (psychic level 1)",
+      "ko": "포스 돔 (Force Dome) (사이킥 Lv1)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has 4+ InSv until the start of your next turn.",
-      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has 4+ InSv until the start of your next turn."
+      "desc": "아군 이동 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 다음 턴 시작까지 4+ 무적 세이브(InSv).",
+      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has 4+ InSv until the start of your next turn.",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -39,25 +39,30 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "지휘관 (Leader)",
       "enDesc": "Leader"
-    },
-    {
-      "ko": "파괴적 추진력 (Krushin’ Impetus)",
-      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 3+마다 적에게 모탈 운드 1점을 입힙니다.",
-      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. If you do, roll one D6 for each model in this unit engaged with that enemy unit: For each 3+, that enemy unit suffers 1 mortal wound ."
-    },
-    {
-      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
-      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_intimidating_motivation_once",
-      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
       "resetType": "battle",
-      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
+    },
+    {
+      "id": "ab_krushin_impetus",
+      "ko": "파괴적 추진력 (Krushin’ Impetus)",
+      "resetType": "round",
+      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 3+마다 적에게 모탈 운드 1점을 입힙니다.",
+      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. If you do, roll one D6 for each model in this unit engaged with that enemy unit: For each 3+, that enemy unit suffers 1 mortal wound .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "charge",
+      "duration": "phase"
     }
   ],
   "weapons": [

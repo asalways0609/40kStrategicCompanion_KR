@@ -39,20 +39,17 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3)",
       "enDesc": "Damaged 4, Deadly Demise D3"
-    },
-    {
-      "ko": "Strafing Run (특수 능력)",
-      "desc": "아군 사격 페이즈에 비-FLY 유닛을 대상으로 하는 원거리 공격은 명중 굴림 +1을 얻습니다.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_strafing_run",
-      "ko": "Strafing Run",
+      "ko": "기총 소사 (Strafing Run)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks that target a unit (excluding FLY units) have 명중 굴림 +1 .",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls ."
+      "desc": "아군 사격 페이즈에 비-FLY 유닛을 대상으로 하는 원거리 공격은 명중 굴림 +1을 얻습니다.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls .",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

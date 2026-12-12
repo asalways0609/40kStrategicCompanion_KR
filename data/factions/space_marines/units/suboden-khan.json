@@ -45,11 +45,6 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Spear of Chogoris (특수 능력)",
-      "desc": "원거리 공격 [Assault], 전진 후 돌격 가능, 강습 교리 활성 시 전진·돌격 굴림 +1.",
-      "enDesc": "This unit’s ranged attacks have [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls ."
-    },
-    {
       "ko": "숙련된 기수 (Skilled Riders)",
       "desc": "이 유닛은 MOBILE 키워드(전진/후퇴 후 기동 보너스)를 가집니다.",
       "enDesc": "This unit has MOBILE ."
@@ -58,10 +53,11 @@
   "activatedAbilities": [
     {
       "id": "ab_spear_of_chogoris",
-      "ko": "Spear of Chogoris",
+      "ko": "초고리스의 창 (Spear of Chogoris)",
       "resetType": "round",
-      "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls .",
-      "enDesc": "This unit’s ranged attacks have [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls ."
+      "desc": "원거리 공격 [Assault], 전진 후 돌격 가능, 강습 교리 활성 시 전진·돌격 굴림 +1.",
+      "enDesc": "This unit’s ranged attacks have [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls .",
+      "duration": "phase"
     }
   ],
   "weapons": [

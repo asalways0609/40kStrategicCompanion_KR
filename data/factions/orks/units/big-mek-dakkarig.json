@@ -54,10 +54,12 @@
   "activatedAbilities": [
     {
       "id": "ab_dem_gitz",
-      "ko": "Dem Gitz!",
+      "ko": "저 녀석들! (Dem Gitz!)",
       "resetType": "round",
       "desc": "아군 사격 페이즈에, if this unit's Blitzkannon on targets a unit (excluding MONSTER/VEHICLE units), that 90n has +6 A. COMPOSITION Big Mek Dakkarig model model is equipped with: 1 Blitzkannon; 1 Multi-busta Launcha; mpy Feet TION KEYWORDS: 4d",
-      "enDesc": "In your Shooting phase, if this unit's Blitzkannon on targets a unit (excluding MONSTER/VEHICLE units), that 90n has +6 A. COMPOSITION Big Mek Dakkarig model model is equipped with: 1 Blitzkannon; 1 Multi-busta Launcha; mpy Feet TION KEYWORDS: 4d"
+      "enDesc": "In your Shooting phase, if this unit's Blitzkannon on targets a unit (excluding MONSTER/VEHICLE units), that 90n has +6 A. COMPOSITION Big Mek Dakkarig model model is equipped with: 1 Blitzkannon; 1 Multi-busta Launcha; mpy Feet TION KEYWORDS: 4d",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -520,6 +520,7 @@ function extractCoreAbilityTags(ds) {
     else if (/Leader/i.test(pt)) { label = "Leader"; kwKey = "지휘관"; }
     else if (/Firing Deck/i.test(pt)) { label = pt; kwKey = "갑판 사격"; }
     else if (/Fights First/i.test(pt)) { label = "Fights First"; kwKey = "선제공격"; }
+    else if (/Support/i.test(pt)) { label = "Support"; kwKey = "지원"; }
     else if (/Damaged/i.test(pt)) { label = pt; kwKey = ""; }
     tags.push({ label, kwKey, raw: pt });
   });
@@ -1187,14 +1188,25 @@ function computeUnitState(unit, roster = []) {
     }
   });
 
-  // Incoming buffs/debuffs from other units (friendly or enemy) targeting this unit
-  (roster || []).forEach(src => {
+  // Incoming buffs/debuffs from other units (friendly or enemy) targeting this unit (single or multi-select)
+  const allBattleUnits = [...(state.myRoster || []), ...(state.oppRoster || [])];
+  const myTeamSet = new Set((roster || []).map(x => x.uid));
+  allBattleUnits.forEach(src => {
     if (!src || src.destroyed || src.uid === unit.uid) return;
     const sds = FACTIONS[src.factionKey]?.datasheets[src.dsKey];
+    const isFriendlySrc = myTeamSet.has(src.uid);
     (sds?.activatedAbilities || []).forEach(ab => {
-      if (src.activatedState?.[ab.id] && src.activatedTargets?.[ab.id] === unit.uid) {
-        externalNotes.push(`[아군 부여 · ${src.name}] ${ab.ko}: ${ab.desc}`);
-      }
+      if (!src.activatedState?.[ab.id]) return;
+      const tVal = src.activatedTargets?.[ab.id];
+      const isTargeted = Array.isArray(tVal) ? tVal.includes(unit.uid) : (tVal === unit.uid);
+      if (!isTargeted) return;
+      const chId = src.activatedChoices?.[ab.id];
+      const chObj = ab.choices ? ab.choices.find(c => c.id === chId) : null;
+      const chSuffix = chObj ? ` [${chObj.label}]` : '';
+      const durMap = { aura: '오라', phase: '페이즈 종료', turn: '턴 종료', next_command: '다음 지휘 페이즈', battle: '전투 지속' };
+      const durBadge = durMap[ab.duration] ? ` (${durMap[ab.duration]})` : '';
+      const tag = isFriendlySrc ? `[아군 부여 · ${src.name}]` : `[적군 디버프 · ${src.name}]`;
+      externalNotes.push(`${tag} ${ab.ko}${chSuffix}${durBadge}: ${ab.desc}`);
     });
   });
 
@@ -2053,7 +2065,16 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
     </div>
   `;
 
-  const filteredUnitAbs = (eff.ds?.abilities || []).filter(ab => !(ab.ko || "").includes("코어 어빌리티"));
+  const actEnSet = new Set((eff.ds?.activatedAbilities || []).map(a => (a.enDesc || "").slice(0, 60).toLowerCase()).filter(Boolean));
+  const actKoSet = new Set((eff.ds?.activatedAbilities || []).map(a => (a.ko || "").toLowerCase()).filter(Boolean));
+  const filteredUnitAbs = (eff.ds?.abilities || []).filter(ab => {
+    if ((ab.ko || "").includes("코어 어빌리티")) return false;
+    const enK = (ab.enDesc || "").slice(0, 60).toLowerCase();
+    const koK = (ab.ko || "").toLowerCase();
+    if (enK && actEnSet.has(enK)) return false;
+    if (koK && actKoSet.has(koK)) return false;
+    return true;
+  });
   const unitAbilitiesHtml = filteredUnitAbs.length ? `
     <div class="space-y-1.5 text-[11px]">
       ${filteredUnitAbs.map(ab => {
@@ -2089,17 +2110,28 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
         const phaseMatchGlow = !isOn && ab.phaseTrigger && ab.phaseTrigger === curPhase.id && isOwnTurn;
         const condBlink = !isOn && (phaseMatchGlow || (isFinest && curPhase.id === "fight") || (isBiggest && curPhase.id === "fight" && state.waaaghActive) || (isThievin && curPhase.id === "command" && isOwnTurn) || (isHomer && curPhase.id === "movement" && !isOwnTurn && u.inReserves));
         const abDisabled = !isOn && ((isFinest && curPhase.id !== "fight") || (isBiggest && (!state.waaaghActive || curPhase.id !== "fight")));
-        const friendlyVehicles = ab.targetType === "friendly_vehicle" ? (roster || []).filter(v => !v.destroyed && v.isVehicleOrMonster) : [];
-        const selTarget = u.activatedTargets?.[ab.id] || "";
+        const tScope = ab.targetScope || (ab.targetType === "friendly_vehicle" ? "friendly_vehicle" : "");
+        const oppRosterRef = team === "me" ? state.oppRoster : state.myRoster;
+        const targetPool = tScope === "friendly_vehicle"
+          ? (roster || []).filter(v => !v.destroyed && v.isVehicleOrMonster)
+          : (tScope === "friendly"
+            ? (roster || []).filter(v => !v.destroyed && v.uid !== u.uid)
+            : (tScope === "enemy" ? (oppRosterRef || []).filter(v => !v.destroyed) : []));
+        const rawTarget = u.activatedTargets?.[ab.id];
+        const selTarget = Array.isArray(rawTarget) ? "" : (rawTarget || "");
+        const selTargetsArr = Array.isArray(rawTarget) ? rawTarget : (rawTarget ? [rawTarget] : []);
         const selChoice = u.activatedChoices?.[ab.id] || "";
+        const durLabelMap = { aura: "오라 지속", phase: "페이즈 종료까지", turn: "턴 종료까지", next_command: "다음 지휘 페이즈까지", battle: "전투 지속" };
+        const durLabel = durLabelMap[ab.duration] || "";
         return `
           <div class="bg-slate-950 text-slate-100 border ${condBlink ? 'card-glow-border' : (isOn && (ab.resetType==='round' || isActivatedAbilityActiveNow(u, ab.id)) ? 'card-soft-blink' : (isOn?'border-amber-500/60':'border-slate-700'))} rounded-lg p-2 space-y-1 ${(!abTurn.usableNow || abDisabled) && !isOn ? 'opacity-65' : ''}">
             <div class="flex items-center justify-between gap-2">
               <div class="space-y-0.5">
-                <div class="text-[11px] font-bold text-white">${escapeHtml(ab.ko)}</div>
+                <div class="text-[11px] font-bold text-amber-300">${escapeHtml(ab.ko)}</div>
                 <div class="flex flex-wrap items-center gap-1">
                   <span class="text-[9px] px-1.5 py-0.5 rounded ${ab.resetType==='round'?'bg-sky-500/20 text-sky-300':'bg-rose-500/20 text-rose-300'} font-bold">${badge}</span>
                   <span class="text-[9px] px-1.5 py-0.5 rounded border font-bold ${abTurn.badgeClass}">${abTurn.badgeText}</span>
+                  ${durLabel ? `<span class="text-[9px] px-1.5 py-0.5 rounded bg-slate-800 border border-slate-600 text-slate-300 font-bold">${durLabel}</span>` : ''}
                 </div>
               </div>
               <button type="button" ${abDisabled ? 'disabled' : ''} onclick="toggleActivatedAbility('${u.uid}','${ab.id}')" class="px-2.5 py-1 rounded text-[11px] font-extrabold shrink-0 ${isOn?(ab.resetType==='battle'?'bg-slate-800 text-rose-300':'bg-amber-500 text-slate-950'):(abDisabled?'bg-slate-800 text-slate-500 cursor-not-allowed':'bg-emerald-600 text-white')}">${isOn?(ab.resetType==='battle'?'사용 완료':(ab.id==='ab_rites' && u.ritesDiscountUsedRound===state.battleRound?'할인 적용 ✓':'활성 ON')):(abDisabled?'조건 미충족':'활성화')}</button>
@@ -2111,11 +2143,25 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
                 `).join("")}
               </div>
             ` : ''}
-            ${ab.targetType === "friendly_vehicle" ? `
+            ${tScope && ab.targetMulti ? `
+              <div class="pt-1 space-y-1">
+                <div class="text-[10px] font-bold ${tScope==='enemy'?'text-rose-300':'text-sky-300'}">${tScope==='enemy'?'영향 받는 적 유닛 복수 선택':'오라/효과 대상 아군 유닛 복수 선택'} (${selTargetsArr.length}개 선택됨)</div>
+                ${targetPool.length ? `
+                  <div class="flex flex-wrap gap-1">
+                    ${targetPool.map(v => {
+                      const picked = selTargetsArr.includes(v.uid);
+                      const vLbl = getUnitDisplayInfo(tScope==='enemy'?oppRosterRef:roster, v).label;
+                      return `<button type="button" onclick="toggleActivatedAbilityMultiTarget('${u.uid}','${ab.id}','${v.uid}')" class="px-2 py-0.5 rounded text-[10px] font-bold border transition ${picked ? (tScope==='enemy'?'bg-rose-500 text-white border-rose-300':'bg-sky-500 text-slate-950 border-sky-200') : 'bg-slate-900 text-slate-300 border-slate-700 hover:border-sky-400'}">${picked?'✓ ':''}${escapeHtml(vLbl)}</button>`;
+                    }).join("")}
+                  </div>
+                ` : `<div class="text-[10px] text-slate-500">선택 가능한 대상 유닛이 없습니다.</div>`}
+              </div>
+            ` : ''}
+            ${tScope && !ab.targetMulti ? `
               <div class="pt-0.5">
-                <select onchange="setActivatedAbilityTarget('${u.uid}','${ab.id}',this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-[10px] text-sky-200 font-bold">
-                  <option value="">-- 버프 받을 아군 차량(VEHICLE) 선택 --</option>
-                  ${friendlyVehicles.map(v => `<option value="${v.uid}" ${selTarget===v.uid?'selected':''}>${escapeHtml(getUnitDisplayInfo(roster, v).label)}</option>`).join("")}
+                <select onchange="setActivatedAbilityTarget('${u.uid}','${ab.id}',this.value)" class="w-full bg-slate-900 border border-slate-700 rounded px-2 py-1 text-[10px] ${tScope==='enemy'?'text-rose-200':'text-sky-200'} font-bold">
+                  <option value="">${tScope==='friendly_vehicle'?'-- 버프 받을 아군 차량(VEHICLE) 선택 --':(tScope==='enemy'?'-- 효과 대상 적 유닛 선택 --':'-- 효과 대상 아군 유닛 선택 --')}</option>
+                  ${targetPool.map(v => `<option value="${v.uid}" ${selTarget===v.uid?'selected':''}>${escapeHtml(getUnitDisplayInfo(tScope==='enemy'?oppRosterRef:roster, v).label)}</option>`).join("")}
                 </select>
               </div>
             ` : ''}
@@ -2175,7 +2221,7 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
 
         <!-- Row 3 (Req 4): Applied Effects / Tags / Alerts inside Crimson Box -->
         <div class="flex items-center justify-between gap-2 pt-1 border-t border-white/15">
-          <div class="flex-1 min-w-0 flex items-center gap-1.5 overflow-x-auto no-scrollbar whitespace-nowrap">
+          <div class="flex-1 min-w-0 flex flex-wrap items-center gap-1.5">
             ${u.inReserves ? `<button onclick="toggleUnitReserveAny('${team}','${u.uid}')" class="shrink-0 px-2 py-0.5 rounded bg-purple-600/40 border border-purple-300 text-purple-100 text-[10px] font-bold">전략 예비대 (전장 투입)</button>` : ''}
             ${needsTestAlert?'<span class="shrink-0 px-2 py-0.5 rounded bg-amber-500/30 text-amber-200 text-[10px] font-extrabold card-glow-border">⚡ 전투충격 테스트 대상!</span>':''}
             ${needsTestLater?'<span class="shrink-0 px-2 py-0.5 rounded bg-amber-500/20 border border-amber-400/60 text-amber-200 text-[10px] font-bold">반파 이하 (지휘 테스트 예정)</span>':''}
@@ -4464,6 +4510,13 @@ function setPhase(i) {
     [...state.myRoster, ...state.oppRoster].forEach(u => {
       u.activeEffects = (u.activeEffects || []).filter(e => e.duration !== "phase");
       u.statuses.aoc = false;
+      const ds = FACTIONS[u.factionKey]?.datasheets[u.dsKey];
+      (ds?.activatedAbilities || []).forEach(ab => {
+        if (ab.duration === "phase" && u.activatedState?.[ab.id]) {
+          delete u.activatedState[ab.id];
+          if (u.activatedTargets) delete u.activatedTargets[ab.id];
+        }
+      });
     });
   }
   window._justFinishedAll = false;
@@ -4499,6 +4552,13 @@ function nextPhase() {
     u.statuses.aoc = false;
     u.statuses.moveType = "";
     u.phaseDone = {};
+    const ds = FACTIONS[u.factionKey]?.datasheets[u.dsKey];
+    (ds?.activatedAbilities || []).forEach(ab => {
+      if ((ab.duration === "turn" || ab.duration === "phase") && u.activatedState?.[ab.id]) {
+        delete u.activatedState[ab.id];
+        if (u.activatedTargets) delete u.activatedTargets[ab.id];
+      }
+    });
   });
   window._justFinishedAll = false;
   state.phaseIdx = 0;
@@ -4719,6 +4779,25 @@ function setActivatedAbilityTarget(uid, abId, targetUid) {
   } else {
     delete u.activatedTargets[abId];
     u.activatedState[abId] = false;
+  }
+  saveState(); renderPartB();
+}
+function toggleActivatedAbilityMultiTarget(uid, abId, targetUid) {
+  const u = findUnit(uid); if (!u) return;
+  u.activatedTargets = u.activatedTargets || {};
+  const cur = Array.isArray(u.activatedTargets[abId]) ? [...u.activatedTargets[abId]] : (u.activatedTargets[abId] ? [u.activatedTargets[abId]] : []);
+  const idx = cur.indexOf(targetUid);
+  if (idx >= 0) cur.splice(idx, 1);
+  else cur.push(targetUid);
+  u.activatedTargets[abId] = cur;
+  if (cur.length > 0) {
+    u.activatedState[abId] = true;
+    u.activatedPhaseKey = u.activatedPhaseKey || {};
+    const curPhaseId = PHASES[state.phaseIdx]?.id || "command";
+    u.activatedPhaseKey[abId] = `${state.battleRound}_${state.activeTurn}_${curPhaseId}`;
+  } else {
+    delete u.activatedTargets[abId];
+    delete u.activatedState[abId];
   }
   saveState(); renderPartB();
 }

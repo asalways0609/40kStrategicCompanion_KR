@@ -39,40 +39,44 @@
       "enDesc": "Infiltrators, Stealth"
     },
     {
-      "ko": "찾았다! (Found ’Em!)",
-      "desc": "아군 이동 페이즈에 12\" 내 적 1개를 지정해 턴 종료까지 탐지 거리를 +3\" 증가시킵니다.",
-      "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you."
-    },
-    {
-      "ko": "전술적 잔머리 (Taktikal Know-wotz)",
-      "desc": "전투 대형 선언 단계에서 이 유닛을 초기 병력 5기씩 두 유닛으로 분할할 수 있으며, 어느 쪽이 Bomb Squig과 Found ’Em! 능력을 가질지 선택합니다.",
-      "enDesc": "In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability."
-    },
-    {
-      "ko": "Nowhere to Hide (특수 능력)",
+      "ko": "숨을 곳 없다 (Nowhere to Hide)",
       "desc": "은신(Hidden) 상태의 적을 공격할 때 명중 굴림 +1을 얻습니다.",
       "enDesc": "This unit’s attacks that target a hidden unit have +1 to hit rolls ."
-    },
-    {
-      "ko": "폭탄 스퀴그 (Bomb Squig) (Once per battle, per unit)",
-      "desc": "아군 이동 페이즈 일반 이동 종료 시 배틀당 1회(토큰) 12\" 내 시야 적 1개에 1D6: 3+면 D3 모탈 운드.",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_found_em",
-      "ko": "Found ’Em!",
+      "ko": "찾았다! (Found ’Em!)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you.",
-      "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you."
+      "desc": "아군 이동 페이즈에 12\" 내 적 1개를 지정해 턴 종료까지 탐지 거리를 +3\" 증가시킵니다.",
+      "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you.",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     },
     {
       "id": "ab_bomb_squig_once_per_battle_p",
-      "ko": "Bomb Squig (Once per battle, per unit)",
+      "ko": "폭탄 스퀴그 (Bomb Squig) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used.",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used."
+      "desc": "아군 이동 페이즈 일반 이동 종료 시 배틀당 1회(토큰) 12\" 내 시야 적 1개에 1D6: 3+면 D3 모탈 운드.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used.",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "phase"
+    },
+    {
+      "id": "ab_taktikal_know_wotz",
+      "ko": "전술적 잔머리 (Taktikal Know-wotz)",
+      "resetType": "round",
+      "desc": "전투 대형 선언 단계에서 이 유닛을 초기 병력 5기씩 두 유닛으로 분할할 수 있으며, 어느 쪽이 Bomb Squig과 Found ’Em! 능력을 가질지 선택합니다.",
+      "enDesc": "In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability.",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     }
   ],
   "weapons": [

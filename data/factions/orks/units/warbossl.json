@@ -41,35 +41,31 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "보스의 탄약 런트 (Boss’ Ammo Runt) (Once per battle, per unit)",
-      "desc": "아군 사격 선택 시 배틀당 1회 사용(토큰 소모): 이 모델의 원거리 공격 명중 굴림 +1.",
-      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls . Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used."
-    },
-    {
       "ko": "힘이 곧 정의 (Might Is Right)",
       "desc": "이번 턴에 이 유닛이 돌격 이동을 했다면, 이 모델의 백병전 공격은 +3 A, +2 S를 얻습니다.",
       "enDesc": "If this unit made a charge move this turn, this model’s melee attacks have: +3 A . +2 S ."
-    },
-    {
-      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
-      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_boss_ammo_runt_once_per_batt",
-      "ko": "Boss’ Ammo Runt (Once per battle, per unit)",
+      "ko": "보스의 탄약 런트 (Boss’ Ammo Runt) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, this model’s ranged attacks have 명중 굴림 +1 . Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.",
-      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls . Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used."
+      "desc": "아군 사격 선택 시 배틀당 1회 사용(토큰 소모): 이 모델의 원거리 공격 명중 굴림 +1.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls . Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     },
     {
       "id": "ab_intimidating_motivation_once",
-      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
       "resetType": "battle",
-      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     }
   ],
   "weapons": [

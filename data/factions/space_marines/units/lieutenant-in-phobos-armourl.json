@@ -45,11 +45,6 @@
       "enDesc": "Deep Strike, Infiltrators, Scouts 6\", Support"
     },
     {
-      "ko": "데미 컴퍼니 지휘관 (Demi-company Commander) (Once per turn, per unit)",
-      "desc": "아군 CAPTAIN 유닛이 Strategic Acumen 능력을 사용할 때 이 능력을 함께 발동하면, 다음 아군 지휘 페이즈 시작까지 선택한 전투 교리가 이 유닛에도 활성화됩니다.",
-      "enDesc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase ."
-    },
-    {
       "ko": "전술적 정밀함 (Tactical Precision)",
       "desc": "이 유닛의 공격은 [Lethal Hits: 비-MONSTER/VEHICLE] 특성을 가집니다.",
       "enDesc": "This unit’s attacks have [Lethal Hits: non- MONSTER/VEHICLE] ."
@@ -58,10 +53,12 @@
   "activatedAbilities": [
     {
       "id": "ab_demi_company_commander_once_",
-      "ko": "Demi-company Commander (Once per turn, per unit)",
+      "ko": "데미 컴퍼니 지휘관 (Demi-company Commander) (Once per turn, per unit)",
       "resetType": "round",
-      "desc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase .",
-      "enDesc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase ."
+      "desc": "아군 CAPTAIN 유닛이 Strategic Acumen 능력을 사용할 때 이 능력을 함께 발동하면, 다음 아군 지휘 페이즈 시작까지 선택한 전투 교리가 이 유닛에도 활성화됩니다.",
+      "enDesc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase .",
+      "phaseTrigger": "command",
+      "duration": "next_command"
     }
   ],
   "weapons": [

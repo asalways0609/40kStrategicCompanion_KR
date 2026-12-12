@@ -30,7 +30,7 @@
   ],
   "abilities": [
     {
-      "ko": "Pyromaniaks (특수 능력)",
+      "ko": "방화광 (Pyromaniaks)",
       "desc": "이 유닛 6\" 이내의 적을 공격할 때 상처 굴림 1을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s attacks that target a unit within 6\" of this unit can re-roll wound rolls of 1."
     }

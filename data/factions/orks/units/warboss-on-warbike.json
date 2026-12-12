@@ -41,12 +41,7 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "경주 복귀 (Get Back in Da Race)",
-      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 SPEED FREEKS(탑승 유닛 포함) 1개의 전투 충격을 해제하고 다음 턴까지 열광 상태로 만듭니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
-    },
-    {
-      "ko": "Speedboss (특수 능력)",
+      "ko": "스피드보스 (Speedboss)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
       "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
     }
@@ -54,10 +49,14 @@
   "activatedAbilities": [
     {
       "id": "ab_get_back_in_da_race",
-      "ko": "Get Back in Da Race",
+      "ko": "경주 복귀 (Get Back in Da Race)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
+      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 SPEED FREEKS(탑승 유닛 포함) 1개의 전투 충격을 해제하고 다음 턴까지 열광 상태로 만듭니다.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     }
   ],
   "weapons": [

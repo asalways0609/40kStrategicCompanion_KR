@@ -49,11 +49,6 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Strategic Acumen (특수 능력)",
-      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
-    },
-    {
       "ko": "천사의 분노 (Angel’s Wrath)",
       "desc": "이 유닛은 전진(Advance) 굴림과 돌격(Charge) 굴림에 +1 보너스를 얻습니다.",
       "enDesc": "This unit has +1 to advance rolls and charge rolls ."
@@ -67,10 +62,12 @@
   "activatedAbilities": [
     {
       "id": "ab_strategic_acumen",
-      "ko": "Strategic Acumen",
+      "ko": "전략적 통찰 (Strategic Acumen)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "phaseTrigger": "command",
+      "duration": "next_command"
     }
   ],
   "weapons": [

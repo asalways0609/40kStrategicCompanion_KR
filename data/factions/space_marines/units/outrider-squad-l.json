@@ -34,7 +34,7 @@
   ],
   "abilities": [
     {
-      "ko": "Full-throttle Assault (특수 능력)",
+      "ko": "전속력 돌격 (Full-throttle Assault)",
       "desc": "이번 턴 돌격 이동 시 Thunder Hammer는 명중 +1 및 [Sustained Hits 1], 기타 근접 무기는 +1 D 및 [Sustained Hits 1]을 얻습니다.",
       "enDesc": "If this unit made a charge move this turn, this unit’s: Thunder Hammer weapons have +1 to hit rolls and [Sustained Hits 1] . Other melee weapons have +1 D and [Sustained Hits 1] ."
     }

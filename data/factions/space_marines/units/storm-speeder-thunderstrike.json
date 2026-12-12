@@ -46,20 +46,19 @@
       "ko": "썬더스트라이크 (Thunderstrike)",
       "desc": "사격 명중한 적 괴수/기체에 아군 타격 굴림 +1 부여.",
       "enDesc": "This unit’s ranged attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls ."
-    },
-    {
-      "ko": "Shattered Defences (특수 능력)",
-      "desc": "아군 사격 페이즈에 명중한 적 MONSTER / VEHICLE 1개를 지정해, 아군 ADEPTUS ASTARTES의 원거리 공격 AP를 +1 향상시킵니다.",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_shattered_defences",
-      "ko": "Shattered Defences",
+      "ko": "무너진 방어선 (Shattered Defences)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP .",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP ."
+      "desc": "아군 사격 페이즈에 명중한 적 MONSTER / VEHICLE 1개를 지정해, 아군 ADEPTUS ASTARTES의 원거리 공격 AP를 +1 향상시킵니다.",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

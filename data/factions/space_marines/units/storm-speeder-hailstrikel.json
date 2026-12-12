@@ -41,20 +41,19 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 D3 (Deadly Demise D3), 딥 스트라이크 (Deep Strike)",
       "enDesc": "Deadly Demise D3, Deep Strike"
-    },
-    {
-      "ko": "Hailstrike (특수 능력)",
-      "desc": "아군 사격 페이즈에 명중한 적 1개를 지정해, 아군 ADEPTUS ASTARTES의 원거리 공격에 [IGNORES COVER]를 부여합니다.",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_hailstrike",
-      "ko": "Hailstrike",
+      "ko": "헤일스트라이크 (Hailstrike)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] .",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
+      "desc": "아군 사격 페이즈에 명중한 적 1개를 지정해, 아군 ADEPTUS ASTARTES의 원거리 공격에 [IGNORES COVER]를 부여합니다.",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

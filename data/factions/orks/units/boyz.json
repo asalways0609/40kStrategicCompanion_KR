@@ -36,12 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "탄약 런트 (Ammo Runts) (Once per battle, per unit)",
-      "desc": "아군 사격 선택 시 배틀당 1회 사용(토큰 소모): 이 유닛의 원거리 공격 명중 굴림 +1.",
-      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
-    },
-    {
-      "ko": "Tide of Muscle (특수 능력)",
+      "ko": "근육의 파도 (Tide of Muscle)",
       "desc": "백병전 페이즈에 이번 턴 돌격 이동을 했다면 백병전 공격이 [Lethal Hits]를 얻습니다.",
       "enDesc": "In the Fight phase , if this unit made a charge move this turn, this unit’s melee attacks have [Lethal Hits] ."
     },
@@ -54,10 +49,12 @@
   "activatedAbilities": [
     {
       "id": "ab_ammo_runts_once_per_battle_p",
-      "ko": "Ammo Runts (Once per battle, per unit)",
+      "ko": "탄약 런트 (Ammo Runts) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
-      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+      "desc": "아군 사격 선택 시 배틀당 1회 사용(토큰 소모): 이 유닛의 원거리 공격 명중 굴림 +1.",
+      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

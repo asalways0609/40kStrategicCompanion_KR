@@ -32,20 +32,15 @@
     "ARTILLERY",
     "IMPERIUM"
   ],
-  "abilities": [
-    {
-      "ko": "센티넬 프로토콜 (Sentinel Protocols) (Once per phase, per unit)",
-      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 해결 동안 비수정 명중 4+로 적중하고 다른 유닛의 사용을 막지 않습니다.",
-      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase."
-    }
-  ],
+  "abilities": [],
   "activatedAbilities": [
     {
       "id": "ab_sentinel_protocols_once_per_",
-      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "ko": "센티넬 프로토콜 (Sentinel Protocols) (Once per phase, per unit)",
       "resetType": "round",
-      "desc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase.",
-      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase."
+      "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 해결 동안 비수정 명중 4+로 적중하고 다른 유닛의 사용을 막지 않습니다.",
+      "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase.",
+      "duration": "phase"
     }
   ],
   "weapons": [

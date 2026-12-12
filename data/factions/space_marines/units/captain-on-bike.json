@@ -43,12 +43,7 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Strategic Acumen (특수 능력)",
-      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
-    },
-    {
-      "ko": "Into the Fray (특수 능력)",
+      "ko": "전투 속으로 (Into the Fray)",
       "desc": "이번 턴에 돌격 이동을 했다면 이 유닛의 백병전 공격은 [Cleave 1]을 얻습니다.",
       "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have [cleave 1] ."
     }
@@ -56,10 +51,12 @@
   "activatedAbilities": [
     {
       "id": "ab_strategic_acumen",
-      "ko": "Strategic Acumen",
+      "ko": "전략적 통찰 (Strategic Acumen)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "phaseTrigger": "command",
+      "duration": "next_command"
     }
   ],
   "weapons": [

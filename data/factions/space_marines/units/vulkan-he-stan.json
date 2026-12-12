@@ -45,23 +45,22 @@
       "enDesc": "Feel No Pain 6+, Leader"
     },
     {
-      "ko": "Seeker of the Unfound (특수 능력)",
+      "ko": "미지의 탐구자 (Seeker of the Unfound)",
       "desc": "처음 전장 배치 시 목표 1개를 지정합니다. 해당 목표 범위 내에 있는 동안 OC 10, Ld 5+, Feel No Pain 4+를 얻습니다.",
       "enDesc": "The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective , this model has: 10 OC . 5+ Ld . Feel No Pain 4+ ."
-    },
-    {
-      "ko": "Forgefather (특수 능력)",
-      "desc": "아군 사격 페이즈에 24\" 내 시야의 적 1개를 지정합니다. 아군 ADEPTUS ASTARTES의 [Melta] / [Torrent] 공격이 그 적을 노릴 때 +2 S를 얻습니다.",
-      "enDesc": "In your Shooting phase , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_forgefather",
-      "ko": "Forgefather",
+      "ko": "대장간 아버지 (Forgefather)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S .",
-      "enDesc": "In your Shooting phase , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S ."
+      "desc": "아군 사격 페이즈에 24\" 내 시야의 적 1개를 지정합니다. 아군 ADEPTUS ASTARTES의 [Melta] / [Torrent] 공격이 그 적을 노릴 때 +2 S를 얻습니다.",
+      "enDesc": "In your Shooting phase , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

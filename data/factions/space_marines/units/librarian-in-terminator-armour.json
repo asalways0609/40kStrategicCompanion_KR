@@ -43,17 +43,12 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Might of Heroes (psychic level 1) (특수 능력)",
+      "ko": "영웅의 힘 (Might of Heroes) (사이킥 Lv1)",
       "desc": "백병전 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 백병전 공격 +2 S.",
       "enDesc": "In the Fight phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have +2 S ."
     },
     {
-      "ko": "Thunderous Force (psychic level 1) (특수 능력)",
-      "desc": "아군 사격 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 원거리 무기 사거리 +6\" 증가.",
-      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s ranged attacks have +6\" R ."
-    },
-    {
-      "ko": "Librarian (psyker level 1) (특수 능력)",
+      "ko": "라이브러리안 (사이커 Lv1)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
@@ -66,10 +61,12 @@
   "activatedAbilities": [
     {
       "id": "ab_thunderous_force_psychic_lev",
-      "ko": "Thunderous Force (psychic level 1)",
+      "ko": "천둥의 힘 (Thunderous Force) (사이킥 Lv1)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 원거리 공격은 다음을 얻습니다: +6\" R .",
-      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s ranged attacks have +6\" R ."
+      "desc": "아군 사격 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 원거리 무기 사거리 +6\" 증가.",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s ranged attacks have +6\" R .",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

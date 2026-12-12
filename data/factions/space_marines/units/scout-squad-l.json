@@ -39,20 +39,16 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "침투병 (Infiltrators), 정찰병 6\" (Scouts 6\")",
       "enDesc": "Infiltrators, Scouts 6\""
-    },
-    {
-      "ko": "유연한 자산 (Flexible Asset)",
-      "desc": "이 유닛이 전진(Advance) 또는 후퇴(Fall Back) 이동을 해도 행동(Action)을 시작할 수 있습니다.",
-      "enDesc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_flexible_asset",
-      "ko": "Flexible Asset",
+      "ko": "유연한 자산 (Flexible Asset)",
       "resetType": "round",
-      "desc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action .",
-      "enDesc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action ."
+      "desc": "이 유닛이 전진(Advance) 또는 후퇴(Fall Back) 이동을 해도 행동(Action)을 시작할 수 있습니다.",
+      "enDesc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action .",
+      "duration": "phase"
     }
   ],
   "weapons": [

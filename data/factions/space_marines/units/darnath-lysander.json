@@ -45,11 +45,6 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Rampart (Once per battle, per army) (특수 능력)",
-      "desc": "아무 페이즈 시작 시 배틀당 1회(아미당) 사용: 페이즈 종료까지 이 모델은 2+ 무적 세이브(InSv)를 얻습니다.",
-      "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
-    },
-    {
       "ko": "불굴의 성상 (Icon of Obstinacy)",
       "desc": "이 유닛을 목표로 한 공격의 명중 굴림에 -1 페널티가 적용됩니다.",
       "enDesc": "Attacks that target this unit have -1 to hit rolls ."
@@ -58,10 +53,11 @@
   "activatedAbilities": [
     {
       "id": "ab_rampart_once_per_battle_per_",
-      "ko": "Rampart (Once per battle, per army)",
+      "ko": "성벽 (Rampart) (전투당 1회)",
       "resetType": "battle",
-      "desc": "아무 페이즈 시작 시, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
-      "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
+      "desc": "아무 페이즈 시작 시 배틀당 1회(아미당) 사용: 페이즈 종료까지 이 모델은 2+ 무적 세이브(InSv)를 얻습니다.",
+      "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
+      "duration": "phase"
     }
   ],
   "weapons": [

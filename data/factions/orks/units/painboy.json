@@ -35,32 +35,25 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "지원 (Support)",
       "enDesc": "Support"
-    },
-    {
-      "ko": "거친 외과술 (Crude Surgery)",
-      "desc": "아군 지휘 페이즈에 이 유닛은 체력을 3 회복합니다.",
-      "enDesc": "In your Command phase , this unit heals 3 wounds."
-    },
-    {
-      "ko": "저 빨간 놈 잡아 (Catch Dat Red Bit) (Once per battle, per unit)",
-      "desc": "이 모델이 Crude Surgery 능력을 사용할 때 회복하는 상처 수에 D3를 추가할 수 있습니다(Grot Orderly 토큰 소모).",
-      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed . Place a Grot Orderly token next to the unit, removing it when this ability is used."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_crude_surgery",
-      "ko": "Crude Surgery",
+      "ko": "거친 외과술 (Crude Surgery)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, this unit heals 3 wounds.",
-      "enDesc": "In your Command phase, this unit heals 3 wounds."
+      "desc": "아군 지휘 페이즈에 이 유닛은 체력을 3 회복합니다.",
+      "enDesc": "In your Command phase, this unit heals 3 wounds.",
+      "phaseTrigger": "command",
+      "duration": "phase"
     },
     {
       "id": "ab_catch_dat_red_bit_once_per_b",
-      "ko": "Catch Dat Red Bit (Once per battle, per unit)",
+      "ko": "저 빨간 놈 잡아 (Catch Dat Red Bit) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used.",
-      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used."
+      "desc": "이 모델이 Crude Surgery 능력을 사용할 때 회복하는 상처 수에 D3를 추가할 수 있습니다(Grot Orderly 토큰 소모).",
+      "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed Place.a Grot Orderly token next to the unit, removing it when this ability is used.",
+      "duration": "phase"
     }
   ],
   "weapons": [

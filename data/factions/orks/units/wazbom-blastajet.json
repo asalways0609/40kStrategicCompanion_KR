@@ -43,11 +43,6 @@
       "enDesc": "Damaged 4, Deadly Demise D3"
     },
     {
-      "ko": "약점을 노려라 (Go fer da Weak Spot)",
-      "desc": "아군 사격 페이즈에 이 유닛이 MONSTER/VEHICLE 유닛을 대상으로 하는 원거리 공격은 상처 굴림 +1을 얻습니다.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls ."
-    },
-    {
       "ko": "블라스타젯 역장 (Blastajet Force Field)",
       "desc": "이 유닛의 모델들은 5+ 무적 세이브(InSv)를 가지며 SMOKE 키워드가 없습니다.",
       "enDesc": "Models in this unit: Have 5+ InSv . Do not have SMOKE ."
@@ -56,10 +51,12 @@
   "activatedAbilities": [
     {
       "id": "ab_go_fer_da_weak_spot",
-      "ko": "Go fer da Weak Spot",
+      "ko": "약점을 노려라 (Go fer da Weak Spot)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, this unit's ranged attacks thet target 2 MONSTER/ VEHICLE unit have 상처 굴림 +1.",
-      "enDesc": "in your Shooting phase, this unit's ranged attacks thet target 2 MONSTER/ VEHICLE unit have +1 to wound rolls."
+      "desc": "아군 사격 페이즈에 이 유닛이 MONSTER/VEHICLE 유닛을 대상으로 하는 원거리 공격은 상처 굴림 +1을 얻습니다.",
+      "enDesc": "in your Shooting phase, this unit's ranged attacks thet target 2 MONSTER/ VEHICLE unit have +1 to wound rolls.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

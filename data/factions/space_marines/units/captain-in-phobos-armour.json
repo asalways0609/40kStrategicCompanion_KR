@@ -43,32 +43,26 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "딥 스트라이크 (Deep Strike), 침투병 (Infiltrators), 지휘관 (Leader), 정찰병 6\" (Scouts 6\"), 은신 (Stealth)",
       "enDesc": "Deep Strike, Infiltrators, Leader, Scouts 6\", Stealth"
-    },
-    {
-      "ko": "Strategic Acumen (특수 능력)",
-      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
-    },
-    {
-      "ko": "Tactical Fluidity (Once per battle round, per unit) (특수 능력)",
-      "desc": "아군 사격 후 비교전 시 최대 D6\" 일반 이동(또는 상대 백병전 종료 시 교전 중이면 최대 6\" 후퇴 이동).",
-      "enDesc": "In your Shooting phase , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_strategic_acumen",
-      "ko": "Strategic Acumen",
+      "ko": "전략적 통찰 (Strategic Acumen)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "phaseTrigger": "command",
+      "duration": "next_command"
     },
     {
       "id": "ab_tactical_fluidity_once_per_b",
-      "ko": "Tactical Fluidity (Once per battle round, per unit)",
+      "ko": "전술적 유연성 (Tactical Fluidity) (라운드당 1회)",
       "resetType": "battle",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\".",
-      "enDesc": "In your Shooting phase , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
+      "desc": "아군 사격 후 비교전 시 최대 D6\" 일반 이동(또는 상대 백병전 종료 시 교전 중이면 최대 6\" 후퇴 이동).",
+      "enDesc": "In your Shooting phase , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\".",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -44,20 +44,19 @@
       "ko": "구르는 요새 (Rolling Fortress)",
       "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 아군 ORKS 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
       "enDesc": "When an attack targets a friendly ORKS unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
-    },
-    {
-      "ko": "가장 큰 폭발 (Da Biggest Boom)",
-      "desc": "아군 사격 페이즈에 Tank Kannon에 명중한 적 3\" 내 다른 적(MONSTER/VEHICLE 제외)들에게 전투 충격 판정을 강제합니다.",
-      "enDesc": "In your Shooting phase , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_da_biggest_boom",
-      "ko": "Da Biggest Boom",
+      "ko": "가장 큰 폭발 (Da Biggest Boom)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll .",
-      "enDesc": "In your Shooting phase , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll ."
+      "desc": "아군 사격 페이즈에 Tank Kannon에 명중한 적 3\" 내 다른 적(MONSTER/VEHICLE 제외)들에게 전투 충격 판정을 강제합니다.",
+      "enDesc": "In your Shooting phase , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

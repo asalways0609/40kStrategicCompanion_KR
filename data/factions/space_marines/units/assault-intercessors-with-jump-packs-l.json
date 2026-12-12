@@ -43,14 +43,21 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "딥 스트라이크 (Deep Strike)",
       "enDesc": "Deep Strike"
-    },
-    {
-      "ko": "분노의 망치 (Hammer of Wrath)",
-      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 4+마다 적에게 모탈 운드 1점을 입힙니다.",
-      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. For each model in this unit engaged with that enemy unit, roll one D6: On a 4+, that enemy unit suffers 1 mortal wound ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_hammer_of_wrath",
+      "ko": "분노의 망치 (Hammer of Wrath)",
+      "resetType": "round",
+      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 4+마다 적에게 모탈 운드 1점을 입힙니다.",
+      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. For each model in this unit engaged with that enemy unit, roll one D6: On a 4+, that enemy unit suffers 1 mortal wound .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "charge",
+      "duration": "phase"
+    }
+  ],
   "weapons": [
     {
       "name": "핸드 플레이머",

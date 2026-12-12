@@ -43,12 +43,12 @@
       "enDesc": "Deep Strike, Support"
     },
     {
-      "ko": "Raise the Banner (특수 능력)",
+      "ko": "군기를 높여라 (Raise the Banner)",
       "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
     },
     {
-      "ko": "Never Shall the Standard Fall (특수 능력)",
+      "ko": "군기는 결코 쓰러지지 않는다",
       "desc": "이 유닛이 목표 범위 내에 있는 동안, 자신의 T보다 높은 S로 공격받을 때 상처 굴림 -1 페널티가 적용됩니다.",
       "enDesc": "While this unit is within range of an objective , attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
     }

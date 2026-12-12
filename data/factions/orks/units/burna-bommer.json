@@ -52,7 +52,11 @@
       "ko": "버나 폭탄 (Burna Bomb)",
       "resetType": "round",
       "desc": "상대 백병전 페이즈 종료 시, 36\" 이내 시야에 보이는 적 유닛(단독 작전병·MONSTER/VEHICLE 제외) 하나를 선택해 D6을 굴려 모탈 운드를 입힙니다.",
-      "enDesc": "At the end of your opponent's Fight phase, s@iect one visible enemy unit (excluding Lone Operative and MONSTER/VEHICLE units) within 36\" of this unit, and roll one D6 for * het enemy unit suffers D3 mortal wounds * ‘That enemy unit cannot be hidden until the end of your * Ranged attacks that target that enemy unit have [IGHORES COVER] until the end of your next turn"
+      "enDesc": "At the end of your opponent's Fight phase, s@iect one visible enemy unit (excluding Lone Operative and MONSTER/VEHICLE units) within 36\" of this unit, and roll one D6 for * het enemy unit suffers D3 mortal wounds * ‘That enemy unit cannot be hidden until the end of your * Ranged attacks that target that enemy unit have [IGHORES COVER] until the end of your next turn",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "fight",
+      "duration": "phase"
     }
   ],
   "weapons": [

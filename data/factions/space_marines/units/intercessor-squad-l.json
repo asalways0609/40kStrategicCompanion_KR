@@ -38,11 +38,6 @@
   ],
   "abilities": [
     {
-      "ko": "볼터 규율 (Bolter Discipline)",
-      "desc": "아군 사격 페이즈에 이 유닛 또는 표적이 목표 범위 내에 있으면 원거리 공격 명중 굴림 +1을 얻습니다.",
-      "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 to hit rolls : This unit is within range of an objective . The target of that attack is within range of an objective ."
-    },
-    {
       "ko": "전술적 주축 (Tactical Mainstay)",
       "desc": "교전 중이거나 전투 충격 상태여도 행동(Action)을 시작할 수 있으며, 행동을 시작해도 사격 자격을 잃지 않습니다.",
       "enDesc": "Being engaged / battle-shocked does not prevent this unit from being eligible to start an action . When this unit starts an action , that action does not prevent this unit from being eligible to shoot ."
@@ -51,10 +46,12 @@
   "activatedAbilities": [
     {
       "id": "ab_bolter_discipline",
-      "ko": "Bolter Discipline",
+      "ko": "볼터 규율 (Bolter Discipline)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , if any of the following apply, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 : This unit is within range of an objective . The target of that attack is within range of an objective .",
-      "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 to hit rolls : This unit is within range of an objective . The target of that attack is within range of an objective ."
+      "desc": "아군 사격 페이즈에 이 유닛 또는 표적이 목표 범위 내에 있으면 원거리 공격 명중 굴림 +1을 얻습니다.",
+      "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 to hit rolls : This unit is within range of an objective . The target of that attack is within range of an objective .",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

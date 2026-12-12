@@ -34,20 +34,16 @@
     "FRAME",
     "IMPERIUM , RAVENWING"
   ],
-  "abilities": [
-    {
-      "ko": "공세적 정찰 (Aggressive Reconnaissance)",
-      "desc": "아군 사격 페이즈에 다른 적 유닛 6\" 밖에 있는 고립된 적을 사격할 때 상처 굴림 +1을 얻습니다.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls ."
-    }
-  ],
+  "abilities": [],
   "activatedAbilities": [
     {
       "id": "ab_aggressive_reconnaissance",
-      "ko": "Aggressive Reconnaissance",
+      "ko": "공세적 정찰 (Aggressive Reconnaissance)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have 상처 굴림 +1 .",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls ."
+      "desc": "아군 사격 페이즈에 다른 적 유닛 6\" 밖에 있는 고립된 적을 사격할 때 상처 굴림 +1을 얻습니다.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls .",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

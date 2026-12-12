@@ -39,11 +39,6 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "텔레포트 호머 (Teleport Homer) (Once per battle, per unit)",
-      "desc": "전투 시작 시 전장에 이 유닛의 텔레포트 호머 토큰 1개를 배치할 수 있습니다. 이 유닛에 신속 진입(Rapid Ingress) 스트라타젬을 사용할 때 해당 토큰을 소모하면 비용이 1 CP 감소하며, 토큰 3\" 이내이자 적 유닛 8\" 초과 지점에 배치해야 합니다. 적이 토큰 1\" 이내에서 이동을 마치면 토큰은 제거됩니다.",
-      "enDesc": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do: When you target this unit with the Rapid Ingress stratagem , you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem , this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
-    },
-    {
       "ko": "터미나투스 강습 (Terminatus Assault)",
       "desc": "이번 턴에 돌격 이동을 했다면, 라이트닝 클로는 [지속 명중 1: 비-MONSTER/VEHICLE], 썬더 해머는 [지속 명중 1: MONSTER/VEHICLE]을 얻습니다.",
       "enDesc": "If this unit made a charge move this turn, this unit’s: Lightning Claws weapons have [Sustained Hits 1: non- Monster/Vehicle] . Thunder Hammer weapons have [Sustained Hits 1: Monster/Vehicle] ."
@@ -57,10 +52,11 @@
   "activatedAbilities": [
     {
       "id": "ab_homer",
-      "ko": "텔레포트 호머 (Teleport Homer)",
+      "ko": "텔레포트 호머 (Teleport Homer) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "전투당 1회, 신속 투입(Rapid Ingress) 스트라타젬을 0 CP로 호머 마커 3\" 내에 배치.",
-      "enDesc": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do: When you target this unit with the Rapid Ingress stratagem , you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem , this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
+      "desc": "전투 시작 시 전장에 이 유닛의 텔레포트 호머 토큰 1개를 배치할 수 있습니다. 이 유닛에 신속 진입(Rapid Ingress) 스트라타젬을 사용할 때 해당 토큰을 소모하면 비용이 1 CP 감소하며, 토큰 3\" 이내이자 적 유닛 8\" 초과 지점에 배치해야 합니다. 적이 토큰 1\" 이내에서 이동을 마치면 토큰은 제거됩니다.",
+      "enDesc": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do: When you target this unit with the Rapid Ingress stratagem , you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem , this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield.",
+      "duration": "phase"
     }
   ],
   "weapons": [

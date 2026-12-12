@@ -47,12 +47,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Trophy Taker (특수 능력)",
+      "ko": "전리품 수집가 (Trophy Taker)",
       "desc": "이 유닛이 CHARACTER 유닛을 공격할 때 명중 굴림 1과 상처 굴림 1을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1 Re-roll wound rolls of 1."
     },
     {
-      "ko": "For the Khan! (특수 능력)",
+      "ko": "칸을 위하여! (For the Khan!)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [ASSAULT] 이 유닛의 백병전 공격은 다음을 얻습니다: [LANCE] .",
       "enDesc": "This unit’s ranged attacks have [ASSAULT] This unit’s melee attacks have [LANCE] ."
     }

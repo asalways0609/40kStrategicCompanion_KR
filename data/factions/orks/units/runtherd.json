@@ -35,20 +35,16 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "지원 (Support)",
       "enDesc": "Support"
-    },
-    {
-      "ko": "이래야 정신 차리지 (That’ll Learn Ya) (Once per battle round, per unit)",
-      "desc": "이 유닛이 전투 충격 상태가 될 때 그레친 모델이 4기 이상이면 D3를 굴려 그 수만큼 그레친을 파괴하고 전투 충격 상태를 즉시 해제할 수 있습니다.",
-      "enDesc": "When this unit becomes battle-shocked , if this unit contains 4+ Gretchin models, you can roll one D3: That number of Gretchin models in this unit are destroyed . This unit is no longer battle-shocked ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_that_ll_learn_ya_once_per_ba",
-      "ko": "That’ll Learn Ya (Once per battle round, per unit)",
+      "ko": "이래야 정신 차리지 (That’ll Learn Ya) (Once per battle round, per unit)",
       "resetType": "battle",
-      "desc": "When this unit becomes battle-shocked , if this unit contains 4+ Gretchin models, you can roll one D3: That number of Gretchin models in this unit are destroyed . This unit is no longer battle-shocked .",
-      "enDesc": "When this unit becomes battle-shocked , if this unit contains 4+ Gretchin models, you can roll one D3: That number of Gretchin models in this unit are destroyed . This unit is no longer battle-shocked ."
+      "desc": "이 유닛이 전투 충격 상태가 될 때 그레친 모델이 4기 이상이면 D3를 굴려 그 수만큼 그레친을 파괴하고 전투 충격 상태를 즉시 해제할 수 있습니다.",
+      "enDesc": "When this unit becomes battle-shocked , if this unit contains 4+ Gretchin models, you can roll one D3: That number of Gretchin models in this unit are destroyed . This unit is no longer battle-shocked .",
+      "duration": "phase"
     }
   ],
   "weapons": [

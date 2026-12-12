@@ -39,20 +39,17 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
       "enDesc": "Damaged 6, Deadly Demise D6"
-    },
-    {
-      "ko": "Mobile Arsenal (특수 능력)",
-      "desc": "아군 사격 페이즈에 이 유닛의 원거리 공격은 명중 굴림 1을 재굴림할 수 있습니다.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_mobile_arsenal",
-      "ko": "Mobile Arsenal",
+      "ko": "이동식 무기고 (Mobile Arsenal)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
-      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
+      "desc": "아군 사격 페이즈에 이 유닛의 원거리 공격은 명중 굴림 1을 재굴림할 수 있습니다.",
+      "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -48,11 +48,6 @@
       "ko": "냉혹하고 계산적인 (Cold and Calculating)",
       "desc": "아군 사격 페이즈 또는 백병전 페이즈에 이 유닛이 공격 대상으로 선택될 때 다음 중 하나를 선택합니다: ① [치명적 명중: MONSTER/VEHICLE], ② [지속 명중 1: 비-MONSTER/VEHICLE], ③ 이 유닛에 전술 교리(Tactical Doctrine)가 활성화되어 있다면 ①과 ②를 모두 적용합니다.",
       "enDesc": "In your Shooting phase or the Fight phase , when this unit is selected to attack , you can select one of the following for this unit’s attacks to have: [Lethal Hits: Monster/Vehicle] . Or: [Sustained Hits 1: non- Monster/Vehicle] . Or: If the tactical doctrine is active for this unit, [Lethal Hits: Monster/Vehicle] and [Sustained Hits 1: non- Monster/Vehicle] ."
-    },
-    {
-      "ko": "세레브렉스 로직 엔진 (Cerebrex Logic Engine)",
-      "desc": "전투 대형 선언(Declare Battle Formations) 단계에서 아군 ADEPTUS ASTARTES INFANTRY 유닛 1개를 선택하면, 해당 유닛은 정찰병 6\"(Scouts 6\")를 얻습니다.",
-      "enDesc": "In the Declare Battle Formations step, you can select one friendly ADEPTUS ASTARTES INFANTRY unit. That unit has Scouts 6\" ."
     }
   ],
   "activatedAbilities": [
@@ -82,7 +77,19 @@
             "SUSTAINED HITS 1: non-MONSTER/VEHICLE"
           ]
         }
-      ]
+      ],
+      "duration": "phase"
+    },
+    {
+      "id": "ab_cerebrex_logic_engine",
+      "ko": "세레브렉스 로직 엔진 (Cerebrex Logic Engine)",
+      "resetType": "round",
+      "desc": "전투 대형 선언(Declare Battle Formations) 단계에서 아군 ADEPTUS ASTARTES INFANTRY 유닛 1개를 선택하면, 해당 유닛은 정찰병 6\"(Scouts 6\")를 얻습니다.",
+      "enDesc": "In the Declare Battle Formations step, you can select one friendly ADEPTUS ASTARTES INFANTRY unit. That unit has Scouts 6\" .",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "command",
+      "duration": "battle"
     }
   ],
   "weapons": [

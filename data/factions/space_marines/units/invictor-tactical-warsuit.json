@@ -39,14 +39,21 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3), 정찰병 8\" (Scouts 8\")",
       "enDesc": "Damaged 4, Deadly Demise D3, Scouts 8\""
-    },
-    {
-      "ko": "전진 강습 워슈트 (Forward Assault Warsuit)",
-      "desc": "1배틀 라운드 시작 시 적 유닛 1개를 표적(Mark)으로 지정합니다. 표적을 공격할 때 상처 굴림 1을 리롤하며, 표적이 파괴될 때마다 새로운 적 유닛 1개를 표적으로 지정합니다.",
-      "enDesc": "At the start of the first battle round , you can select one enemy unit to be this unit’s mark : This unit’s attacks that target this unit’s mark can re-roll wound rolls of 1. Each time this unit’s mark is destroyed , select one enemy unit to be this unit’s mark ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_forward_assault_warsuit",
+      "ko": "전진 강습 워슈트 (Forward Assault Warsuit)",
+      "resetType": "round",
+      "desc": "1배틀 라운드 시작 시 적 유닛 1개를 표적(Mark)으로 지정합니다. 표적을 공격할 때 상처 굴림 1을 리롤하며, 표적이 파괴될 때마다 새로운 적 유닛 1개를 표적으로 지정합니다.",
+      "enDesc": "At the start of the first battle round , you can select one enemy unit to be this unit’s mark : This unit’s attacks that target this unit’s mark can re-roll wound rolls of 1. Each time this unit’s mark is destroyed , select one enemy unit to be this unit’s mark .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "command",
+      "duration": "battle"
+    }
+  ],
   "weapons": [
     {
       "name": "Fragstorm 수류탄 런처",

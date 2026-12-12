@@ -57,14 +57,18 @@
       "ko": "하늘에서의 죽음 (Deff from Above)",
       "resetType": "round",
       "desc": "아군 사격 페이즈에 이 유닛이 이번 턴 전장 투입(Ingress) 이동을 했다면 원거리 공격에 명중 굴림 +1을 얻습니다.",
-      "enDesc": "in your Shooting phase, if this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls."
+      "enDesc": "in your Shooting phase, if this unit made an ingress move this turn, this unit's ranged attacks have +1 to hit rolls.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     },
     {
       "id": "ab_aerial_manoeuvre",
       "ko": "공중 기동 (Aerial Manoeuvre)",
       "resetType": "round",
       "desc": "상대 백병전 페이즈 종료 시 교전 중이 아니라면 이 유닛을 전략 예비대(Strategic Reserves)로 올릴 수 있습니다.",
-      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+      "enDesc": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves.",
+      "phaseTrigger": "fight",
+      "duration": "phase"
     }
   ],
   "weapons": [

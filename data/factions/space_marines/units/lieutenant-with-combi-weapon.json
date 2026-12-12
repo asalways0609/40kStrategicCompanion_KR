@@ -43,32 +43,26 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "고통을 잊는 자 5+ (Feel No Pain 5+), 침투병 (Infiltrators), 단독 작전병 (Lone Operative), 은신 (Stealth)",
       "enDesc": "Feel No Pain 5+, Infiltrators, Lone Operative, Stealth"
-    },
-    {
-      "ko": "Priority Target Identified (Once per battle, per unit) (특수 능력)",
-      "desc": "아군 지휘 페이즈에 배틀당 1회 시야의 지형 1개를 식별(Identified) 상태로 만들어, 그 안의 적에게 탐지 거리 +3\"를 적용합니다.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range ."
-    },
-    {
-      "ko": "회피와 생존 (Evade and Survive) (Once per phase, per unit)",
-      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D3+3\" 일반 이동을 할 수 있습니다.",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\"."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_priority_target_identified_o",
-      "ko": "Priority Target Identified (Once per battle, per unit)",
+      "ko": "우선 표적 식별 (Priority Target Identified) (전투당 1회)",
       "resetType": "battle",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range .",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range ."
+      "desc": "아군 지휘 페이즈에 배틀당 1회 시야의 지형 1개를 식별(Identified) 상태로 만들어, 그 안의 적에게 탐지 거리 +3\"를 적용합니다.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range .",
+      "phaseTrigger": "command",
+      "duration": "turn"
     },
     {
       "id": "ab_evade_and_survive_once_per_p",
-      "ko": "Evade and Survive (Once per phase, per unit)",
+      "ko": "회피와 생존 (Evade and Survive) (Once per phase, per unit)",
       "resetType": "round",
-      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\".",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\"."
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D3+3\" 일반 이동을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\".",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

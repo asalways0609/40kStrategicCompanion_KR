@@ -43,16 +43,6 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Strategic Acumen (특수 능력)",
-      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
-    },
-    {
-      "ko": "최고의 시간 (Finest Hour) (Once per battle, per unit)",
-      "desc": "백병전 선택 시 배틀당 1회 사용: 이 모델의 백병전 공격이 +3 A 및 [Devastating Wounds]를 얻습니다.",
-      "enDesc": "In the Fight phase , when this unit is selected to fight , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] ."
-    },
-    {
       "ko": "렐릭 실드 (Relic Shield)",
       "desc": "이 모델의 체력(W)이 +1 증가합니다.",
       "enDesc": "This model has +1 W ."
@@ -61,17 +51,21 @@
   "activatedAbilities": [
     {
       "id": "ab_strategic_acumen",
-      "ko": "Strategic Acumen",
+      "ko": "전략적 통찰 (Strategic Acumen)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
-      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
+      "desc": "아군 지휘 페이즈에 다음 지휘 페이즈까지 이 유닛에 활성화할 전투 교리 1종을 선택할 수 있습니다.",
+      "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
+      "phaseTrigger": "command",
+      "duration": "next_command"
     },
     {
       "id": "ab_finest",
-      "ko": "최고의 전사 (Finest Hour)",
+      "ko": "최고의 시간 (Finest Hour) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "전투당 1회 백병전 페이즈 시작 시 선언: 백병전 A +3 및 [치명타] 부여.",
-      "enDesc": "In the Fight phase , when this unit is selected to fight , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] ."
+      "desc": "백병전 선택 시 배틀당 1회 사용: 이 모델의 백병전 공격이 +3 A 및 [Devastating Wounds]를 얻습니다.",
+      "enDesc": "In the Fight phase , when this unit is selected to fight , you can use this ability. If you do, this model’s melee attacks have: +3 A . [Devastating Wounds] .",
+      "phaseTrigger": "fight",
+      "duration": "phase"
     }
   ],
   "weapons": [

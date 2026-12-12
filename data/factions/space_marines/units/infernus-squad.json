@@ -34,20 +34,18 @@
     "IMPERIUM",
     "TACTICUS"
   ],
-  "abilities": [
-    {
-      "ko": "엄폐물에서 몰아내기 (Driven from Cover)",
-      "desc": "아군 사격 페이즈에 이 유닛이 명중시킨 적 유닛을 대상으로 하는 아군 ADEPTUS ASTARTES 유닛의 원거리 공격은 [엄폐 무시]를 얻습니다.",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
-    }
-  ],
+  "abilities": [],
   "activatedAbilities": [
     {
       "id": "ab_driven_from_cover",
-      "ko": "Driven from Cover",
+      "ko": "엄폐물에서 몰아내기 (Driven from Cover)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, when this unit has ‘ a shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER]",
-      "enDesc": "In your Shooting phase, when this unit has ‘ a shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER]"
+      "desc": "아군 사격 페이즈에 이 유닛이 명중시킨 적 유닛을 대상으로 하는 아군 ADEPTUS ASTARTES 유닛의 원거리 공격은 [엄폐 무시]를 얻습니다.",
+      "enDesc": "In your Shooting phase, when this unit has ‘ a shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER]",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

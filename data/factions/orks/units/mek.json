@@ -39,23 +39,23 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Kustom Dakka (특수 능력)",
+      "ko": "커스텀 다카 (Kustom Dakka)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [IGNORES COVER].",
       "enDesc": "This unit’s ranged attacks have [Ignores Cover] ."
-    },
-    {
-      "ko": "영리한 손재주 (Clever Know-wotz)",
-      "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ORKS VEHICLE(AIRCRAFT/TITANIC 제외) 1기를 선택해 수리 및 명중 +1 버프를 부여합니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS VEHICLE model (excluding AIRCRAFT / TITANIC models) within 3\" of this model: That VEHICLE model heals D3 wounds. That VEHICLE model’s attacks have +1 to hit rolls until the start of your next Movement phase."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_clever_know_wotz",
-      "ko": "Clever Know-wotz",
+      "ko": "영리한 손재주 (Clever Know-wotz)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE mocel (excluding AIRCRAFT/TITANIC models) within 3\" of this model: * That VEHICLE mode! heals D3 wounds * That VEHICLE model's attacks have 명중 굴림 +1 until the start of your next Movement phase",
-      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE mocel (excluding AIRCRAFT/TITANIC models) within 3\" of this model: * That VEHICLE mode! heals D3 wounds * That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase"
+      "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ORKS VEHICLE(AIRCRAFT/TITANIC 제외) 1기를 선택해 수리 및 명중 +1 버프를 부여합니다.",
+      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ORKS VEHICLE mocel (excluding AIRCRAFT/TITANIC models) within 3\" of this model: * That VEHICLE mode! heals D3 wounds * That VEHICLE model's attacks have +1 to hit rolls until the start of your next Movement phase",
+      "targetScope": "friendly_vehicle",
+      "targetMulti": false,
+      "targetType": "friendly_vehicle",
+      "phaseTrigger": "movement",
+      "duration": "next_command"
     }
   ],
   "weapons": [

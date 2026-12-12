@@ -39,20 +39,17 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "지원 (Support)",
       "enDesc": "Support"
-    },
-    {
-      "ko": "나르테시움 (Narthecium)",
-      "desc": "아군 지휘 페이즈에 이 유닛은 체력을 D3+1 회복합니다.",
-      "enDesc": "In your Command phase , this unit heals D3+1 wounds."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_narthecium",
-      "ko": "Narthecium",
+      "ko": "나르테시움 (Narthecium)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, this unit heals 03+1 wounds ee UNIT COMPOSITION * Apothecary model",
-      "enDesc": "in your Command phase, this unit heals 03+1 wounds ee UNIT COMPOSITION * Apothecary model"
+      "desc": "아군 지휘 페이즈에 이 유닛은 체력을 D3+1 회복합니다.",
+      "enDesc": "in your Command phase, this unit heals 03+1 wounds ee UNIT COMPOSITION * Apothecary model",
+      "phaseTrigger": "command",
+      "duration": "phase"
     }
   ],
   "weapons": [

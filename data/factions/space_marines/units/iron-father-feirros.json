@@ -66,7 +66,10 @@
       "phaseTrigger": "movement",
       "targetType": "friendly_vehicle",
       "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 1기 선택: 체력 3 회복 및 다음 이동 페이즈까지 BS/WS·명중 수정치 무시.",
-      "enDesc": "In your Movement phase, select one friendly ADEPTUS ASTARTES VEHICLE within 3\": heal 3 wounds & ignore BS/WS and Hit roll modifiers."
+      "enDesc": "In your Movement phase, select one friendly ADEPTUS ASTARTES VEHICLE within 3\": heal 3 wounds & ignore BS/WS and Hit roll modifiers.",
+      "targetScope": "friendly_vehicle",
+      "targetMulti": false,
+      "duration": "next_command"
     }
   ],
   "weapons": [

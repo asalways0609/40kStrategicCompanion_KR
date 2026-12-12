@@ -52,7 +52,8 @@
       "ko": "브루탈리스 돌진 (Brutalis Charge)",
       "resetType": "round",
       "desc": "페이즈당 1회, 중복 사용 제한 무시하고 분쇄 충격(Crushing Impact) 스트라타젬 -1 CP 사용.",
-      "enDesc": "Target with Crushing Impact stratagem at -1 CP regardless of other uses."
+      "enDesc": "Target with Crushing Impact stratagem at -1 CP regardless of other uses.",
+      "duration": "phase"
     }
   ],
   "weapons": [

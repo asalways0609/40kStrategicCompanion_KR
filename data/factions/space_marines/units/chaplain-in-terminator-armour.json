@@ -43,12 +43,12 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Litany of Hate (특수 능력)",
+      "ko": "증오의 기도 (Litany of Hate)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
       "enDesc": "This unit’s melee attacks have [Lance] ."
     },
     {
-      "ko": "Zealous Fortitude (특수 능력)",
+      "ko": "열성적인 인내 (Zealous Fortitude)",
       "desc": "이 유닛은 모탈 운드에 대해 Feel No Pain 4+를 가집니다.",
       "enDesc": "This unit has Feel No Pain 4+ against mortal wounds ."
     },

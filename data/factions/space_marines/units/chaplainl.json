@@ -43,23 +43,22 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Litany of Hate (특수 능력)",
+      "ko": "증오의 기도 (Litany of Hate)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
       "enDesc": "This unit’s melee attacks have [Lance] ."
-    },
-    {
-      "ko": "Spiritual Leader (Once per battle round, per unit) (특수 능력)",
-      "desc": "아무 페이즈 시작 시 라운드당 1회 6\" 내 전투 충격 상태인 아군 ADEPTUS ASTARTES 1개의 전투 충격을 해제합니다.",
-      "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_spiritual_leader_once_per_ba",
-      "ko": "Spiritual Leader (Once per battle round, per unit)",
+      "ko": "정신적 지주 (Spiritual Leader) (라운드당 1회)",
       "resetType": "battle",
-      "desc": "아무 페이즈 시작 시, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked .",
-      "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked ."
+      "desc": "아무 페이즈 시작 시 라운드당 1회 6\" 내 전투 충격 상태인 아군 ADEPTUS ASTARTES 1개의 전투 충격을 해제합니다.",
+      "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked .",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "command",
+      "duration": "phase"
     }
   ],
   "weapons": [

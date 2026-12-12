@@ -37,11 +37,6 @@
       "enDesc": "While making a charge move , this unit can move through models (excluding MONSTER / VEHICLE models)."
     },
     {
-      "ko": "탄약 런트 (Ammo Runts) (Once per battle, per unit)",
-      "desc": "아군 사격 선택 시 배틀당 1회 사용(토큰 소모): 이 유닛의 원거리 공격 명중 굴림 +1.",
-      "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
-    },
-    {
       "ko": "쌍둥이 크럼파 (Paired Krumpas)",
       "desc": "이 모델의 커스텀 크럼파(Kustom Krumpa) 무기로 하는 공격은 명중 굴림과 상처 굴림을 모두 리롤합니다.",
       "enDesc": "Attacks made with this model’s Kustom Krumpa weapon can re-roll hit rolls and wound rolls ."
@@ -50,10 +45,12 @@
   "activatedAbilities": [
     {
       "id": "ab_ammo_runts_once_per_battle_p",
-      "ko": "Ammo Runts (Once per battle, per unit)",
+      "ko": "탄약 런트 (Ammo Runts) (Once per battle, per unit)",
       "resetType": "battle",
-      "desc": "|n your Shooting phase, 이 유닛이 사격 대상으로 선택될 때, you can use this ability. If you do, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
-      "enDesc": "|n your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
+      "desc": "아군 사격 선택 시 배틀당 1회 사용(토큰 소모): 이 유닛의 원거리 공격 명중 굴림 +1.",
+      "enDesc": "|n your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have +1 to hit rolls. Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

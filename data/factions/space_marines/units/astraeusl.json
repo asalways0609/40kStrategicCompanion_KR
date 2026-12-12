@@ -39,20 +39,19 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 D6+2 (Deadly Demise D6+2), 손상 8 (Damaged 8)",
       "enDesc": "Deadly Demise D6+2, Damaged 8"
-    },
-    {
-      "ko": "Suppression Fire (특수 능력)",
-      "desc": "아군 사격 페이즈에 Twin Macro-accelerator Cannon에 명중한 적 1개를 다음 턴까지 제압(Suppressed, 명중 굴림 -1) 상태로 만듭니다.",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_suppression_fire",
-      "ko": "Suppression Fire",
+      "ko": "제압 사격 (Suppression Fire)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls .",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls ."
+      "desc": "아군 사격 페이즈에 Twin Macro-accelerator Cannon에 명중한 적 1개를 다음 턴까지 제압(Suppressed, 명중 굴림 -1) 상태로 만듭니다.",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

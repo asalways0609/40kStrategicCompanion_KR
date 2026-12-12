@@ -45,22 +45,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Prescience (psychic level 2) (특수 능력)",
-      "desc": "아군 이동 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 다음 턴 시작까지 방어도 +1 Sv.",
-      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn."
-    },
-    {
-      "ko": "Telepathic Assault (psychic level 1) (특수 능력)",
-      "desc": "아군 사격 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 24\" 내 시야의 적 1개에 2D3 모탈 운드.",
-      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds ."
-    },
-    {
       "ko": "수석 라이브러리언 (Chief Librarian) (psyker level 3)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
     {
-      "ko": "Hood of Hellfire (Psychic) (특수 능력)",
+      "ko": "지옥불의 두건 (Hood of Hellfire) (사이킥)",
       "desc": "이 유닛은 [Psychic] 공격과 모탈 운드에 대해 Feel No Pain 4+를 가집니다.",
       "enDesc": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds ."
     }
@@ -68,17 +58,21 @@
   "activatedAbilities": [
     {
       "id": "ab_prescience_psychic_level_2",
-      "ko": "Prescience (psychic level 2)",
+      "ko": "예지력 (Prescience) (사이킥 Lv2)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn.",
-      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn."
+      "desc": "아군 이동 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 다음 턴 시작까지 방어도 +1 Sv.",
+      "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn.",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     },
     {
       "id": "ab_telepathic_assault_psychic_l",
-      "ko": "Telepathic Assault (psychic level 1)",
+      "ko": "텔레파시 강습 (Telepathic Assault) (사이킥 Lv1)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds .",
-      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds ."
+      "desc": "아군 사격 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 24\" 내 시야의 적 1개에 2D3 모탈 운드.",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds .",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

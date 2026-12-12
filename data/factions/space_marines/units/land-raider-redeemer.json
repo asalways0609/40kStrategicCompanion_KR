@@ -45,11 +45,6 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "강습 경사로 (Assault Ramp)",
-      "desc": "아군 이동 페이즈 일반 이동 종료 시 탑승 중인 유닛들이 강습 하차(Assault Disembark) 이동을 할 수 있습니다.",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
-    },
-    {
       "ko": "기계령의 진노 (Wrath of the Machine Spirit)",
       "desc": "12\" 이내의 유닛을 대상으로 하는 이 유닛의 원거리 공격은 [치명적 상처: 비-MONSTER/VEHICLE]을 얻습니다.",
       "enDesc": "This unit’s ranged attacks that target a unit within 12\" of this unit have [Devastating Wounds: non- Monster/vehicle] ."
@@ -58,10 +53,12 @@
   "activatedAbilities": [
     {
       "id": "ab_assault_ramp",
-      "ko": "Assault Ramp",
+      "ko": "강습 경사로 (Assault Ramp)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
-      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
+      "desc": "아군 이동 페이즈 일반 이동 종료 시 탑승 중인 유닛들이 강습 하차(Assault Disembark) 이동을 할 수 있습니다.",
+      "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

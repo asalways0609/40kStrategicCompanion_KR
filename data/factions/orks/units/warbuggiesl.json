@@ -37,20 +37,19 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 1 (Deadly Demise 1)",
       "enDesc": "Deadly Demise 1"
-    },
-    {
-      "ko": "지나가며 태우기 (Drive-by Skorchin’)",
-      "desc": "아군 이동 페이즈에 6\" 내 시야의 적 1개(MONSTER/VEHICLE 제외)를 지정해 턴 종료까지 경계 사격 대상으로 지정할 수 없게 만듭니다.",
-      "enDesc": "In your Movement phase , you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6\" of this unit: That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_drive_by_skorchin",
-      "ko": "Drive-by Skorchin’",
+      "ko": "지나가며 태우기 (Drive-by Skorchin’)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6\" of this unit: That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn.",
-      "enDesc": "In your Movement phase , you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6\" of this unit: That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn."
+      "desc": "아군 이동 페이즈에 6\" 내 시야의 적 1개(MONSTER/VEHICLE 제외)를 지정해 턴 종료까지 경계 사격 대상으로 지정할 수 없게 만듭니다.",
+      "enDesc": "In your Movement phase , you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6\" of this unit: That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn.",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     }
   ],
   "weapons": [

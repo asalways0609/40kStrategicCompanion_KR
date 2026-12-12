@@ -266,6 +266,12 @@
       "en": "HUNTER: MONSTER/VEHICLE",
       "summary": "MONSTER / VEHICLE 표적을 노릴 때 선택 가능한 헌터 프로파일.",
       "desc": "몬스터(MONSTER) 또는 차량(VEHICLE) 유닛을 공격할 때 사용하는 헌터(Hunter) 무기 프로파일입니다."
+    },
+    "지원": {
+      "en": "Support",
+      "cat": "코어 어빌리티",
+      "koDesc": "이 유닛이 다른 아군 유닛과 연계하여 지원 역할을 수행할 수 있음을 나타내는 코어 키워드입니다.",
+      "enDesc": "Core ability keyword indicating a Support unit."
     }
   },
   "PHASE_CORE_ACTIONS": {

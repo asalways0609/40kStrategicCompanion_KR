@@ -43,7 +43,7 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Veteran Bodyguard (특수 능력)",
+      "ko": "베테랑 경호원 (Veteran Bodyguard)",
       "desc": "이 모델이 유닛에 합류해 있는 동안, 해당 유닛의 다른 CHARACTER 모델들은 Feel No Pain 4+를 얻습니다.",
       "enDesc": "While this model is attached to a unit, other CHARACTER models in this unit have Feel No Pain 4+ ."
     },

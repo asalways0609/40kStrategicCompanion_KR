@@ -50,12 +50,7 @@
       "enDesc": "When an enemy unit targets this unit, if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Attacks that target this unit have -1 to hit rolls until the end of the phase."
     },
     {
-      "ko": "영혼 시야 (Soul Sight) (psychic level 1)",
-      "desc": "아군 사격 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 시야의 적 1개 지정, 그 적을 향한 원거리 공격에 [IGNORES COVER] 부여.",
-      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] ."
-    },
-    {
-      "ko": "Librarian (psyker level 1) (특수 능력)",
+      "ko": "라이브러리안 (사이커 Lv1)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
@@ -68,10 +63,12 @@
   "activatedAbilities": [
     {
       "id": "ab_soul_sight_psychic_level_1",
-      "ko": "Soul Sight (psychic level 1)",
+      "ko": "영혼 시야 (Soul Sight) (psychic level 1)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] .",
-      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] ."
+      "desc": "아군 사격 페이즈에(비-전투 충격) 사이킥 굴림(1D6, 1이면 전투 충격): 성공 시 시야의 적 1개 지정, 그 적을 향한 원거리 공격에 [IGNORES COVER] 부여.",
+      "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] .",
+      "phaseTrigger": "shooting",
+      "duration": "phase"
     }
   ],
   "weapons": [

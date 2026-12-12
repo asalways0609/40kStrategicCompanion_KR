@@ -32,20 +32,18 @@
     "FRAME",
     "GROTS"
   ],
-  "abilities": [
-    {
-      "ko": "Madcap Artillery (특수 능력)",
-      "desc": "아군 사격 페이즈에 동일 무장으로 사격한 뒤 명중한 적 1개에 다음 턴까지 무장별 디버프 부여: Bubblechukka(공격 대상에게 엄폐), Kustom Mega-kannon(Ld -1), Smasha Gun(M -2\"), Traktor Kannon(비행 불가).",
-      "enDesc": "In your Shooting phase , when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn: Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks. Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld . Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M . Traktor Kannon: This unit is grounded . While a unit is grounded , it cannot take to the skies . Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound)."
-    }
-  ],
+  "abilities": [],
   "activatedAbilities": [
     {
       "id": "ab_madcap_artillery",
-      "ko": "Madcap Artillery",
+      "ko": "미치광이 포병대 (Madcap Artillery)",
       "resetType": "round",
-      "desc": "아군 사격 페이즈에, , when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn: Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks. Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld . Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M . Traktor Kannon: This unit is grounded . While a unit is grounded , it cannot take to the skies . Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).",
-      "enDesc": "In your Shooting phase , when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn: Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks. Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld . Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M . Traktor Kannon: This unit is grounded . While a unit is grounded , it cannot take to the skies . Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound)."
+      "desc": "아군 사격 페이즈에 동일 무장으로 사격한 뒤 명중한 적 1개에 다음 턴까지 무장별 디버프 부여: Bubblechukka(공격 대상에게 엄폐), Kustom Mega-kannon(Ld -1), Smasha Gun(M -2\"), Traktor Kannon(비행 불가).",
+      "enDesc": "In your Shooting phase , when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn: Bubblechukka: This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks. Kustom Mega-kannon: This unit is zapped. While a unit is zapped, that unit has -1 Ld . Smasha Gun: This unit is smashed. While a unit is smashed, that unit has -2\" M . Traktor Kannon: This unit is grounded . While a unit is grounded , it cannot take to the skies . Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

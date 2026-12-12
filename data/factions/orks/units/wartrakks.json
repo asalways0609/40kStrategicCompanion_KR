@@ -30,25 +30,29 @@
     "MOUNTED",
     "SPEED FREEKS"
   ],
-  "abilities": [
-    {
-      "ko": "스피드놉 지원 (Speednob Support)",
-      "desc": "아군 SPEED FREEKS 유닛(WARTRAKK 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
-      "enDesc": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative ."
-    },
-    {
-      "ko": "박살내라 (Bust ’Em)",
-      "desc": "아군 사격 페이즈에 명중한 적 1개를 지정해 턴 종료까지 아군 SPEED FREEKS의 공격에 [Lethal Hits]가 적용되도록 만듭니다.",
-      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: Friendly SPEED FREEKS units’ attacks that target a busted unit have [Lethal Hits] ."
-    }
-  ],
+  "abilities": [],
   "activatedAbilities": [
     {
       "id": "ab_speednob_support",
-      "ko": "Speednob Support",
+      "ko": "스피드놉 지원 (Speednob Support)",
       "resetType": "round",
-      "desc": "While each model in this unit is within 3” ofa friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has 단독 작전병 (Lone Operative). Bust ’Em: 아군 사격 페이즈에, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]",
-      "enDesc": "While each model in this unit is within 3” ofa friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative. Bust ’Em: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]"
+      "desc": "아군 SPEED FREEKS 유닛(WARTRAKK 제외) 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
+      "enDesc": "While each model in this unit is within 3” ofa friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative. Bust ’Em: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn = Friendly SPEED FREEKS units’ attacks that target a busted unit have [LETHAL HITS]",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
+    },
+    {
+      "id": "ab_bust_em",
+      "ko": "박살내라 (Bust ’Em)",
+      "resetType": "round",
+      "desc": "아군 사격 페이즈에 명중한 적 1개를 지정해 턴 종료까지 아군 SPEED FREEKS의 공격에 [Lethal Hits]가 적용되도록 만듭니다.",
+      "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: Friendly SPEED FREEKS units’ attacks that target a busted unit have [Lethal Hits] .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "shooting",
+      "duration": "turn"
     }
   ],
   "weapons": [

@@ -37,14 +37,21 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 D3 (Deadly Demise D3), 사격 갑판 12 (Firing Deck 12), 손상 4 (Damaged 4)",
       "enDesc": "Deadly Demise D3, Firing Deck 12, Damaged 4"
-    },
-    {
-      "ko": "가시 충각 (Spiked Ram)",
-      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정해 1D6을 굴려 2-5면 D3 모탈 운드, 6이면 3 모탈 운드를 입힙니다.",
-      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. If you do, roll one D6: On a 2-5, that enemy unit suffers D3 mortal wounds . On a 6, that enemy unit suffers 3 mortal wounds ."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_spiked_ram",
+      "ko": "가시 충각 (Spiked Ram)",
+      "resetType": "round",
+      "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정해 1D6을 굴려 2-5면 D3 모탈 운드, 6이면 3 모탈 운드를 입힙니다.",
+      "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. If you do, roll one D6: On a 2-5, that enemy unit suffers D3 mortal wounds . On a 6, that enemy unit suffers 3 mortal wounds .",
+      "targetScope": "enemy",
+      "targetMulti": false,
+      "phaseTrigger": "charge",
+      "duration": "phase"
+    }
+  ],
   "weapons": [
     {
       "name": "빅 슈타",

@@ -50,11 +50,6 @@
       "enDesc": "If your army includes a MARNEUS CALGAR unit, replace this unit’s Leader ability with the Support ability (this unit can still be attached to the same units)."
     },
     {
-      "ko": "마크라그의 기사 챔피언 (Knight Champion of Macragge) (Once per phase, per army)",
-      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
-    },
-    {
       "ko": "명예 혹은 죽음 (Honour or Death)",
       "desc": "이 유닛에 영웅적 개입(Heroic Intervention) 스트라타젬을 사용할 때 비용이 1 CP 감소합니다 (-1 CP).",
       "enDesc": "When you target this unit with the Heroic Intervention stratagem , that use is -1 CP."
@@ -63,10 +58,12 @@
   "activatedAbilities": [
     {
       "id": "ab_knight_champion_of_macragge_",
-      "ko": "Knight Champion of Macragge (Once per phase, per army)",
+      "ko": "마크라그의 기사 챔피언 (Knight Champion of Macragge) (Once per phase, per army)",
       "resetType": "round",
-      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\".",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\".",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

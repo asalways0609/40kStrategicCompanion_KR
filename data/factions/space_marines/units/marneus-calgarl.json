@@ -48,25 +48,44 @@
       "ko": "코덱스 숙련자 (Codex Adept)",
       "desc": "이 유닛에는 돌격 교리(Assault), 데바스테이터 교리(Devastator), 전술 교리(Tactical)가 모두 활성화됩니다.",
       "enDesc": "The assault doctrine , devastator doctrine and tactical doctrine are active for this unit."
-    },
-    {
-      "ko": "Master Tactician (특수 능력)",
-      "desc": "아군 이동 페이즈에 9\" 내 시야의 아군 ADEPTUS ASTARTES 1개를 선택해 다음 지휘 페이즈까지 전투 교리 1종을 활성화합니다.",
-      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase ."
-    },
-    {
-      "ko": "Thunderhawk Insertion (특수 능력)",
-      "desc": "전투 대형 선언 단계에서 아군 GRAVIS / PHOBOS / TACTICUS 유닛 1개를 선택해 Deep Strike를 부여합니다.",
-      "enDesc": "In the Declare Battle Formations step, you can select one friendly GRAVIS / PHOBOS / TACTICUS unit. That unit has Deep Strike ."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_master_tactician",
-      "ko": "Master Tactician",
+      "ko": "전술의 대가 (Master Tactician)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase .",
-      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase ."
+      "desc": "아군 이동 페이즈에 9\" 내 시야의 아군 ADEPTUS ASTARTES 1개를 선택해 다음 지휘 페이즈까지 전투 교리 1종을 활성화합니다.",
+      "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase .",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "next_command",
+      "choices": [
+        {
+          "id": "devastator",
+          "label": "데바스테이터 교리 (Devastator)"
+        },
+        {
+          "id": "tactical",
+          "label": "전술 교리 (Tactical)"
+        },
+        {
+          "id": "assault",
+          "label": "강습 교리 (Assault)"
+        }
+      ]
+    },
+    {
+      "id": "ab_thunderhawk_insertion",
+      "ko": "썬더호크 강하 (Thunderhawk Insertion)",
+      "resetType": "round",
+      "desc": "전투 대형 선언 단계에서 아군 GRAVIS / PHOBOS / TACTICUS 유닛 1개를 선택해 Deep Strike를 부여합니다.",
+      "enDesc": "In the Declare Battle Formations step, you can select one friendly GRAVIS / PHOBOS / TACTICUS unit. That unit has Deep Strike .",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "command",
+      "duration": "battle"
     }
   ],
   "weapons": [

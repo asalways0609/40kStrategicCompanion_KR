@@ -37,20 +37,17 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 1 (Deadly Demise 1)",
       "enDesc": "Deadly Demise 1"
-    },
-    {
-      "ko": "흩어져! (Scatter!) (Once per phase, per unit)",
-      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_scatter_once_per_phase_per_u",
-      "ko": "Scatter! (Once per phase, per unit)",
+      "ko": "흩어져! (Scatter!) (Once per phase, per unit)",
       "resetType": "round",
-      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\".",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\".",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

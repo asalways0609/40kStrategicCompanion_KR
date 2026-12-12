@@ -43,35 +43,31 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
-      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
-    },
-    {
-      "ko": "Nazdreg’s Know-wotz (특수 능력)",
+      "ko": "나즈드레그의 손재주 (Nazdreg’s Know-wotz)",
       "desc": "이 유닛은 Deep Strike를 가지며, 원거리 공격은 [Ignores Cover]를 얻습니다.",
       "enDesc": "This unit has Deep Strike . This unit’s ranged attacks have [Ignores Cover] ."
-    },
-    {
-      "ko": "최고의 교활함 (Supreme Kunnin’) (Once per phase, per army)",
-      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D6\" 일반 이동(또는 열광(riled up) 상태면 최대 5\" 일반 이동)을 할 수 있습니다.",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\"."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_intimidating_motivation_once",
-      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
       "resetType": "battle",
-      "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
+      "desc": "아군 이동 페이즈 이동 시작/종료 시 6\" 내 아군 ORKS 1개의 전투 충격을 해제하고 다음 턴까지 열광(riled up) 상태로 만듭니다.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "turn"
     },
     {
       "id": "ab_supreme_kunnin_once_per_phas",
-      "ko": "Supreme Kunnin’ (Once per phase, per army)",
+      "ko": "최고의 교활함 (Supreme Kunnin’) (Once per phase, per army)",
       "resetType": "round",
-      "desc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\".",
-      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\"."
+      "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D6\" 일반 이동(또는 열광(riled up) 상태면 최대 5\" 일반 이동)을 할 수 있습니다.",
+      "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\".",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

@@ -46,11 +46,6 @@
       "ko": "테크마린 (Techmarine)",
       "desc": "이 모델이 아군 ADEPTUS ASTARTES VEHICLE 유닛 3\" 이내에 있는 동안 단독 작전병(Lone Operative)을 얻습니다.",
       "enDesc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative ."
-    },
-    {
-      "ko": "옴니시아의 축복 (Blessings of the Omnissiah)",
-      "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ADEPTUS ASTARTES VEHICLE 모델 1기를 선택합니다: ① 해당 VEHICLE 모델은 체력을 D3 회복합니다. ② 다음 아군 이동 페이즈 시작 시까지 해당 VEHICLE 모델의 공격은 명중 굴림 및 상처 굴림 페널티 수정치를 무시합니다.",
-      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals D3 wounds. That VEHICLE model’s attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase."
     }
   ],
   "activatedAbilities": [
@@ -61,7 +56,22 @@
       "phaseTrigger": "movement",
       "targetType": "friendly_vehicle",
       "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 1기 선택: 체력 D3 회복 및 다음 이동 페이즈까지 명중·상처 수정치 무시.",
-      "enDesc": "In your Movement phase, select one friendly ADEPTUS ASTARTES VEHICLE within 3\": heal D3 wounds & ignore Hit and Wound roll modifiers."
+      "enDesc": "In your Movement phase, select one friendly ADEPTUS ASTARTES VEHICLE within 3\": heal D3 wounds & ignore Hit and Wound roll modifiers.",
+      "targetScope": "friendly_vehicle",
+      "targetMulti": false,
+      "duration": "next_command"
+    },
+    {
+      "id": "ab_blessings_of_the_omnissiah",
+      "ko": "옴니시아의 축복 (Blessings of the Omnissiah)",
+      "resetType": "round",
+      "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ADEPTUS ASTARTES VEHICLE 모델 1기를 선택합니다: ① 해당 VEHICLE 모델은 체력을 D3 회복합니다. ② 다음 아군 이동 페이즈 시작 시까지 해당 VEHICLE 모델의 공격은 명중 굴림 및 상처 굴림 페널티 수정치를 무시합니다.",
+      "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals D3 wounds. That VEHICLE model’s attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.",
+      "targetScope": "friendly_vehicle",
+      "targetMulti": false,
+      "phaseTrigger": "movement",
+      "duration": "next_command",
+      "targetType": "friendly_vehicle"
     }
   ],
   "weapons": [

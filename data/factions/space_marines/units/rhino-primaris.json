@@ -41,25 +41,28 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "치명적 최후 D3 (Deadly Demise D3)",
       "enDesc": "Deadly Demise D3"
-    },
-    {
-      "ko": "Self-repair (특수 능력)",
-      "desc": "아군 지휘 페이즈에 이 유닛은 상처 1점을 회복합니다.",
-      "enDesc": "In your Command phase , this unit heals 1 wound."
-    },
-    {
-      "ko": "궤도 통신 배열 (Orbital Comms Array)",
-      "desc": "아군 ADEPTUS ASTARTES 유닛이 이 유닛 6\" 이내에 있을 때, 해당 유닛에 스트라타젬을 사용할 때마다 1D6을 굴려 5+면 1 CP를 얻습니다.",
-      "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, each time you target that unit with a stratagem roll 1D6: On a 5+, you gain 1 CP."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_self_repair",
-      "ko": "Self-repair",
+      "ko": "자가 수리 (Self-repair)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, , this unit heals 1 wound.",
-      "enDesc": "In your Command phase , this unit heals 1 wound."
+      "desc": "아군 지휘 페이즈에 이 유닛은 상처 1점을 회복합니다.",
+      "enDesc": "In your Command phase , this unit heals 1 wound.",
+      "phaseTrigger": "command",
+      "duration": "phase"
+    },
+    {
+      "id": "ab_orbital_comms_array",
+      "ko": "궤도 통신 배열 (Orbital Comms Array)",
+      "resetType": "round",
+      "desc": "아군 ADEPTUS ASTARTES 유닛이 이 유닛 6\" 이내에 있을 때, 해당 유닛에 스트라타젬을 사용할 때마다 1D6을 굴려 5+면 1 CP를 얻습니다.",
+      "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, each time you target that unit with a stratagem roll 1D6: On a 5+, you gain 1 CP.",
+      "targetScope": "friendly",
+      "targetMulti": true,
+      "phaseTrigger": "command",
+      "duration": "aura"
     }
   ],
   "weapons": [

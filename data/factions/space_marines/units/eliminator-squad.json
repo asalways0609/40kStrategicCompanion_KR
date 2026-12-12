@@ -72,7 +72,8 @@
           "label": "적 탐지거리 +6\"",
           "weaponTag": ""
         }
-      ]
+      ],
+      "duration": "phase"
     }
   ],
   "weapons": [

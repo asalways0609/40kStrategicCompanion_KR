@@ -39,23 +39,20 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "More Dakka (특수 능력)",
+      "ko": "더 많은 다카! (More Dakka)",
       "desc": "이 유닛의 원거리 공격은 [Ignores Cover]를 얻으며, 열광(riled up) 상태면 [Sustained Hits 1]도 얻습니다.",
       "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
-    },
-    {
-      "ko": "Shokk-boosta (특수 능력)",
-      "desc": "아군 이동 페이즈 전진 이동 시 전진 굴림을 6으로 변경하고 모든 모델을 통과 이동할 수 있습니다(이동 후 모델마다 위험 굴림).",
-      "enDesc": "In your Movement phase , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_shokk_boosta",
-      "ko": "Shokk-boosta",
+      "ko": "쇼크 부스터 (Shokk-boosta)",
       "resetType": "round",
-      "desc": "아군 이동 페이즈에, , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit.",
-      "enDesc": "In your Movement phase , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit."
+      "desc": "아군 이동 페이즈 전진 이동 시 전진 굴림을 6으로 변경하고 모든 모델을 통과 이동할 수 있습니다(이동 후 모델마다 위험 굴림).",
+      "enDesc": "In your Movement phase , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit.",
+      "phaseTrigger": "movement",
+      "duration": "phase"
     }
   ],
   "weapons": [

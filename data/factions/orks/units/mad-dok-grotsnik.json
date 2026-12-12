@@ -39,32 +39,27 @@
       "ko": "코어 어빌리티 (Core)",
       "desc": "지휘관 (Leader), 고통을 잊는 자 5+ (Feel No Pain 5+)",
       "enDesc": "Leader, Feel No Pain 5+"
-    },
-    {
-      "ko": "메드팩에 메스 하나 모자란 (One Scalpel Short of a Medpack)",
-      "desc": "이 유닛이 후퇴(Fall Back) 이동을 해도 같은 턴에 돌격을 선언할 수 있습니다.",
-      "enDesc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge ."
-    },
-    {
-      "ko": "Mad Dok (특수 능력)",
-      "desc": "아군 지휘 페이즈에 6\" 내 아군 ORKS INFANTRY 1개를 선택해 상처 3점 회복 또는 파괴된 CHARACTER 모델 1기 부활.",
-      "enDesc": "In your Command phase , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit."
     }
   ],
   "activatedAbilities": [
     {
       "id": "ab_one_scalpel_short_of_a_medpa",
-      "ko": "One Scalpel Short of a Medpack",
+      "ko": "메드팩에 메스 하나 모자란 (One Scalpel Short of a Medpack)",
       "resetType": "round",
-      "desc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge .",
-      "enDesc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge ."
+      "desc": "이 유닛이 후퇴(Fall Back) 이동을 해도 같은 턴에 돌격을 선언할 수 있습니다.",
+      "enDesc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge .",
+      "duration": "phase"
     },
     {
       "id": "ab_mad_dok",
-      "ko": "Mad Dok",
+      "ko": "매드 독 (Mad Dok)",
       "resetType": "round",
-      "desc": "아군 지휘 페이즈에, , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit.",
-      "enDesc": "In your Command phase , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit."
+      "desc": "아군 지휘 페이즈에 6\" 내 아군 ORKS INFANTRY 1개를 선택해 상처 3점 회복 또는 파괴된 CHARACTER 모델 1기 부활.",
+      "enDesc": "In your Command phase , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit.",
+      "targetScope": "friendly",
+      "targetMulti": false,
+      "phaseTrigger": "command",
+      "duration": "phase"
     }
   ],
   "weapons": [
