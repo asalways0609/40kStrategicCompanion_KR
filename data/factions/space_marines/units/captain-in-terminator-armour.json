@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain In Terminator Armour",
+  "ko": "터미네이터 아머 캡틴",
   "en": "Captain In Terminator Armour",
   "pts": 90,
   "base": "40mm",
@@ -43,12 +43,12 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Strategic Acumen",
+      "ko": "Strategic Acumen (특수 능력)",
       "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     },
     {
-      "ko": "Unstoppable Valour",
+      "ko": "멈출 수 없는 용맹 (Unstoppable Valour)",
       "desc": "이 유닛의 돌격 굴림을 재굴림할 수 있습니다.",
       "enDesc": "You can re-roll charge rolls for this unit."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Combi-weapon - Infernus",
+      "name": "콤비 weapon - Infernus",
       "enName": "Combi-weapon - Infernus",
       "range": "12\"",
       "A": "3",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Purgatus",
+      "name": "콤비 weapon - Purgatus",
       "enName": "Combi-weapon - Purgatus",
       "range": "24\"",
       "A": "2",
@@ -89,7 +89,7 @@
       "abilities": []
     },
     {
-      "name": "Combi-weapon - Damnatus",
+      "name": "콤비 weapon - Damnatus",
       "enName": "Combi-weapon - Damnatus",
       "range": "12\"",
       "A": "1",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "name": "Relic Fist",
+      "name": "유물 피스트",
       "enName": "Relic Fist",
       "range": "Melee",
       "A": "5",
@@ -126,7 +126,7 @@
       "abilities": []
     },
     {
-      "name": "Relic Weapon",
+      "name": "유물 무기",
       "enName": "Relic Weapon",
       "range": "Melee",
       "A": "6",

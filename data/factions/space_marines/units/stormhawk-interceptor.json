@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Stormhawk Interceptor",
+  "ko": "스톰호크 인터셉터",
   "en": "Stormhawk Interceptor",
   "pts": 155,
   "base": "120 x 92mm",
@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise D3"
     },
     {
-      "ko": "Interceptor",
+      "ko": "Interceptor (특수 능력)",
       "desc": "This unit’s ranged attacks that target a FLY unit have 명중 굴림 +1 .",
       "enDesc": "This unit’s ranged attacks that target a FLY unit have +1 to hit rolls ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Icarus Stormcannon",
+      "name": "이카루스 Stormcannon",
       "enName": "Icarus Stormcannon",
       "range": "48\"",
       "A": "6",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "name": "Las-talon",
+      "name": "라스 탈론",
       "enName": "Las-talon",
       "range": "36\"",
       "A": "2",
@@ -75,7 +75,7 @@
       "abilities": []
     },
     {
-      "name": "Skyhammer Missile Launcher",
+      "name": "Skyhammer 미사일 런처",
       "enName": "Skyhammer Missile Launcher",
       "range": "48\"",
       "A": "3",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Twin Assault Cannon",
+      "name": "트윈 어썰트 캐논",
       "enName": "Twin Assault Cannon",
       "range": "24\"",
       "A": "6",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "Typhoon Missile Launcher - Krak",
+      "name": "Typhoon 미사일 런처 - 크랙탄",
       "enName": "Typhoon Missile Launcher - Krak",
       "range": "48\"",
       "A": "2",
@@ -128,7 +128,7 @@
       "abilities": []
     },
     {
-      "name": "Typhoon Missile Launcher - Frag",
+      "name": "Typhoon 미사일 런처 - 파편탄",
       "enName": "Typhoon Missile Launcher - Frag",
       "range": "48\"",
       "A": "6",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Mastodon",
+  "ko": "마스토돈",
   "en": "Mastodon",
   "pts": 540,
   "base": "Use model",
@@ -45,7 +45,7 @@
       "enDesc": "Damaged 10, Deadly Demise 2D6"
     },
     {
-      "ko": "Inviolable Transport",
+      "ko": "난공불락 수송기 (Inviolable Transport)",
       "desc": "이 유닛에 할당된 공격의 피해량(D)이 1 감소합니다 (-1 D).",
       "enDesc": "Attacks allocated to this unit have -1 D ."
     }
@@ -53,7 +53,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "name": "Lascannon",
+      "name": "라스캐논",
       "enName": "Lascannon",
       "range": "48\"",
       "A": "1",
@@ -92,7 +92,7 @@
       "abilities": []
     },
     {
-      "name": "Siege Melta Array",
+      "name": "Siege 멜타 어레이",
       "enName": "Siege Melta Array",
       "range": "24\"",
       "A": "6",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "name": "Skyreaper Battery",
+      "name": "Skyreaper Battery (무장)",
       "enName": "Skyreaper Battery",
       "range": "48\"",
       "A": "8",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "name": "Volkite Culverin",
+      "name": "Volkite Culverin (무장)",
       "enName": "Volkite Culverin",
       "range": "36\"",
       "A": "4",
@@ -131,7 +131,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

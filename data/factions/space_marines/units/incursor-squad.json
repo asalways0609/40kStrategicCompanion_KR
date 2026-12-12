@@ -43,12 +43,12 @@
       "enDesc": "Scouts 6\""
     },
     {
-      "ko": "Divinator-class Auspexes (Once per phase, per unit)",
+      "ko": "디비네이터급 아우스펙스 (Divinator-class Auspexes) (Once per phase, per unit)",
       "desc": "아군 사격 페이즈에, , when a friendly ADEPTUS ASTARTES unit is selected to shoot , you can use this ability. If you do, select one visible enemy unit within 18\" of this unit. That unit is scanned : While a unit is scanned , ranged attacks that target that unit can 명중 굴림 1 리롤.",
       "enDesc": "In your Shooting phase , when a friendly ADEPTUS ASTARTES unit is selected to shoot , you can use this ability. If you do, select one visible enemy unit within 18\" of this unit. That unit is scanned : While a unit is scanned , ranged attacks that target that unit can re-roll hit rolls of 1."
     },
     {
-      "ko": "Haywire Mine (Once per battle, per unit)",
+      "ko": "Haywire Mine (Once per battle, per unit) (특수 능력)",
       "desc": "아군 사격 페이즈에, , you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: That enemy unit suffers D3 mortal wounds . Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds .",
       "enDesc": "In your Shooting phase , you can select one visible enemy unit within 6\" of this unit and roll one D6. On a 2+: That enemy unit suffers D3 mortal wounds . Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds ."
     }
@@ -71,7 +71,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",

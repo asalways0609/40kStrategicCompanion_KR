@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Marneus CalgarL",
+  "ko": "마르네우스 칼가르 L",
   "en": "Marneus CalgarL",
   "pts": 180,
   "base": "50mm",
@@ -45,17 +45,17 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Codex Adept",
+      "ko": "코덱스 숙련자 (Codex Adept)",
       "desc": "이 유닛에는 돌격 교리(Assault), 데바스테이터 교리(Devastator), 전술 교리(Tactical)가 모두 활성화됩니다.",
       "enDesc": "The assault doctrine , devastator doctrine and tactical doctrine are active for this unit."
     },
     {
-      "ko": "Master Tactician",
+      "ko": "Master Tactician (특수 능력)",
       "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase .",
       "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine . That combat doctrine is active for that unit until the start of your next Command phase ."
     },
     {
-      "ko": "Thunderhawk Insertion",
+      "ko": "Thunderhawk Insertion (특수 능력)",
       "desc": "In the Declare Battle Formations step, you can select one friendly GRAVIS / PHOBOS / TACTICUS unit. That unit has 딥 스트라이크 (Deep Strike) .",
       "enDesc": "In the Declare Battle Formations step, you can select one friendly GRAVIS / PHOBOS / TACTICUS unit. That unit has Deep Strike ."
     }
@@ -71,7 +71,7 @@
   ],
   "weapons": [
     {
-      "name": "Gauntlets of Ultramar",
+      "name": "건틀릿 of Ultramar",
       "enName": "Gauntlets of Ultramar",
       "range": "18\"",
       "A": "4",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Gauntlets of Ultramar",
+      "name": "건틀릿 of Ultramar",
       "enName": "Gauntlets of Ultramar",
       "range": "Melee",
       "A": "6",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "name": "Gauntlets of Ultramar - Overhead Smash",
+      "name": "건틀릿 of Ultramar - Overhead Smash",
       "enName": "Gauntlets of Ultramar - Overhead Smash",
       "range": "Melee",
       "A": "1",

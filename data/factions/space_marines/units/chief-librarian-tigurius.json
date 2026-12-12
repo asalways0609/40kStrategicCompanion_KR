@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Chief Librarian Tigurius",
+  "ko": "수석 라이브러리언 티구리우스",
   "en": "Chief Librarian Tigurius",
   "pts": 115,
   "base": "40mm",
@@ -45,22 +45,22 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Prescience (psychic level 2)",
+      "ko": "Prescience (psychic level 2) (특수 능력)",
       "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn.",
       "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit has +1 Sv until the start of your next turn."
     },
     {
-      "ko": "Telepathic Assault (psychic level 1)",
+      "ko": "Telepathic Assault (psychic level 1) (특수 능력)",
       "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds .",
       "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds ."
     },
     {
-      "ko": "Chief Librarian (psyker level 3)",
+      "ko": "수석 라이브러리언 (Chief Librarian) (psyker level 3)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
     {
-      "ko": "Hood of Hellfire (Psychic)",
+      "ko": "Hood of Hellfire (Psychic) (특수 능력)",
       "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks and mortal wounds .",
       "enDesc": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds ."
     }
@@ -83,7 +83,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "Storm of the Emperor’s Wrath",
+      "name": "스톰 of the Emperor’s Wrath",
       "enName": "Storm of the Emperor’s Wrath",
       "range": "18\"",
       "A": "D3+6",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "name": "Rod of Tigurius",
+      "name": "Rod of Tigurius (무장)",
       "enName": "Rod of Tigurius",
       "range": "Melee",
       "A": "5",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Bladeguard Ancient",
+  "ko": "블레이드가드 에인션트",
   "en": "Bladeguard Ancient",
   "pts": 70,
   "base": "40mm",
@@ -58,7 +58,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Relics of Battle",
+      "name": "Relics of Battle (무장)",
       "enName": "Relics of Battle",
       "range": "Melee",
       "A": "4",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Outrider Squad L",
+  "ko": "아웃라이더 스쿼드 L",
   "en": "Outrider Squad L",
   "pts": 80,
   "base": "32mm",
@@ -34,7 +34,7 @@
   ],
   "abilities": [
     {
-      "ko": "Full-throttle Assault",
+      "ko": "Full-throttle Assault (특수 능력)",
       "desc": "If this unit made a charge move this turn, this unit’s: Thunder Hammer weapons have 명중 굴림 +1 and [Sustained Hits 1] . Other melee weapons have +1 D and [Sustained Hits 1] .",
       "enDesc": "If this unit made a charge move this turn, this unit’s: Thunder Hammer weapons have +1 to hit rolls and [Sustained Hits 1] . Other melee weapons have +1 D and [Sustained Hits 1] ."
     }
@@ -42,7 +42,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma Pistol - Supercharge",
       "range": "12\"",
       "A": "1",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Twin Bolt Rifle",
+      "name": "트윈 Bolt 라이플",
       "enName": "Twin Bolt Rifle",
       "range": "24\"",
       "A": "2",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Chainsword",
+      "name": "체인소드",
       "enName": "Chainsword",
       "range": "Melee",
       "A": "4",
@@ -108,7 +108,7 @@
       "abilities": []
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "3",
@@ -119,7 +119,7 @@
       "abilities": []
     },
     {
-      "name": "Thunder Hammer",
+      "name": "썬더 해머",
       "enName": "Thunder Hammer",
       "range": "Melee",
       "A": "3",

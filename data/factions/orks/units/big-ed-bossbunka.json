@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big’ed Bossbunka",
+  "ko": "빅에드 보스벙카",
   "en": "Big’ed Bossbunka",
   "pts": 135,
   "base": "Use model",
@@ -41,17 +41,17 @@
       "enDesc": "Deadly Demise D3, Firing Deck 11"
     },
     {
-      "ko": "Raucous Occupants",
+      "ko": "시끌벅적한 탑승자들 (Raucous Occupants)",
       "desc": "이 모델이 아군 홈 목표 범위 내에 있는 동안, 탑승 중인 모델들의 OC를 이 모델의 OC에 합산합니다.",
       "enDesc": "While this model is within range of your home objective , add the OC of models embarked within this model to this model’s OC ."
     },
     {
-      "ko": "Fortification",
+      "ko": "요새 (Fortification)",
       "desc": "적 유닛이 FORTIFICATION 유닛과만 교전 중일 때: 원거리 공격의 표적이 될 수 있으며([Close-quarters] 제외 명중 -1), 전투 충격이 아니면 후퇴 시 위험(Hazard) 판정을 자동 통과합니다.",
       "enDesc": "While an enemy unit is engaged with only FORTIFICATION units: That enemy unit can be selected as a target of ranged attacks. When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [Close-quarters] attacks). When that enemy unit is selected to make a fall-back move , if that enemy unit is only engaged with FORTIFICATION units, and that enemy unit is not battle-shocked , hazard rolls made for that enemy unit are automatically passed."
     },
     {
-      "ko": "Ramshackle Cover",
+      "ko": "덜컹거리는 엄폐 (Ramshackle Cover)",
       "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
       "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
     }
@@ -59,7 +59,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "name": "Gaze of Gork - Glare",
+      "name": "Gaze of Gork - Glare (무장)",
       "enName": "Gaze of Gork - Glare",
       "range": "24\"",
       "A": "3",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Gaze of Gork - Squint",
+      "name": "Gaze of Gork - Squint (무장)",
       "enName": "Gaze of Gork - Squint",
       "range": "18\"",
       "A": "1",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Boss Snikrot",
+  "ko": "보스 스니크롯",
   "en": "Boss Snikrot",
   "pts": 80,
   "base": "40mm",
@@ -43,12 +43,12 @@
       "enDesc": "Infiltrators, Leader, Lone Operative, Stealth"
     },
     {
-      "ko": "Kunnin’ Infiltrator",
+      "ko": "Kunnin’ Infiltrator (특수 능력)",
       "desc": "At the end of your opponent’s Fight phase , if each model in this unit is hidden and unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
       "enDesc": "At the end of your opponent’s Fight phase , if each model in this unit is hidden and unengaged , you can place this unit in strategic reserves ."
     },
     {
-      "ko": "Deff from the Shadows (First battle round onwards)",
+      "ko": "그림자 속의 죽음 (Deff from the Shadows) (First battle round onwards)",
       "desc": "At the end of your opponent’s Movement phase , if this unit is in 전략 예비대 (Strategic Reserves) , this unit can make an ingress move .",
       "enDesc": "At the end of your opponent’s Movement phase , if this unit is in strategic reserves , this unit can make an ingress move ."
     }
@@ -56,7 +56,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Mork’s Teef",
+      "name": "Mork’s 이빨",
       "enName": "Mork’s Teef",
       "range": "Melee",
       "A": "6",

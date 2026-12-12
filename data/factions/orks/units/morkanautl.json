@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "MorkanautL",
+  "ko": "모르카넛 L",
   "en": "MorkanautL",
   "pts": 100,
   "base": "170 x 109mm",
@@ -43,12 +43,12 @@
       "enDesc": "Damaged 7, Deadly Demise D6, Super-heavy Walker"
     },
     {
-      "ko": "Gut Hatch",
+      "ko": "배 해치 (Gut Hatch)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
       "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
     },
     {
-      "ko": "Big an’ Shooty",
+      "ko": "크고 총질 잘하는 (Big an’ Shooty)",
       "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
       "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
     }
@@ -71,7 +71,7 @@
   ],
   "weapons": [
     {
-      "name": "Dual Big Shoota",
+      "name": "Dual 빅 슈타",
       "enName": "Dual Big Shoota",
       "range": "36\"",
       "A": "6",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-zappa",
+      "name": "커스텀 메가-zappa",
       "enName": "Kustom Mega-zappa",
       "range": "36\"",
       "A": "3",
@@ -112,7 +112,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -136,7 +136,7 @@
       "abilities": []
     },
     {
-      "name": "Klaw of Mork",
+      "name": "클로 of Mork",
       "enName": "Klaw of Mork",
       "range": "Melee",
       "A": "5",

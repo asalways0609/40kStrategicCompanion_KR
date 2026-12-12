@@ -188,6 +188,13 @@
       white-space: pre-line;
       line-height: 1.65;
     }
+  
+    @keyframes glowPulseBlue {
+      0%, 100% { box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.7), 0 0 12px rgba(56, 189, 248, 0.45); border-color: rgba(56, 189, 248, 0.95); }
+      50% { box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.95), 0 0 20px rgba(59, 130, 246, 0.75); border-color: rgba(147, 197, 253, 1); }
+    }
+    .card-glow-blue { animation: glowPulseBlue 1.6s ease-in-out infinite; border-color: #38bdf8 !important; }
+
   </style>
 </head>
 <body class="min-h-screen flex flex-col bg-[#090d16] text-slate-100 selection:bg-amber-500/30">
@@ -491,6 +498,99 @@ function applyFontScale() {
 // ============================================================================
 function escapeHtml(s) { return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
+
+function extractCoreAbilityTags(ds) {
+  const coreAb = (ds?.abilities || []).find(a => (a.ko || "").includes("코어 어빌리티"));
+  if (!coreAb) return [];
+  const raw = coreAb.enDesc || coreAb.desc || "";
+  if (!raw) return [];
+  const parts = raw.split(/\s*,\s*/).map(s => s.trim()).filter(Boolean);
+  const tags = [];
+  parts.forEach(pt => {
+    let label = pt;
+    let kwKey = "";
+    const fnpM = pt.match(/Feel No Pain\s*(\d+\+?)/i);
+    if (fnpM) { label = `FNP ${fnpM[1]}`; kwKey = "불굴"; }
+    else if (/Deadly Demise/i.test(pt)) { label = pt.replace(/Deadly Demise/i, "Deadly Demise").trim(); kwKey = "치명적 최후"; }
+    else if (/Deep Strike/i.test(pt)) { label = "Deep Strike"; kwKey = "심층 타격"; }
+    else if (/Stealth/i.test(pt)) { label = "Stealth"; kwKey = "스텔스"; }
+    else if (/Infiltrators/i.test(pt)) { label = "Infiltrators"; kwKey = "침투조"; }
+    else if (/Scouts/i.test(pt)) { label = pt; kwKey = "정찰"; }
+    else if (/Lone Operative/i.test(pt)) { label = "Lone Operative"; kwKey = "단독 요원"; }
+    else if (/Leader/i.test(pt)) { label = "Leader"; kwKey = "지휘관"; }
+    else if (/Firing Deck/i.test(pt)) { label = pt; kwKey = "갑판 사격"; }
+    else if (/Fights First/i.test(pt)) { label = "Fights First"; kwKey = "선제공격"; }
+    else if (/Damaged/i.test(pt)) { label = pt; kwKey = ""; }
+    tags.push({ label, kwKey, raw: pt });
+  });
+  return tags;
+}
+
+function getAbilityPhaseGlow(ab, u, curPhaseId, isOwnTurn) {
+  const txt = `${ab.ko || ""} ${ab.desc || ""} ${ab.enDesc || ""}`.toLowerCase();
+  if (!txt) return false;
+  if (curPhaseId === "command") {
+    return /command phase|지휘 페이즈/.test(txt);
+  }
+  if (curPhaseId === "movement") {
+    if (isOwnTurn && /your movement phase|아군 이동 페이즈|이동 페이즈 시작 또는 종료|remain stationary|remained stationary|정지|advance move|전진 이동|ingress move|진입/.test(txt)) return true;
+    if (!isOwnTurn && /opponent.?s movement phase|상대 이동 페이즈|fire overwatch|경계 사격|within 8"/.test(txt)) return true;
+    return false;
+  }
+  if (curPhaseId === "shooting") {
+    if (isOwnTurn && (/your shooting phase|아군 사격 페이즈|ranged attacks|원거리 공격|ballistus strike|targeter optics|annihilator|destructor|hammerstrike|flashiest gitz|shokk|soul sight|special-issue optics/.test(txt))) return true;
+    if (!isOwnTurn && (/opponent.?s shooting phase|상대 사격 페이즈|attacks that target this unit|이 유닛을 목표로 한 공격|이 유닛을 공격 대상으로|command squad|rites of tempering|armoured resilience|refuse to yield|icon of obstinacy|bizarrely resilient|shrouding|ceramite cover|rolling fortress|glory of ultramar/.test(txt))) return true;
+    return false;
+  }
+  if (curPhaseId === "charge") {
+    if (isOwnTurn && (/charge move|돌격 이동|charge rolls|돌격 굴림|hammer of wrath|krushin|spiked ram|mobbed|plummeting descent|unstoppable valour|angel.?s wrath|combat embarkation/.test(txt))) return true;
+    if (!isOwnTurn && (/fire overwatch|경계 사격|heroic intervention|영웅적 개입|charge targets/.test(txt))) return true;
+    return false;
+  }
+  if (curPhaseId === "fight") {
+    if (/fight phase|백병전|melee attacks|근접 공격|fights first|선제공격|exhortation of rage|might is right|terminatus assault|annihilator protocols|da bigger dey/.test(txt)) return true;
+    if (!isOwnTurn && (/attacks that target this unit|이 유닛을 목표로 한 공격|command squad|rites of tempering|armoured resilience|refuse to yield|icon of obstinacy|bizarrely resilient|shrouding/.test(txt))) return true;
+    return false;
+  }
+  return false;
+}
+
+function findStratagemById(sid) {
+  const all = [...CORE_STRATAGEMS, ...Object.values(FACTIONS).flatMap(f => Object.values(f.detachments || {}).flatMap(d => d.stratagems || []))];
+  return all.find(x => x.id === sid) || null;
+}
+
+function openStratagemOriginalModal(ev, sid) {
+  if (ev && ev.stopPropagation) ev.stopPropagation();
+  if (ev && ev.preventDefault) ev.preventDefault();
+  const s = findStratagemById(sid);
+  if (!s) return;
+  const isCore = CORE_STRATAGEMS.some(x => x.id === sid);
+  const title = (s.enName || s.en || s.ko || "").toUpperCase();
+  const subBanner = isCore ? "CORE STRATAGEM" : `${(s.detachmentName || "DETACHMENT").toUpperCase()} STRATAGEM`;
+  const bannerColor = isCore ? "bg-emerald-700" : "bg-[#0d6b57]";
+  const enWhen = s.enWhen || s.when || "";
+  const enTarget = s.enTarget || s.target || "";
+  const enEffect = s.enEffect || s.effect || "";
+  showModal(`
+    <div class="bg-[#1d1e20] border-2 border-zinc-400 rounded-lg overflow-hidden shadow-2xl text-zinc-100">
+      <div class="flex items-stretch justify-between bg-[#e8e8e6] text-zinc-900 border-b border-zinc-400">
+        <div class="px-3.5 py-2 font-black text-base tracking-tight uppercase">${escapeHtml(title)}</div>
+        <div class="px-3.5 py-2 bg-[#232528] text-white font-black text-base flex items-center">${s.cp}CP</div>
+      </div>
+      <div class="${bannerColor} px-3.5 py-1 text-[11px] font-black tracking-wider text-white uppercase">${escapeHtml(subBanner)}</div>
+      <div class="p-4 space-y-3 text-sm leading-relaxed bg-[#232528]">
+        ${enWhen ? `<div><span class="font-black text-white uppercase">WHEN:</span> <span class="text-zinc-200">${escapeHtml(enWhen)}</span></div>` : ""}
+        ${enTarget ? `<div><span class="font-black text-white uppercase">TARGET:</span> <span class="text-zinc-200">${escapeHtml(enTarget)}</span></div>` : ""}
+        <div><span class="font-black text-white uppercase">EFFECT:</span> <span class="text-zinc-100 whitespace-pre-line">${escapeHtml(enEffect)}</span></div>
+      </div>
+      <div class="px-4 py-2.5 bg-[#191a1c] border-t border-zinc-700 flex justify-end">
+        <button type="button" onclick="closeModal()" class="px-3 py-1 rounded bg-zinc-700 hover:bg-zinc-600 text-xs font-bold text-white">닫기</button>
+      </div>
+    </div>
+  `);
+}
+
 function highlightKeywords(text) {
   if (!text) return "";
   let safe = escapeHtml(text);
@@ -499,16 +599,36 @@ function highlightKeywords(text) {
     aliasPairs.push([kw, kw]);
     const en = KEYWORDS[kw]?.en;
     if (en) {
-      const cleanEn = en.split('/')[0].replace(/\s*\d+\+?$/, '').trim();
-      if (cleanEn.length >= 4) aliasPairs.push([cleanEn, kw]);
+      const cleanEn = en.split('/')[0]
+        .replace(/\s*\([^)]*\)\s*$/g, '')
+        .replace(/\s*(?:X\+?\"?|Y\+|\d+\+?\"?)$/gi, '')
+        .trim();
+      if (cleanEn.length >= 4 && !/^Anti-/i.test(cleanEn)) aliasPairs.push([cleanEn, kw]);
     }
   });
+  aliasPairs.push(["HUNTER: MONSTER/VEHICLE", "헌터"]);
+  aliasPairs.push(["One Shot", "원샷"]);
   aliasPairs.sort((a, b) => b[0].length - a[0].length);
   const tokens = [];
+  // Special regexes for Anti-X Y+ and FNP X+
+  if (KEYWORDS["특화"]) {
+    safe = safe.replace(/\b(Anti-[A-Za-z0-9\/-]+(?:\s*\d+\+)?)\b/gi, m => {
+      const idx = tokens.length;
+      tokens.push(`<button type="button" onclick="openKeywordPopover(event, '특화')" class="kw-link">${m}</button>`);
+      return `__KW_${idx}__`;
+    });
+  }
+  if (KEYWORDS["불굴"]) {
+    safe = safe.replace(/\b(FNP\s*\d+\+?)\b/gi, m => {
+      const idx = tokens.length;
+      tokens.push(`<button type="button" onclick="openKeywordPopover(event, '불굴')" class="kw-link">${m}</button>`);
+      return `__KW_${idx}__`;
+    });
+  }
   aliasPairs.forEach(([pattern, kw]) => {
-    const isAscii = /^[A-Za-z0-9\s-]+$/.test(pattern);
+    const isAscii = /^[A-Za-z0-9\s:\/-]+$/.test(pattern);
     const esc = pattern.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re = new RegExp(isAscii ? `\\b(${esc})\\b` : `(${esc})`, isAscii ? 'gi' : 'g');
+    const re = new RegExp(isAscii ? `\\b(${esc}(?:\\s+(?:D?\\d+\\+?\"?))?)\\b` : `(${esc})`, isAscii ? 'gi' : 'g');
     safe = safe.replace(re, m => {
       const idx = tokens.length;
       tokens.push(`<button type="button" onclick="openKeywordPopover(event, '${kw}')" class="kw-link">${m}</button>`);
@@ -927,6 +1047,16 @@ function computeUnitState(unit, roster = []) {
     }
   });
 
+  // Passive unit defensive/offensive ability notes
+  (ds?.abilities || []).forEach(ab => {
+    const t = `${ab.ko || ""} ${ab.enDesc || ""}`;
+    if (/Icon of Obstinacy/i.test(t)) notes.push("[고유 능력] 불굴의 성상 (Icon of Obstinacy): 이 유닛을 노린 공격 명중 굴림 -1");
+    else if (/Command Squad/i.test(t) && /wound rolls/i.test(t)) notes.push("[고유 능력] 지휘 분대 (Command Squad): 이 유닛을 노린 공격 상처 굴림 -1");
+    else if (/Rites of Tempering/i.test(t)) notes.push("[고유 능력] 단련의 의식 (Rites of Tempering): S > T 공격 상처 굴림 -1");
+    else if (/Refuse to Yield|Armoured Resilience|Inviolable Transport/i.test(t)) notes.push(`[고유 능력] ${ab.ko || '피해 경감'}: 할당 피해량(D) -1`);
+    else if (/Bizarrely Resilient/i.test(t)) notes.push("[고유 능력] 기묘할 정도로 질긴 (Bizarrely Resilient): 피격 시 공격 AP 1 약화 (-1 AP)");
+  });
+
   // Passive Shrouding from paired Phobos Librarian onto Bodyguard unit
   if (pairing.role === "bodyguard" && pairing.leader) {
     const lds = FACTIONS[pairing.leader.factionKey]?.datasheets[pairing.leader.dsKey];
@@ -1225,7 +1355,7 @@ function renderSetupStep1() {
                         <span class="text-[10px] text-slate-400 shrink-0">인핸스먼트:</span>
                         <select onchange="setUnitEnhancement('${team}','${u.uid}',this.value)" class="flex-1 bg-slate-950 border border-slate-700 rounded px-2 py-0.5 text-[11px] text-sky-300">
                           <option value="">없음</option>
-                          ${enhs.map(e => `<option value="${escapeHtml(e.ko)}" ${u.enhancement===e.ko?'selected':''}>${e.ko} (${e.pts}pt)</option>`).join("")}
+                          ${enhs.map(e => `<option value="${escapeHtml(e.ko)}" ${u.enhancement===e.ko?'selected':''}>${e.ko}${e.detachmentName ? ` [${e.detachmentName}]` : ''} (${e.pts}pt)</option>`).join("")}
                         </select>
                       </div>
                       <div class="flex items-center gap-2">
@@ -1753,15 +1883,25 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
     </div>
   `;
 
-  const unitAbilitiesHtml = (eff.ds?.abilities || []).length ? `
-    <div class="space-y-1.5 text-[11px] text-zinc-900">
-      ${(eff.ds?.abilities || []).map(ab => `
-        <details class="bg-[#f7f5f0] border border-zinc-300 rounded px-2 py-1.5">
-          <summary class="cursor-pointer font-bold text-zinc-900">${escapeHtml(ab.ko || ab.name || '유닛 고유 능력')}</summary>
-          <p class="mt-1 text-zinc-700 leading-relaxed">${highlightKeywords(ab.desc || ab.enDesc || '')}</p>
-          ${(ab.enDesc && ab.enDesc !== ab.desc) ? `<p class="mt-1 text-[10px] text-zinc-500 italic">${escapeHtml(ab.enDesc)}</p>` : ''}
+  const filteredUnitAbs = (eff.ds?.abilities || []).filter(ab => !(ab.ko || "").includes("코어 어빌리티"));
+  const unitAbilitiesHtml = filteredUnitAbs.length ? `
+    <div class="space-y-1.5 text-[11px]">
+      ${filteredUnitAbs.map(ab => {
+        const phaseGlow = getAbilityPhaseGlow(ab, u, curPhase.id, isOwnTurn);
+        return `
+        <details ${isAbExpanded && phaseGlow ? 'open' : ''} class="bg-slate-950 text-slate-100 border ${phaseGlow ? 'card-glow-blue' : 'border-amber-500/40'} rounded-lg p-2">
+          <summary class="cursor-pointer flex items-center justify-between gap-1.5 font-bold text-amber-300 list-none">
+            <span>${escapeHtml(ab.ko || ab.name || '유닛 고유 능력')}</span>
+            <span class="flex items-center gap-1 shrink-0">
+              ${phaseGlow ? '<span class="px-1.5 py-0.5 rounded bg-sky-500/25 border border-sky-400/60 text-sky-200 text-[9px] font-extrabold">현재 페이즈 적용</span>' : ''}
+              <span class="px-1.5 py-0.5 rounded bg-amber-500/15 border border-amber-500/35 text-amber-200 text-[9px] font-bold">고유 능력</span>
+            </span>
+          </summary>
+          <p class="mt-1.5 text-slate-200 leading-relaxed">${highlightKeywords(ab.desc || ab.enDesc || '')}</p>
+          ${(ab.enDesc && ab.enDesc !== ab.desc) ? `<p class="mt-1 text-[10px] text-slate-400 italic">${escapeHtml(ab.enDesc)}</p>` : ''}
         </details>
-      `).join("")}
+      `;
+      }).join("")}
     </div>
   ` : '';
 
@@ -1876,7 +2016,11 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
             ${(u.activeEffects||[]).map(e => `<span class="shrink-0 px-2 py-0.5 rounded bg-amber-500/25 border border-amber-300/60 text-amber-100 text-[10px] font-bold">${escapeHtml(e.name)}</span>`).join("")}
             ${(eff.ds?.keywords||[]).includes("기체") || (eff.ds?.keywords||[]).includes("동체") ? `<button type="button" onclick="openKeywordPopover(event, '${(eff.ds?.keywords||[]).includes("기체")?"기체":"동체"}')" class="shrink-0 px-2 py-0.5 rounded bg-black/35 hover:bg-black/55 border border-amber-400/50 text-amber-200 text-[10px] font-bold">기체/동체 룰 ⓘ</button>` : ''}
             ${(eff.ds?.keywords||[]).includes("비행") ? `<button type="button" onclick="openKeywordPopover(event, '비행')" class="shrink-0 px-2 py-0.5 rounded bg-black/35 hover:bg-black/55 border border-sky-400/50 text-sky-200 text-[10px] font-bold">비행 (21.03) ⓘ</button>` : ''}
-            ${(!u.inReserves && !needsTestAlert && !needsTestLater && !u.enhancement && !(u.activeEffects||[]).length) ? `<span class="text-[10px] text-rose-200/70">적용 중인 추가 효과 없음</span>` : ''}
+            ${extractCoreAbilityTags(eff.ds).map(ct => ct.kwKey
+              ? `<button type="button" onclick="openKeywordPopover(event, '${ct.kwKey}')" class="shrink-0 px-2 py-0.5 rounded bg-sky-500/25 hover:bg-sky-500/40 border border-sky-300/60 text-sky-100 text-[10px] font-bold transition">${escapeHtml(ct.label)}</button>`
+              : `<button type="button" onclick="showPopover(event, '${escapeHtml(ct.label)}', '${escapeHtml(ct.raw)}')" class="shrink-0 px-2 py-0.5 rounded bg-zinc-700/70 hover:bg-zinc-600 border border-zinc-400/50 text-zinc-100 text-[10px] font-bold transition">${escapeHtml(ct.label)}</button>`
+            ).join("")}
+            ${(!u.inReserves && !needsTestAlert && !needsTestLater && !u.enhancement && !(u.activeEffects||[]).length && !extractCoreAbilityTags(eff.ds).length) ? `<span class="text-[10px] text-rose-200/70">적용 중인 추가 효과 없음</span>` : ''}
           </div>
           <button type="button" onclick="openUnitTagsPopover(event, '${team}', '${u.uid}')" class="shrink-0 px-2 py-0.5 rounded bg-black/35 hover:bg-black/55 border border-white/25 text-white text-[10px] font-bold flex items-center gap-1 transition">
             <i data-lucide="tags" class="w-3 h-3 text-amber-300"></i>
@@ -2470,9 +2614,7 @@ function renderPartB() {
         const effCp = s._costInfo?.effectiveCp ?? s.cp;
         const hasDisc = !!s._costInfo?.discSrc && effCp < s.cp;
         const dimmed = !isStratActive && (blocked || condUnneeded || !ti.usableNow);
-        const tag = s.isFaction
-          ? `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/40 text-[10px] font-extrabold shrink-0">[팩션]</span>`
-          : `<span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[10px] font-extrabold shrink-0">[공용]</span>`;
+        const detSuffix = (s.isFaction && s.detachmentName) ? ` <span class="text-sky-300 font-semibold">[${escapeHtml(s.detachmentName)}]</span>` : '';
         const turnTag = blocked
           ? `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 bg-rose-500/20 text-rose-300 border-rose-500/40">전투충격 불가</span>`
           : (condUnneeded ? `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 bg-slate-800 text-slate-400 border-slate-700">전투충격 시 사용</span>` : `<span class="px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 ${ti.badgeClass}">${ti.badgeText}</span>`);
@@ -2484,8 +2626,11 @@ function renderPartB() {
           <details class="bg-slate-900/90 border ${isStratActive ? 'card-soft-blink' : (shouldBlink ? 'card-glow-border' : 'border-slate-800')} rounded-xl p-2.5 ${dimmed ? 'opacity-55' : ''}">
             <summary class="cursor-pointer space-y-1">
               <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-extrabold text-white flex items-center gap-1.5 flex-wrap">${tag} ${turnTag} ${activeBadge} <span>${s.ko}</span> ${cpBadge}</span>
-                <button type="button" ${blocked?'disabled':''} onclick="event.preventDefault(); applyStratagem('${unit.uid}','${s.id}')" class="px-2 py-0.5 rounded text-[11px] font-bold shrink-0 ${blocked?'bg-slate-800 text-slate-500 cursor-not-allowed':(isStratActive?'bg-rose-600/80 text-white hover:bg-rose-500':(!ti.usableNow||condUnneeded?'bg-slate-700 text-slate-300':'bg-amber-500 text-slate-950'))}">${blocked?'불가':(isStratActive?'해제':(!ti.usableNow||condUnneeded?'참고':'발동'))}</button>
+                <span class="text-xs font-extrabold text-white flex items-center gap-1.5 flex-wrap">${turnTag} ${activeBadge} <span>${escapeHtml(s.ko)}${detSuffix}</span> ${cpBadge}</span>
+                <span class="flex items-center gap-1 shrink-0">
+                  <button type="button" onclick="openStratagemOriginalModal(event, '${s.id}')" title="영문 원문 카드 보기" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 text-[11px] font-bold">🔍</button>
+                  <button type="button" ${blocked?'disabled':''} onclick="event.preventDefault(); applyStratagem('${unit.uid}','${s.id}')" class="px-2 py-0.5 rounded text-[11px] font-bold ${blocked?'bg-slate-800 text-slate-500 cursor-not-allowed':(isStratActive?'bg-rose-600/80 text-white hover:bg-rose-500':(!ti.usableNow||condUnneeded?'bg-slate-700 text-slate-300':'bg-amber-500 text-slate-950'))}">${blocked?'불가':(isStratActive?'해제':(!ti.usableNow||condUnneeded?'참고':'발동'))}</button>
+                </span>
               </div>
               <p class="text-[11px] text-slate-400">${escapeHtml(s.short || s.effect)}</p>
             </summary>
@@ -2493,7 +2638,6 @@ function renderPartB() {
               <div><strong class="text-amber-300">WHEN:</strong> ${escapeHtml(s.when)}</div>
               ${s.target?`<div><strong class="text-sky-300">TARGET:</strong> ${escapeHtml(s.target)}</div>`:''}
               <div><strong class="text-emerald-300">EFFECT:</strong> ${highlightKeywords(s.effect)}</div>
-              <div class="text-slate-400 mission-raw pt-1">${escapeHtml(s.enEffect)}</div>
             </div>
           </details>
         `;
@@ -2548,7 +2692,7 @@ function renderPartB() {
       ${(eff.ds?.abilities||[]).map(ab=>`<details open class="bg-slate-900/90 border border-slate-800 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-white">${escapeHtml(ab.ko)}</summary><p class="text-[11px] text-slate-300 mt-1">${highlightKeywords(ab.desc)}</p>${ab.enDesc?`<p class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(ab.enDesc)}</p>`:''}</details>`).join("")}
       ${unit.enhancement ? (() => {
         const eo = getEnhancementObj(unit.factionKey, detKey, unit.enhancement);
-        return `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">인핸스먼트: ${escapeHtml(unit.enhancement)}</summary>${eo?`<p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(eo.desc)}</p>${eo.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(eo.enDesc)}</p>`:''}`:''}</details>`;
+        return `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">인핸스먼트: ${escapeHtml(unit.enhancement)}${eo?.detachmentName ? ` <span class="text-amber-300 font-semibold">[${escapeHtml(eo.detachmentName)}]</span>` : ''}</summary>${eo?`<p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(eo.desc)}</p>${eo.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(eo.enDesc)}</p>`:''}`:''}</details>`;
       })() : ''}
       ${leaderEnhObj ? `<details open class="bg-sky-950/30 border border-sky-500/40 rounded-xl p-2.5"><summary class="cursor-pointer text-xs font-bold text-sky-300">[리더] 인핸스먼트: ${escapeHtml(pairing.leader.enhancement)}</summary><p class="text-[11px] text-slate-200 mt-1">${highlightKeywords(leaderEnhObj.desc)}</p>${leaderEnhObj.enDesc?`<p class="text-[10px] text-slate-400 italic mt-0.5">${escapeHtml(leaderEnhObj.enDesc)}</p>`:''}</details>` : ''}
       ${eff.notes.map(n=>`<div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-2.5 text-xs font-semibold text-amber-200">${highlightKeywords(n)}</div>`).join("")}
@@ -2720,7 +2864,7 @@ function renderPartC() {
           <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
             ${allEnhs.map(e => `
               <details class="bg-slate-950 border border-slate-800 rounded-lg p-2.5">
-                <summary class="text-xs font-bold text-amber-300 cursor-pointer">${e.ko} (${e.pts} pts)</summary>
+                <summary class="text-xs font-bold text-amber-300 cursor-pointer">${escapeHtml(e.ko)}${e.detachmentName ? ` <span class="text-sky-300 font-semibold">[${escapeHtml(e.detachmentName)}]</span>` : ''} (${e.pts} pts)</summary>
                 <p class="text-[11px] text-slate-300 mt-1.5">${highlightKeywords(e.desc)}</p>
                 ${e.enDesc ? `<p class="text-[10px] text-slate-400 italic mt-1">${escapeHtml(e.enDesc)}</p>` : ''}
               </details>
@@ -2737,14 +2881,19 @@ function renderPartC() {
             ${allStrats.length === 0 ? `<p class="text-xs text-slate-500">이 디태치먼트의 상세 스트라타젬 데이터가 준비 중입니다.</p>` : allStrats.map(s => `
               <details class="bg-slate-950 border border-slate-800 rounded-lg p-2.5">
                 <summary class="cursor-pointer list-none">
-                  <div class="flex items-center justify-between text-xs font-bold text-white"><span class="flex items-center gap-1.5"><span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/40 text-[10px] font-extrabold">[팩션]</span>${s.ko}</span><span class="text-amber-400">${s.cp}CP</span></div>
+                  <div class="flex items-center justify-between gap-2 text-xs font-bold text-white">
+                    <span>${escapeHtml(s.ko)}${s.detachmentName ? ` <span class="text-sky-300 font-semibold">[${escapeHtml(s.detachmentName)}]</span>` : ''}</span>
+                    <span class="flex items-center gap-1.5 shrink-0">
+                      <button type="button" onclick="openStratagemOriginalModal(event, '${s.id}')" title="영문 원문 카드 보기" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 text-[10px] font-bold">🔍</button>
+                      <span class="text-amber-400">${s.cp}CP</span>
+                    </span>
+                  </div>
                   <p class="text-[11px] text-slate-400 mt-0.5">${escapeHtml(s.short || s.effect)}</p>
                 </summary>
                 <div class="mt-2 pt-2 border-t border-slate-800 text-[11px] space-y-1 text-slate-300">
                   <div><strong class="text-amber-300">WHEN:</strong> ${escapeHtml(s.when)}</div>
                   <div><strong class="text-sky-300">TARGET:</strong> ${escapeHtml(s.target)}</div>
                   <div><strong class="text-emerald-300">EFFECT:</strong> ${highlightKeywords(s.effect)}</div>
-                  <div class="text-slate-400 mission-raw pt-1">${escapeHtml(s.enEffect)}</div>
                 </div>
               </details>
             `).join("")}
@@ -2757,14 +2906,19 @@ function renderPartC() {
             ${CORE_STRATAGEMS.map(s => `
               <details class="bg-slate-950 border border-slate-800 rounded-lg p-2.5">
                 <summary class="cursor-pointer list-none">
-                  <div class="flex items-center justify-between text-xs font-bold text-white"><span class="flex items-center gap-1.5"><span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[10px] font-extrabold">[공용]</span>${s.ko}</span><span class="text-amber-400">${s.cp}CP</span></div>
+                  <div class="flex items-center justify-between gap-2 text-xs font-bold text-white">
+                    <span>${escapeHtml(s.ko)}</span>
+                    <span class="flex items-center gap-1.5 shrink-0">
+                      <button type="button" onclick="openStratagemOriginalModal(event, '${s.id}')" title="영문 원문 카드 보기" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 text-[10px] font-bold">🔍</button>
+                      <span class="text-amber-400">${s.cp}CP</span>
+                    </span>
+                  </div>
                   <p class="text-[11px] text-slate-400 mt-0.5">${escapeHtml(s.short || s.effect)}</p>
                 </summary>
                 <div class="mt-2 pt-2 border-t border-slate-800 text-[11px] space-y-1 text-slate-300">
                   <div><strong class="text-amber-300">WHEN:</strong> ${escapeHtml(s.when)}</div>
                   <div><strong class="text-sky-300">TARGET:</strong> ${escapeHtml(s.target)}</div>
                   <div><strong class="text-emerald-300">EFFECT:</strong> ${highlightKeywords(s.effect)}</div>
-                  <div class="text-slate-400 mission-raw pt-1">${escapeHtml(s.enEffect)}</div>
                 </div>
               </details>
             `).join("")}
@@ -3644,16 +3798,6 @@ function openOptionsModal() {
         </div>
         <input type="range" min="1" max="5" step="1" value="${fl}" oninput="state.options.fontLevel=Number(this.value); saveState(); document.getElementById('font-level-label').textContent=({1:'1단계 (매우 작게)',2:'2단계 (작게)',3:'3단계 (보통)',4:'4단계 (크게)',5:'5단계 (매우 크게)'})[this.value];" class="w-full accent-amber-500 cursor-pointer" />
         <div class="flex justify-between text-[10px] text-slate-400"><span>1 (작게)</span><span>2</span><span>3 (기본)</span><span>4</span><span>5 (크게)</span></div>
-      </div>
-
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-2">
-        <div class="font-bold text-white text-sm">데이터시트 확대 보기 방식</div>
-        <p class="text-[11px] text-slate-400">유닛 카드의 돋보기(🔍) 클릭 시 표시할 방식을 선택합니다. 로컬 이미지는 <code class="text-amber-300">./datasheets/&lt;팩션&gt;/&lt;영문유닛명&gt;.webp</code>(또는 .jpg/.png)를 우선 불러오며, 파일이 없으면 공식 카드 양식으로 자동 전환됩니다.</p>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
-          <button type="button" onclick="state.options.datasheetViewMode='card'; saveState(); openOptionsModal();" class="py-2 px-2.5 rounded-lg text-xs font-bold border transition ${state.options?.datasheetViewMode==='card'?'bg-amber-500 text-slate-950 border-amber-300':'bg-slate-800 text-slate-300 border-slate-700'}">공식 데이터카드 양식</button>
-          <button type="button" onclick="state.options.datasheetViewMode='local_img'; saveState(); openOptionsModal();" class="py-2 px-2.5 rounded-lg text-xs font-bold border transition ${(state.options?.datasheetViewMode||'local_img')==='local_img'?'bg-emerald-500 text-slate-950 border-emerald-300':'bg-slate-800 text-slate-300 border-slate-700'}">로컬 이미지 (datasheets)</button>
-          <button type="button" onclick="state.options.datasheetViewMode='wahapedia'; saveState(); openOptionsModal();" class="py-2 px-2.5 rounded-lg text-xs font-bold border transition ${state.options?.datasheetViewMode==='wahapedia'?'bg-sky-500 text-slate-950 border-sky-300':'bg-slate-800 text-slate-300 border-slate-700'}">Wahapedia 새 창 열기</button>
-        </div>
       </div>
 
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-2">

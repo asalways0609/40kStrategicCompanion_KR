@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "VindicatorL",
+  "ko": "빈디케이터 L",
   "en": "VindicatorL",
   "pts": 100,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise D3, Damaged 4"
     },
     {
-      "ko": "Siege Shield",
+      "ko": "Siege Shield (특수 능력)",
       "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [BLAST] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [BLAST] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Demolisher Cannon",
+      "name": "Demolisher 캐논",
       "enName": "Demolisher Cannon",
       "range": "24\"",
       "A": "D3+3",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "3",

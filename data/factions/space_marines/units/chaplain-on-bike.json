@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Chaplain On Bike",
+  "ko": "바이크 채플린",
   "en": "Chaplain On Bike",
   "pts": 75,
   "base": "90 x 52mm",
@@ -43,12 +43,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Litany of Hate",
+      "ko": "Litany of Hate (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
       "enDesc": "This unit’s melee attacks have [Lance] ."
     },
     {
-      "ko": "Catechism of Fire",
+      "ko": "화염의 교리문답 (Catechism of Fire)",
       "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] .",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one visible enemy unit. This unit’s ranged attacks that target that unit have [Devastating Wounds] ."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Absolvor Bolt Pistol",
+      "name": "앱솔버 볼트 피스톨",
       "enName": "Absolvor Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "Twin Bolt Rifle",
+      "name": "트윈 Bolt 라이플",
       "enName": "Twin Bolt Rifle",
       "range": "24\"",
       "A": "2",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "name": "Crozius Arcanum",
+      "name": "크로지우스 아르카눔",
       "enName": "Crozius Arcanum",
       "range": "Melee",
       "A": "5",

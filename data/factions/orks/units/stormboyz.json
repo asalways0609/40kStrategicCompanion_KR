@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Stormboyz",
+  "ko": "스톰보이즈",
   "en": "Stormboyz",
   "pts": 70,
   "base": "32mm",
@@ -41,7 +41,7 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Rokkit Charge",
+      "ko": "Rokkit Charge (특수 능력)",
       "desc": "이 유닛이 백병전 대상으로 선택될 때, , if this unit made a charge move this turn, you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다:: +1 A and S . [Hazardous] .",
       "enDesc": "When this unit is selected to fight , if this unit made a charge move this turn, you can use this ability. If you do, this unit’s melee attacks have: +1 A and S . [Hazardous] ."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Choppa",
+      "name": "초파",
       "enName": "Choppa",
       "range": "Melee",
       "A": "3",
@@ -82,7 +82,7 @@
       "abilities": []
     },
     {
-      "name": "Kustom Choppa",
+      "name": "커스텀 초파",
       "enName": "Kustom Choppa",
       "range": "Melee",
       "A": "4",
@@ -93,7 +93,7 @@
       "abilities": []
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "3",

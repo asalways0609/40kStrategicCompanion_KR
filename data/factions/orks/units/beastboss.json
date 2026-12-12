@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Beastboss",
+  "ko": "비스트보스",
   "en": "Beastboss",
   "pts": 85,
   "base": "50mm",
@@ -41,7 +41,7 @@
       "enDesc": "Feel No Pain 6+, Leader"
     },
     {
-      "ko": "Keep Huntin’! (Once per battle round, per army)",
+      "ko": "계속 사냥해! (Keep Huntin’!) (Once per battle round, per army)",
       "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     },
@@ -62,7 +62,7 @@
   ],
   "weapons": [
     {
-      "name": "Shoota",
+      "name": "슈타",
       "enName": "Shoota",
       "range": "18\"",
       "A": "2",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Beast Snagga Klaw and Beastchoppa",
+      "name": "Beast Snagga 클로 and Beastchoppa",
       "enName": "Beast Snagga Klaw and Beastchoppa",
       "range": "Melee",
       "A": "6",

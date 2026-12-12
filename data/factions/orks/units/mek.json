@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Mek",
+  "ko": "멕",
   "en": "Mek",
   "pts": 55,
   "base": "32mm",
@@ -39,7 +39,7 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Kustom Dakka",
+      "ko": "Kustom Dakka (특수 능력)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [IGNORES COVER].",
       "enDesc": "This unit’s ranged attacks have [Ignores Cover] ."
     },
@@ -60,7 +60,7 @@
   ],
   "weapons": [
     {
-      "name": "Kustom Mega-slugga",
+      "name": "커스텀 메가-슬러가",
       "enName": "Kustom Mega-slugga",
       "range": "12\"",
       "A": "3",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "name": "Mek’s Toolz",
+      "name": "Mek’s Toolz (무장)",
       "enName": "Mek’s Toolz",
       "range": "Melee",
       "A": "3",

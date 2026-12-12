@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Victrix Honour Guard",
+  "ko": "빅트릭스 아너 가드",
   "en": "Victrix Honour Guard",
   "pts": 100,
   "base": "32mm",
@@ -38,17 +38,17 @@
   ],
   "abilities": [
     {
-      "ko": "Glory of Ultramar",
+      "ko": "울트라마르의 영광 (Glory of Ultramar)",
       "desc": "상대 사격 페이즈에 적 사격으로 이 유닛의 모델이 파괴되면 최대 D6\" 돌진(Surge) 이동을 할 수 있습니다.",
       "enDesc": "In your opponent’s Shooting phase , when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6\"."
     },
     {
-      "ko": "Honour Guard of Macragge",
+      "ko": "Honour Guard of Macragge (특수 능력)",
       "desc": "이 유닛을 목표로 한 공격의 상처 굴림에 -1 페널티가 적용됩니다.",
       "enDesc": "Attacks that target this unit have -1 to wound rolls ."
     },
     {
-      "ko": "Banner of Macragge",
+      "ko": "마크라그의 군기 (Banner of Macragge)",
       "desc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (전투당 1회(아미당)) 이 유닛이 백병전 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A and S .",
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured . (Once per battle, per army) When this unit is selected to fight , you can use this ability. If you do, this unit’s melee attacks have +1 A and S ."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Master-crafted Bolt Carbine",
+      "name": "장인제 Bolt 카빈",
       "enName": "Master-crafted Bolt Carbine",
       "range": "24\"",
       "A": "2",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Blades of Honour",
+      "name": "Blades of Honour (무장)",
       "enName": "Blades of Honour",
       "range": "Melee",
       "A": "6",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Master-crafted Power Weapon",
+      "name": "장인제 파워 Weapon",
       "enName": "Master-crafted Power Weapon",
       "range": "Melee",
       "A": "5",

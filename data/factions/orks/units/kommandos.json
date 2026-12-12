@@ -39,22 +39,22 @@
       "enDesc": "Infiltrators, Stealth"
     },
     {
-      "ko": "Found ’Em!",
+      "ko": "찾았다! (Found ’Em!)",
       "desc": "아군 이동 페이즈에, , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you.",
       "enDesc": "In your Movement phase , you can select one enemy unit within 12\" of this unit. That unit has +3\" detection range until the end of the turn. Place one Kommando Grot token next to that enemy unit to remind you."
     },
     {
-      "ko": "Taktikal Know-wotz",
+      "ko": "전술적 잔머리 (Taktikal Know-wotz)",
       "desc": "전투 대형 선언 단계에서 이 유닛을 초기 병력 5기씩 두 유닛으로 분할할 수 있으며, 어느 쪽이 Bomb Squig과 Found ’Em! 능력을 가질지 선택합니다.",
       "enDesc": "In the Declare Battle Formations step, you can split this unit into two units, each with a starting strength of 5. If you do, select which one of those units will have the Bomb Squig ability and which one of those units will have the Found ’Em! ability."
     },
     {
-      "ko": "Nowhere to Hide",
+      "ko": "Nowhere to Hide (특수 능력)",
       "desc": "This unit’s attacks that target a hidden unit have 명중 굴림 +1 .",
       "enDesc": "This unit’s attacks that target a hidden unit have +1 to hit rolls ."
     },
     {
-      "ko": "Bomb Squig (Once per battle, per unit)",
+      "ko": "폭탄 스퀴그 (Bomb Squig) (Once per battle, per unit)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used.",
       "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place one Bomb Squig token next to the unit, removing it after this ability is used."
     }
@@ -77,7 +77,7 @@
   ],
   "weapons": [
     {
-      "name": "Burna",
+      "name": "버나",
       "enName": "Burna",
       "range": "12\"",
       "A": "3",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota",
+      "name": "커스텀 슈타",
       "enName": "Kustom Shoota",
       "range": "18\"",
       "A": "4",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "name": "Big Choppa",
+      "name": "빅 초파",
       "enName": "Big Choppa",
       "range": "Melee",
       "A": "4",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "name": "Breacha Ram",
+      "name": "브리차 램",
       "enName": "Breacha Ram",
       "range": "Melee",
       "A": "2",
@@ -178,7 +178,7 @@
       "abilities": []
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "3",

@@ -48,7 +48,7 @@
       "enDesc": "In your Shooting phase , you can select one visible enemy unit within 18\" of this unit. That unit is detected : While a unit is detected , that unit has +3\" detection range ."
     },
     {
-      "ko": "Helix Gauntlet",
+      "ko": "Helix Gauntlet (특수 능력)",
       "desc": "아군 지휘 페이즈에, , this unit heals D3 wounds.",
       "enDesc": "In your Command phase , this unit heals D3 wounds."
     }
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",

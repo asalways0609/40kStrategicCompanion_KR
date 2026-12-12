@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Beastboss on Squigosaur",
+  "ko": "스퀴고사우르 탑승 비스트보스",
   "en": "Beastboss on Squigosaur",
   "pts": 100,
   "base": "80mm",
@@ -41,12 +41,12 @@
       "enDesc": "Feel No Pain 5+"
     },
     {
-      "ko": "Thundering Stampede (Aura)",
+      "ko": "우레 같은 쇄도 (Thundering Stampede) (Aura)",
       "desc": "이 유닛 6\" 이내의 아군 BEAST SNAGGA 유닛은 돌격 굴림에 +1 보너스를 얻습니다.",
       "enDesc": "Friendly BEAST SNAGGA units within 6\" of this unit have +1 to charge rolls ."
     },
     {
-      "ko": "Keep Huntin’! (Once per battle round, per army)",
+      "ko": "계속 사냥해! (Keep Huntin’!) (Once per battle round, per army)",
       "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly BEAST SNAGGA unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     },
@@ -67,7 +67,7 @@
   ],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "name": "Thump Gun",
+      "name": "섬프 건",
       "enName": "Thump Gun",
       "range": "18\"",
       "A": "3",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "Beastchoppa - Standard",
+      "name": "Beastchoppa - 일반",
       "enName": "Beastchoppa - Standard",
       "range": "Melee",
       "A": "6",
@@ -103,11 +103,12 @@
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "CLEAVE 1"
+        "CLEAVE 1",
+        "HUNTER: MONSTER/VEHICLE"
       ]
     },
     {
-      "name": "Beastchoppa - Hunter",
+      "name": "Beastchoppa - 헌터",
       "enName": "Beastchoppa - Hunter",
       "range": "Melee",
       "A": "6",
@@ -115,10 +116,12 @@
       "S": 12,
       "AP": "-2",
       "D": "D6",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Squigosaur’s Jaws",
+      "name": "스퀴고사우르의 턱",
       "enName": "Squigosaur’s Jaws",
       "range": "Melee",
       "A": "3",

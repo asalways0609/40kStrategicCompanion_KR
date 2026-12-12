@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Hunta Rig",
+  "ko": "헌타 리그",
   "en": "Hunta Rig",
   "pts": 100,
   "base": "170 x 109mm",
@@ -54,7 +54,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "’Eavy Lobba",
+      "name": "’Eavy Lobba (무장)",
       "enName": "’Eavy Lobba",
       "range": "48\"",
       "A": "3",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "name": "Stikka Kannon",
+      "name": "Stikka 캐논",
       "enName": "Stikka Kannon",
       "range": "12\"",
       "A": "1",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "name": "Butcha Boyz",
+      "name": "Butcha Boyz (무장)",
       "enName": "Butcha Boyz",
       "range": "Melee",
       "A": "4",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "Savage Horns and Hooves",
+      "name": "Savage Horns and Hooves (무장)",
       "enName": "Savage Horns and Hooves",
       "range": "Melee",
       "A": "4",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "Saw Blades",
+      "name": "Saw Blades (무장)",
       "enName": "Saw Blades",
       "range": "Melee",
       "A": "6",

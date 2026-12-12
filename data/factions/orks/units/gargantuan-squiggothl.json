@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Gargantuan SquiggothL",
+  "ko": "거대 스퀴고스 L",
   "en": "Gargantuan SquiggothL",
   "pts": 100,
   "base": "Use model",
@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise 2D6, Firing Deck 11, Damaged 10, Super-heavy Walker"
     },
     {
-      "ko": "Walking Bastion",
+      "ko": "걸어 다니는 보루 (Walking Bastion)",
       "desc": "이 유닛의 공격은 BS/WS 및 명중 굴림에 대한 수정치를 무시할 수 있습니다.",
       "enDesc": "This unit’s attacks can ignore modifiers to: BS/WS . Hit rolls ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Kannon - frag",
+      "name": "캐논 - 파편탄",
       "enName": "Kannon - frag",
       "range": "36\"",
       "A": "6",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "name": "Kannon - shell",
+      "name": "캐논 - shell",
       "enName": "Kannon - shell",
       "range": "36\"",
       "A": "2",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Supa-kannon",
+      "name": "수파-캐논",
       "enName": "Supa-kannon",
       "range": "60\"",
       "A": "8",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "name": "Huge tusks",
+      "name": "Huge tusks (무장)",
       "enName": "Huge tusks",
       "range": "Melee",
       "A": "6",

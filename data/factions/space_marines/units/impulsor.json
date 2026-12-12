@@ -43,17 +43,17 @@
       "enDesc": "Deadly Demise D3, Firing Deck 7"
     },
     {
-      "ko": "Rapid Disembarkation",
+      "ko": "Rapid Disembarkation (특수 능력)",
       "desc": "아군 이동 페이즈에, , when this unit ends an advance move , units embarked within this unit can make a shock disembark move .",
       "enDesc": "In your Movement phase , when this unit ends an advance move , units embarked within this unit can make a shock disembark move ."
     },
     {
-      "ko": "Orbital Comms Array",
+      "ko": "궤도 통신 배열 (Orbital Comms Array)",
       "desc": "이 유닛은 정찰(Scouts) 6\" 능력을 가집니다.",
       "enDesc": "This unit has Scouts 6\" ."
     },
     {
-      "ko": "Shield Dome",
+      "ko": "실드 돔 (Shield Dome)",
       "desc": "이 유닛은 5+ 무적 세이브(InSv)를 가집니다.",
       "enDesc": "This unit has 5+ InSv ."
     }
@@ -69,7 +69,7 @@
   ],
   "weapons": [
     {
-      "name": "Bellicatus Missile Array - Frag",
+      "name": "Bellicatus 미사일 어레이 - 파편탄",
       "enName": "Bellicatus Missile Array - Frag",
       "range": "48\"",
       "A": "4",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Bellicatus Missile Array - Icarus",
+      "name": "Bellicatus 미사일 어레이 - 이카루스",
       "enName": "Bellicatus Missile Array - Icarus",
       "range": "48\"",
       "A": "3",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "name": "Bellicatus Missile Array - Krak",
+      "name": "Bellicatus 미사일 어레이 - 크랙탄",
       "enName": "Bellicatus Missile Array - Krak",
       "range": "48\"",
       "A": "1",
@@ -132,7 +132,7 @@
       ]
     },
     {
-      "name": "Ironhail Skytalon Array",
+      "name": "아이언헤일 Skytalon 어레이",
       "enName": "Ironhail Skytalon Array",
       "range": "36\"",
       "A": "6",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "name": "Storm Bolters",
+      "name": "스톰 볼터",
       "enName": "Storm Bolters",
       "range": "24\"",
       "A": "4",

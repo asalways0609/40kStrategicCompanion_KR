@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Grot Mega-tank",
+  "ko": "그롯 메가 탱크",
   "en": "Grot Mega-tank",
   "pts": 110,
   "base": "Use model",
@@ -39,7 +39,7 @@
       "enDesc": "Deadly Demise D3, Damaged 4"
     },
     {
-      "ko": "Bizarrely Resilient",
+      "ko": "기묘할 정도로 질긴 (Bizarrely Resilient)",
       "desc": "이 유닛을 목표로 한 공격의 관통력(AP)이 1 약화됩니다 (-1 AP).",
       "enDesc": "Attacks that target this unit have -1 AP ."
     }
@@ -47,7 +47,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Dual Big Shoota",
+      "name": "Dual 빅 슈타",
       "enName": "Dual Big Shoota",
       "range": "36\"",
       "A": "6",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "name": "Dual Grotzooka",
+      "name": "Dual Grotzooka (무장)",
       "enName": "Dual Grotzooka",
       "range": "18\"",
       "A": "D3+3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Mega-tank Weapons",
+      "name": "메가-tank Weapons",
       "enName": "Mega-tank Weapons",
       "range": "18\"",
       "A": "10",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Dual Kustom Mega-blasta",
+      "name": "Dual 커스텀 메가-블래스타",
       "enName": "Dual Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Dual Rokkit Launcha - Blasta",
+      "name": "Dual 로킷 런처 - 블래스타",
       "enName": "Dual Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "Dual Rokkit Launcha - Busta",
+      "name": "Dual 로킷 런처 - Busta",
       "enName": "Dual Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "Dual Skorcha",
+      "name": "Dual 스코르차",
       "enName": "Dual Skorcha",
       "range": "12\"",
       "A": "3",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "6",

@@ -256,6 +256,16 @@
     "전장 투입": {
       "en": "Ingress",
       "koDesc": "예비대(Strategic Reserves / Deep Strike)에서 전장으로 진입하는 이동입니다."
+    },
+    "원샷": {
+      "en": "One Shot",
+      "summary": "전투당 1회만 사격 가능한 일회용 무기.",
+      "desc": "이 무기를 장착한 모델은 배틀당 단 1회만 이 무기로 사격할 수 있습니다."
+    },
+    "헌터": {
+      "en": "HUNTER: MONSTER/VEHICLE",
+      "summary": "MONSTER / VEHICLE 표적을 노릴 때 선택 가능한 헌터 프로파일.",
+      "desc": "몬스터(MONSTER) 또는 차량(VEHICLE) 유닛을 공격할 때 사용하는 헌터(Hunter) 무기 프로파일입니다."
     }
   },
   "PHASE_CORE_ACTIONS": {
@@ -2594,8 +2604,10 @@
       "when": "페이즈를 불문하고 급속 이동/돌격/피해/위험/명중/방호/타격/공격횟수 굴림 직후.",
       "target": "해당 아군 유닛 또는 모델 1개.",
       "effect": "해당 주사위 굴림을 재굴림합니다 (돌격 굴림은 2D6 모두 재굴림).",
-      "enEffect": "WHEN: Any phase, just after an Advance, Charge, Damage, Hazardous, Hit, Saving, Wound, or Attacks roll.\nTARGET: That unit/model.\nEFFECT: Re-roll that roll/test/saving throw.",
-      "type": "one_time"
+      "enEffect": "You re-roll that roll, test or saving throw.",
+      "type": "one_time",
+      "enWhen": "In any phase, just after you make a Hit roll, a Wound roll, a Damage roll, a saving throw, an Advance roll, a Charge roll, a Desperate Escape test, a Hazardous test, or just after you have rolled the dice to determine the number of attacks made with a weapon, for an attack, model or unit from your army.",
+      "enTarget": "That unit or model from your army."
     },
     {
       "id": "insane_bravery",
@@ -2609,8 +2621,10 @@
       "when": "지휘 페이즈 전투충격 단계, 전투충격 굴림 직전.",
       "target": "해당 아군 유닛 1개.",
       "effect": "해당 전투충격 굴림을 자동 성공합니다 (전투당 1회 제한).",
-      "enEffect": "WHEN: Battle-shock step of Command phase.\nTARGET: That unit.\nEFFECT: Automatically pass that Battle-shock test (Once per battle).",
-      "type": "one_time"
+      "enEffect": "Your unit automatically passes that Battle-shock test.",
+      "type": "one_time",
+      "enWhen": "Battle-shock step of your Command phase, just before you take a Battle-shock test for a unit from your army.",
+      "enTarget": "One unit from your army that must take a Battle-shock test this phase."
     },
     {
       "id": "explosives",
@@ -2624,8 +2638,10 @@
       "when": "자신의 사격 페이즈.",
       "target": "교전/급속이동하지 않고 사격 가능한 아군 폭발물 유닛 1개.",
       "effect": "8\" 내 적에게 D6을 6개 굴려 4+마다 1 치명상.",
-      "enEffect": "WHEN: Your Shooting phase.\nTARGET: One unengaged, non-Advanced EXPLOSIVES unit.\nEFFECT: Roll 6D6 vs visible enemy within 8\": each 4+ inflicts 1 MW.",
-      "type": "one_time"
+      "enEffect": "Select one enemy unit within 8\" of and visible to your unit. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+      "type": "one_time",
+      "enWhen": "Your Shooting phase.",
+      "enTarget": "One EXPLOSIVES unit from your army that is not within Engagement Range of any enemy units and has not been selected to shoot this phase."
     },
     {
       "id": "tank_shock",
@@ -2639,8 +2655,10 @@
       "when": "돌격 페이즈, 아군 괴수/기체가 돌격 이동을 끝낸 직후.",
       "target": "해당 아군 괴수/기체 유닛.",
       "effect": "내구(T)만큼 D6 굴려 1=자해 1 치명상, 5+=적 1 치명상(최대 6).",
-      "enEffect": "WHEN: Charge phase, after MONSTER/VEHICLE ends Charge.\nTARGET: That unit.\nEFFECT: Roll D6 equal to Toughness; 1 = 1 MW to self, 5+ = 1 MW to enemy (max 6).",
-      "type": "one_time"
+      "enEffect": "Select one enemy unit within Engagement Range of your unit, and select one Melee weapon your unit is equipped with. Roll a number of D6 equal to the Strength characteristic of that weapon (add 2 D6 if Strength is greater than Toughness): for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+      "type": "one_time",
+      "enWhen": "Your Charge phase, just after a VEHICLE unit from your army ends a Charge move.",
+      "enTarget": "That VEHICLE unit."
     },
     {
       "id": "rapid_ingress",
@@ -2654,8 +2672,10 @@
       "when": "상대 이동 페이즈 종료 시 (2라운드+).",
       "target": "전략 예비대(항공기 제외) 아군 유닛 1개.",
       "effect": "진입 이동을 즉시 수행합니다.",
-      "enEffect": "WHEN: End of opponent's Movement phase (BR 2+).\nTARGET: One Strategic Reserves unit.\nEFFECT: Arrives on battlefield immediately.",
-      "type": "one_time"
+      "enEffect": "Your unit can arrive on the battlefield as if it were the Reinforcements step of your Movement phase, following all Restrictions for Reserves (cannot be used in battle round 1).",
+      "type": "one_time",
+      "enWhen": "End of your opponent's Movement phase.",
+      "enTarget": "One unit from your army that is in Reserves."
     },
     {
       "id": "fire_overwatch",
@@ -2669,8 +2689,10 @@
       "when": "상대방의 이동 페이즈 종료 시 (15.08).",
       "target": "교전 중이 아닌 아군 유닛 1개(거대 제외).",
       "effect": "24\" 내 적에 스냅 샷(비보정 6만 명중) 사격.",
-      "enEffect": "WHEN: End of opponent's Movement/Charge phase.\nTARGET: Unengaged non-TITANIC unit.\nEFFECT: Shoot visible enemy within 24\" (unmodified 6s hit).",
-      "type": "one_time"
+      "enEffect": "Your unit can shoot that enemy unit as if it were your Shooting phase, but attacks only hit on unmodified Hit rolls of 6.",
+      "type": "one_time",
+      "enWhen": "Your opponent's Movement or Charge phase, just after an enemy unit is set up or when an enemy unit starts or ends a Normal, Advance or Fall Back move, or declares a charge.",
+      "enTarget": "One unit from your army within 24\" of that enemy unit and that would be eligible to shoot if it were your Shooting phase (excluding TITANIC units)."
     },
     {
       "id": "smokescreen",
@@ -2684,9 +2706,11 @@
       "when": "상대방의 사격 페이즈 시작 시 (15.10).",
       "target": "아군의 연막탄(SMOKE) 유닛 하나.",
       "effect": "페이즈 종료까지 적 공격이 해당 연막탄 유닛을 대상으로 하거나, 이 유닛 모델로 인해 완전한 시야를 확보하지 못한 다른 아군 유닛을 대상으로 할 때 엄폐 효과(13.08, 적 BS -1)를 받습니다.",
-      "enEffect": "WHEN: Start of opponent's Shooting phase (15.10).\nTARGET: One friendly SMOKE unit.\nEFFECT: Until end of phase, when an enemy attack targets that SMOKE unit or another friendly unit not fully visible due to that SMOKE unit's models, the target gains Benefit of Cover (13.08).",
+      "enEffect": "Until the end of the phase, all models in your unit have the Benefit of Cover and the Stealth ability.",
       "type": "turn_buff",
-      "buffKey": "cover"
+      "buffKey": "cover",
+      "enWhen": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+      "enTarget": "One SMOKE unit from your army that was selected as the target of one or more of the attacking unit's attacks."
     },
     {
       "id": "heroic_intervention",
@@ -2700,8 +2724,10 @@
       "when": "적 돌격 페이즈 종료 시.",
       "target": "적 12\" 내 비교전 아군 유닛 1개.",
       "effect": "방어의 도약 또는 전투 속으로(6\" 내 돌격) 수행.",
-      "enEffect": "WHEN: End of enemy Charge phase.\nTARGET: Friendly unit within 12\" of enemy.\nEFFECT: Declare a Heroic Intervention charge.",
-      "type": "one_time"
+      "enEffect": "Your unit now declares a charge that targets only that enemy unit, and you resolve that charge as if it were your Charge phase (without Charge bonus).",
+      "type": "one_time",
+      "enWhen": "Your opponent's Charge phase, just after an enemy unit ends a Charge move.",
+      "enTarget": "One unit from your army within 6\" of that enemy unit and eligible to declare a charge against it (VEHICLE only if WALKER)."
     },
     {
       "id": "epic_challenge",
@@ -2716,8 +2742,10 @@
       "when": "백병전 페이즈, 캐릭터 공격 지정 직후.",
       "target": "해당 캐릭터 유닛.",
       "effect": "페이즈 종료까지 백병전 무기에 [정밀] 부여.",
-      "enEffect": "WHEN: Fight phase, when CHARACTER is selected to fight.\nTARGET: That unit.\nEFFECT: Melee weapons gain [PRECISION] until end of phase.",
-      "type": "turn_buff"
+      "enEffect": "Until the end of the phase, all melee attacks made by that model have the [PRECISION] ability.",
+      "type": "turn_buff",
+      "enWhen": "Fight phase, when a CHARACTER unit from your army that is within Engagement Range of one or more Attached units is selected to fight.",
+      "enTarget": "One CHARACTER model in your unit."
     },
     {
       "id": "counter_offensive",
@@ -2732,8 +2760,10 @@
       "when": "상대 백병전 페이즈, 적 1개 유닛 공격 직후.",
       "target": "백병전 요건 충족 아군 유닛 1개.",
       "effect": "선제공격을 얻어 다음으로 백병전 수행.",
-      "enEffect": "WHEN: Fight phase, just after an enemy unit fights.\nTARGET: One eligible friendly unit.\nEFFECT: Gains Fights First and fights next.",
-      "type": "one_time"
+      "enEffect": "Your unit fights next.",
+      "type": "one_time",
+      "enWhen": "Fight phase, just after an enemy unit has fought.",
+      "enTarget": "One unit from your army that is within Engagement Range of one or more enemy units and that has not already been selected to fight this phase."
     }
   ],
   "PHASES": [

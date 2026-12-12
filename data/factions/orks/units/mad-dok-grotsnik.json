@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Mad Dok Grotsnik",
+  "ko": "매드 독 그로츠닉",
   "en": "Mad Dok Grotsnik",
   "pts": 65,
   "base": "32mm",
@@ -41,12 +41,12 @@
       "enDesc": "Leader, Feel No Pain 5+"
     },
     {
-      "ko": "One Scalpel Short of a Medpack",
+      "ko": "메드팩에 메스 하나 모자란 (One Scalpel Short of a Medpack)",
       "desc": "이 유닛이 후퇴(Fall Back) 이동을 해도 같은 턴에 돌격을 선언할 수 있습니다.",
       "enDesc": "When this unit is selected to make a fall-back move , that fall-back move does not prevent this unit from being eligible to declare a charge ."
     },
     {
-      "ko": "Mad Dok",
+      "ko": "Mad Dok (특수 능력)",
       "desc": "아군 지휘 페이즈에, , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit.",
       "enDesc": "In your Command phase , select one friendly ORKS INFANTRY unit within 6\" of this model, and select one of the following: That unit heals 3 wounds. Or: If all models in that unit have their starting number of wounds, revive one CHARACTER model in that unit."
     }
@@ -69,7 +69,7 @@
   ],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "4",
@@ -94,7 +94,7 @@
       "abilities": []
     },
     {
-      "name": "'Urty Syringe",
+      "name": "아픈 주사기",
       "enName": "'Urty Syringe",
       "range": "Melee",
       "A": "1",

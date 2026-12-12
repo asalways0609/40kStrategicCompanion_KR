@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "GunwagonL",
+  "ko": "건왜건 L",
   "en": "GunwagonL",
   "pts": 100,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Mobile Arsenal",
+      "ko": "Mobile Arsenal (특수 능력)",
       "desc": "아군 사격 페이즈에, , this unit’s ranged attacks can 명중 굴림 1 리롤.",
       "enDesc": "In your Shooting phase , this unit’s ranged attacks can re-roll hit rolls of 1."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Kannon - Frag",
+      "name": "캐논 - 파편탄",
       "enName": "Kannon - Frag",
       "range": "36\"",
       "A": "4",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Kannon - Shell",
+      "name": "캐논 - Shell",
       "enName": "Kannon - Shell",
       "range": "36\"",
       "A": "2",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "name": "Killkannon",
+      "name": "Killkannon (무장)",
       "enName": "Killkannon",
       "range": "24\"",
       "A": "4",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "Lobba",
+      "name": "Lobba (무장)",
       "enName": "Lobba",
       "range": "48\"",
       "A": "3",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "name": "Zzap Gun",
+      "name": "Zzap 건",
       "enName": "Zzap Gun",
       "range": "36\"",
       "A": "2",
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "name": "Crushin’ Bulk",
+      "name": "Crushin’ Bulk (무장)",
       "enName": "Crushin’ Bulk",
       "range": "Melee",
       "A": "6",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "name": "Grabbin’ Klaw",
+      "name": "Grabbin’ 클로",
       "enName": "Grabbin’ Klaw",
       "range": "Melee",
       "A": "2",
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "name": "Wreckin’ Ball",
+      "name": "Wreckin’ Ball (무장)",
       "enName": "Wreckin’ Ball",
       "range": "Melee",
       "A": "1",

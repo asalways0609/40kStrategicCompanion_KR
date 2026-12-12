@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Hammerfall Bunker",
+  "ko": "해머폴 벙커",
   "en": "Hammerfall Bunker",
   "pts": 175,
   "base": "Use model",
@@ -41,17 +41,17 @@
       "enDesc": "Deadly Demise D6, Damaged 5"
     },
     {
-      "ko": "Ceramite Cover",
+      "ko": "세라마이트 엄폐 (Ceramite Cover)",
       "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
       "enDesc": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
     },
     {
-      "ko": "Defensive Array (Once per phase, per unit)",
+      "ko": "방어 포대 (Defensive Array) (Once per phase, per unit)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소합니다.",
       "enDesc": "You can target this unit with the Fire Overwatch stratagem regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
     },
     {
-      "ko": "Fortification",
+      "ko": "요새 (Fortification)",
       "desc": "적 유닛이 FORTIFICATION 유닛과만 교전 중일 때: 원거리 공격의 표적이 될 수 있으며([CLOSE-QUARTERS] 제외 명중 -1), 전투 충격이 아니면 후퇴 시 위험(Hazard) 판정을 자동 통과합니다.",
       "enDesc": "While an enemy unit is engaged with only FORTIFICATION units: That enemy unit can be selected as a target of ranged attacks. When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks). When that enemy unit is selected to make a fall-back move , if that enemy unit is not battle-shocked , hazard rolls made for that enemy unit are automatically passed."
     }
@@ -67,7 +67,7 @@
   ],
   "weapons": [
     {
-      "name": "Hammerfall Heavy Bolter Array",
+      "name": "Hammerfall 헤비 볼터 어레이",
       "enName": "Hammerfall Heavy Bolter Array",
       "range": "36\"",
       "A": "6",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Hammerfall Heavy Flamer Array",
+      "name": "Hammerfall 헤비 플레이머 어레이",
       "enName": "Hammerfall Heavy Flamer Array",
       "range": "12\"",
       "A": "6",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Hammerfall Missile Launcher - Superfrag",
+      "name": "Hammerfall 미사일 런처 - Superfrag",
       "enName": "Hammerfall Missile Launcher - Superfrag",
       "range": "48\"",
       "A": "7",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "name": "Hammerfall Missile Launcher - Superkrak",
+      "name": "Hammerfall 미사일 런처 - Superkrak",
       "enName": "Hammerfall Missile Launcher - Superkrak",
       "range": "48\"",
       "A": "2",

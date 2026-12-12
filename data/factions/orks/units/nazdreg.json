@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Nazdreg",
+  "ko": "나즈드레그",
   "en": "Nazdreg",
   "pts": 165,
   "base": "60mm",
@@ -43,17 +43,17 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
       "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     },
     {
-      "ko": "Nazdreg’s Know-wotz",
+      "ko": "Nazdreg’s Know-wotz (특수 능력)",
       "desc": "This unit has 딥 스트라이크 (Deep Strike) . 이 유닛의 원거리 공격은 다음을 얻습니다: [Ignores Cover] .",
       "enDesc": "This unit has Deep Strike . This unit’s ranged attacks have [Ignores Cover] ."
     },
     {
-      "ko": "Supreme Kunnin’ (Once per phase, per army)",
+      "ko": "최고의 교활함 (Supreme Kunnin’) (Once per phase, per army)",
       "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D6\" 일반 이동(또는 열광(riled up) 상태면 최대 5\" 일반 이동)을 할 수 있습니다.",
       "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can: Make a normal move of up to D6\". Or: If this unit is riled up , make a normal move of up to 5\"."
     }
@@ -76,7 +76,7 @@
   ],
   "weapons": [
     {
-      "name": "Kustom Blasta X - Gatler",
+      "name": "커스텀 블래스타 X - Gatler",
       "enName": "Kustom Blasta X - Gatler",
       "range": "24\"",
       "A": "6",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Kustom Blasta X - Shoota",
+      "name": "커스텀 블래스타 X - 슈타",
       "enName": "Kustom Blasta X - Shoota",
       "range": "18\"",
       "A": "4",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Kustom Blasta X - Skorcha",
+      "name": "커스텀 블래스타 X - 스코르차",
       "enName": "Kustom Blasta X - Skorcha",
       "range": "12\"",
       "A": "3",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "Kustom Blasta X",
+      "name": "커스텀 블래스타 X",
       "enName": "Kustom Blasta X",
       "range": "Melee",
       "A": "6",
@@ -131,7 +131,7 @@
       ]
     },
     {
-      "name": "Moonchewa",
+      "name": "Moonchewa (무장)",
       "enName": "Moonchewa",
       "range": "Melee",
       "A": "5",

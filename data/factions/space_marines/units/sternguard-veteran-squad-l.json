@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Sternguard Veteran Squad L",
+  "ko": "스턴가드 베테랑 스쿼드 L",
   "en": "Sternguard Veteran Squad L",
   "pts": 100,
   "base": "32mm",
@@ -36,7 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "Veteran Marksmen",
+      "ko": "Veteran Marksmen (특수 능력)",
       "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤.",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1."
     }
@@ -44,7 +44,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Artificer Firearm - Infernus",
+      "name": "Artificer Firearm - Infernus (무장)",
       "enName": "Artificer Firearm - Infernus",
       "range": "24\"",
       "A": "2",
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "name": "Artificer Firearm - Purgatus",
+      "name": "Artificer Firearm - Purgatus (무장)",
       "enName": "Artificer Firearm - Purgatus",
       "range": "24\"",
       "A": "1",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Artificer Firearm - Damnatus",
+      "name": "Artificer Firearm - Damnatus (무장)",
       "enName": "Artificer Firearm - Damnatus",
       "range": "12\"",
       "A": "1",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Pyrecannon",
+      "name": "Pyrecannon (무장)",
       "enName": "Pyrecannon",
       "range": "12\"",
       "A": "4",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "4",
@@ -139,7 +139,7 @@
       "abilities": []
     },
     {
-      "name": "Chainsword",
+      "name": "체인소드",
       "enName": "Chainsword",
       "range": "Melee",
       "A": "6",
@@ -150,7 +150,7 @@
       "abilities": []
     },
     {
-      "name": "Power Fist",
+      "name": "파워 피스트",
       "enName": "Power Fist",
       "range": "Melee",
       "A": "4",
@@ -161,7 +161,7 @@
       "abilities": []
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "5",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Lieutenant With Combi-weapon",
+  "ko": "콤비 웨폰 루테넌트",
   "en": "Lieutenant With Combi-weapon",
   "pts": 85,
   "base": "40mm",
@@ -45,12 +45,12 @@
       "enDesc": "Feel No Pain 5+, Infiltrators, Lone Operative, Stealth"
     },
     {
-      "ko": "Priority Target Identified (Once per battle, per unit)",
+      "ko": "Priority Target Identified (Once per battle, per unit) (특수 능력)",
       "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range .",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one visible terrain feature . That terrain feature is identified until the end of the turn. While an enemy unit is within an identified terrain feature, that enemy unit has +3\" detection range ."
     },
     {
-      "ko": "Evade and Survive (Once per phase, per unit)",
+      "ko": "회피와 생존 (Evade and Survive) (Once per phase, per unit)",
       "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 D3+3\" 일반 이동을 할 수 있습니다.",
       "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to D3+3\"."
     }
@@ -73,7 +73,7 @@
   ],
   "weapons": [
     {
-      "name": "Combi-weapon - Bolter",
+      "name": "콤비 weapon - 볼터",
       "enName": "Combi-weapon - Bolter",
       "range": "24\"",
       "A": "2",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Flamer",
+      "name": "콤비 weapon - 플레이머",
       "enName": "Combi-weapon - Flamer",
       "range": "12\"",
       "A": "3",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "Paired Combat Blades",
+      "name": "Paired Combat Blades (무장)",
       "enName": "Paired Combat Blades",
       "range": "Melee",
       "A": "6",

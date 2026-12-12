@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Zodgrod Wortsnagga",
+  "ko": "조드그로드 워트스내거",
   "en": "Zodgrod Wortsnagga",
   "pts": 50,
   "base": "50mm",
@@ -41,7 +41,7 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Super Runts",
+      "ko": "슈퍼 런트 (Super Runts)",
       "desc": "이 유닛은 열광(riled up) 상태가 되며, Scavenged Shivs 무기의 A, WS, S가 각각 +1 향상됩니다.",
       "enDesc": "This unit is riled up . This unit’s Scavenged Shivs weapons have +1 A , WS and S ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Squigstoppa",
+      "name": "Squigstoppa (무장)",
       "enName": "Squigstoppa",
       "range": "12\"",
       "A": "1",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "name": "Da Grabzappa",
+      "name": "Da Grabzappa (무장)",
       "enName": "Da Grabzappa",
       "range": "Melee",
       "A": "5",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kayvaan Shrike",
+  "ko": "카이반 슈라이크",
   "en": "Kayvaan Shrike",
   "pts": 95,
   "base": "40mm",
@@ -53,12 +53,12 @@
       "enDesc": "Deep Strike, Leader, Lone Operative"
     },
     {
-      "ko": "Trifold Path of Shadow",
+      "ko": "그림자의 삼중도 (Trifold Path of Shadow)",
       "desc": "이 유닛은 은신(Stealth)과 탐지 거리 -3\" 효과를 가집니다.",
       "enDesc": "This unit has: Stealth . -3\" detection range ."
     },
     {
-      "ko": "Echo of the Ravenspire",
+      "ko": "레이븐스파이어의 메아리 (Echo of the Ravenspire)",
       "desc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
       "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }
@@ -74,7 +74,7 @@
   ],
   "weapons": [
     {
-      "name": "Blackout",
+      "name": "Blackout (무장)",
       "enName": "Blackout",
       "range": "18\"",
       "A": "1",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Raven’s Talons",
+      "name": "Raven’s 발톱",
       "enName": "Raven’s Talons",
       "range": "Melee",
       "A": "7",

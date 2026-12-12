@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Lieutenant In Phobos ArmourL",
+  "ko": "포보스 아머 루테넌트 L",
   "en": "Lieutenant In Phobos ArmourL",
   "pts": 40,
   "base": "40mm",
@@ -45,12 +45,12 @@
       "enDesc": "Deep Strike, Infiltrators, Scouts 6\", Support"
     },
     {
-      "ko": "Demi-company Commander (Once per turn, per unit)",
+      "ko": "데미 컴퍼니 지휘관 (Demi-company Commander) (Once per turn, per unit)",
       "desc": "아군 CAPTAIN 유닛이 Strategic Acumen 능력을 사용할 때 이 능력을 함께 발동하면, 다음 아군 지휘 페이즈 시작까지 선택한 전투 교리가 이 유닛에도 활성화됩니다.",
       "enDesc": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase ."
     },
     {
-      "ko": "Tactical Precision",
+      "ko": "전술적 정밀함 (Tactical Precision)",
       "desc": "이 유닛의 공격은 [Lethal Hits: 비-MONSTER/VEHICLE] 특성을 가집니다.",
       "enDesc": "This unit’s attacks have [Lethal Hits: non- MONSTER/VEHICLE] ."
     }
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Master-crafted bolt carbine",
+      "name": "장인제 bolt 카빈",
       "enName": "Master-crafted bolt carbine",
       "range": "24\"",
       "A": "2",
@@ -77,7 +77,7 @@
       "abilities": []
     },
     {
-      "name": "Special-issue Bolt Pistol",
+      "name": "Special-issue Bolt 피스톨",
       "enName": "Special-issue Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "name": "Monomolecular Combat Blades",
+      "name": "Monomolecular Combat Blades (무장)",
       "enName": "Monomolecular Combat Blades",
       "range": "Melee",
       "A": "6",

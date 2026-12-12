@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Adrax Agatone",
+  "ko": "아드락스 아가톤",
   "en": "Adrax Agatone",
   "pts": 90,
   "base": "40mm",
@@ -60,7 +60,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Drakkis",
+      "name": "Drakkis (무장)",
       "enName": "Drakkis",
       "range": "12\"",
       "A": "D6+3",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "name": "Malleus Noctum",
+      "name": "Malleus Noctum (무장)",
       "enName": "Malleus Noctum",
       "range": "Melee",
       "A": "5",

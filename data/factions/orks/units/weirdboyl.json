@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "WeirdboyL",
+  "ko": "위어드보이 L",
   "en": "WeirdboyL",
   "pts": 60,
   "base": "50mm",
@@ -39,17 +39,17 @@
       "enDesc": "Deadly Demise D3, Support"
     },
     {
-      "ko": "Da Jump (psychic level 1, once per army, per battle round)",
+      "ko": "다 점프 (Da Jump) (psychic level 1, once per army, per battle round)",
       "desc": "아군 이동 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Place this unit in 전략 예비대 (Strategic Reserves) . This unit has 딥 스트라이크 (Deep Strike) .",
       "enDesc": "In your Movement phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Place this unit in strategic reserves . This unit has Deep Strike ."
     },
     {
-      "ko": "Warpath (psychic level 1)",
+      "ko": "Warpath (psychic level 1) (특수 능력)",
       "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks can 상처 굴림 1 리롤. 이 유닛의 백병전 공격은 다음을 얻습니다: [Psychic] .",
       "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks can re-roll wound rolls of 1. This unit’s melee attacks have [Psychic] ."
     },
     {
-      "ko": "Waaagh! Energy (psyker level 1)",
+      "ko": "와아아아! 에너지 (Waaagh! Energy) (psyker level 1)",
       "desc": "이 모델은 상단 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section (see above)."
     }
@@ -72,7 +72,7 @@
   ],
   "weapons": [
     {
-      "name": "Power Vomit",
+      "name": "파워 Vomit",
       "enName": "Power Vomit",
       "range": "12\"",
       "A": "3",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Copper Staff",
+      "name": "구리 지팡이",
       "enName": "Copper Staff",
       "range": "Melee",
       "A": "3",

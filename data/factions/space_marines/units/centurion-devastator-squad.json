@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Centurion Devastator Squad",
+  "ko": "센추리온 데바스테이터 스쿼드",
   "en": "Centurion Devastator Squad",
   "pts": 175,
   "base": "32mm",
@@ -34,7 +34,7 @@
   ],
   "abilities": [
     {
-      "ko": "Decimator Protocols",
+      "ko": "데시메이터 프로토콜 (Decimator Protocols)",
       "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤. Or: This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll hit rolls .",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1. Or: This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll hit rolls ."
     }
@@ -42,7 +42,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Centurion Bolters",
+      "name": "센추리온 볼터",
       "enName": "Centurion Bolters",
       "range": "24\"",
       "A": "3",
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "name": "Centurion Missile Launcher",
+      "name": "센추리온 미사일 런처",
       "enName": "Centurion Missile Launcher",
       "range": "36\"",
       "A": "2",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "Grav-cannon",
+      "name": "그라브 캐논",
       "enName": "Grav-cannon",
       "range": "24\"",
       "A": "3",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "name": "Centurion Fists",
+      "name": "센추리온 피스트",
       "enName": "Centurion Fists",
       "range": "Melee",
       "A": "3",

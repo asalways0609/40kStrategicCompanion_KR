@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Desolation Squad L",
+  "ko": "데솔레이션 스쿼드 L",
   "en": "Desolation Squad L",
   "pts": 100,
   "base": "32mm",
@@ -36,7 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "Targeter Optics",
+      "ko": "조준 광학장비 (Targeter Optics)",
       "desc": "이 유닛이 시야에 보이는 적 유닛을 대상으로 하는 원거리 공격은 [Ignores Cover]를 가집니다.",
       "enDesc": "This unit’s ranged attacks that target a visible enemy unit have [Ignores Cover] ."
     }
@@ -44,7 +44,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "name": "Castellan Launcher",
+      "name": "카스텔란 런처",
       "enName": "Castellan Launcher",
       "range": "24\"",
       "A": "2",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Superfrag Rocket Launcher",
+      "name": "Superfrag Rocket 런처",
       "enName": "Superfrag Rocket Launcher",
       "range": "48\"",
       "A": "4",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "name": "Superkrak Rocket Launcher",
+      "name": "Superkrak Rocket 런처",
       "enName": "Superkrak Rocket Launcher",
       "range": "48\"",
       "A": "1",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Vengor Launcher",
+      "name": "Vengor 런처",
       "enName": "Vengor Launcher",
       "range": "48\"",
       "A": "4",
@@ -112,7 +112,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Assault Intercessors With Jump Packs L",
+  "ko": "점프 팩 어썰트 인터세서 L",
   "en": "Assault Intercessors With Jump Packs L",
   "pts": 100,
   "base": "32mm",
@@ -45,7 +45,7 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Hammer of Wrath",
+      "ko": "분노의 망치 (Hammer of Wrath)",
       "desc": "돌격 이동 종료 시 교전 중인 적 유닛 1개를 지정하여, 교전 중인 아군 모델당 1D6을 굴려 4+마다 적에게 모탈 운드 1점을 입힙니다.",
       "enDesc": "When this unit ends a charge move , you can select one enemy unit engaged with this unit. For each model in this unit engaged with that enemy unit, roll one D6: On a 4+, that enemy unit suffers 1 mortal wound ."
     }
@@ -53,7 +53,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Hand Flamer",
+      "name": "핸드 플레이머",
       "enName": "Hand Flamer",
       "range": "9\"",
       "A": "3",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma Pistol - Supercharge",
       "range": "12\"",
       "A": "1",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "name": "Chainsword",
+      "name": "체인소드",
       "enName": "Chainsword",
       "range": "Melee",
       "A": "4",
@@ -118,7 +118,7 @@
       "abilities": []
     },
     {
-      "name": "Power Fist",
+      "name": "파워 피스트",
       "enName": "Power Fist",
       "range": "Melee",
       "A": "3",
@@ -129,7 +129,7 @@
       "abilities": []
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "4",

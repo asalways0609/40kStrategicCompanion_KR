@@ -41,7 +41,7 @@
       "enDesc": "Damaged 4, Deadly Demise D3"
     },
     {
-      "ko": "Brutalis Charge (Once per phase, per unit)",
+      "ko": "브루탈리스 돌격 (Brutalis Charge) (Once per phase, per unit)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 Crushing Impact 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
       "enDesc": "You can target this unit with the Crushing Impact stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Rifles",
+      "name": "Bolt Rifles (무장)",
       "enName": "Bolt Rifles",
       "range": "24\"",
       "A": "4",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Twin Icarus Ironhail Heavy Stubber",
+      "name": "트윈 이카루스 아이언헤일 헤비 스터버",
       "enName": "Twin Icarus Ironhail Heavy Stubber",
       "range": "36\"",
       "A": "3",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Brutalis Fists",
+      "name": "브루탈리스 피스트",
       "enName": "Brutalis Fists",
       "range": "Melee",
       "A": "6",

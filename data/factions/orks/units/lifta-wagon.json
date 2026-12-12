@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Lifta Wagon",
+  "ko": "리프타 왜건",
   "en": "Lifta Wagon",
   "pts": 135,
   "base": "Use model",
@@ -39,7 +39,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Da Bigger Dey Are, Da Better Dey Drop",
+      "ko": "클수록 더 잘 떨어진다 (Da Bigger Dey Are, Da Better Dey Drop)",
       "desc": "아군 사격 페이즈에, , when this unit’s Lifta-droppa destroys an enemy MONSTER / VEHICLE model with Deadly Demise , that enemy model suffers a Deadly Demise on a roll of 3+, instead of a 6.",
       "enDesc": "In your Shooting phase , when this unit’s Lifta-droppa destroys an enemy MONSTER / VEHICLE model with Deadly Demise , that enemy model suffers a Deadly Demise on a roll of 3+, instead of a 6."
     }
@@ -55,7 +55,7 @@
   ],
   "weapons": [
     {
-      "name": "Lifta-droppa",
+      "name": "Lifta-droppa (무장)",
       "enName": "Lifta-droppa",
       "range": "36\"",
       "A": "4",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -106,7 +106,7 @@
       "abilities": []
     },
     {
-      "name": "Crushin' Bulk",
+      "name": "Crushin' Bulk (무장)",
       "enName": "Crushin' Bulk",
       "range": "Melee",
       "A": "6",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "name": "Grabbin Klaw'",
+      "name": "Grabbin 클로'",
       "enName": "Grabbin Klaw'",
       "range": "Melee",
       "A": "2",
@@ -132,7 +132,7 @@
       ]
     },
     {
-      "name": "Wreckin' Ball",
+      "name": "Wreckin' Ball (무장)",
       "enName": "Wreckin' Ball",
       "range": "Melee",
       "A": "1",

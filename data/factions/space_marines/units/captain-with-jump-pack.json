@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain With Jump Pack",
+  "ko": "점프 팩 캡틴",
   "en": "Captain With Jump Pack",
   "pts": 90,
   "base": "40mm",
@@ -49,17 +49,17 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Strategic Acumen",
+      "ko": "Strategic Acumen (특수 능력)",
       "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     },
     {
-      "ko": "Angel’s Wrath",
+      "ko": "천사의 분노 (Angel’s Wrath)",
       "desc": "이 유닛은 전진(Advance) 굴림과 돌격(Charge) 굴림에 +1 보너스를 얻습니다.",
       "enDesc": "This unit has +1 to advance rolls and charge rolls ."
     },
     {
-      "ko": "Relic Shield",
+      "ko": "렐릭 실드 (Relic Shield)",
       "desc": "이 모델의 체력(W)이 +1 증가합니다.",
       "enDesc": "This model has +1 W ."
     }
@@ -75,7 +75,7 @@
   ],
   "weapons": [
     {
-      "name": "Hand Flamer",
+      "name": "핸드 플레이머",
       "enName": "Hand Flamer",
       "range": "9\"",
       "A": "3",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma Pistol - Supercharge",
       "range": "12\"",
       "A": "1",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "name": "Chainsword",
+      "name": "체인소드",
       "enName": "Chainsword",
       "range": "Melee",
       "A": "8",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "name": "Power Fist",
+      "name": "파워 피스트",
       "enName": "Power Fist",
       "range": "Melee",
       "A": "5",
@@ -153,7 +153,7 @@
       "abilities": []
     },
     {
-      "name": "Relic Weapon",
+      "name": "유물 무기",
       "enName": "Relic Weapon",
       "range": "Melee",
       "A": "6",
@@ -164,7 +164,7 @@
       "abilities": []
     },
     {
-      "name": "Thunder Hammer",
+      "name": "썬더 해머",
       "enName": "Thunder Hammer",
       "range": "Melee",
       "A": "5",

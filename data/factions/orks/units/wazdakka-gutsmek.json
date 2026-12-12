@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Wazdakka Gutsmek",
+  "ko": "와즈다카 구츠멕",
   "en": "Wazdakka Gutsmek",
   "pts": 200,
   "base": "120 x 92mm",
@@ -45,22 +45,22 @@
       "enDesc": "Deadly Demise D3, Deep Strike, Lone Operative"
     },
     {
-      "ko": "Turbo Engine",
+      "ko": "터보 엔진 (Turbo Engine)",
       "desc": "이 유닛이 전진 또는 후퇴 이동을 해도 돌격을 선언할 수 있습니다.",
       "enDesc": "When this unit is selected to make an advance / fall-back move , that move does not prevent this unit from being eligible to declare a charge ."
     },
     {
-      "ko": "Shokk Attack Engine",
+      "ko": "Shokk Attack Engine (특수 능력)",
       "desc": "아군 지휘 페이즈에, , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
       "enDesc": "In your Command phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     },
     {
-      "ko": "Pulse Jet",
+      "ko": "Pulse Jet (특수 능력)",
       "desc": "아군 이동 페이즈에, , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move .",
       "enDesc": "In your Movement phase , when this unit is selected to move , if this unit is unengaged , this unit can make a pulse jet move ."
     },
     {
-      "ko": "Full Throttle",
+      "ko": "전속력 (Full Throttle)",
       "desc": "아군 지휘 페이즈에, , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase.",
       "enDesc": "In your Command phase , select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase."
     }
@@ -97,7 +97,7 @@
   ],
   "weapons": [
     {
-      "name": "Grabba Dragga",
+      "name": "Grabba Dragga (무장)",
       "enName": "Grabba Dragga",
       "range": "12\"",
       "A": "1",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "name": "Psyko-gatler",
+      "name": "Psyko-gatler (무장)",
       "enName": "Psyko-gatler",
       "range": "24\"",
       "A": "12",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "name": "Speeding Bulk and Flaming Exhaust",
+      "name": "Speeding Bulk and Flaming Exhaust (무장)",
       "enName": "Speeding Bulk and Flaming Exhaust",
       "range": "Melee",
       "A": "3",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "name": "Fixit’s Wrench",
+      "name": "Fixit’s Wrench (무장)",
       "enName": "Fixit’s Wrench",
       "range": "Melee",
       "A": "1",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "name": "Grabba Dragga",
+      "name": "Grabba Dragga (무장)",
       "enName": "Grabba Dragga",
       "range": "Melee",
       "A": "6",

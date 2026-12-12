@@ -43,7 +43,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Combat Embarkation",
+      "ko": "전투 탑승 (Combat Embarkation)",
       "desc": "상대 돌격 페이즈에 적이 돌격 목표를 지정했을 때, 그 목표 중 이 수송 차량 3\" 이내에 전원 위치하고 비교전 상태인 아군 ADEPTUS ASTARTES 유닛 1개를 탑승시킬 수 있습니다. 이후 적은 새 돌격 목표를 지정할 수 있습니다.",
       "enDesc": "In your opponent’s Charge phase , when an enemy unit has selected charge targets , you can select one friendly unengaged ADEPTUS ASTARTES unit that was one of those charge targets and is eligible to embark within this TRANSPORT . If every model in that unit is within 3\" of this TRANSPORT , that unit can embark within this TRANSPORT . That enemy unit can then select new charge targets for that charge move ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Defensive Array",
+      "name": "Defensive 어레이",
       "enName": "Defensive Array",
       "range": "24\"",
       "A": "18",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Hunter-slayer Missile",
+      "name": "헌터-slayer 미사일",
       "enName": "Hunter-slayer Missile",
       "range": "48\"",
       "A": "1",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Las-talon",
+      "name": "라스 탈론",
       "enName": "Las-talon",
       "range": "36\"",
       "A": "2",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",

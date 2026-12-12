@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Redemptor DreadnoughtL",
+  "ko": "리뎀터 드레드노트 L",
   "en": "Redemptor DreadnoughtL",
   "pts": 100,
   "base": "90mm",
@@ -41,7 +41,7 @@
       "enDesc": "Damaged 4, Deadly Demise D3"
     },
     {
-      "ko": "Duty Eternal",
+      "ko": "영원한 의무 (Duty Eternal)",
       "desc": "이 유닛의 T보다 높은 S로 이 유닛을 공격할 때 상처 굴림에 -1 페널티가 적용됩니다.",
       "enDesc": "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Fragstorm Grenade Launchers",
+      "name": "Fragstorm 수류탄 Launchers",
       "enName": "Fragstorm Grenade Launchers",
       "range": "18\"",
       "A": "6",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Heavy Onslaught Gatling Cannon",
+      "name": "헤비 Onslaught 개틀링 캐논",
       "enName": "Heavy Onslaught Gatling Cannon",
       "range": "24\"",
       "A": "12",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Icarus Rocket Pod",
+      "name": "이카루스 Rocket Pod",
       "enName": "Icarus Rocket Pod",
       "range": "24\"",
       "A": "3",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Macro Plasma Incinerator - Standard",
+      "name": "Macro 플라즈마 인시너레이터 - 일반",
       "enName": "Macro Plasma Incinerator - Standard",
       "range": "36\"",
       "A": "D3+3",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "name": "Macro Plasma Incinerator - Supercharge",
+      "name": "Macro 플라즈마 인시너레이터 - 과충전",
       "enName": "Macro Plasma Incinerator - Supercharge",
       "range": "36\"",
       "A": "D3+3",
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "Onslaught Gatling Cannon",
+      "name": "Onslaught 개틀링 캐논",
       "enName": "Onslaught Gatling Cannon",
       "range": "24\"",
       "A": "8",
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "name": "Storm Bolters",
+      "name": "스톰 볼터",
       "enName": "Storm Bolters",
       "range": "24\"",
       "A": "4",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "name": "Redemptor Fist",
+      "name": "리뎀터 피스트",
       "enName": "Redemptor Fist",
       "range": "Melee",
       "A": "5",

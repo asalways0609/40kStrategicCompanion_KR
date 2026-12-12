@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Centurion Assault Squad",
+  "ko": "센추리온 어썰트 스쿼드",
   "en": "Centurion Assault Squad",
   "pts": 150,
   "base": "32mm",
@@ -34,12 +34,12 @@
   ],
   "abilities": [
     {
-      "ko": "Annihilator Protocols",
+      "ko": "섬멸 프로토콜 (Annihilator Protocols)",
       "desc": "이 유닛이 MONSTER / VEHICLE / FORTIFICATION 유닛을 대상으로 하는 백병전 공격은 [SUSTAINED HITS 2]를 가집니다.",
       "enDesc": "This unit’s melee attacks that target a MONSTER / VEHICLE / FORTIFICATION unit have [SUSTAINED HITS 2] ."
     },
     {
-      "ko": "Centurion Assault Launcher",
+      "ko": "센추리온 어썰트 런처 (Centurion Assault Launcher)",
       "desc": "착용자는 EXPLOSIVES 키워드를 얻습니다.",
       "enDesc": "The bearer has the EXPLOSIVES keyword."
     }
@@ -47,7 +47,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Centurion Bolters",
+      "name": "센추리온 볼터",
       "enName": "Centurion Bolters",
       "range": "24\"",
       "A": "3",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "name": "Twin Flamer",
+      "name": "트윈 플레이머",
       "enName": "Twin Flamer",
       "range": "12\"",
       "A": "3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Twin Meltagun",
+      "name": "트윈 Meltagun",
       "enName": "Twin Meltagun",
       "range": "12\"",
       "A": "1",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Siege Drills",
+      "name": "Siege Drills (무장)",
       "enName": "Siege Drills",
       "range": "Melee",
       "A": "3",

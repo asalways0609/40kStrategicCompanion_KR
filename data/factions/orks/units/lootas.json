@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Lootas",
+  "ko": "루타스",
   "en": "Lootas",
   "pts": 100,
   "base": "32mm",
@@ -30,7 +30,7 @@
   ],
   "abilities": [
     {
-      "ko": "Dat's Our Loot",
+      "ko": "저건 우리 전리품이다 (Dat's Our Loot)",
       "desc": "This unit’s ranged attacks can 명중 굴림 1 리롤. This unit’s ranged attacks that target a unit within range of an objective can re-roll hit rolls .",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls of 1. This unit’s ranged attacks that target a unit within range of an objective can re-roll hit rolls ."
     }
@@ -38,7 +38,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "name": "Deffgun",
+      "name": "데프건",
       "enName": "Deffgun",
       "range": "48\"",
       "A": "2",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -103,7 +103,7 @@
       "abilities": []
     },
     {
-      "name": "Gun Stock and Fists",
+      "name": "건 Stock and 피스트",
       "enName": "Gun Stock and Fists",
       "range": "Melee",
       "A": "2",

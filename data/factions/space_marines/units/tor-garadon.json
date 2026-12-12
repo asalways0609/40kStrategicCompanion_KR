@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Tor Garadon",
+  "ko": "토르 가라돈",
   "en": "Tor Garadon",
   "pts": 90,
   "base": "40mm",
@@ -45,7 +45,7 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Siege Captain",
+      "ko": "공성 대장 (Siege Captain)",
       "desc": "이 모델이 FORTIFICATION / MONSTER / VEHICLE 유닛을 공격할 때 S, AP, D가 각각 +2 향상됩니다.",
       "enDesc": "This model’s attacks that target a FORTIFICATION / MONSTER / VEHICLE unit have +2 S , AP and D ."
     },
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Artificer Grav-gun",
+      "name": "장인제 그라브 건",
       "enName": "Artificer Grav-gun",
       "range": "18\"",
       "A": "3",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Hand of Defiance",
+      "name": "Hand of Defiance (무장)",
       "enName": "Hand of Defiance",
       "range": "Melee",
       "A": "5",

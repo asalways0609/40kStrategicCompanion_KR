@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Tarantula Air Defence Battery",
+  "ko": "타란툴라 대공 포대",
   "en": "Tarantula Air Defence Battery",
   "pts": 70,
   "base": "Use model",
@@ -39,7 +39,7 @@
       "enDesc": "Deadly Demise 1"
     },
     {
-      "ko": "Sentry Programming (Once per phase, per unit)",
+      "ko": "센트리 프로그래밍 (Sentry Programming) (Once per phase, per unit)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
       "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
     }
@@ -55,7 +55,7 @@
   ],
   "weapons": [
     {
-      "name": "Tarantula Air Defence Missiles",
+      "name": "Tarantula Air Defence Missiles (무장)",
       "enName": "Tarantula Air Defence Missiles",
       "range": "48\"",
       "A": "3",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "1",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Cato Sicarius",
+  "ko": "카토 시카리우스",
   "en": "Cato Sicarius",
   "pts": 115,
   "base": "40mm",
@@ -45,17 +45,17 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Captain of the Honour Guard",
+      "ko": "명예 근위대장 (Captain of the Honour Guard)",
       "desc": "아미에 마르네우스 칼가르(MARNEUS CALGAR) 유닛이 포함된 경우, 이 유닛의 지휘관(Leader) 능력을 지원(Support) 능력으로 대체합니다(동일 유닛에 합류 가능).",
       "enDesc": "If your army includes a MARNEUS CALGAR unit, replace this unit’s Leader ability with the Support ability (this unit can still be attached to the same units)."
     },
     {
-      "ko": "Knight Champion of Macragge (Once per phase, per army)",
+      "ko": "마크라그의 기사 챔피언 (Knight Champion of Macragge) (Once per phase, per army)",
       "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
       "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
     },
     {
-      "ko": "Honour or Death",
+      "ko": "명예 혹은 죽음 (Honour or Death)",
       "desc": "이 유닛에 영웅적 개입(Heroic Intervention) 스트라타젬을 사용할 때 비용이 1 CP 감소합니다 (-1 CP).",
       "enDesc": "When you target this unit with the Heroic Intervention stratagem , that use is -1 CP."
     }
@@ -71,7 +71,7 @@
   ],
   "weapons": [
     {
-      "name": "Artisan Plasma Pistol",
+      "name": "장인제 플라즈마 피스톨",
       "enName": "Artisan Plasma Pistol",
       "range": "12\"",
       "A": "1",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "name": "Talassarian Tempest Blade - Strike",
+      "name": "Talassarian Tempest 블레이드 - 일격",
       "enName": "Talassarian Tempest Blade - Strike",
       "range": "Melee",
       "A": "4",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Talassarian Tempest Blade - Coup de Grace",
+      "name": "Talassarian Tempest 블레이드 - Coup de Grace",
       "enName": "Talassarian Tempest Blade - Coup de Grace",
       "range": "Melee",
       "A": "6",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "name": "Talassarian Tempest Blade - Sweep",
+      "name": "Talassarian Tempest 블레이드 - 휩쓸기",
       "enName": "Talassarian Tempest Blade - Sweep",
       "range": "Melee",
       "A": "9",

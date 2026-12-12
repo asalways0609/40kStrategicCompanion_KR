@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Judiciar",
+  "ko": "주디시아르",
   "en": "Judiciar",
   "pts": 50,
   "base": "40mm",
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Absolvor Bolt Pistol",
+      "name": "앱솔버 볼트 피스톨",
       "enName": "Absolvor Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "name": "Executioner Relic Blade",
+      "name": "Executioner 유물 블레이드",
       "enName": "Executioner Relic Blade",
       "range": "Melee",
       "A": "5",

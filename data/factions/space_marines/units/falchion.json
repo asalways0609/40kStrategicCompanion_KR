@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Falchion",
+  "ko": "팔시온",
   "en": "Falchion",
   "pts": 420,
   "base": "Use model",
@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise D6+2, Damaged 8"
     },
     {
-      "ko": "Titan-killer",
+      "ko": "타이탄 킬러 (Titan-killer)",
       "desc": "이 유닛의 Twin Falchion Volcano Cannon으로 MONSTER / VEHICLE 유닛을 사격할 때 [DEVASTATING WOUNDS]가 적용됩니다.",
       "enDesc": "This unit’s Twin Falchion Volcano Cannon ranged attacks that target a MONSTER / VEHICLE unit have [DEVASTATING WOUNDS] ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Laser Destroyer",
+      "name": "Laser Destroyer (무장)",
       "enName": "Laser Destroyer",
       "range": "72\"",
       "A": "2",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "name": "Quad Lascannon",
+      "name": "Quad 라스캐논",
       "enName": "Quad Lascannon",
       "range": "48\"",
       "A": "4",
@@ -116,7 +116,7 @@
       "abilities": []
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "name": "Twin Falchion Volcano Cannon",
+      "name": "트윈 Falchion Volcano 캐논",
       "enName": "Twin Falchion Volcano Cannon",
       "range": "120\"",
       "A": "D3+1",
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Flamer",
+      "name": "트윈 헤비 플레이머",
       "enName": "Twin Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

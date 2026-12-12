@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Suboden Khan",
+  "ko": "수보덴 칸",
   "en": "Suboden Khan",
   "pts": 105,
   "base": "90 x 52mm",
@@ -45,7 +45,7 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Spear of Chogoris",
+      "ko": "Spear of Chogoris (특수 능력)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls .",
       "enDesc": "This unit’s ranged attacks have [Assault] . When this unit is selected to make an advance move , that advance move does not prevent this unit from being eligible to declare a charge . If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls ."
     },
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Onslaught gatling cannon",
+      "name": "Onslaught 개틀링 캐논",
       "enName": "Onslaught gatling cannon",
       "range": "24\"",
       "A": "8",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Stormtooth",
+      "name": "Stormtooth (무장)",
       "enName": "Stormtooth",
       "range": "Melee",
       "A": "6",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "name": "Power Sword",
+      "name": "파워 소드",
       "enName": "Power Sword",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kratos",
+  "ko": "크라토스",
   "en": "Kratos",
   "pts": 240,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Line-breaker",
+      "ko": "Line-breaker (특수 능력)",
       "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot using close-quarters shooting : This unit’s attacks that target a unit engaged with this unit can ignore modifiers to: BS . Hit rolls . For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast] : If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Autocannon",
+      "name": "오토캐논",
       "enName": "Autocannon",
       "range": "48\"",
       "A": "4",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Damnatus",
+      "name": "콤비 weapon - Damnatus",
       "enName": "Combi-weapon - Damnatus",
       "range": "12\"",
       "A": "1",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Infernus",
+      "name": "콤비 weapon - Infernus",
       "enName": "Combi-weapon - Infernus",
       "range": "12\"",
       "A": "3",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Purgatus",
+      "name": "콤비 weapon - Purgatus",
       "enName": "Combi-weapon - Purgatus",
       "range": "24\"",
       "A": "2",
@@ -108,7 +108,7 @@
       "abilities": []
     },
     {
-      "name": "Havoc Launcher",
+      "name": "Havoc 런처",
       "enName": "Havoc Launcher",
       "range": "48\"",
       "A": "3",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "name": "Kratos Battle Cannon - Blast",
+      "name": "Kratos Battle 캐논 - Blast",
       "enName": "Kratos Battle Cannon - Blast",
       "range": "36\"",
       "A": "D3+3",
@@ -175,7 +175,7 @@
       ]
     },
     {
-      "name": "Kratos Battle Cannon - Piercing",
+      "name": "Kratos Battle 캐논 - Piercing",
       "enName": "Kratos Battle Cannon - Piercing",
       "range": "36\"",
       "A": "1",
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "name": "Lascannon",
+      "name": "라스캐논",
       "enName": "Lascannon",
       "range": "48\"",
       "A": "1",
@@ -199,7 +199,7 @@
       "abilities": []
     },
     {
-      "name": "Melta Blast-gun",
+      "name": "멜타 Blast-건",
       "enName": "Melta Blast-gun",
       "range": "24\"",
       "A": "4",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -225,7 +225,7 @@
       ]
     },
     {
-      "name": "Twin Boltgun",
+      "name": "트윈 Boltgun",
       "enName": "Twin Boltgun",
       "range": "24\"",
       "A": "2",
@@ -239,7 +239,7 @@
       ]
     },
     {
-      "name": "Volkite Caliver",
+      "name": "Volkite Caliver (무장)",
       "enName": "Volkite Caliver",
       "range": "24\"",
       "A": "2",
@@ -252,7 +252,7 @@
       ]
     },
     {
-      "name": "Volkite Cardanelle",
+      "name": "Volkite Cardanelle (무장)",
       "enName": "Volkite Cardanelle",
       "range": "36\"",
       "A": "9",
@@ -265,7 +265,7 @@
       ]
     },
     {
-      "name": "Volkite Culverin",
+      "name": "Volkite Culverin (무장)",
       "enName": "Volkite Culverin",
       "range": "36\"",
       "A": "4",
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

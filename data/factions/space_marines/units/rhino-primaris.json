@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Rhino Primaris",
+  "ko": "라이노 프라이머리스",
   "en": "Rhino Primaris",
   "pts": 95,
   "base": "Use model",
@@ -43,12 +43,12 @@
       "enDesc": "Deadly Demise D3"
     },
     {
-      "ko": "Self-repair",
+      "ko": "Self-repair (특수 능력)",
       "desc": "아군 지휘 페이즈에, , this unit heals 1 wound.",
       "enDesc": "In your Command phase , this unit heals 1 wound."
     },
     {
-      "ko": "Orbital Comms Array",
+      "ko": "궤도 통신 배열 (Orbital Comms Array)",
       "desc": "아군 ADEPTUS ASTARTES 유닛이 이 유닛 6\" 이내에 있을 때, 해당 유닛에 스트라타젬을 사용할 때마다 1D6을 굴려 5+면 1 CP를 얻습니다.",
       "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, each time you target that unit with a stratagem roll 1D6: On a 5+, you gain 1 CP."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "Twin Plasma Gun - Standard",
+      "name": "트윈 플라즈마 건 - 일반",
       "enName": "Twin Plasma Gun - Standard",
       "range": "24\"",
       "A": "1",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "name": "Twin Plasma Gun - Supercharge",
+      "name": "트윈 플라즈마 건 - 과충전",
       "enName": "Twin Plasma Gun - Supercharge",
       "range": "24\"",
       "A": "1",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "3",

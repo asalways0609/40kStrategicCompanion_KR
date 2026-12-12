@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Bannernob",
+  "ko": "배너놉",
   "en": "Bannernob",
   "pts": 30,
   "base": "40mm",
@@ -45,7 +45,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Shoota",
+      "name": "슈타",
       "enName": "Shoota",
       "range": "18\"",
       "A": "2",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "name": "Kustom Choppa",
+      "name": "커스텀 초파",
       "enName": "Kustom Choppa",
       "range": "Melee",
       "A": "4",

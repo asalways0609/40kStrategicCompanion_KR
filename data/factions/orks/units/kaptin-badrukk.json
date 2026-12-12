@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kaptin Badrukk",
+  "ko": "캡틴 배드럭",
   "en": "Kaptin Badrukk",
   "pts": 80,
   "base": "40mm",
@@ -39,12 +39,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Flashiest Gitz",
+      "ko": "가장 화려한 기츠 (Flashiest Gitz)",
       "desc": "이 유닛의 원거리 공격은 명중 굴림을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s ranged attacks can re-roll hit rolls ."
     },
     {
-      "ko": "Ded Glowy Ammo",
+      "ko": "엄청 빛나는 탄약 (Ded Glowy Ammo)",
       "desc": "이 모델 6\" 이내의 적 유닛은 내구력(T)이 1 감소합니다 (-1 T).",
       "enDesc": "Enemy units within 6\" of this model have -1 T ."
     }
@@ -52,7 +52,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Da Rippa - Standard",
+      "name": "Da Rippa - 일반",
       "enName": "Da Rippa - Standard",
       "range": "24\"",
       "A": "3",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "name": "Da Rippa - Supercharge",
+      "name": "Da Rippa - 과충전",
       "enName": "Da Rippa - Supercharge",
       "range": "24\"",
       "A": "3",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "name": "Choppa",
+      "name": "초파",
       "enName": "Choppa",
       "range": "Melee",
       "A": "3",

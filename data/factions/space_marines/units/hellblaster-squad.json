@@ -44,7 +44,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "name": "Plasma Incinerator - Standard",
+      "name": "플라즈마 인시너레이터 - 일반",
       "enName": "Plasma Incinerator - Standard",
       "range": "24\"",
       "A": "2",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Plasma Incinerator - Supercharge",
+      "name": "플라즈마 인시너레이터 - 과충전",
       "enName": "Plasma Incinerator - Supercharge",
       "range": "24\"",
       "A": "2",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma Pistol - Supercharge",
       "range": "12\"",
       "A": "1",

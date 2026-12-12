@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "WarbossL",
+  "ko": "워보스 L",
   "en": "WarbossL",
   "pts": 100,
   "base": "50mm",
@@ -41,17 +41,17 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Boss’ Ammo Runt (Once per battle, per unit)",
+      "ko": "보스의 탄약 런트 (Boss’ Ammo Runt) (Once per battle, per unit)",
       "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, this model’s ranged attacks have 명중 굴림 +1 . Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this model’s ranged attacks have +1 to hit rolls . Place a Boss’ Ammo Runt token next to the unit, removing it when this ability is used."
     },
     {
-      "ko": "Might Is Right",
+      "ko": "힘이 곧 정의 (Might Is Right)",
       "desc": "이번 턴에 이 유닛이 돌격 이동을 했다면, 이 모델의 백병전 공격은 +3 A, +2 S를 얻습니다.",
       "enDesc": "If this unit made a charge move this turn, this model’s melee attacks have: +3 A . +2 S ."
     },
     {
-      "ko": "Intimidating Motivation (Once per battle round, per army)",
+      "ko": "위협적인 동기부여 (Intimidating Motivation) (Once per battle round, per army)",
       "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ORKS unit within 6\" of this unit. That unit: Is no longer battle-shocked . Is riled up until the start of your next turn."
     }
@@ -74,7 +74,7 @@
   ],
   "weapons": [
     {
-      "name": "Kombi-rokkit - Busta Rokkit",
+      "name": "Kombi-로킷 - Busta 로킷",
       "enName": "Kombi-rokkit - Busta Rokkit",
       "range": "24\"",
       "A": "1",
@@ -85,7 +85,7 @@
       "abilities": []
     },
     {
-      "name": "Kombi-rokkit - Shoota",
+      "name": "Kombi-로킷 - 슈타",
       "enName": "Kombi-rokkit - Shoota",
       "range": "18\"",
       "A": "2",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "name": "Kombi-skorcha - Shoota",
+      "name": "Kombi-스코르차 - 슈타",
       "enName": "Kombi-skorcha - Shoota",
       "range": "18\"",
       "A": "2",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "Kombi-skorcha - Skorcha",
+      "name": "Kombi-스코르차 - 스코르차",
       "enName": "Kombi-skorcha - Skorcha",
       "range": "12\"",
       "A": "3",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota",
+      "name": "커스텀 슈타",
       "enName": "Kustom Shoota",
       "range": "18\"",
       "A": "4",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "name": "Kustom Choppa",
+      "name": "커스텀 초파",
       "enName": "Kustom Choppa",
       "range": "Melee",
       "A": "6",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "6",

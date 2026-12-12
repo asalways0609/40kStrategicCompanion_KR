@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Reiver Squad",
+  "ko": "리버 스쿼드",
   "en": "Reiver Squad",
   "pts": 85,
   "base": "32mm",
@@ -43,7 +43,7 @@
       "enDesc": "Scouts 6\""
     },
     {
-      "ko": "Terror Troops (Aura)",
+      "ko": "공포 부대 (Terror Troops) (Aura)",
       "desc": "이 유닛 3\" 이내에 있는 적 모델은 목표 확보력(OC)이 1 감소합니다 (-1 OC).",
       "enDesc": "While an enemy model is within 3\" of this unit, that enemy model has -1 OC ."
     },
@@ -74,7 +74,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Carbine",
+      "name": "볼트 카빈",
       "enName": "Bolt Carbine",
       "range": "18\"",
       "A": "3",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Special-issue Bolt Pistol",
+      "name": "Special-issue Bolt 피스톨",
       "enName": "Special-issue Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "Monomolecular Combat Knife",
+      "name": "Monomolecular Combat Knife (무장)",
       "enName": "Monomolecular Combat Knife",
       "range": "Melee",
       "A": "4",

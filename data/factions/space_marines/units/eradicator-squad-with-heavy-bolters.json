@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Eradicator Squad with Heavy Bolters",
+  "ko": "헤비 볼터 이래디케이터 스쿼드",
   "en": "Eradicator Squad with Heavy Bolters",
   "pts": 100,
   "base": "32mm",
@@ -36,7 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "Overlapping Destruction",
+      "ko": "Overlapping Destruction (특수 능력)",
       "desc": "아군 사격 페이즈에, , you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1] .",
       "enDesc": "In your Shooting phase , you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [BLAST 1] ."
     }
@@ -52,7 +52,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",

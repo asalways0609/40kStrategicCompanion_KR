@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Grot Tanks",
+  "ko": "그롯 탱크",
   "en": "Grot Tanks",
   "pts": 155,
   "base": "Use model",
@@ -39,7 +39,7 @@
       "enDesc": "Deadly Demise 1"
     },
     {
-      "ko": "Scatter! (Once per phase, per unit)",
+      "ko": "흩어져! (Scatter!) (Once per phase, per unit)",
       "desc": "상대 이동 페이즈에 적 유닛이 이 유닛 8\" 이내에서 이동을 마치면, 비교전 상태일 때 최대 6\" 일반 이동을 할 수 있습니다.",
       "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged , this unit can make a normal move of up to 6\"."
     }
@@ -55,7 +55,7 @@
   ],
   "weapons": [
     {
-      "name": "Grot Tank Shoota",
+      "name": "그롯 Tank 슈타",
       "enName": "Grot Tank Shoota",
       "range": "36\"",
       "A": "3",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "Grotzooka",
+      "name": "Grotzooka (무장)",
       "enName": "Grotzooka",
       "range": "18\"",
       "A": "D3+3",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -120,7 +120,7 @@
       "abilities": []
     },
     {
-      "name": "Skorcha",
+      "name": "스코르차",
       "enName": "Skorcha",
       "range": "12\"",
       "A": "3",
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "name": "Ramshackle Hull",
+      "name": "Ramshackle Hull (무장)",
       "enName": "Ramshackle Hull",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Roboute Guilliman",
+  "ko": "로부테 길리먼",
   "en": "Roboute Guilliman",
   "pts": 415,
   "base": "60mm",
@@ -45,17 +45,17 @@
       "enDesc": "Feel No Pain 5+"
     },
     {
-      "ko": "Codex Adept",
+      "ko": "코덱스 숙련자 (Codex Adept)",
       "desc": "이 유닛에는 돌격 교리(Assault), 데바스테이터 교리(Devastator), 전술 교리(Tactical)가 모두 활성화됩니다.",
       "enDesc": "The assault doctrine , devastator doctrine and tactical doctrine are active for this unit."
     },
     {
-      "ko": "Primarch of the XIII (Aura)",
+      "ko": "Primarch of the XIII (Aura) (특수 능력)",
       "desc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: 명중 굴림 1 리롤. 상처 굴림 1 리롤.",
       "enDesc": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
     },
     {
-      "ko": "Author of the Codex",
+      "ko": "코덱스의 저자 (Author of the Codex)",
       "desc": "아군 이동 페이즈에, , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase .",
       "enDesc": "In your Movement phase , you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine . That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase ."
     },
@@ -76,7 +76,7 @@
   ],
   "weapons": [
     {
-      "name": "Hand of Dominion",
+      "name": "Hand of Dominion (무장)",
       "enName": "Hand of Dominion",
       "range": "36\"",
       "A": "4",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Emperor’s Sword",
+      "name": "Emperor’s 소드",
       "enName": "Emperor’s Sword",
       "range": "Melee",
       "A": "10",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "name": "Hand of Dominion",
+      "name": "Hand of Dominion (무장)",
       "enName": "Hand of Dominion",
       "range": "Melee",
       "A": "7",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kill Rig",
+  "ko": "킬 리그",
   "en": "Kill Rig",
   "pts": 100,
   "base": "170 x 109mm",
@@ -43,17 +43,17 @@
       "enDesc": "Damaged 6, Deadly Demise D6, Feel No Pain 5+"
     },
     {
-      "ko": "Beastscent (psychic level 1)",
+      "ko": "야수의 냄새 (Beastscent) (psychic level 1)",
       "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have 상처 굴림 +1 until the end of the turn.",
       "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . That disembarking unit’s attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls until the end of the turn."
     },
     {
-      "ko": "Warpath (psychic level 1)",
+      "ko": "Warpath (psychic level 1) (특수 능력)",
       "desc": "백병전 페이즈에, , 이 유닛이 백병전 대상으로 선택될 때, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 백병전 공격은 다음을 얻습니다: [Lethal Hits] and [Psychic] .",
       "enDesc": "In the Fight phase , when this unit is selected to fight , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have [Lethal Hits] and [Psychic] ."
     },
     {
-      "ko": "Wurrboy (psyker level 1)",
+      "ko": "Wurrboy (psyker level 1) (특수 능력)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     }
@@ -76,7 +76,7 @@
   ],
   "weapons": [
     {
-      "name": "’Eavy Lobba",
+      "name": "’Eavy Lobba (무장)",
       "enName": "’Eavy Lobba",
       "range": "48\"",
       "A": "3",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Stikka Kannon",
+      "name": "Stikka 캐논",
       "enName": "Stikka Kannon",
       "range": "12\"",
       "A": "1",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Wurrtower",
+      "name": "Wurrtower (무장)",
       "enName": "Wurrtower",
       "range": "24\"",
       "A": "1",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "name": "Butcha Boyz",
+      "name": "Butcha Boyz (무장)",
       "enName": "Butcha Boyz",
       "range": "Melee",
       "A": "4",
@@ -132,7 +132,7 @@
       ]
     },
     {
-      "name": "Savage Horns and Hooves",
+      "name": "Savage Horns and Hooves (무장)",
       "enName": "Savage Horns and Hooves",
       "range": "Melee",
       "A": "4",
@@ -146,7 +146,7 @@
       ]
     },
     {
-      "name": "Saw Blades",
+      "name": "Saw Blades (무장)",
       "enName": "Saw Blades",
       "range": "Melee",
       "A": "6",

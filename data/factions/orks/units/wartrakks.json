@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Wartrakks",
+  "ko": "워트랙",
   "en": "Wartrakks",
   "pts": 70,
   "base": "105 x 70mm",
@@ -37,7 +37,7 @@
       "enDesc": "While each model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units), this unit has Lone Operative ."
     },
     {
-      "ko": "Bust ’Em",
+      "ko": "박살내라 (Bust ’Em)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: Friendly SPEED FREEKS units’ attacks that target a busted unit have [Lethal Hits] .",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. That unit is busted until the end of the turn: Friendly SPEED FREEKS units’ attacks that target a busted unit have [Lethal Hits] ."
     }
@@ -53,7 +53,7 @@
   ],
   "weapons": [
     {
-      "name": "Kustom Shoota",
+      "name": "커스텀 슈타",
       "enName": "Kustom Shoota",
       "range": "18\"",
       "A": "4",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "name": "Multi-busta Launcha",
+      "name": "Multi-busta 런처",
       "enName": "Multi-busta Launcha",
       "range": "24\"",
       "A": "D3+3",
@@ -78,7 +78,7 @@
       "abilities": []
     },
     {
-      "name": "Kustom Choppa",
+      "name": "커스텀 초파",
       "enName": "Kustom Choppa",
       "range": "Melee",
       "A": "4",

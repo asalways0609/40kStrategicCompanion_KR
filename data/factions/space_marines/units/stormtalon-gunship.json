@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Stormtalon Gunship",
+  "ko": "스톰탈론 건쉽",
   "en": "Stormtalon Gunship",
   "pts": 165,
   "base": "120 x 92mm",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise D3"
     },
     {
-      "ko": "Strafing Run",
+      "ko": "Strafing Run (특수 능력)",
       "desc": "This unit’s ranged attacks that target a non- FLY unit have 명중 굴림 +1 .",
       "enDesc": "This unit’s ranged attacks that target a non- FLY unit have +1 to hit rolls ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Skyhammer Missile Launcher",
+      "name": "Skyhammer 미사일 런처",
       "enName": "Skyhammer Missile Launcher",
       "range": "48\"",
       "A": "3",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "name": "Twin Assault Cannon",
+      "name": "트윈 어썰트 캐논",
       "enName": "Twin Assault Cannon",
       "range": "24\"",
       "A": "6",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "name": "Typhoon Missile Launcher - Frag",
+      "name": "Typhoon 미사일 런처 - 파편탄",
       "enName": "Typhoon Missile Launcher - Frag",
       "range": "48\"",
       "A": "6",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "name": "Typhoon Missile Launcher - Krak",
+      "name": "Typhoon 미사일 런처 - 크랙탄",
       "enName": "Typhoon Missile Launcher - Krak",
       "range": "48\"",
       "A": "2",
@@ -129,7 +129,7 @@
       "abilities": []
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "3",

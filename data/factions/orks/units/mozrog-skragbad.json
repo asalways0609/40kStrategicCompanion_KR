@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Mozrog Skragbad",
+  "ko": "모즈로그 스크래그배드",
   "en": "Mozrog Skragbad",
   "pts": 170,
   "base": "80mm",
@@ -46,7 +46,7 @@
       "enDesc": "In the Fight phase , when this model is destroyed , if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model from the battlefield. When this unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
     },
     {
-      "ko": "Da Bigger Dey Iz…",
+      "ko": "클수록... (Da Bigger Dey Iz…)",
       "desc": "이 유닛이 MONSTER / VEHICLE 유닛을 대상으로 하는 백병전 공격은 상처 굴림을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s melee attacks that target a MONSTER / VEHICLE unit can re-roll wound rolls ."
     },
@@ -59,7 +59,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Thump Gun",
+      "name": "섬프 건",
       "enName": "Thump Gun",
       "range": "18\"",
       "A": "3",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Big Chompa’s Jaws",
+      "name": "빅 Chompa’s 턱",
       "enName": "Big Chompa’s Jaws",
       "range": "Melee",
       "A": "3",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Gutrippa - Standard",
+      "name": "Gutrippa - 일반",
       "enName": "Gutrippa - Standard",
       "range": "Melee",
       "A": "6",
@@ -95,11 +95,12 @@
       "AP": "-2",
       "D": "2",
       "abilities": [
-        "CLEAVE 1"
+        "CLEAVE 1",
+        "HUNTER: MONSTER/VEHICLE"
       ]
     },
     {
-      "name": "Gutrippa - Hunter",
+      "name": "Gutrippa - 헌터",
       "enName": "Gutrippa - Hunter",
       "range": "Melee",
       "A": "6",
@@ -108,7 +109,8 @@
       "AP": "-2",
       "D": "D6+1",
       "abilities": [
-        "Lethal Hits"
+        "Lethal Hits",
+        "HUNTER: MONSTER/VEHICLE"
       ]
     }
   ]

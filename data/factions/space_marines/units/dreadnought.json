@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Dreadnought",
+  "ko": "드레드노트",
   "en": "Dreadnought",
   "pts": 135,
   "base": "60mm",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise 1"
     },
     {
-      "ko": "Wisdom of the Ancients",
+      "ko": "Wisdom of the Ancients (특수 능력)",
       "desc": "While a friendly ADEPTUS ASTARTES INFANTRY unit is within 6\" of this model, that unit’s attacks can 명중 굴림 1 리롤.",
       "enDesc": "While a friendly ADEPTUS ASTARTES INFANTRY unit is within 6\" of this model, that unit’s attacks can re-roll hit rolls of 1."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Assault Cannon",
+      "name": "어썰트 캐논",
       "enName": "Assault Cannon",
       "range": "24\"",
       "A": "6",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Heavy Plasma Cannon - Standard",
+      "name": "헤비 플라즈마 캐논 - 일반",
       "enName": "Heavy Plasma Cannon - Standard",
       "range": "36\"",
       "A": "3",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Heavy Plasma Cannon - Supercharge",
+      "name": "헤비 플라즈마 캐논 - 과충전",
       "enName": "Heavy Plasma Cannon - Supercharge",
       "range": "36\"",
       "A": "3",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "name": "Missile Launcher - Frag",
+      "name": "미사일 런처 - 파편탄",
       "enName": "Missile Launcher - Frag",
       "range": "48\"",
       "A": "4",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "name": "Missile Launcher - Krak",
+      "name": "미사일 런처 - 크랙탄",
       "enName": "Missile Launcher - Krak",
       "range": "48\"",
       "A": "1",
@@ -129,7 +129,7 @@
       "abilities": []
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -155,7 +155,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "name": "Crushing Feet",
+      "name": "Crushing Feet (무장)",
       "enName": "Crushing Feet",
       "range": "Melee",
       "A": "5",
@@ -179,7 +179,7 @@
       "abilities": []
     },
     {
-      "name": "Dreadnought Fist",
+      "name": "드레드노트 피스트",
       "enName": "Dreadnought Fist",
       "range": "Melee",
       "A": "5",

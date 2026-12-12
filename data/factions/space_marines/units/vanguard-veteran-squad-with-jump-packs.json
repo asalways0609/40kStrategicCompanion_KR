@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Vanguard Veteran Squad With Jump Packs",
+  "ko": "점프 팩 뱅가드 베테랑 스쿼드",
   "en": "Vanguard Veteran Squad With Jump Packs",
   "pts": 100,
   "base": "32mm",
@@ -45,12 +45,12 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Vanguard Assault",
+      "ko": "Vanguard Assault (특수 능력)",
       "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 A .",
       "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have +1 A ."
     },
     {
-      "ko": "Combat Shield",
+      "ko": "컴뱃 실드 (Combat Shield)",
       "desc": "이 모델은 5+ 무적 세이브(InSv)를 가집니다.",
       "enDesc": "This model has 5+ InSv ."
     }
@@ -58,7 +58,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Plasma pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "name": "Plasma pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma pistol - Supercharge",
       "range": "12\"",
       "A": "1",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "name": "Master-crafted Power Weapon",
+      "name": "장인제 파워 Weapon",
       "enName": "Master-crafted Power Weapon",
       "range": "Melee",
       "A": "3",
@@ -109,7 +109,7 @@
       "abilities": []
     },
     {
-      "name": "Power Fist",
+      "name": "파워 피스트",
       "enName": "Power Fist",
       "range": "Melee",
       "A": "3",
@@ -120,7 +120,7 @@
       "abilities": []
     },
     {
-      "name": "Relic Blade",
+      "name": "유물 블레이드",
       "enName": "Relic Blade",
       "range": "Melee",
       "A": "3",
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "name": "Thunder Hammer",
+      "name": "썬더 해머",
       "enName": "Thunder Hammer",
       "range": "Melee",
       "A": "3",

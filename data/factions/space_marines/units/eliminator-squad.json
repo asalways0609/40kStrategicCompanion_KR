@@ -43,12 +43,12 @@
       "enDesc": "Infiltrators, Stealth"
     },
     {
-      "ko": "Chameleoline Cloaks",
+      "ko": "카멜레올린 망토 (Chameleoline Cloaks)",
       "desc": "이 유닛의 탐지 거리(Detection Range)가 3\" 감소합니다 (-3\").",
       "enDesc": "This unit has -3\" detection range ."
     },
     {
-      "ko": "Special-issue Optics and Ammunition",
+      "ko": "특수 조준경과 탄약 (Special-issue Optics and Ammunition)",
       "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can select one of the following: 이 유닛의 원거리 공격은 다음을 얻습니다: [Ignores Cover] . Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can select one of the following: This unit’s ranged attacks have [Ignores Cover] . Or: Select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot."
     }
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Bolt Sniper Rifle",
+      "name": "볼트 스나이퍼 라이플",
       "enName": "Bolt Sniper Rifle",
       "range": "36\"",
       "A": "1",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "name": "Instigator Bolt Carbine",
+      "name": "Instigator Bolt 카빈",
       "enName": "Instigator Bolt Carbine",
       "range": "24\"",
       "A": "2",

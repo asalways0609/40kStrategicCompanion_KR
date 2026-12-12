@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Apothecary Biologis",
+  "ko": "아포세카리 바이올로지스",
   "en": "Apothecary Biologis",
   "pts": 60,
   "base": "40mm",
@@ -43,7 +43,7 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Vivispectral Analysis Targeting",
+      "ko": "생체분광 분석 조준 (Vivispectral Analysis Targeting)",
       "desc": "이 유닛의 공격은 [Lethal Hits: 비-VEHICLE] 특성을 가집니다.",
       "enDesc": "This unit’s attacks have [Lethal Hits: non- Vehicle] ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Absolvor Bolt Pistol",
+      "name": "앱솔버 볼트 피스톨",
       "enName": "Absolvor Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "name": "Servo-armature",
+      "name": "Servo-armature (무장)",
       "enName": "Servo-armature",
       "range": "Melee",
       "A": "4",

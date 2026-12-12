@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "GorkanautL",
+  "ko": "고르카넛 L",
   "en": "GorkanautL",
   "pts": 100,
   "base": "170 x 109mm",
@@ -43,12 +43,12 @@
       "enDesc": "Damaged 7, Deadly Demise D6, Super-heavy Walker"
     },
     {
-      "ko": "Gut Hatch",
+      "ko": "배 해치 (Gut Hatch)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
       "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
     },
     {
-      "ko": "Big an’ Stompy",
+      "ko": "크고 짓밟는 (Big an’ Stompy)",
       "desc": "This unit’s melee attacks can 명중 굴림 1 리롤.",
       "enDesc": "This unit’s melee attacks can re-roll hit rolls of 1."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Deffstorm Mega-shoota - Aimed",
+      "name": "Deffstorm 메가-슈타 - 조준 사격",
       "enName": "Deffstorm Mega-shoota - Aimed",
       "range": "36\"",
       "A": "20",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "Deffstorm Mega-shoota - Point Blank",
+      "name": "Deffstorm 메가-슈타 - 영거리",
       "enName": "Deffstorm Mega-shoota - Point Blank",
       "range": "12\"",
       "A": "3D6",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Dual Big Shoota",
+      "name": "Dual 빅 슈타",
       "enName": "Dual Big Shoota",
       "range": "36\"",
       "A": "6",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -128,7 +128,7 @@
       "abilities": []
     },
     {
-      "name": "Skorcha",
+      "name": "스코르차",
       "enName": "Skorcha",
       "range": "12\"",
       "A": "3",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "name": "Klaw of Gork",
+      "name": "클로 of Gork",
       "enName": "Klaw of Gork",
       "range": "Melee",
       "A": "6",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Burna Boyz",
+  "ko": "버나 보이즈",
   "en": "Burna Boyz",
   "pts": 60,
   "base": "32mm",
@@ -30,7 +30,7 @@
   ],
   "abilities": [
     {
-      "ko": "Pyromaniaks",
+      "ko": "Pyromaniaks (특수 능력)",
       "desc": "This unit’s attacks that target a unit within 6\" of this unit can 상처 굴림 1 리롤.",
       "enDesc": "This unit’s attacks that target a unit within 6\" of this unit can re-roll wound rolls of 1."
     }
@@ -38,7 +38,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "name": "Burna",
+      "name": "버나",
       "enName": "Burna",
       "range": "12\"",
       "A": "3",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -103,7 +103,7 @@
       "abilities": []
     },
     {
-      "name": "Gun Stock and Fists",
+      "name": "건 Stock and 피스트",
       "enName": "Gun Stock and Fists",
       "range": "Melee",
       "A": "2",
@@ -114,7 +114,7 @@
       "abilities": []
     },
     {
-      "name": "Cuttin' Flames",
+      "name": "Cuttin' Flames (무장)",
       "enName": "Cuttin' Flames",
       "range": "Melee",
       "A": "2",

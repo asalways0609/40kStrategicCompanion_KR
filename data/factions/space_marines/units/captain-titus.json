@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain Titus",
+  "ko": "타이투스 캡틴",
   "en": "Captain Titus",
   "pts": 115,
   "base": "40mm",
@@ -47,12 +47,12 @@
       "enDesc": "Feel No Pain 5+, Leader"
     },
     {
-      "ko": "Press the Attack",
+      "ko": "Press the Attack (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다:: [Sustained Hits 1: non- Monster/vehicle] . Or: If the assault doctrine is active for this unit, [Sustained Hits 1] .",
       "enDesc": "This unit’s melee attacks have: [Sustained Hits 1: non- Monster/vehicle] . Or: If the assault doctrine is active for this unit, [Sustained Hits 1] ."
     },
     {
-      "ko": "Righteous Fury (Once per battle, per army)",
+      "ko": "Righteous Fury (Once per battle, per army) (특수 능력)",
       "desc": "백병전 페이즈에, , you can use this ability. If you do, 이 유닛의 백병전 공격은 다음을 얻습니다: +1 S , and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds.",
       "enDesc": "In the Fight phase , you can use this ability. If you do, this unit’s melee attacks have +1 S , and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds."
     },
@@ -73,7 +73,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Master-crafted Bolter",
+      "name": "장인제 볼터",
       "enName": "Master-crafted Bolter",
       "range": "24\"",
       "A": "2",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Master-crafted Chainsword",
+      "name": "장인제 Chainsword",
       "enName": "Master-crafted Chainsword",
       "range": "Melee",
       "A": "8",
@@ -110,7 +110,7 @@
       "AP": "-1",
       "D": "2",
       "abilities": [
-        "ANTI- non- MONSTER/VEHICLE 2+"
+        "ANTI-non-MONSTER/VEHICLE 2+"
       ]
     }
   ]

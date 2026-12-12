@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big Mek",
+  "ko": "빅 멕",
   "en": "Big Mek",
   "pts": 100,
   "base": "50mm",
@@ -39,12 +39,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "More Dakka",
+      "ko": "More Dakka (특수 능력)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
       "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
     },
     {
-      "ko": "Shokk-boosta",
+      "ko": "Shokk-boosta (특수 능력)",
       "desc": "아군 이동 페이즈에, , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit.",
       "enDesc": "In your Movement phase , when this unit is selected to make an advance move , you can use this ability. If you do: This unit can change that advance roll to a 6. This unit can move through all types of model. When this unit ends that advance move , make a hazard roll for each model in this unit."
     }
@@ -60,7 +60,7 @@
   ],
   "weapons": [
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "name": "Traktor Blasta",
+      "name": "Traktor 블래스타",
       "enName": "Traktor Blasta",
       "range": "24\"",
       "A": "3",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Drilla",
+      "name": "Drilla (무장)",
       "enName": "Drilla",
       "range": "Melee",
       "A": "3",
@@ -97,7 +97,7 @@
       "abilities": []
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "5",

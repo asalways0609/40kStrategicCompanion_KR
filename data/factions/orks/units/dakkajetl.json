@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "DakkajetL",
+  "ko": "다카제트 L",
   "en": "DakkajetL",
   "pts": 125,
   "base": "120 x 92mm flying base",
@@ -41,7 +41,7 @@
       "enDesc": "Damaged 4, Deadly Demise D3"
     },
     {
-      "ko": "Strafing Run",
+      "ko": "Strafing Run (특수 능력)",
       "desc": "아군 사격 페이즈에, , this unit’s ranged attacks that target a unit (excluding FLY units) have 명중 굴림 +1 .",
       "enDesc": "In your Shooting phase , this unit’s ranged attacks that target a unit (excluding FLY units) have +1 to hit rolls ."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Dual Supa-shoota",
+      "name": "Dual 수파-슈타",
       "enName": "Dual Supa-shoota",
       "range": "36\"",
       "A": "8",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

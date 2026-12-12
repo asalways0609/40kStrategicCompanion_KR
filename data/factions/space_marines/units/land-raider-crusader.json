@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Land Raider Crusader",
+  "ko": "랜드 레이더 크루세이더",
   "en": "Land Raider Crusader",
   "pts": 100,
   "base": "Use model",
@@ -45,7 +45,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Assault Ramp",
+      "ko": "강습 경사로 (Assault Ramp)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
       "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
     },
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Hurricane Bolter",
+      "name": "Hurricane 볼터",
       "enName": "Hurricane Bolter",
       "range": "24\"",
       "A": "6",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "name": "Twin Assault Cannon",
+      "name": "트윈 어썰트 캐논",
       "enName": "Twin Assault Cannon",
       "range": "24\"",
       "A": "6",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

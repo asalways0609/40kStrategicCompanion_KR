@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Intercessor Squad L",
+  "ko": "인터세서 스쿼드 L",
   "en": "Intercessor Squad L",
   "pts": 85,
   "base": "32mm",
@@ -38,12 +38,12 @@
   ],
   "abilities": [
     {
-      "ko": "Bolter Discipline",
+      "ko": "볼터 규율 (Bolter Discipline)",
       "desc": "아군 사격 페이즈에, , if any of the following apply, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 : This unit is within range of an objective . The target of that attack is within range of an objective .",
       "enDesc": "In your Shooting phase , if any of the following apply, this unit’s ranged attacks have +1 to hit rolls : This unit is within range of an objective . The target of that attack is within range of an objective ."
     },
     {
-      "ko": "Tactical Mainstay",
+      "ko": "전술적 주축 (Tactical Mainstay)",
       "desc": "교전 중이거나 전투 충격 상태여도 행동(Action)을 시작할 수 있으며, 행동을 시작해도 사격 자격을 잃지 않습니다.",
       "enDesc": "Being engaged / battle-shocked does not prevent this unit from being eligible to start an action . When this unit starts an action , that action does not prevent this unit from being eligible to shoot ."
     }
@@ -59,7 +59,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Bolt Rifle - Focused Fire",
+      "name": "Bolt 라이플 - 집중 사격",
       "enName": "Bolt Rifle - Focused Fire",
       "range": "24\"",
       "A": "1",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Bolt Rifle - Saturation",
+      "name": "Bolt 라이플 - 제압 사격",
       "enName": "Bolt Rifle - Saturation",
       "range": "24\"",
       "A": "2",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "name": "Grenade Launcher - Frag",
+      "name": "수류탄 런처 - 파편탄",
       "enName": "Grenade Launcher - Frag",
       "range": "24\"",
       "A": "4",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "Grenade Launcher - Krak",
+      "name": "수류탄 런처 - 크랙탄",
       "enName": "Grenade Launcher - Krak",
       "range": "24\"",
       "A": "1",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "name": "Hand Flamer",
+      "name": "핸드 플레이머",
       "enName": "Hand Flamer",
       "range": "9\"",
       "A": "3",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma Pistol - Supercharge",
       "range": "12\"",
       "A": "1",
@@ -167,7 +167,7 @@
       ]
     },
     {
-      "name": "Chainsword",
+      "name": "체인소드",
       "enName": "Chainsword",
       "range": "Melee",
       "A": "5",
@@ -178,7 +178,7 @@
       "abilities": []
     },
     {
-      "name": "Knives and Fists",
+      "name": "Knives and 피스트",
       "enName": "Knives and Fists",
       "range": "Melee",
       "A": "3",
@@ -189,7 +189,7 @@
       "abilities": []
     },
     {
-      "name": "Power Fist",
+      "name": "파워 피스트",
       "enName": "Power Fist",
       "range": "Melee",
       "A": "3",
@@ -200,7 +200,7 @@
       "abilities": []
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "4",
@@ -211,7 +211,7 @@
       "abilities": []
     },
     {
-      "name": "Thunder Hammer",
+      "name": "썬더 해머",
       "enName": "Thunder Hammer",
       "range": "Melee",
       "A": "3",

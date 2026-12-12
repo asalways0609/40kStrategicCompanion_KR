@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise D3, Firing Deck 12"
     },
     {
-      "ko": "Pilin’ Out",
+      "ko": "우르르 쏟아지기 (Pilin’ Out)",
       "desc": "상대 이동 페이즈에 적 유닛이 이 모델 8\" 이내에서 이동을 마치면, 탑승 중인 유닛들이 신속 하차(Rapid Disembark) 모드로 하차할 수 있습니다.",
       "enDesc": "In your opponent’s Movement phase , when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Dual Big Shoota",
+      "name": "Dual 빅 슈타",
       "enName": "Dual Big Shoota",
       "range": "36\"",
       "A": "6",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -89,7 +89,7 @@
       "abilities": []
     },
     {
-      "name": "Buzzsaw",
+      "name": "버즈소",
       "enName": "Buzzsaw",
       "range": "Melee",
       "A": "2",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Grabbin’ Klaw",
+      "name": "Grabbin’ 클로",
       "enName": "Grabbin’ Klaw",
       "range": "Melee",
       "A": "2",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "name": "Spiked Ram",
+      "name": "Spiked Ram (무장)",
       "enName": "Spiked Ram",
       "range": "Melee",
       "A": "3",

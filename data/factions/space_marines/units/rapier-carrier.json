@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Rapier Carrier",
+  "ko": "레이피어 캐리어",
   "en": "Rapier Carrier",
   "pts": 90,
   "base": "Use model",
@@ -36,7 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "Powerful Volley",
+      "ko": "강력한 일제사격 (Powerful Volley)",
       "desc": "이 유닛이 정지(Stationary) 상태로 유지한 턴에는 [HEAVY] 특성을 가진 원거리 공격이 [LETHAL HITS]도 얻습니다.",
       "enDesc": "In a turn this unit remained stationary , ranged attacks that have [HEAVY] also have [LETHAL HITS] ."
     }
@@ -44,7 +44,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Boltgun",
+      "name": "볼트건",
       "enName": "Boltgun",
       "range": "24\"",
       "A": "1",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "name": "Graviton Cannon",
+      "name": "Graviton 캐논",
       "enName": "Graviton Cannon",
       "range": "36\"",
       "A": "3",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Laser Destroyer",
+      "name": "Laser Destroyer (무장)",
       "enName": "Laser Destroyer",
       "range": "72\"",
       "A": "2",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Quad Heavy Bolter",
+      "name": "Quad 헤비 볼터",
       "enName": "Quad Heavy Bolter",
       "range": "36\"",
       "A": "6",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Quad Launcher - Shatter Shells",
+      "name": "Quad 런처 - Shatter Shells",
       "enName": "Quad Launcher - Shatter Shells",
       "range": "24\"",
       "A": "4",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Quad Launcher - Thunderfire Shells",
+      "name": "Quad 런처 - Thunderfire Shells",
       "enName": "Quad Launcher - Thunderfire Shells",
       "range": "60\"",
       "A": "D3+6",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "2",

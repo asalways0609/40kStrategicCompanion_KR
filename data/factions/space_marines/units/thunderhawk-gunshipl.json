@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Thunderhawk GunshipL",
+  "ko": "썬더호크 건쉽 L",
   "en": "Thunderhawk GunshipL",
   "pts": 100,
   "base": "Unique",
@@ -43,12 +43,12 @@
       "enDesc": "Deadly Demise D6+2, Damaged 10, Hover"
     },
     {
-      "ko": "Aerial Assault",
+      "ko": "공중 강습 (Aerial Assault)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has 딥 스트라이크 (Deep Strike) .",
       "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move , provided every model in the embarked unit has Deep Strike ."
     },
     {
-      "ko": "Thunderhawk Cluster Bombs",
+      "ko": "Thunderhawk Cluster Bombs (특수 능력)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound .",
       "enDesc": "In your Movement phase , when this unit ends a normal / advance move , you can select one enemy unit this unit moved over during that move and roll six D6: For each 3+, that enemy unit suffers 1 mortal wound ."
     }
@@ -71,7 +71,7 @@
   ],
   "weapons": [
     {
-      "name": "Lascannon",
+      "name": "라스캐논",
       "enName": "Lascannon",
       "range": "48\"",
       "A": "1",
@@ -82,7 +82,7 @@
       "abilities": []
     },
     {
-      "name": "Hellstrike Missile Battery",
+      "name": "Hellstrike 미사일 Battery",
       "enName": "Hellstrike Missile Battery",
       "range": "72\"",
       "A": "4",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "name": "Thunderhawk Heavy Cannon",
+      "name": "Thunderhawk 헤비 캐논",
       "enName": "Thunderhawk Heavy Cannon",
       "range": "48\"",
       "A": "10",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "Turbo-laser Destructor",
+      "name": "Turbo-laser Destructor (무장)",
       "enName": "Turbo-laser Destructor",
       "range": "96\"",
       "A": "3",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "6",

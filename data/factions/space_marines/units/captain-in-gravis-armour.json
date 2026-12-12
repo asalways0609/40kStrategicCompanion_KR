@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain In Gravis Armour",
+  "ko": "그라비스 아머 캡틴",
   "en": "Captain In Gravis Armour",
   "pts": 90,
   "base": "40mm",
@@ -45,12 +45,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Strategic Acumen",
+      "ko": "Strategic Acumen (특수 능력)",
       "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     },
     {
-      "ko": "Refuse to Yield",
+      "ko": "굴복 거부 (Refuse to Yield)",
       "desc": "이 모델에 할당된 공격의 피해량(D)이 1 감소합니다 (-1 D).",
       "enDesc": "Attacks allocated to this model have -1 D ."
     }
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Boltstorm Gauntlet",
+      "name": "볼트스톰 건틀릿",
       "enName": "Boltstorm Gauntlet",
       "range": "12\"",
       "A": "3",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Master-crafted Heavy Bolt Rifle",
+      "name": "장인제 헤비 Bolt 라이플",
       "enName": "Master-crafted Heavy Bolt Rifle",
       "range": "30\"",
       "A": "2",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "Boltstorm Gauntlet",
+      "name": "볼트스톰 건틀릿",
       "enName": "Boltstorm Gauntlet",
       "range": "Melee",
       "A": "5",
@@ -105,7 +105,7 @@
       "abilities": []
     },
     {
-      "name": "Master-crafted Power Weapon",
+      "name": "장인제 파워 Weapon",
       "enName": "Master-crafted Power Weapon",
       "range": "Melee",
       "A": "6",
@@ -116,7 +116,7 @@
       "abilities": []
     },
     {
-      "name": "Relic Blade",
+      "name": "유물 블레이드",
       "enName": "Relic Blade",
       "range": "Melee",
       "A": "2",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "name": "Relic Chainsword",
+      "name": "유물 Chainsword",
       "enName": "Relic Chainsword",
       "range": "Melee",
       "A": "3",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "name": "Relic Power Fist",
+      "name": "유물 파워 피스트",
       "enName": "Relic Power Fist",
       "range": "Melee",
       "A": "1",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Ancient",
+  "ko": "에인션트",
   "en": "Ancient",
   "pts": 40,
   "base": "40mm",
@@ -43,7 +43,7 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Raise the Banner",
+      "ko": "Raise the Banner (특수 능력)",
       "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
     },
@@ -56,7 +56,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "Bolt Rifle - Focused Fire",
+      "name": "Bolt 라이플 - 집중 사격",
       "enName": "Bolt Rifle - Focused Fire",
       "range": "24\"",
       "A": "1",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Bolt Rifle - Saturation",
+      "name": "Bolt 라이플 - 제압 사격",
       "enName": "Bolt Rifle - Saturation",
       "range": "24\"",
       "A": "2",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "4",
@@ -108,7 +108,7 @@
       "abilities": []
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "5",

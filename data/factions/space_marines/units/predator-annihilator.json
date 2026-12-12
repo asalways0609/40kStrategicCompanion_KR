@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Predator Annihilator",
+  "ko": "프레데터 어나힐레이터",
   "en": "Predator Annihilator",
   "pts": 100,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise D3, Damaged 4"
     },
     {
-      "ko": "Annihilator",
+      "ko": "섬멸자 (Annihilator)",
       "desc": "이 유닛이 MONSTER / VEHICLE 유닛을 대상으로 하는 원거리 공격은 피해량 굴림을 재굴림할 수 있습니다.",
       "enDesc": "This unit’s ranged attacks that target a MONSTER / VEHICLE unit can re-roll damage rolls ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Lascannon",
+      "name": "라스캐논",
       "enName": "Lascannon",
       "range": "48\"",
       "A": "1",
@@ -87,7 +87,7 @@
       "abilities": []
     },
     {
-      "name": "Predator Twin Lascannon",
+      "name": "Predator 트윈 라스캐논",
       "enName": "Predator Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "3",

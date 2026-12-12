@@ -34,12 +34,12 @@
   ],
   "abilities": [
     {
-      "ko": "Arrogant Invulnerability",
+      "ko": "오만한 무적성 (Arrogant Invulnerability)",
       "desc": "이 유닛을 목표로 한 공격의 관통력(AP)이 1 약화됩니다 (-1 AP).",
       "enDesc": "Attacks that target this unit have -1 AP ."
     },
     {
-      "ko": "Krumpin’ Time",
+      "ko": "크럼핑 타임 (Krumpin’ Time)",
       "desc": "백병전 페이즈에, , if this unit is riled up , this unit has 명중 굴림 +1 .",
       "enDesc": "In the Fight phase , if this unit is riled up , this unit has +1 to hit rolls ."
     }
@@ -47,7 +47,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Kombi-weapon - Shoota",
+      "name": "Kombi-weapon - 슈타",
       "enName": "Kombi-weapon - Shoota",
       "range": "18\"",
       "A": "2",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "name": "Kombi-weapon - Kill Shot",
+      "name": "Kombi-weapon - Kill Shot (무장)",
       "enName": "Kombi-weapon - Kill Shot",
       "range": "24\"",
       "A": "1",
@@ -72,7 +72,7 @@
       "abilities": []
     },
     {
-      "name": "Kombi-weapon - Point Blank",
+      "name": "Kombi-weapon - 영거리",
       "enName": "Kombi-weapon - Point Blank",
       "range": "12\"",
       "A": "3",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota - Aimed",
+      "name": "커스텀 슈타 - 조준 사격",
       "enName": "Kustom Shoota - Aimed",
       "range": "18\"",
       "A": "4",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota - Point Blank",
+      "name": "커스텀 슈타 - 영거리",
       "enName": "Kustom Shoota - Point Blank",
       "range": "6\"",
       "A": "D3+3",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Killsaw",
+      "name": "킬소",
       "enName": "Killsaw",
       "range": "Melee",
       "A": "3",
@@ -136,7 +136,7 @@
       "abilities": []
     },
     {
-      "name": "Twin Killsaws",
+      "name": "트윈 Killsaws",
       "enName": "Twin Killsaws",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kill Tank",
+  "ko": "킬 탱크",
   "en": "Kill Tank",
   "pts": 300,
   "base": "Use model",
@@ -41,12 +41,12 @@
       "enDesc": "Deadly Demise D6, Damaged 6, Firing Deck 12"
     },
     {
-      "ko": "Rolling Fortress",
+      "ko": "구르는 요새 (Rolling Fortress)",
       "desc": "이 유닛 때문에 공격자 시야에 완전히 보이지 않는 아군 ORKS 유닛이 공격받을 때, 대상 유닛은 엄폐 이점(Benefit of Cover)을 얻습니다.",
       "enDesc": "When an attack targets a friendly ORKS unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
     },
     {
-      "ko": "Da Biggest Boom",
+      "ko": "가장 큰 폭발 (Da Biggest Boom)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll .",
       "enDesc": "In your Shooting phase , when this unit has shot, you can select one enemy unit hit by this unit’s Tank Kannon attacks. If you do, enemy units (excluding MONSTER / VEHICLE units) within 3\" of that enemy unit make a battle-shock roll ."
     }
@@ -62,7 +62,7 @@
   ],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Dual Big Shoota",
+      "name": "Dual 빅 슈타",
       "enName": "Dual Big Shoota",
       "range": "36\"",
       "A": "6",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Kannon - Frag",
+      "name": "캐논 - 파편탄",
       "enName": "Kannon - Frag",
       "range": "48\"",
       "A": "2D6",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Kannon - Shell",
+      "name": "캐논 - Shell",
       "enName": "Kannon - Shell",
       "range": "48\"",
       "A": "2",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "name": "Lobba",
+      "name": "Lobba (무장)",
       "enName": "Lobba",
       "range": "48\"",
       "A": "3",
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -154,7 +154,7 @@
       "abilities": []
     },
     {
-      "name": "Skorcha",
+      "name": "스코르차",
       "enName": "Skorcha",
       "range": "12\"",
       "A": "3",
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "name": "Tank Kannon - Blasta",
+      "name": "Tank 캐논 - 블래스타",
       "enName": "Tank Kannon - Blasta",
       "range": "48\"",
       "A": "10",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "name": "Tank Kannon - Tankhamma",
+      "name": "Tank 캐논 - Tankhamma",
       "enName": "Tank Kannon - Tankhamma",
       "range": "48\"",
       "A": "2",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "name": "Zzap Gun",
+      "name": "Zzap 건",
       "enName": "Zzap Gun",
       "range": "36\"",
       "A": "2",
@@ -210,7 +210,7 @@
       ]
     },
     {
-      "name": "Crushin' Bulk",
+      "name": "Crushin' Bulk (무장)",
       "enName": "Crushin' Bulk",
       "range": "Melee",
       "A": "6",
@@ -223,7 +223,7 @@
       ]
     },
     {
-      "name": "Deff Rolla",
+      "name": "데프 롤라",
       "enName": "Deff Rolla",
       "range": "Melee",
       "A": "6",

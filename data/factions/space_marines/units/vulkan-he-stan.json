@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Vulkan He’stan",
+  "ko": "불칸 헤스탄",
   "en": "Vulkan He’stan",
   "pts": 105,
   "base": "40mm",
@@ -45,12 +45,12 @@
       "enDesc": "Feel No Pain 6+, Leader"
     },
     {
-      "ko": "Seeker of the Unfound",
+      "ko": "Seeker of the Unfound (특수 능력)",
       "desc": "The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective , this model has: 10 OC . 5+ Ld . 고통을 잊는 자 4+ (Feel No Pain 4+) .",
       "enDesc": "The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective , this model has: 10 OC . 5+ Ld . Feel No Pain 4+ ."
     },
     {
-      "ko": "Forgefather",
+      "ko": "Forgefather (특수 능력)",
       "desc": "아군 사격 페이즈에, , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S .",
       "enDesc": "In your Shooting phase , select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta] / [Torrent] attacks that target that enemy unit have +2 S ."
     }
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Gauntlet of the Forge",
+      "name": "건틀릿 of the Forge",
       "enName": "Gauntlet of the Forge",
       "range": "12\"",
       "A": "D6+3",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "name": "Spear of Vulkan",
+      "name": "Spear of Vulkan (무장)",
       "enName": "Spear of Vulkan",
       "range": "Melee",
       "A": "6",

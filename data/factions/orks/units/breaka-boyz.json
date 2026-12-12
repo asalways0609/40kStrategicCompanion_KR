@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Breaka Boyz",
+  "ko": "브레이카 보이즈",
   "en": "Breaka Boyz",
   "pts": 100,
   "base": "32mm",
@@ -32,7 +32,7 @@
   ],
   "abilities": [
     {
-      "ko": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+      "ko": "폭탄 스퀴그 (Bomb Squigs) (Once per turn, twice per battle, per unit)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
       "enDesc": "In your Movement phase , when this unit ends a normal move , you can select one visible enemy unit within 12\" of this unit and roll one D6: On a 3+, that enemy unit suffers D3 mortal wounds . Place two Bomb Squig tokens next to the unit, removing one each time this ability is used."
     },
@@ -53,7 +53,7 @@
   ],
   "weapons": [
     {
-      "name": "Rokkit Pistol",
+      "name": "로킷 피스톨",
       "enName": "Rokkit Pistol",
       "range": "12\"",
       "A": "1",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "name": "Smash Hammer - Standard",
+      "name": "Smash 해머 - 일반",
       "enName": "Smash Hammer - Standard",
       "range": "Melee",
       "A": "3",
@@ -74,10 +74,12 @@
       "S": 7,
       "AP": "-2",
       "D": "2",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Smash Hammer - Hunter",
+      "name": "Smash 해머 - 헌터",
       "enName": "Smash Hammer - Hunter",
       "range": "Melee",
       "A": "3",
@@ -85,10 +87,12 @@
       "S": 12,
       "AP": "-2",
       "D": "3",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Choppa",
+      "name": "초파",
       "enName": "Choppa",
       "range": "Melee",
       "A": "4",
@@ -99,7 +103,7 @@
       "abilities": []
     },
     {
-      "name": "Knucklebustas",
+      "name": "Knucklebustas (무장)",
       "enName": "Knucklebustas",
       "range": "Melee",
       "A": "4",
@@ -112,7 +116,7 @@
       ]
     },
     {
-      "name": "Tankhammer",
+      "name": "Tankhammer (무장)",
       "enName": "Tankhammer",
       "range": "Melee",
       "A": "3",

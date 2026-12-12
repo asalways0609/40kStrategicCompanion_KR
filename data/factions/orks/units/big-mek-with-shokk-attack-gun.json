@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big Mek With Shokk Attack Gun",
+  "ko": "쇼크 어택 건 빅 멕",
   "en": "Big Mek With Shokk Attack Gun",
   "pts": 100,
   "base": "40mm",
@@ -41,12 +41,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "More Dakka",
+      "ko": "More Dakka (특수 능력)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
       "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
     },
     {
-      "ko": "Support Shokka",
+      "ko": "Support Shokka (특수 능력)",
       "desc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has 단독 작전병 (Lone Operative) .",
       "enDesc": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative ."
     }
@@ -54,7 +54,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Shokk Attack Gun",
+      "name": "쇼크 어택 건",
       "enName": "Shokk Attack Gun",
       "range": "60\"",
       "A": "D3+3",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "name": "Big Mek’s Toolz",
+      "name": "빅 멕의 도구들",
       "enName": "Big Mek’s Toolz",
       "range": "Melee",
       "A": "4",

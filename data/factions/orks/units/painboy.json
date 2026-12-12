@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Painboy",
+  "ko": "페인보이",
   "en": "Painboy",
   "pts": 45,
   "base": "32mm",
@@ -42,7 +42,7 @@
       "enDesc": "In your Command phase , this unit heals 3 wounds."
     },
     {
-      "ko": "Catch Dat Red Bit (Once per battle, per unit)",
+      "ko": "저 빨간 놈 잡아 (Catch Dat Red Bit) (Once per battle, per unit)",
       "desc": "이 모델이 Crude Surgery 능력을 사용할 때 회복하는 상처 수에 D3를 추가할 수 있습니다(Grot Orderly 토큰 소모).",
       "enDesc": "When this model uses its Crude Surgery ability, you can add D3 to the number of wounds healed . Place a Grot Orderly token next to the unit, removing it when this ability is used."
     }
@@ -65,7 +65,7 @@
   ],
   "weapons": [
     {
-      "name": "’Urty Syringe",
+      "name": "아픈 주사기",
       "enName": "’Urty Syringe",
       "range": "Melee",
       "A": "1",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "name": "Dok’s Toolz",
+      "name": "독의 도구들",
       "enName": "Dok’s Toolz",
       "range": "Melee",
       "A": "3",

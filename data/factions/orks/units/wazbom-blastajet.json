@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Wazbom Blastajet",
+  "ko": "와즈봄 블래스타제트",
   "en": "Wazbom Blastajet",
   "pts": 100,
   "base": "120 x 92mm flying base",
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Dual Supa-shoota",
+      "name": "Dual 수파-슈타",
       "enName": "Dual Supa-shoota",
       "range": "36\"",
       "A": "8",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Dual Tellyport Mega-blasta",
+      "name": "Dual Tellyport 메가-블래스타",
       "enName": "Dual Tellyport Mega-blasta",
       "range": "24\"",
       "A": "6",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "Dual Wazbom Mega-kannon",
+      "name": "Dual Wazbom 메가-캐논",
       "enName": "Dual Wazbom Mega-kannon",
       "range": "36\"",
       "A": "4",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "Smasha Gun",
+      "name": "Smasha 건",
       "enName": "Smasha Gun",
       "range": "48\"",
       "A": "4",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

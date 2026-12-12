@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Land Raider Excelsior",
+  "ko": "랜드 레이더 엑셀시어",
   "en": "Land Raider Excelsior",
   "pts": 250,
   "base": "Use model",
@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise D6, Damaged 5"
     },
     {
-      "ko": "Rites of Battle",
+      "ko": "전투의 의식 (Rites of Battle)",
       "desc": "배틀 라운드당 1회, 이 능력을 가진 아군 유닛 1개가 스트라타젬의 대상이 될 때 해당 스트라타젬 비용을 1 CP 감소시킬 수 있습니다.",
       "enDesc": "Once per battle round , one unit from your army with this ability can use it when it is targeted with a stratagem . If it does, reduce the cost of that stratagem by 1 CP."
     }
@@ -59,7 +59,7 @@
   ],
   "weapons": [
     {
-      "name": "Combi-weapon - Damnatus",
+      "name": "콤비 weapon - Damnatus",
       "enName": "Combi-weapon - Damnatus",
       "range": "12\"",
       "A": "1",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Infernus",
+      "name": "콤비 weapon - Infernus",
       "enName": "Combi-weapon - Infernus",
       "range": "12\"",
       "A": "3",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Purgatus",
+      "name": "콤비 weapon - Purgatus",
       "enName": "Combi-weapon - Purgatus",
       "range": "24\"",
       "A": "2",
@@ -97,7 +97,7 @@
       "abilities": []
     },
     {
-      "name": "Godhammer Lascannon",
+      "name": "Godhammer 라스캐논",
       "enName": "Godhammer Lascannon",
       "range": "48\"",
       "A": "2",
@@ -108,7 +108,7 @@
       "abilities": []
     },
     {
-      "name": "Grav-cannon",
+      "name": "그라브 캐논",
       "enName": "Grav-cannon",
       "range": "24\"",
       "A": "3",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

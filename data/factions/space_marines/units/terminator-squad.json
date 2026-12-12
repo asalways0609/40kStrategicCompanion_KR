@@ -39,7 +39,7 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Teleport Homer (Once per battle, per unit)",
+      "ko": "텔레포트 호머 (Teleport Homer) (Once per battle, per unit)",
       "desc": "전투 시작 시 전장에 이 유닛의 텔레포트 호머 토큰 1개를 배치할 수 있습니다. 이 유닛에 신속 진입(Rapid Ingress) 스트라타젬을 사용할 때 해당 토큰을 소모하면 비용이 1 CP 감소하며, 토큰 3\" 이내이자 적 유닛 8\" 초과 지점에 배치해야 합니다. 적이 토큰 1\" 이내에서 이동을 마치면 토큰은 제거됩니다.",
       "enDesc": "At the start of the battle, you can set up one Teleport Homer token for this unit on the battlefield. If you do: When you target this unit with the Rapid Ingress stratagem , you can use that Teleport Homer token. If you do, that use is -1 CP, but when resolving that stratagem , this unit must be set up within 3\" of that Teleport Homer token and not within 8\" of an enemy unit. That Teleport Homer token is then removed from the battlefield. If an enemy unit ends a move within 1\" of that Teleport Homer token, that Teleport Homer token is removed from the battlefield."
     },
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "name": "Cyclone Missile Launcher - Frag",
+      "name": "Cyclone 미사일 런처 - 파편탄",
       "enName": "Cyclone Missile Launcher - Frag",
       "range": "36\"",
       "A": "8",
@@ -82,11 +82,12 @@
       "AP": "-1",
       "D": "1",
       "abilities": [
-        "BLAST 2"
+        "BLAST 2",
+        "HUNTER: MONSTER/VEHICLE"
       ]
     },
     {
-      "name": "Cyclone Missile Launcher - Krak",
+      "name": "Cyclone 미사일 런처 - 크랙탄",
       "enName": "Cyclone Missile Launcher - Krak",
       "range": "36\"",
       "A": "2",
@@ -94,10 +95,12 @@
       "S": 10,
       "AP": "-2",
       "D": "D3+3",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -124,7 +127,7 @@
       ]
     },
     {
-      "name": "Chainfist - Standard",
+      "name": "Chainfist - 일반",
       "enName": "Chainfist - Standard",
       "range": "Melee",
       "A": "2",
@@ -132,10 +135,12 @@
       "S": 8,
       "AP": "-2",
       "D": "2",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Chainfist - Hunter",
+      "name": "Chainfist - 헌터",
       "enName": "Chainfist - Hunter",
       "range": "Melee",
       "A": "3",
@@ -143,7 +148,9 @@
       "S": 12,
       "AP": "-2",
       "D": "3",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
       "name": "파워 피스트",
@@ -157,7 +164,7 @@
       "abilities": []
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "5",

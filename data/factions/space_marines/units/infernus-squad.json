@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Infernus Squad",
+  "ko": "인페르누스 스쿼드",
   "en": "Infernus Squad",
   "pts": 100,
   "base": "32mm",
@@ -52,7 +52,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "name": "Pyreblaster",
+      "name": "파이어블래스터",
       "enName": "Pyreblaster",
       "range": "12\"",
       "A": "3",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",

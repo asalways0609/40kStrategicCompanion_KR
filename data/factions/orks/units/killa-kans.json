@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Killa Kans",
+  "ko": "킬라 칸",
   "en": "Killa Kans",
   "pts": 100,
   "base": "60mm",
@@ -47,7 +47,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Kan Blasta - Dakka",
+      "name": "Kan 블래스타 - Dakka",
       "enName": "Kan Blasta - Dakka",
       "range": "24\"",
       "A": "4",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "name": "Kan Blasta - Kill Shot",
+      "name": "Kan 블래스타 - Kill Shot",
       "enName": "Kan Blasta - Kill Shot",
       "range": "24\"",
       "A": "2",
@@ -73,7 +73,7 @@
       "abilities": []
     },
     {
-      "name": "Kan Blasta - Point Blank",
+      "name": "Kan 블래스타 - 영거리",
       "enName": "Kan Blasta - Point Blank",
       "range": "12\"",
       "A": "3",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Kan Klaw",
+      "name": "Kan 클로",
       "enName": "Kan Klaw",
       "range": "Melee",
       "A": "3",

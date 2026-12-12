@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Aethon Shaan",
+  "ko": "에이톤 샨",
   "en": "Aethon Shaan",
   "pts": 105,
   "base": "50mm",
@@ -58,7 +58,7 @@
       "enDesc": "In your Command phase , you can select one friendly ADEPTUS ASTARTES INFANTRY unit. You can re-roll charge rolls for that unit until the start of your next Command phase."
     },
     {
-      "ko": "Blackwing Mantle (Once per phase, per army)",
+      "ko": "블랙윙 망토 (Blackwing Mantle) (Once per phase, per army)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 영웅적 개입(Heroic Intervention) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
       "enDesc": "You can target this unit with the Heroic Intervention stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
     }
@@ -74,7 +74,7 @@
   ],
   "weapons": [
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Claws of Severax",
+      "name": "클로 of Severax",
       "enName": "Claws of Severax",
       "range": "Melee",
       "A": "7",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Beast Snagga Boyz",
+  "ko": "비스트 스내거 보이즈",
   "en": "Beast Snagga Boyz",
   "pts": 100,
   "base": "32mm",
@@ -36,7 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "Mobbed",
+      "ko": "떼거리 돌진 (Mobbed)",
       "desc": "돌격 이동 종료 시 교전 중인 적 MONSTER / VEHICLE 유닛은 -1(이 유닛이 13기 이상이면 -2) 페널티로 전투 충격 굴림을 합니다.",
       "enDesc": "When this unit ends a charge move , each enemy MONSTER / VEHICLE unit engaged with this unit makes a battle-shock roll : With -1 to that battle-shock roll . Or: With -2 to that battle-shock roll if this unit has 13+ models."
     }
@@ -44,7 +44,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "name": "Thump Gun",
+      "name": "섬프 건",
       "enName": "Thump Gun",
       "range": "18\"",
       "A": "3",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Choppa - Standard",
+      "name": "초파 - 일반",
       "enName": "Choppa - Standard",
       "range": "Melee",
       "A": "3",
@@ -79,10 +79,12 @@
       "S": 5,
       "AP": "-1",
       "D": "1",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Choppa - Hunter",
+      "name": "초파 - 헌터",
       "enName": "Choppa - Hunter",
       "range": "Melee",
       "A": "3",
@@ -90,10 +92,12 @@
       "S": 6,
       "AP": "-2",
       "D": "1",
-      "abilities": []
+      "abilities": [
+        "HUNTER: MONSTER/VEHICLE"
+      ]
     },
     {
-      "name": "Power Snappa",
+      "name": "파워 스내파",
       "enName": "Power Snappa",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Stompa",
+  "ko": "스톰파",
   "en": "Stompa",
   "pts": 100,
   "base": "Use model",
@@ -45,7 +45,7 @@
       "enDesc": "Damaged 10, Deadly Demise 2D6, Super-heavy Walker"
     },
     {
-      "ko": "Idol of Belligerence",
+      "ko": "호전성의 우상 (Idol of Belligerence)",
       "desc": "아군 이동 페이즈에, , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , when a unit embarked within this unit is selected to make a disembark move , that unit is riled up until the start of your next turn."
     },
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "name": "Deffkannon and Supa-rokkits",
+      "name": "Deffkannon and 수파-rokkits",
       "enName": "Deffkannon and Supa-rokkits",
       "range": "72\"",
       "A": "12",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "name": "Skorcha",
+      "name": "스코르차",
       "enName": "Skorcha",
       "range": "12\"",
       "A": "3",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "name": "Supa-gatler - Aimed",
+      "name": "수파-gatler - 조준 사격",
       "enName": "Supa-gatler - Aimed",
       "range": "24\"",
       "A": "30",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Supa-gatler - Point Blank",
+      "name": "수파-gatler - 영거리",
       "enName": "Supa-gatler - Point Blank",
       "range": "12\"",
       "A": "3D6+3",
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "name": "Mega-choppa",
+      "name": "메가-초파",
       "enName": "Mega-choppa",
       "range": "Melee",
       "A": "6",

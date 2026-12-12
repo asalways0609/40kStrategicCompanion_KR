@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Inceptor Squad L",
+  "ko": "인셉터 스쿼드 L",
   "en": "Inceptor Squad L",
   "pts": 100,
   "base": "32mm",
@@ -43,12 +43,12 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Meteoric Descent",
+      "ko": "Meteoric Descent (특수 능력)",
       "desc": "If this unit made an ingress move this turn, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 .",
       "enDesc": "If this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls ."
     },
     {
-      "ko": "Parabolic Jetleap",
+      "ko": "Parabolic Jetleap (특수 능력)",
       "desc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
       "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }
@@ -56,7 +56,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Assault Bolters",
+      "name": "어썰트 볼터",
       "enName": "Assault Bolters",
       "range": "18\"",
       "A": "3",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Plasma Exterminators - Standard",
+      "name": "플라즈마 Exterminators - 일반",
       "enName": "Plasma Exterminators - Standard",
       "range": "18\"",
       "A": "2",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Plasma Exterminators - Supercharge",
+      "name": "플라즈마 Exterminators - 과충전",
       "enName": "Plasma Exterminators - Supercharge",
       "range": "18\"",
       "A": "2",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "3",

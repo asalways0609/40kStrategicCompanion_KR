@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Storm Speeder HailstrikeL",
+  "ko": "스톰 스피더 헤일스트라이크 L",
   "en": "Storm Speeder HailstrikeL",
   "pts": 100,
   "base": "90mm",
@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise D3, Deep Strike"
     },
     {
-      "ko": "Hailstrike",
+      "ko": "Hailstrike (특수 능력)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] .",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have [IGNORES COVER] ."
     }
@@ -59,7 +59,7 @@
   ],
   "weapons": [
     {
-      "name": "Fragstorm Grenade Launchers",
+      "name": "Fragstorm 수류탄 Launchers",
       "enName": "Fragstorm Grenade Launchers",
       "range": "18\"",
       "A": "6",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "name": "Ironhail Heavy Stubber Array",
+      "name": "아이언헤일 헤비 스터버 어레이",
       "enName": "Ironhail Heavy Stubber Array",
       "range": "36\"",
       "A": "6",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Onslaught Gatling Cannon",
+      "name": "Onslaught 개틀링 캐논",
       "enName": "Onslaught Gatling Cannon",
       "range": "24\"",
       "A": "8",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Bigboss",
+  "ko": "빅보스",
   "en": "Bigboss",
   "pts": 50,
   "base": "40mm",
@@ -37,7 +37,7 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Sumfin’ to Prove",
+      "ko": "Sumfin’ to Prove (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
       "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
     }
@@ -45,7 +45,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "name": "Big Choppa",
+      "name": "빅 초파",
       "enName": "Big Choppa",
       "range": "Melee",
       "A": "5",

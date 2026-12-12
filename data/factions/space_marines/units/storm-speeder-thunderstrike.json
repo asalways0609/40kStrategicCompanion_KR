@@ -48,7 +48,7 @@
       "enDesc": "This unit’s ranged attacks that target a MONSTER / VEHICLE unit have +1 to wound rolls ."
     },
     {
-      "ko": "Shattered Defences",
+      "ko": "Shattered Defences (특수 능력)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP .",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy MONSTER / VEHICLE unit hit by those attacks. Friendly ADEPTUS ASTARTES units’ ranged attacks that target that enemy unit have +1 AP ."
     }
@@ -99,7 +99,7 @@
       "abilities": []
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

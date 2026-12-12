@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Relic Razorback",
+  "ko": "렐릭 레이저백",
   "en": "Relic Razorback",
   "pts": 105,
   "base": "Use model",
@@ -45,7 +45,7 @@
       "enDesc": "Deadly Demise D3"
     },
     {
-      "ko": "Fire Supprt",
+      "ko": "Fire Supprt (특수 능력)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls .",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES units that Disembarked from this TRANSPORT this turn can re-roll wound rolls ."
     }
@@ -61,7 +61,7 @@
   ],
   "weapons": [
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "name": "Twin Assault Cannon",
+      "name": "트윈 어썰트 캐논",
       "enName": "Twin Assault Cannon",
       "range": "24\"",
       "A": "6",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Stormraven GunshipL",
+  "ko": "스톰레이븐 건쉽 L",
   "en": "Stormraven GunshipL",
   "pts": 100,
   "base": "120 x 92mm",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise D6, Damaged 5, Hover"
     },
     {
-      "ko": "Armoured Resilience",
+      "ko": "장갑 복원력 (Armoured Resilience)",
       "desc": "이 유닛을 목표로 한 공격의 피해량(D)이 1 감소합니다 (-1 D).",
       "enDesc": "Attacks that target this unit have -1 D ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Hurricane Bolter",
+      "name": "Hurricane 볼터",
       "enName": "Hurricane Bolter",
       "range": "24\"",
       "A": "6",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "name": "Stormstrike Missile Launcher",
+      "name": "Stormstrike 미사일 런처",
       "enName": "Stormstrike Missile Launcher",
       "range": "48\"",
       "A": "1",
@@ -74,7 +74,7 @@
       "abilities": []
     },
     {
-      "name": "Typhoon Missile Launcher - Frag",
+      "name": "Typhoon 미사일 런처 - 파편탄",
       "enName": "Typhoon Missile Launcher - Frag",
       "range": "48\"",
       "A": "6",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Typhoon Missile Launcher - Krak",
+      "name": "Typhoon 미사일 런처 - 크랙탄",
       "enName": "Typhoon Missile Launcher - Krak",
       "range": "48\"",
       "A": "2",
@@ -98,7 +98,7 @@
       "abilities": []
     },
     {
-      "name": "Twin Assault Cannon",
+      "name": "트윈 어썰트 캐논",
       "enName": "Twin Assault Cannon",
       "range": "24\"",
       "A": "6",
@@ -112,7 +112,7 @@
       ]
     },
     {
-      "name": "Twin Multi-melta",
+      "name": "트윈 Multi-멜타",
       "enName": "Twin Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Plasma Cannon - Standard",
+      "name": "트윈 헤비 플라즈마 캐논 - 일반",
       "enName": "Twin Heavy Plasma Cannon - Standard",
       "range": "36\"",
       "A": "3",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Plasma Cannon - Supercharge",
+      "name": "트윈 헤비 플라즈마 캐논 - 과충전",
       "enName": "Twin Heavy Plasma Cannon - Supercharge",
       "range": "36\"",
       "A": "3",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -185,7 +185,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "6",

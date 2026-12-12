@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Librarian In Phobos Armour",
+  "ko": "포보스 아머 라이브러리언",
   "en": "Librarian In Phobos Armour",
   "pts": 75,
   "base": "40mm",
@@ -45,22 +45,22 @@
       "enDesc": "Deep Strike, Infiltrators, Leader, Scouts 6\", Stealth"
     },
     {
-      "ko": "Shrouding (psychic level 1)",
+      "ko": "은폐의 장막 (Shrouding) (psychic level 1)",
       "desc": "적이 이 유닛을 공격 대상으로 지정할 때(비-전투 충격 상태), 사이킥 굴림(1D6)을 할 수 있습니다. 1이 나오면 전투 충격 상태가 되며, 페이즈 종료까지 이 유닛을 목표로 한 공격의 명중 굴림이 -1 됩니다.",
       "enDesc": "When an enemy unit targets this unit, if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Attacks that target this unit have -1 to hit rolls until the end of the phase."
     },
     {
-      "ko": "Soul Sight (psychic level 1)",
+      "ko": "영혼 시야 (Soul Sight) (psychic level 1)",
       "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] .",
       "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER] ."
     },
     {
-      "ko": "Librarian (psyker level 1)",
+      "ko": "Librarian (psyker level 1) (특수 능력)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
     {
-      "ko": "Psychic Hood (Psychic)",
+      "ko": "사이킥 후드 (Psychic Hood) (Psychic)",
       "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks .",
       "enDesc": "This unit has Feel No Pain 4+ against psychic attacks ."
     }
@@ -76,7 +76,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Smite - Focused Witchfire",
+      "name": "Smite - Focused Witchfire (무장)",
       "enName": "Smite - Focused Witchfire",
       "range": "24\"",
       "A": "D3+3",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "name": "Smite - Witchfire",
+      "name": "Smite - Witchfire (무장)",
       "enName": "Smite - Witchfire",
       "range": "24\"",
       "A": "D6",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "Force Weapon",
+      "name": "포스 웨폰",
       "enName": "Force Weapon",
       "range": "Melee",
       "A": "4",

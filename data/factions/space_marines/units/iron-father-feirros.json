@@ -48,12 +48,12 @@
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals 3 wounds. That VEHICLE model’s attacks can ignore modifiers to the following until the start of your next Movement phase: BS . Hit rolls and wound rolls ."
     },
     {
-      "ko": "Rites of Tempering",
+      "ko": "단련의 의식 (Rites of Tempering)",
       "desc": "이 유닛의 T보다 높은 S로 이 유닛을 공격할 때 상처 굴림에 -1 페널티가 적용됩니다.",
       "enDesc": "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls ."
     },
     {
-      "ko": "Iron Father",
+      "ko": "아이언 파더 (Iron Father)",
       "desc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has 단독 작전병 (Lone Operative)",
       "enDesc": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative"
     }
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "name": "Gorgon’s Wrath",
+      "name": "Gorgon’s Wrath (무장)",
       "enName": "Gorgon’s Wrath",
       "range": "36\"",
       "A": "3",

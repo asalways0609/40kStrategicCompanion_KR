@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Battlewagon",
+  "ko": "배틀왜건",
   "en": "Battlewagon",
   "pts": 100,
   "base": "Use model",
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "name": "Crushin’ Bulk",
+      "name": "Crushin’ Bulk (무장)",
       "enName": "Crushin’ Bulk",
       "range": "Melee",
       "A": "6",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Grabbin’ Klaw",
+      "name": "Grabbin’ 클로",
       "enName": "Grabbin’ Klaw",
       "range": "Melee",
       "A": "2",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Wreckin’ Ball",
+      "name": "Wreckin’ Ball (무장)",
       "enName": "Wreckin’ Ball",
       "range": "Melee",
       "A": "1",

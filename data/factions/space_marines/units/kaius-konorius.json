@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kaius Konorius",
+  "ko": "카이우스 코노리우스",
   "en": "Kaius Konorius",
   "pts": 100,
   "base": "40mm",
@@ -43,12 +43,12 @@
       "enDesc": "Support"
     },
     {
-      "ko": "Veteran Bodyguard",
+      "ko": "Veteran Bodyguard (특수 능력)",
       "desc": "While this model is attached to a unit, other CHARACTER models in this unit have 고통을 잊는 자 4+ (Feel No Pain 4+) .",
       "enDesc": "While this model is attached to a unit, other CHARACTER models in this unit have Feel No Pain 4+ ."
     },
     {
-      "ko": "Calgar’s Champion",
+      "ko": "칼가르의 챔피언 (Calgar’s Champion)",
       "desc": "This model’s attacks that target a CHARACTER unit can: 명중 굴림 1 리롤. 상처 굴림 1 리롤.",
       "enDesc": "This model’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
     }
@@ -56,7 +56,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "Severance and Rebuke - Strike",
+      "name": "Severance and Rebuke - 일격",
       "enName": "Severance and Rebuke - Strike",
       "range": "Melee",
       "A": "5",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Severance and Rebuke - Sweep",
+      "name": "Severance and Rebuke - 휩쓸기",
       "enName": "Severance and Rebuke - Sweep",
       "range": "Melee",
       "A": "6",

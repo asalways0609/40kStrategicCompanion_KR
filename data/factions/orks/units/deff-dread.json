@@ -37,7 +37,7 @@
       "enDesc": "Deadly Demise 1"
     },
     {
-      "ko": "Dread ’Ard",
+      "ko": "엄청 단단한 (Dread ’Ard)",
       "desc": "이 유닛을 목표로 한 공격의 피해량(D)이 1 감소합니다 (-1 D).",
       "enDesc": "Attacks that target this unit have -1 D ."
     }
@@ -45,7 +45,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Big Shoota",
+      "name": "빅 슈타",
       "enName": "Big Shoota",
       "range": "36\"",
       "A": "3",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -96,7 +96,7 @@
       "abilities": []
     },
     {
-      "name": "Skorcha",
+      "name": "스코르차",
       "enName": "Skorcha",
       "range": "12\"",
       "A": "3",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "name": "Extra Klaw",
+      "name": "Extra 클로",
       "enName": "Extra Klaw",
       "range": "Melee",
       "A": "1",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "name": "Dread Klaws",
+      "name": "드레드 클로",
       "enName": "Dread Klaws",
       "range": "Melee",
       "A": "5",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Drop Pod L",
+  "ko": "드롭 포드 L",
   "en": "Drop Pod L",
   "pts": 100,
   "base": "32mm",
@@ -43,12 +43,12 @@
       "enDesc": "Deadly Demise 1, Deep Strike"
     },
     {
-      "ko": "Drop Pod Assault",
+      "ko": "드롭 포드 강습 (Drop Pod Assault)",
       "desc": "This unit must start the battle in 전략 예비대 (Strategic Reserves) . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units.",
       "enDesc": "This unit must start the battle in strategic reserves . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units."
     },
     {
-      "ko": "Deployment Complete",
+      "ko": "전개 완료 (Deployment Complete)",
       "desc": "이 유닛이 배치되고 탑승 유닛이 모두 하차한 뒤에는 더 이상 유닛이 탑승할 수 없습니다.",
       "enDesc": "When this unit is set up and all units embarked within it have disembarked, units cannot embark within this unit."
     }

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "ChaplainL",
+  "ko": "채플린 L",
   "en": "ChaplainL",
   "pts": 60,
   "base": "40mm",
@@ -43,12 +43,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Litany of Hate",
+      "ko": "Litany of Hate (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
       "enDesc": "This unit’s melee attacks have [Lance] ."
     },
     {
-      "ko": "Spiritual Leader (Once per battle round, per unit)",
+      "ko": "Spiritual Leader (Once per battle round, per unit) (특수 능력)",
       "desc": "아무 페이즈 시작 시, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked .",
       "enDesc": "At the start of any phase, you can select one friendly battle-shocked ADEPTUS ASTARTES unit within 6\" of this model. That unit is no longer battle-shocked ."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Absolvor Bolt Pistol",
+      "name": "앱솔버 볼트 피스톨",
       "enName": "Absolvor Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "Crozius Arcanum",
+      "name": "크로지우스 아르카눔",
       "enName": "Crozius Arcanum",
       "range": "Melee",
       "A": "5",

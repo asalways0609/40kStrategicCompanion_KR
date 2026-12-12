@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Kor’sarro Khan",
+  "ko": "코사로 칸",
   "en": "Kor’sarro Khan",
   "pts": 80,
   "base": "40mm",
@@ -47,12 +47,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Trophy Taker",
+      "ko": "Trophy Taker (특수 능력)",
       "desc": "This unit’s attacks that target a CHARACTER unit can: 명중 굴림 1 리롤 상처 굴림 1 리롤.",
       "enDesc": "This unit’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1 Re-roll wound rolls of 1."
     },
     {
-      "ko": "For the Khan!",
+      "ko": "For the Khan! (특수 능력)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다: [ASSAULT] 이 유닛의 백병전 공격은 다음을 얻습니다: [LANCE] .",
       "enDesc": "This unit’s ranged attacks have [ASSAULT] This unit’s melee attacks have [LANCE] ."
     }
@@ -60,7 +60,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Anzuq",
+      "name": "Anzuq (무장)",
       "enName": "Anzuq",
       "range": "18\"",
       "A": "2",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Moonfang",
+      "name": "Moonfang (무장)",
       "enName": "Moonfang",
       "range": "Melee",
       "A": "6",

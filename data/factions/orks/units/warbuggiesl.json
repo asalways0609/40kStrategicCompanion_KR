@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "WarbuggiesL",
+  "ko": "워버기 L",
   "en": "WarbuggiesL",
   "pts": 70,
   "base": "150 x 95mm",
@@ -39,7 +39,7 @@
       "enDesc": "Deadly Demise 1"
     },
     {
-      "ko": "Drive-by Skorchin’",
+      "ko": "지나가며 태우기 (Drive-by Skorchin’)",
       "desc": "아군 이동 페이즈에, , you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6\" of this unit: That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn.",
       "enDesc": "In your Movement phase , you can select one visible enemy unit (excluding MONSTER / VEHICLE units) within 6\" of this unit: That enemy unit cannot be targeted with the Fire Overwatch stratagem until the end of the turn."
     }
@@ -55,7 +55,7 @@
   ],
   "weapons": [
     {
-      "name": "Extra Dakka",
+      "name": "Extra Dakka (무장)",
       "enName": "Extra Dakka",
       "range": "12\"",
       "A": "4",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Rivet Kannon - Aimed",
+      "name": "Rivet 캐논 - 조준 사격",
       "enName": "Rivet Kannon - Aimed",
       "range": "24\"",
       "A": "6",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Rivet Kannon - Point Blank",
+      "name": "Rivet 캐논 - 영거리",
       "enName": "Rivet Kannon - Point Blank",
       "range": "6\"",
       "A": "D3+1",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Mek Speshul - Aimed",
+      "name": "Mek Speshul - 조준 사격",
       "enName": "Mek Speshul - Aimed",
       "range": "24\"",
       "A": "14",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "name": "Mek Speshul - Point Blank",
+      "name": "Mek Speshul - 영거리",
       "enName": "Mek Speshul - Point Blank",
       "range": "6\"",
       "A": "2D6+2",
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "Spiked Ram",
+      "name": "Spiked Ram (무장)",
       "enName": "Spiked Ram",
       "range": "Melee",
       "A": "4",

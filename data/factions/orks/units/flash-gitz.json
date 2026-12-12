@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Flash Gitz",
+  "ko": "플래시 기츠",
   "en": "Flash Gitz",
   "pts": 100,
   "base": "32mm",
@@ -48,7 +48,7 @@
   ],
   "weapons": [
     {
-      "name": "Snazzgun - Cutta",
+      "name": "Snazzgun - Cutta (무장)",
       "enName": "Snazzgun - Cutta",
       "range": "12\"",
       "A": "1",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "name": "Snazzgun - Dakka",
+      "name": "Snazzgun - Dakka (무장)",
       "enName": "Snazzgun - Dakka",
       "range": "24\"",
       "A": "3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Snazzgun - Kill Shot",
+      "name": "Snazzgun - Kill Shot (무장)",
       "enName": "Snazzgun - Kill Shot",
       "range": "36\"",
       "A": "2",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Choppa",
+      "name": "초파",
       "enName": "Choppa",
       "range": "Melee",
       "A": "4",

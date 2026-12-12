@@ -62,7 +62,7 @@
       "abilities": []
     },
     {
-      "name": "Heavy Laser Destroyer",
+      "name": "헤비 Laser Destroyer",
       "enName": "Heavy Laser Destroyer",
       "range": "72\"",
       "A": "2",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Macro Plasma Incinerator - Standard",
+      "name": "Macro 플라즈마 인시너레이터 - 일반",
       "enName": "Macro Plasma Incinerator - Standard",
       "range": "36\"",
       "A": "D3+3",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Macro Plasma Incinerator - Supercharge",
+      "name": "Macro 플라즈마 인시너레이터 - 과충전",
       "enName": "Macro Plasma Incinerator - Supercharge",
       "range": "36\"",
       "A": "D3+3",

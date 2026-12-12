@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Rhino",
+  "ko": "라이노",
   "en": "Rhino",
   "pts": 100,
   "base": "Use model",
@@ -45,7 +45,7 @@
       "enDesc": "Deadly Demise D3, Firing Deck 2"
     },
     {
-      "ko": "Veiling Smoke (Once per phase, per unit)",
+      "ko": "차폐 연막 (Veiling Smoke) (Once per phase, per unit)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 연막탄(Smokescreen) 스트라타젬을 사용할 수 있으며, 비용이 1 CP 감소하고 다른 유닛의 사용을 막지 않습니다.",
       "enDesc": "You can target this unit with the Smokescreen stratagem , regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
     }
@@ -61,7 +61,7 @@
   ],
   "weapons": [
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "3",

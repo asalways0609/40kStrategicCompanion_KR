@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "AstraeusL",
+  "ko": "아스트라에우스 L",
   "en": "AstraeusL",
   "pts": 100,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise D6+2, Damaged 8"
     },
     {
-      "ko": "Suppression Fire",
+      "ko": "Suppression Fire (특수 능력)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls .",
       "enDesc": "In your Shooting phase , when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed , that unit’s attacks have -1 to hit rolls ."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Astareus Las-ripper",
+      "name": "Astareus 라스 리퍼",
       "enName": "Astareus Las-ripper",
       "range": "36\"",
       "A": "2",
@@ -68,7 +68,7 @@
       "abilities": []
     },
     {
-      "name": "Ironhail Heavy Stubber",
+      "name": "아이언헤일 헤비 스터버",
       "enName": "Ironhail Heavy Stubber",
       "range": "36\"",
       "A": "3",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "name": "Plasma Eradicator - Standard",
+      "name": "플라즈마 Eradicator - 일반",
       "enName": "Plasma Eradicator - Standard",
       "range": "36\"",
       "A": "3",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "Plasma Eradicator - Supercharge",
+      "name": "플라즈마 Eradicator - 과충전",
       "enName": "Plasma Eradicator - Supercharge",
       "range": "36\"",
       "A": "3",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "name": "Twin Macro-accelerator Cannon",
+      "name": "트윈 Macro-accelerator 캐논",
       "enName": "Twin Macro-accelerator Cannon",
       "range": "72\"",
       "A": "12",
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "6",

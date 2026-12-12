@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big Mek In Mega ArmourL",
+  "ko": "메가 아머 빅 멕 L",
   "en": "Big Mek In Mega ArmourL",
   "pts": 90,
   "base": "40mm",
@@ -43,17 +43,17 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Fix Dat Armour Up (Once per battle, per unit)",
+      "ko": "저 장갑 좀 고쳐 (Fix Dat Armour Up) (Once per battle, per unit)",
       "desc": "아군 지휘 페이즈에, , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used.",
       "enDesc": "In your Command phase , this unit heals 3 wounds. Place a Grot Oiler token next to the unit, removing it when this ability is used."
     },
     {
-      "ko": "More Dakka",
+      "ko": "More Dakka (특수 능력)",
       "desc": "이 유닛의 원거리 공격은 다음을 얻습니다:: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] .",
       "enDesc": "This unit’s ranged attacks have: [Ignores Cover] . If this unit is riled up , [Sustained Hits 1] ."
     },
     {
-      "ko": "Kustom Force Field",
+      "ko": "커스텀 포스 필드 (Kustom Force Field)",
       "desc": "이 유닛은 원거리 공격에 대해 4+ 무적 세이브(InSv)를 가집니다.",
       "enDesc": "This unit has 4+ InSv against ranged attacks."
     }
@@ -69,7 +69,7 @@
   ],
   "weapons": [
     {
-      "name": "Kombi-weapon - Shoota",
+      "name": "Kombi-weapon - 슈타",
       "enName": "Kombi-weapon - Shoota",
       "range": "18\"",
       "A": "2",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Kombi-weapon - Kill Shot",
+      "name": "Kombi-weapon - Kill Shot (무장)",
       "enName": "Kombi-weapon - Kill Shot",
       "range": "24\"",
       "A": "1",
@@ -94,7 +94,7 @@
       "abilities": []
     },
     {
-      "name": "Kombi-weapon - Point Blank",
+      "name": "Kombi-weapon - 영거리",
       "enName": "Kombi-weapon - Point Blank",
       "range": "12\"",
       "A": "3",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota - Aimed",
+      "name": "커스텀 슈타 - 조준 사격",
       "enName": "Kustom Shoota - Aimed",
       "range": "18\"",
       "A": "4",
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota - Point Blank",
+      "name": "커스텀 슈타 - 영거리",
       "enName": "Kustom Shoota - Point Blank",
       "range": "6\"",
       "A": "D3+3",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "name": "Tellyport Blasta",
+      "name": "Tellyport 블래스타",
       "enName": "Tellyport Blasta",
       "range": "12\"",
       "A": "6",
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "name": "Killsaw",
+      "name": "킬소",
       "enName": "Killsaw",
       "range": "Melee",
       "A": "3",
@@ -173,7 +173,7 @@
       "abilities": []
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "3",

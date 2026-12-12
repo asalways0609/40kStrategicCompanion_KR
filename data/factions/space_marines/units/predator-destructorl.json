@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Predator DestructorL",
+  "ko": "프레데터 디스트럭터 L",
   "en": "Predator DestructorL",
   "pts": 100,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise D3, Damaged 4"
     },
     {
-      "ko": "Destructor",
+      "ko": "파괴자 (Destructor)",
       "desc": "이 유닛이 INFANTRY 유닛을 대상으로 하는 원거리 공격은 관통력(AP)이 1 향상됩니다 (+1 AP).",
       "enDesc": "This unit’s ranged attacks that target an INFANTRY unit have +1 AP ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Lascannon",
+      "name": "라스캐논",
       "enName": "Lascannon",
       "range": "48\"",
       "A": "1",
@@ -60,7 +60,7 @@
       "abilities": []
     },
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "name": "Predator Autocannon",
+      "name": "Predator Autocannon (무장)",
       "enName": "Predator Autocannon",
       "range": "48\"",
       "A": "4",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "3",

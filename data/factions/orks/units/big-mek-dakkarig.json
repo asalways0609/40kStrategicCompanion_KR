@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Big Mek Dakkarig",
+  "ko": "빅 멕 다카리그",
   "en": "Big Mek Dakkarig",
   "pts": 100,
   "base": "90mm",
@@ -41,12 +41,12 @@
       "enDesc": "Deadly Demise 1"
     },
     {
-      "ko": "Even More Dakka",
+      "ko": "더 많은 다카 (Even More Dakka)",
       "desc": "If this unit is riled up , 이 유닛의 원거리 공격은 다음을 얻습니다: [Sustained Hits 1] .",
       "enDesc": "If this unit is riled up , this unit’s ranged attacks have [Sustained Hits 1] ."
     },
     {
-      "ko": "Blitz Dem Gitz!",
+      "ko": "저 녀석들을 들이받아! (Blitz Dem Gitz!)",
       "desc": "아군 사격 페이즈에, , if this unit’s Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A .",
       "enDesc": "In your Shooting phase , if this unit’s Blitzkannon weapon targets a unit (excluding MONSTER / VEHICLE units), that weapon has +6 A ."
     }
@@ -62,7 +62,7 @@
   ],
   "weapons": [
     {
-      "name": "Blitzkannon",
+      "name": "블리츠캐논",
       "enName": "Blitzkannon",
       "range": "24\"",
       "A": "8",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Multi-busta Launcha",
+      "name": "Multi-busta 런처",
       "enName": "Multi-busta Launcha",
       "range": "24\"",
       "A": "6",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Stompy Feet",
+      "name": "Stompy Feet (무장)",
       "enName": "Stompy Feet",
       "range": "Melee",
       "A": "4",

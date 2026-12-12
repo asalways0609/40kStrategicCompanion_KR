@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Nobz",
+  "ko": "놉즈",
   "en": "Nobz",
   "pts": 100,
   "base": "40mm",
@@ -37,7 +37,7 @@
       "enDesc": "While making a charge move , this unit can move through models (excluding MONSTER / VEHICLE models)."
     },
     {
-      "ko": "Ammo Runts (Once per battle, per unit)",
+      "ko": "탄약 런트 (Ammo Runts) (Once per battle, per unit)",
       "desc": "아군 사격 페이즈에, , 이 유닛이 사격 대상으로 선택될 때, , you can use this ability. If you do, 이 유닛의 원거리 공격은 다음을 얻습니다: 명중 굴림 +1 . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
       "enDesc": "In your Shooting phase , when this unit is selected to shoot , you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls . Place any number of Ammo Runt tokens next to the unit, removing them when this ability is used."
     },
@@ -58,7 +58,7 @@
   ],
   "weapons": [
     {
-      "name": "Big Skorcha",
+      "name": "빅 스코르차",
       "enName": "Big Skorcha",
       "range": "18\"",
       "A": "3",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Kustom Big Shoota",
+      "name": "커스텀 빅 슈타",
       "enName": "Kustom Big Shoota",
       "range": "18\"",
       "A": "8",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Kombi-rokkit - Busta Rokkit",
+      "name": "Kombi-로킷 - Busta 로킷",
       "enName": "Kombi-rokkit - Busta Rokkit",
       "range": "24\"",
       "A": "1",
@@ -96,7 +96,7 @@
       "abilities": []
     },
     {
-      "name": "Kombi-rokkit - Shoota",
+      "name": "Kombi-로킷 - 슈타",
       "enName": "Kombi-rokkit - Shoota",
       "range": "18\"",
       "A": "2",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "name": "Kustom Shoota",
+      "name": "커스텀 슈타",
       "enName": "Kustom Shoota",
       "range": "18\"",
       "A": "4",
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "name": "Big Choppa",
+      "name": "빅 초파",
       "enName": "Big Choppa",
       "range": "Melee",
       "A": "4",
@@ -137,7 +137,7 @@
       ]
     },
     {
-      "name": "Kustom Choppa",
+      "name": "커스텀 초파",
       "enName": "Kustom Choppa",
       "range": "Melee",
       "A": "4",
@@ -148,7 +148,7 @@
       "abilities": []
     },
     {
-      "name": "Kustom Krumpa",
+      "name": "커스텀 Krumpa",
       "enName": "Kustom Krumpa",
       "range": "Melee",
       "A": "3",

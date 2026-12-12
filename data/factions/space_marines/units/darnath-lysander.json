@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Darnath Lysander",
+  "ko": "다르나스 라이산더",
   "en": "Darnath Lysander",
   "pts": 160,
   "base": "50mm",
@@ -45,12 +45,12 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Rampart (Once per battle, per army)",
+      "ko": "Rampart (Once per battle, per army) (특수 능력)",
       "desc": "아무 페이즈 시작 시, you can use this ability. If you do, this model has 2+ InSv until the end of the phase.",
       "enDesc": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
     },
     {
-      "ko": "Icon of Obstinacy",
+      "ko": "불굴의 성상 (Icon of Obstinacy)",
       "desc": "이 유닛을 목표로 한 공격의 명중 굴림에 -1 페널티가 적용됩니다.",
       "enDesc": "Attacks that target this unit have -1 to hit rolls ."
     }
@@ -66,7 +66,7 @@
   ],
   "weapons": [
     {
-      "name": "Fist of Dorn",
+      "name": "피스트 of Dorn",
       "enName": "Fist of Dorn",
       "range": "Melee",
       "A": "5",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Company Heroes L",
+  "ko": "컴퍼니 히어로즈 L",
   "en": "Company Heroes L",
   "pts": 100,
   "base": "32mm",
@@ -38,12 +38,12 @@
   ],
   "abilities": [
     {
-      "ko": "Raise the Banner",
+      "ko": "Raise the Banner (특수 능력)",
       "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
     },
     {
-      "ko": "Command Squad",
+      "ko": "지휘 분대 (Command Squad)",
       "desc": "이 유닛을 목표로 한 공격의 상처 굴림에 -1 페널티가 적용됩니다.",
       "enDesc": "Attacks that target this unit have -1 to wound rolls ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Master-crafted Bolt Pistol",
+      "name": "장인제 Bolt 피스톨",
       "enName": "Master-crafted Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "name": "Master-crafted Bolt Rifle",
+      "name": "장인제 Bolt 라이플",
       "enName": "Master-crafted Bolt Rifle",
       "range": "24\"",
       "A": "2",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Master-crafted Heavy Bolter",
+      "name": "장인제 헤비 볼터",
       "enName": "Master-crafted Heavy Bolter",
       "range": "36\"",
       "A": "4",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "name": "Combat Knife",
+      "name": "Combat Knife (무장)",
       "enName": "Combat Knife",
       "range": "Melee",
       "A": "5",
@@ -105,7 +105,7 @@
       "abilities": []
     },
     {
-      "name": "Master-crafted Power Weapon",
+      "name": "장인제 파워 Weapon",
       "enName": "Master-crafted Power Weapon",
       "range": "Melee",
       "A": "6",

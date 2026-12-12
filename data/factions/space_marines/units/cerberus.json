@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Cerberus",
+  "ko": "케르베로스",
   "en": "Cerberus",
   "pts": 270,
   "base": "Use model",
@@ -41,7 +41,7 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Atomantic Arc-reactor",
+      "ko": "아토만틱 아크 원자로 (Atomantic Arc-reactor)",
       "desc": "이 유닛이 정지(Stationary) 상태로 유지한 턴에는 Cerberus Neutron Pulse Array 원거리 공격이 [LETHAL HITS]를 얻습니다.",
       "enDesc": "In a turn this unit remained stationary , this unit’s Cerberus Neutron Pulse Array ranged attacks have [LETHAL HITS] ."
     }
@@ -49,7 +49,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Cerberus Neutron Pulse Array",
+      "name": "Cerberus Neutron Pulse 어레이",
       "enName": "Cerberus Neutron Pulse Array",
       "range": "48\"",
       "A": "3",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Lascannon",
+      "name": "라스캐논",
       "enName": "Lascannon",
       "range": "48\"",
       "A": "1",
@@ -101,7 +101,7 @@
       "abilities": []
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

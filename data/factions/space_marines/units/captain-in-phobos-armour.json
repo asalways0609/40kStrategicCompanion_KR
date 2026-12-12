@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Captain In Phobos Armour",
+  "ko": "포보스 아머 캡틴",
   "en": "Captain In Phobos Armour",
   "pts": 75,
   "base": "40mm",
@@ -45,12 +45,12 @@
       "enDesc": "Deep Strike, Infiltrators, Leader, Scouts 6\", Stealth"
     },
     {
-      "ko": "Strategic Acumen",
+      "ko": "Strategic Acumen (특수 능력)",
       "desc": "아군 지휘 페이즈에, , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.",
       "enDesc": "In your Command phase , you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
     },
     {
-      "ko": "Tactical Fluidity (Once per battle round, per unit)",
+      "ko": "Tactical Fluidity (Once per battle round, per unit) (특수 능력)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\".",
       "enDesc": "In your Shooting phase , when this unit has shot, if this unit is unengaged , this unit can make a normal move of up to D6\". Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
     }
@@ -73,7 +73,7 @@
   ],
   "weapons": [
     {
-      "name": "Instigator Bolt Carbine",
+      "name": "Instigator Bolt 카빈",
       "enName": "Instigator Bolt Carbine",
       "range": "24\"",
       "A": "2",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Combat Knife",
+      "name": "Combat Knife (무장)",
       "enName": "Combat Knife",
       "range": "Melee",
       "A": "6",

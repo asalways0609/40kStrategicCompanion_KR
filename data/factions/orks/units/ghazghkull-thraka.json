@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Ghazghkull Thraka",
+  "ko": "가즈쿨 스라카",
   "en": "Ghazghkull Thraka",
   "pts": 290,
   "base": "80mm",
@@ -38,17 +38,17 @@
   ],
   "abilities": [
     {
-      "ko": "Da Grand Warlord's Ladz",
+      "ko": "대군주의 녀석들 (Da Grand Warlord's Ladz)",
       "desc": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has 단독 작전병 (Lone Operative) .",
       "enDesc": "While this unit is within 3\" of another friendly ORKS INFANTRY unit, this unit has Lone Operative ."
     },
     {
-      "ko": "Makari, Hoist Dat Banner! (Once per battle, per army)",
+      "ko": "Makari, Hoist Dat Banner! (Once per battle, per army) (특수 능력)",
       "desc": "아군 이동 페이즈에, , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used.",
       "enDesc": "In your Movement phase , you can select a number of friendly ORKS units equal to or less than the current battle round number. Those units are riled up until the start of your next turn. Place one Makari token next to the unit, removing it after this ability is used."
     },
     {
-      "ko": "Prophet of da Great Waaagh! (Aura)",
+      "ko": "Prophet of da Great Waaagh! (Aura) (특수 능력)",
       "desc": "While a friendly ORKS unit is within 6\" of this unit, that unit’s melee attacks have: 명중 굴림 +1 . 상처 굴림 +1 .",
       "enDesc": "While a friendly ORKS unit is within 6\" of this unit, that unit’s melee attacks have: +1 to hit rolls . +1 to wound rolls ."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Mork’s Roar - Aimed",
+      "name": "Mork’s Roar - 조준 사격",
       "enName": "Mork’s Roar - Aimed",
       "range": "36\"",
       "A": "12",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Mork’s Roar - Point Blank",
+      "name": "Mork’s Roar - 영거리",
       "enName": "Mork’s Roar - Point Blank",
       "range": "9\"",
       "A": "2D6+2",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Adamantine ’Eadbutt",
+      "name": "아다만틴 박치기",
       "enName": "Adamantine ’Eadbutt",
       "range": "Melee",
       "A": "1",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "name": "Gork’s Klaw",
+      "name": "Gork’s 클로",
       "enName": "Gork’s Klaw",
       "range": "Melee",
       "A": "7",

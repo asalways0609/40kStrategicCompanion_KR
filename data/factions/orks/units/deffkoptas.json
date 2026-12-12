@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Deffkoptas",
+  "ko": "데프콥타",
   "en": "Deffkoptas",
   "pts": 100,
   "base": "75 x 42mm",
@@ -46,7 +46,7 @@
       "enDesc": "In your Shooting phase , if this unit made an ingress move this turn, this unit’s ranged attacks have +1 to hit rolls ."
     },
     {
-      "ko": "Aerial Manoover",
+      "ko": "공중 기동 (Aerial Manoover)",
       "desc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in 전략 예비대 (Strategic Reserves) .",
       "enDesc": "At the end of your opponent’s Fight phase , if this unit is unengaged , you can place this unit in strategic reserves ."
     }
@@ -69,7 +69,7 @@
   ],
   "weapons": [
     {
-      "name": "Rokkit Launcha - Blasta",
+      "name": "로킷 런처 - 블래스타",
       "enName": "Rokkit Launcha - Blasta",
       "range": "24\"",
       "A": "2",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "name": "Rokkit Launcha - Busta",
+      "name": "로킷 런처 - Busta",
       "enName": "Rokkit Launcha - Busta",
       "range": "24\"",
       "A": "2",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "name": "Kustom Mega-blasta",
+      "name": "커스텀 메가 블래스타",
       "enName": "Kustom Mega-blasta",
       "range": "24\"",
       "A": "3",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "name": "Choppa",
+      "name": "초파",
       "enName": "Choppa",
       "range": "Melee",
       "A": "3",
@@ -134,7 +134,7 @@
       "abilities": []
     },
     {
-      "name": "Spinnin’ Blades",
+      "name": "Spinnin’ Blades (무장)",
       "enName": "Spinnin’ Blades",
       "range": "Melee",
       "A": "4",

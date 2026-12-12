@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Warboss on Warbike",
+  "ko": "워바이크 워보스",
   "en": "Warboss on Warbike",
   "pts": 75,
   "base": "100 x 40mm",
@@ -41,12 +41,12 @@
       "enDesc": "Leader"
     },
     {
-      "ko": "Get Back in Da Race",
+      "ko": "경주 복귀 (Get Back in Da Race)",
       "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
     },
     {
-      "ko": "Speedboss",
+      "ko": "Speedboss (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
       "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
     }
@@ -62,7 +62,7 @@
   ],
   "weapons": [
     {
-      "name": "Dual Dakkagun",
+      "name": "Dual Dakkagun (무장)",
       "enName": "Dual Dakkagun",
       "range": "18\"",
       "A": "6",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Killsaw",
+      "name": "킬소",
       "enName": "Killsaw",
       "range": "Melee",
       "A": "6",
@@ -87,7 +87,7 @@
       "abilities": []
     },
     {
-      "name": "Power Klaw",
+      "name": "파워 클로",
       "enName": "Power Klaw",
       "range": "Melee",
       "A": "6",
@@ -98,7 +98,7 @@
       "abilities": []
     },
     {
-      "name": "Big Choppa",
+      "name": "빅 초파",
       "enName": "Big Choppa",
       "range": "Melee",
       "A": "6",

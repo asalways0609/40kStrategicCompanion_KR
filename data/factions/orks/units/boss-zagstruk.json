@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Boss Zagstruk",
+  "ko": "보스 자그스트럭",
   "en": "Boss Zagstruk",
   "pts": 90,
   "base": "40mm",
@@ -43,12 +43,12 @@
       "enDesc": "Leader, Deep Strike, Feel No Pain 6+"
     },
     {
-      "ko": "Drill Boss",
+      "ko": "드릴 보스 (Drill Boss)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: 명중 굴림 +1 .",
       "enDesc": "This unit’s melee attacks have +1 to hit rolls ."
     },
     {
-      "ko": "Plummeting Descent",
+      "ko": "수직 강하 (Plummeting Descent)",
       "desc": "이번 턴에 이 유닛이 진입(Ingress) 이동을 했다면 돌격 굴림을 재굴림할 수 있습니다.",
       "enDesc": "If this unit made an ingress move this turn, this unit can re-roll charge rolls ."
     }
@@ -56,7 +56,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Slugga",
+      "name": "슬러가",
       "enName": "Slugga",
       "range": "12\"",
       "A": "1",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Da Vulcha's Klaws and Choppa",
+      "name": "Da Vulcha's 클로 and 초파",
       "enName": "Da Vulcha's Klaws and Choppa",
       "range": "Melee",
       "A": "6",

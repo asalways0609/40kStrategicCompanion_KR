@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Tarantula Sentry Battery",
+  "ko": "타란툴라 센트리 포대",
   "en": "Tarantula Sentry Battery",
   "pts": 30,
   "base": "Use model",
@@ -36,7 +36,7 @@
   ],
   "abilities": [
     {
-      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "ko": "센티넬 프로토콜 (Sentinel Protocols) (Once per phase, per unit)",
       "desc": "이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용하면, 해당 스트라타젬 해결 동안 비수정 명중 굴림 4+로 명중합니다.",
       "enDesc": "When you target this unit with the Fire Overwatch stratagem , this unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved."
     }
@@ -52,7 +52,7 @@
   ],
   "weapons": [
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "name": "Twin Lascannon",
+      "name": "트윈 라스캐논",
       "enName": "Twin Lascannon",
       "range": "48\"",
       "A": "1",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "name": "Armoured Hull",
+      "name": "장갑 선체",
       "enName": "Armoured Hull",
       "range": "Melee",
       "A": "1",

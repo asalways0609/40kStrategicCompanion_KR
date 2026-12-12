@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Firestrike Servo-turretsL",
+  "ko": "파이어스트라이크 서보 터렛 L",
   "en": "Firestrike Servo-turretsL",
   "pts": 80,
   "base": "80mm",
@@ -34,7 +34,7 @@
   ],
   "abilities": [
     {
-      "ko": "Sentinel Protocols (Once per phase, per unit)",
+      "ko": "센티넬 프로토콜 (Sentinel Protocols) (Once per phase, per unit)",
       "desc": "이번 페이즈의 다른 사용 여부와 무관하게 이 유닛에 경계 사격(Fire Overwatch) 스트라타젬을 사용할 수 있으며, 해결 동안 비수정 명중 4+로 적중하고 다른 유닛의 사용을 막지 않습니다.",
       "enDesc": "You can target this unit with the Fire Overwatch stratagem , regardless of any other uses of that stratagem this phase. If you do: This unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved. That use does not prevent any uses of that stratagem on other units this phase."
     }
@@ -50,7 +50,7 @@
   ],
   "weapons": [
     {
-      "name": "Twin Firestrike Autocannon",
+      "name": "트윈 Firestrike Autocannon",
       "enName": "Twin Firestrike Autocannon",
       "range": "48\"",
       "A": "4",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "name": "Twin Firestrike Las-talon",
+      "name": "트윈 Firestrike 라스 탈론",
       "enName": "Twin Firestrike Las-talon",
       "range": "36\"",
       "A": "2",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "Hovering Bulk",
+      "name": "Hovering Bulk (무장)",
       "enName": "Hovering Bulk",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Wardens of Ultramar",
+  "ko": "울트라마르의 감시자들",
   "en": "Wardens of Ultramar",
   "pts": 115,
   "base": "32mm",
@@ -48,7 +48,7 @@
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
     },
     {
-      "ko": "Strategium Command",
+      "ko": "Strategium Command (특수 능력)",
       "desc": "When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in 전략 예비대 (Strategic Reserves) , regardless of how many units are already in 전략 예비대 (Strategic Reserves) .",
       "enDesc": "When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves , regardless of how many units are already in strategic reserves ."
     }
@@ -56,7 +56,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Archeotech Laspistol",
+      "name": "Archeotech Laspistol (무장)",
       "enName": "Archeotech Laspistol",
       "range": "12\"",
       "A": "1",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "name": "Astropathic Blast",
+      "name": "Astropathic Blast (무장)",
       "enName": "Astropathic Blast",
       "range": "12\"",
       "A": "3",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Bolt Rifle - Focused Fire",
+      "name": "Bolt 라이플 - 집중 사격",
       "enName": "Bolt Rifle - Focused Fire",
       "range": "24\"",
       "A": "1",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "Bolt Rifle - Saturation",
+      "name": "Bolt 라이플 - 제압 사격",
       "enName": "Bolt Rifle - Saturation",
       "range": "24\"",
       "A": "2",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "name": "Heavy Bolt Pistol",
+      "name": "헤비 볼트 피스톨",
       "enName": "Heavy Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "name": "Ceramite Fists",
+      "name": "세라마이트 피스트",
       "enName": "Ceramite Fists",
       "range": "Melee",
       "A": "4",
@@ -135,7 +135,7 @@
       "abilities": []
     },
     {
-      "name": "Force Stave",
+      "name": "포스 Stave",
       "enName": "Force Stave",
       "range": "Melee",
       "A": "1",
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "name": "Master-crafted Power Weapon",
+      "name": "장인제 파워 Weapon",
       "enName": "Master-crafted Power Weapon",
       "range": "Melee",
       "A": "5",
@@ -161,7 +161,7 @@
       ]
     },
     {
-      "name": "Power Weapon",
+      "name": "파워 웨폰",
       "enName": "Power Weapon",
       "range": "Melee",
       "A": "4",
@@ -172,7 +172,7 @@
       "abilities": []
     },
     {
-      "name": "Ultramarian Combat Weapons",
+      "name": "Ultramarian Combat Weapons (무장)",
       "enName": "Ultramarian Combat Weapons",
       "range": "Melee",
       "A": "4",

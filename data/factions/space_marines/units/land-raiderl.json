@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Land RaiderL",
+  "ko": "랜드 레이더 L",
   "en": "Land RaiderL",
   "pts": 100,
   "base": "Use model",
@@ -43,12 +43,12 @@
       "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "Assault Ramp",
+      "ko": "강습 경사로 (Assault Ramp)",
       "desc": "아군 이동 페이즈에, , when this unit ends a normal move , units embarked within this unit can make an assault disembark move .",
       "enDesc": "In your Movement phase , when this unit ends a normal move , units embarked within this unit can make an assault disembark move ."
     },
     {
-      "ko": "Power of the Machine Spirit",
+      "ko": "기계령의 힘 (Power of the Machine Spirit)",
       "desc": "이 유닛의 원거리 공격은 명중 굴림 1개와 상처 굴림 1개를 재굴림할 수 있습니다.",
       "enDesc": "This unit’s ranged attacks can: Re-roll one hit roll . Re-roll one wound roll ."
     }
@@ -64,7 +64,7 @@
   ],
   "weapons": [
     {
-      "name": "Godhammer Lascannon",
+      "name": "Godhammer 라스캐논",
       "enName": "Godhammer Lascannon",
       "range": "48\"",
       "A": "2",
@@ -75,7 +75,7 @@
       "abilities": []
     },
     {
-      "name": "Hunter-killer Missile",
+      "name": "헌터-킬러 미사일",
       "enName": "Hunter-killer Missile",
       "range": "48\"",
       "A": "1",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "name": "Twin Heavy Bolter",
+      "name": "트윈 헤비 볼터",
       "enName": "Twin Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "name": "Armoured Tracks",
+      "name": "장갑 무한궤도",
       "enName": "Armoured Tracks",
       "range": "Melee",
       "A": "6",

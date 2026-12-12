@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Apothecary",
+  "ko": "아포세카리",
   "en": "Apothecary",
   "pts": 45,
   "base": "40mm",
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Absolvor Bolt Pistol",
+      "name": "앱솔버 볼트 피스톨",
       "enName": "Absolvor Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Reductor Pistol",
+      "name": "Reductor 피스톨",
       "enName": "Reductor Pistol",
       "range": "Melee",
       "A": "1",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Servo-armature",
+      "name": "Servo-armature (무장)",
       "enName": "Servo-armature",
       "range": "Melee",
       "A": "4",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Chaplain In Terminator Armour",
+  "ko": "터미네이터 아머 채플린",
   "en": "Chaplain In Terminator Armour",
   "pts": 75,
   "base": "50mm",
@@ -43,17 +43,17 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Litany of Hate",
+      "ko": "Litany of Hate (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
       "enDesc": "This unit’s melee attacks have [Lance] ."
     },
     {
-      "ko": "Zealous Fortitude",
+      "ko": "Zealous Fortitude (특수 능력)",
       "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against mortal wounds .",
       "enDesc": "This unit has Feel No Pain 4+ against mortal wounds ."
     },
     {
-      "ko": "Relic Shield",
+      "ko": "렐릭 실드 (Relic Shield)",
       "desc": "이 모델의 체력(W)이 +1 증가합니다.",
       "enDesc": "This model has +1 W ."
     }
@@ -61,7 +61,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "name": "Crozius Arcanum",
+      "name": "크로지우스 아르카눔",
       "enName": "Crozius Arcanum",
       "range": "Melee",
       "A": "5",

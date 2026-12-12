@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Terrax-pattern Termite",
+  "ko": "테락스 패턴 터마이트",
   "en": "Terrax-pattern Termite",
   "pts": 200,
   "base": "Use model",
@@ -43,7 +43,7 @@
       "enDesc": "Damaged 5, Deadly Demise D3, Deep Strike"
     },
     {
-      "ko": "Termite Assault",
+      "ko": "Termite Assault (특수 능력)",
       "desc": "This unit must start the battle in 전략 예비대 (Strategic Reserves) . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units.",
       "enDesc": "This unit must start the battle in strategic reserves . In your first Movement phase , this unit can make an ingress move . When this unit is set up, all units embarked within this unit must make a disembark / assault disembark move , and those units must be set up more than 8\" away from all enemy units."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Combi-weapon - Damnatus",
+      "name": "콤비 weapon - Damnatus",
       "enName": "Combi-weapon - Damnatus",
       "range": "12\"",
       "A": "1",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Infernus",
+      "name": "콤비 weapon - Infernus",
       "enName": "Combi-weapon - Infernus",
       "range": "12\"",
       "A": "3",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Combi-weapon - Purgatus",
+      "name": "콤비 weapon - Purgatus",
       "enName": "Combi-weapon - Purgatus",
       "range": "24\"",
       "A": "2",
@@ -89,7 +89,7 @@
       "abilities": []
     },
     {
-      "name": "Heavy Flamer",
+      "name": "헤비 플레이머",
       "enName": "Heavy Flamer",
       "range": "12\"",
       "A": "3",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "name": "Terrax Melta Cutter",
+      "name": "Terrax 멜타 Cutter",
       "enName": "Terrax Melta Cutter",
       "range": "12\"",
       "A": "5",
@@ -116,7 +116,7 @@
       ]
     },
     {
-      "name": "Twin Volkite Charger",
+      "name": "트윈 Volkite Charger",
       "enName": "Twin Volkite Charger",
       "range": "18\"",
       "A": "2",
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "Termite Drill",
+      "name": "Termite Drill (무장)",
       "enName": "Termite Drill",
       "range": "Melee",
       "A": "6",

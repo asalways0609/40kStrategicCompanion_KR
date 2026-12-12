@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Storm Speeder Hammerstrike",
+  "ko": "스톰 스피더 해머스트라이크",
   "en": "Storm Speeder Hammerstrike",
   "pts": 100,
   "base": "90mm",
@@ -43,7 +43,7 @@
       "enDesc": "Deadly Demise D3, Deep Strike"
     },
     {
-      "ko": "Hammerstrike",
+      "ko": "해머스트라이크 (Hammerstrike)",
       "desc": "지형 구역 내에 있는 적 유닛을 대상으로 하는 원거리 공격은 [Sustained Hits 1]을 가집니다.",
       "enDesc": "This unit’s ranged attacks that target an enemy unit within a terrain area have [Sustained Hits 1] ."
     }
@@ -51,7 +51,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Hammerstrike Missile Launcher",
+      "name": "Hammerstrike 미사일 런처",
       "enName": "Hammerstrike Missile Launcher",
       "range": "36\"",
       "A": "2",
@@ -62,7 +62,7 @@
       "abilities": []
     },
     {
-      "name": "Krakstorm Grenade Launchers",
+      "name": "Krakstorm 수류탄 Launchers",
       "enName": "Krakstorm Grenade Launchers",
       "range": "18\"",
       "A": "2",
@@ -73,7 +73,7 @@
       "abilities": []
     },
     {
-      "name": "Melta Destroyer",
+      "name": "멜타 Destroyer",
       "enName": "Melta Destroyer",
       "range": "18\"",
       "A": "3",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

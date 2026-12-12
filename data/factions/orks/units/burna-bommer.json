@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Burna-bommer",
+  "ko": "버나 보머",
   "en": "Burna-bommer",
   "pts": 125,
   "base": "120 x 92mm flying base",
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Dual Big Shoota",
+      "name": "Dual 빅 슈타",
       "enName": "Dual Big Shoota",
       "range": "36\"",
       "A": "6",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "Dual Supa Shoota",
+      "name": "Dual 수파 슈타",
       "enName": "Dual Supa Shoota",
       "range": "36\"",
       "A": "8",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "name": "Skorcha Missile Rack",
+      "name": "스코르차 미사일 Rack",
       "enName": "Skorcha Missile Rack",
       "range": "36\"",
       "A": "6",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Chaplain With Jump Pack",
+  "ko": "점프 팩 채플린",
   "en": "Chaplain With Jump Pack",
   "pts": 75,
   "base": "40mm",
@@ -49,12 +49,12 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Litany of Hate",
+      "ko": "Litany of Hate (특수 능력)",
       "desc": "이 유닛의 백병전 공격은 다음을 얻습니다: [Lance] .",
       "enDesc": "This unit’s melee attacks have [Lance] ."
     },
     {
-      "ko": "Exhortation of Rage",
+      "ko": "분노의 권고 (Exhortation of Rage)",
       "desc": "이 유닛이 반파 이하(Half-strength)일 때, 백병전 공격의 상처 굴림을 재굴림할 수 있습니다.",
       "enDesc": "While this unit is at or below half-strength , this unit’s melee attacks can re-roll wound rolls ."
     }
@@ -62,7 +62,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Absolvor Bolt Pistol",
+      "name": "앱솔버 볼트 피스톨",
       "enName": "Absolvor Bolt Pistol",
       "range": "18\"",
       "A": "1",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "name": "Crozius Arcanum",
+      "name": "크로지우스 아르카눔",
       "enName": "Crozius Arcanum",
       "range": "Melee",
       "A": "5",

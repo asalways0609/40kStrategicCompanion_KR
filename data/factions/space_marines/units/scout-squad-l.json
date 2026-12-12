@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Scout Squad L",
+  "ko": "스카우트 스쿼드 L",
   "en": "Scout Squad L",
   "pts": 65,
   "base": "32mm",
@@ -41,7 +41,7 @@
       "enDesc": "Infiltrators, Scouts 6\""
     },
     {
-      "ko": "Flexible Asset",
+      "ko": "유연한 자산 (Flexible Asset)",
       "desc": "이 유닛이 전진(Advance) 또는 후퇴(Fall Back) 이동을 해도 행동(Action)을 시작할 수 있습니다.",
       "enDesc": "When this unit is selected to make an advance / fall-back move , that advance / fall-back move does not prevent this unit from being eligible to start an action ."
     }
@@ -57,7 +57,7 @@
   ],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Boltgun",
+      "name": "볼트건",
       "enName": "Boltgun",
       "range": "24\"",
       "A": "1",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "Heavy Bolter",
+      "name": "헤비 볼터",
       "enName": "Heavy Bolter",
       "range": "36\"",
       "A": "3",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "name": "Missile Launcher - Frag",
+      "name": "미사일 런처 - 파편탄",
       "enName": "Missile Launcher - Frag",
       "range": "48\"",
       "A": "4",
@@ -112,7 +112,7 @@
       ]
     },
     {
-      "name": "Missile Launcher - Krak",
+      "name": "미사일 런처 - 크랙탄",
       "enName": "Missile Launcher - Krak",
       "range": "48\"",
       "A": "1",
@@ -123,7 +123,7 @@
       "abilities": []
     },
     {
-      "name": "Shotgun",
+      "name": "Shotgun (무장)",
       "enName": "Shotgun",
       "range": "18\"",
       "A": "2",
@@ -137,7 +137,7 @@
       ]
     },
     {
-      "name": "Sniper Rifle",
+      "name": "스나이퍼 라이플",
       "enName": "Sniper Rifle",
       "range": "36\"",
       "A": "1",
@@ -151,7 +151,7 @@
       ]
     },
     {
-      "name": "Chainsword",
+      "name": "체인소드",
       "enName": "Chainsword",
       "range": "Melee",
       "A": "4",
@@ -162,7 +162,7 @@
       "abilities": []
     },
     {
-      "name": "Combat Knife",
+      "name": "Combat Knife (무장)",
       "enName": "Combat Knife",
       "range": "Melee",
       "A": "3",

@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Land SpeederL",
+  "ko": "랜드 스피더 L",
   "en": "Land SpeederL",
   "pts": 105,
   "base": "105 x 70mm",
@@ -43,7 +43,7 @@
       "enDesc": "Deep Strike"
     },
     {
-      "ko": "Purgation Run",
+      "ko": "Purgation Run (특수 능력)",
       "desc": "아군 사격 페이즈에, , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn.",
       "enDesc": "In your Shooting phase , when this unit has shot, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn."
     }
@@ -59,7 +59,7 @@
   ],
   "weapons": [
     {
-      "name": "Multi-melta",
+      "name": "멀티 멜타",
       "enName": "Multi-melta",
       "range": "18\"",
       "A": "2",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Onslaught Gatling Cannon",
+      "name": "Onslaught 개틀링 캐논",
       "enName": "Onslaught Gatling Cannon",
       "range": "24\"",
       "A": "8",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "name": "Pyrecannon",
+      "name": "Pyrecannon (무장)",
       "enName": "Pyrecannon",
       "range": "12\"",
       "A": "4",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "name": "Stormfury Missile Launcher",
+      "name": "Stormfury 미사일 런처",
       "enName": "Stormfury Missile Launcher",
       "range": "48\"",
       "A": "1",
@@ -110,7 +110,7 @@
       "abilities": []
     },
     {
-      "name": "Armoured Impact",
+      "name": "장갑 충격",
       "enName": "Armoured Impact",
       "range": "Melee",
       "A": "3",

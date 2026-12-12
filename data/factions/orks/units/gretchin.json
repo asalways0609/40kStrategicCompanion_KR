@@ -32,12 +32,12 @@
   ],
   "abilities": [
     {
-      "ko": "Downtrodden",
+      "ko": "짓밟힌 자들 (Downtrodden)",
       "desc": "수송 정원 계산 시 그레친 모델 2기(올림)가 모델 1기 분량의 공간만 차지합니다.",
       "enDesc": "For the purposes of transport capacity , each 2 Gretchin models (rounding up) take up the space of 1 model."
     },
     {
-      "ko": "Thievin’ Scavengers",
+      "ko": "도둑질 청소부 (Thievin’ Scavengers)",
       "desc": "아군 이동 페이즈 종료 시, 이 유닛이 목표를 점령 중이라면 해당 목표는 확보(Secured)됩니다.",
       "enDesc": "At the end of your Movement phase , if this unit is controlling an objective , that objective is secured ."
     }
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "name": "Scavenged Shivs",
+      "name": "Scavenged Shivs (무장)",
       "enName": "Scavenged Shivs",
       "range": "Melee",
       "A": "1",

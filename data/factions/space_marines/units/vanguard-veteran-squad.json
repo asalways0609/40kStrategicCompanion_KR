@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Vanguard Veteran Squad",
+  "ko": "뱅가드 베테랑 스쿼드",
   "en": "Vanguard Veteran Squad",
   "pts": 120,
   "base": "32mm",
@@ -39,12 +39,12 @@
       "enDesc": "Scouts 6\""
     },
     {
-      "ko": "Vanguard Assault",
+      "ko": "Vanguard Assault (특수 능력)",
       "desc": "If this unit made a charge move this turn, 이 유닛의 백병전 공격은 다음을 얻습니다: [LETHAL HITS] .",
       "enDesc": "If this unit made a charge move this turn, this unit’s melee attacks have [LETHAL HITS] ."
     },
     {
-      "ko": "Storm Shield",
+      "ko": "스톰 실드 (Storm Shield)",
       "desc": "이 모델은 4+ 무적 세이브(InSv)를 가집니다.",
       "enDesc": "This model has a 4+ InSv ."
     }
@@ -52,7 +52,7 @@
   "activatedAbilities": [],
   "weapons": [
     {
-      "name": "Bolt Pistol",
+      "name": "볼트 피스톨",
       "enName": "Bolt Pistol",
       "range": "12\"",
       "A": "1",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "name": "Inferno Pistol",
+      "name": "Inferno 피스톨",
       "enName": "Inferno Pistol",
       "range": "9\"",
       "A": "1",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "name": "Hand Flamer",
+      "name": "핸드 플레이머",
       "enName": "Hand Flamer",
       "range": "9\"",
       "A": "3",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Grav-pistol",
+      "name": "그라브 피스톨",
       "enName": "Grav-pistol",
       "range": "12\"",
       "A": "2",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Standard",
+      "name": "플라즈마 피스톨 - 일반",
       "enName": "Plasma Pistol - Standard",
       "range": "12\"",
       "A": "1",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "name": "Plasma Pistol - Supercharge",
+      "name": "플라즈마 피스톨 - 과충전",
       "enName": "Plasma Pistol - Supercharge",
       "range": "12\"",
       "A": "1",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "name": "Heirloom Weapon",
+      "name": "Heirloom Weapon (무장)",
       "enName": "Heirloom Weapon",
       "range": "Melee",
       "A": "4",

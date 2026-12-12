@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Deffkilla Wartrike",
+  "ko": "데프킬라 워트라이크",
   "en": "Deffkilla Wartrike",
   "pts": 80,
   "base": "150 x 95mm",
@@ -41,7 +41,7 @@
       "enDesc": "Deadly Demise 1, Leader"
     },
     {
-      "ko": "Get Back in da Race! (Once per battle round, per army)",
+      "ko": "경주 복귀! (Get Back in da Race!) (Once per battle round, per army)",
       "desc": "아군 이동 페이즈에, , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn.",
       "enDesc": "In your Movement phase , at the start or end of this unit’s move, you can select one friendly SPEED FREEKS unit within 6\" of this unit. That unit (and any units embarked within that unit): Is no longer battle-shocked . Is riled up until the start of your next turn."
     },
@@ -62,7 +62,7 @@
   ],
   "weapons": [
     {
-      "name": "Boomstikks",
+      "name": "붐스틱",
       "enName": "Boomstikks",
       "range": "12\"",
       "A": "6",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "name": "Snagga Klaw",
+      "name": "Snagga 클로",
       "enName": "Snagga Klaw",
       "range": "12\"",
       "A": "1",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "name": "Killa Jet - Burna",
+      "name": "Killa Jet - Burna (무장)",
       "enName": "Killa Jet - Burna",
       "range": "Melee",
       "A": "3",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "name": "Killa Jet - Cutta",
+      "name": "Killa Jet - Cutta (무장)",
       "enName": "Killa Jet - Cutta",
       "range": "Melee",
       "A": "1",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "Snagga Klaw",
+      "name": "Snagga 클로",
       "enName": "Snagga Klaw",
       "range": "Melee",
       "A": "5",

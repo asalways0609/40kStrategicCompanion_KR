@@ -6,7 +6,7 @@
     "verified": true,
     "source": "wahapedia_wh40k11ed"
   },
-  "ko": "Librarian In Terminator Armour",
+  "ko": "터미네이터 아머 라이브러리언",
   "en": "Librarian In Terminator Armour",
   "pts": 80,
   "base": "40mm",
@@ -43,22 +43,22 @@
       "enDesc": "Deep Strike, Leader"
     },
     {
-      "ko": "Might of Heroes (psychic level 1)",
+      "ko": "Might of Heroes (psychic level 1) (특수 능력)",
       "desc": "백병전 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 백병전 공격은 다음을 얻습니다: +2 S .",
       "enDesc": "In the Fight phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s melee attacks have +2 S ."
     },
     {
-      "ko": "Thunderous Force (psychic level 1)",
+      "ko": "Thunderous Force (psychic level 1) (특수 능력)",
       "desc": "아군 사격 페이즈에, , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . 이 유닛의 원거리 공격은 다음을 얻습니다: +6\" R .",
       "enDesc": "In your Shooting phase , if this unit is not battle-shocked , you can make a psychic roll for this unit by rolling one D6. If you do: On a 1, this unit is battle-shocked . This unit’s ranged attacks have +6\" R ."
     },
     {
-      "ko": "Librarian (psyker level 1)",
+      "ko": "Librarian (psyker level 1) (특수 능력)",
       "desc": "이 모델은 사이킥 능력(Psychic Abilities) 항목에 기재된 사이킥 능력을 가집니다.",
       "enDesc": "This model has the psychic abilities listed in the Psychic Abilities section."
     },
     {
-      "ko": "Psychic Hood (Psychic)",
+      "ko": "사이킥 후드 (Psychic Hood) (Psychic)",
       "desc": "This unit has 고통을 잊는 자 4+ (Feel No Pain 4+) against psychic attacks .",
       "enDesc": "This unit has Feel No Pain 4+ against psychic attacks ."
     }
@@ -74,7 +74,7 @@
   ],
   "weapons": [
     {
-      "name": "Smite - Focused Witchfire",
+      "name": "Smite - Focused Witchfire (무장)",
       "enName": "Smite - Focused Witchfire",
       "range": "24\"",
       "A": "D3+3",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "name": "Smite - Witchfire",
+      "name": "Smite - Witchfire (무장)",
       "enName": "Smite - Witchfire",
       "range": "24\"",
       "A": "D6",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "name": "Storm Bolter",
+      "name": "스톰 볼터",
       "enName": "Storm Bolter",
       "range": "24\"",
       "A": "2",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "name": "Force Weapon",
+      "name": "포스 웨폰",
       "enName": "Force Weapon",
       "range": "Melee",
       "A": "4",
