@@ -29,9 +29,9 @@
   ],
   "abilities": [
     {
-      "ko": "죽음 속의 사격 (For the Chapter!)",
-      "desc": "모델 파괴 시 D6 3+이면 제거 전 원거리 무기 사격 1회 수행.",
-      "enDesc": "On 3+ when a model is destroyed, shoot before removing it."
+      "ko": "열기 진정의 의식 (Rites of Thermal Appeasement)",
+      "desc": "이 유닛이 플라즈마 인시너레이터(Plasma Incinerator) 및 플라즈마 피스톨(Plasma Pistol)로 하는 위험(Hazardous) 굴림에 +1 보너스를 얻습니다.",
+      "enDesc": "This unit has +1 to hazard rolls made for its Plasma Incinerator and Plasma Pistol weapons."
     }
   ],
   "activatedAbilities": [],

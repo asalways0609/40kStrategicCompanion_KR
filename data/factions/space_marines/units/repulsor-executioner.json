@@ -30,14 +30,14 @@
   ],
   "abilities": [
     {
-      "ko": "처형자 (Executioner)",
-      "desc": "절반 전력 이하 적 공격 시 명중 +1.",
-      "enDesc": "+1 to Hit vs units Below Half-Strength."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 6 (Damaged 6), 치명적 최후 D6 (Deadly Demise D6)",
+      "enDesc": "Damaged 6, Deadly Demise D6"
     },
     {
-      "ko": "치명적 최후 D6",
-      "desc": "파괴 시 D6=6이면 6\" 내 D6 치명상.",
-      "enDesc": "Deadly Demise D6."
+      "ko": "처형자 (Executioner)",
+      "desc": "이 유닛이 반감 병력(Half-strength) 미만이 아닌 적 유닛을 대상으로 하는 원거리 공격은 명중 굴림 +1 보너스를 얻습니다.",
+      "enDesc": "This unit's ranged attacks that target a unit not below half-strength have +1 to hit rolls."
     }
   ],
   "activatedAbilities": [],

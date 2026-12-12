@@ -32,22 +32,25 @@
   ],
   "abilities": [
     {
-      "ko": "지휘관 (Leader)",
-      "desc": "헤비 인터세서, 어그레서, 에라디케이터 스쿼드에 합류 가능.",
-      "enDesc": "Can lead Heavy Intercessors, Aggressors, Eradicators."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "고통을 잊는 자 5+ (Feel No Pain 5+), 지휘관 (Leader)",
+      "enDesc": "Feel No Pain 5+, Leader"
     },
     {
-      "ko": "리테니의 영감 (Rites of Tempering)",
-      "desc": "지휘 유닛에 불굴 5+ 부여.",
-      "enDesc": "While leading a unit, models in that unit have Feel No Pain 5+."
-    },
-    {
-      "ko": "아이언 파더 (Iron Father)",
-      "desc": "지휘 페이즈에 3\" 내 아군 기체 최대 3W 수리 및 명중 +1 부여.",
-      "enDesc": "In Command phase, repair friendly VEHICLE within 3\" (up to 3W) and +1 to Hit."
+      "ko": "대장간의 대가 (Master of the Forge)",
+      "desc": "아군 이동 페이즈 시작 또는 종료 시 3\" 이내의 아군 ADEPTUS ASTARTES VEHICLE 모델 1기를 선택합니다: ① 해당 VEHICLE 모델은 체력을 3 회복합니다. ② 다음 아군 이동 페이즈 시작 시까지 해당 VEHICLE 모델의 공격은 BS/WS 및 명중 굴림 페널티 수정치를 무시합니다.",
+      "enDesc": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: That VEHICLE model heals 3 wounds; That VEHICLE model's attacks can ignore modifiers to BS/WS and Hit rolls until the start of your next Movement phase."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_master_of_the_forge",
+      "ko": "대장간의 대가 (Master of the Forge)",
+      "resetType": "round",
+      "desc": "이동 페이즈 시작/종료 시 3\" 내 아군 VEHICLE 체력 3 회복 및 다음 이동 페이즈까지 BS/WS·명중 수정치 무시.",
+      "enDesc": "Heal 3 wounds on friendly VEHICLE within 3\" and ignore BS/WS & Hit modifiers."
+    }
+  ],
   "weapons": [
     {
       "name": "고르곤의 분노",

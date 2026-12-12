@@ -1587,13 +1587,15 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
     `;
   };
 
-  // Faction + Detachment + Activated Abilities HTML integrated into ABILITIES section
+  // Faction + Detachment + Activated Abilities HTML integrated into ABILITIES section (collapsible)
+  const fdOpen = !!(state.collapse?.unitFdOpen);
   const factionRulesHtml = `
-    <div class="bg-[#e6e3da] border border-zinc-400 rounded-md p-2 space-y-1.5">
-      <div class="flex items-center justify-between gap-1.5">
+    <details ${fdOpen ? 'open' : ''} ontoggle="state.collapse = state.collapse || {}; state.collapse.unitFdOpen = this.open; saveState();" class="bg-[#e6e3da] border border-zinc-400 rounded-md p-2">
+      <summary class="cursor-pointer flex items-center justify-between gap-1.5 select-none">
         <span class="text-[10px] font-black uppercase tracking-wider text-[#721414]">FACTION &amp; DETACHMENT · ${escapeHtml(fac.ko)}</span>
         <span class="text-[10px] font-bold text-zinc-600 truncate">${escapeHtml(getTeamDetachments(team).map(d=>d.ko).join(" / "))}</span>
-      </div>
+      </summary>
+      <div class="mt-1.5 space-y-1.5">
       ${(fac.armyRules || []).filter(ar => {
         if (ar.ko.includes("스페이스 마린 챕터")) return false;
         if (ar.ko.includes("초인적 전략가") || ar.ko.includes("Transhuman Strategist")) {
@@ -1650,6 +1652,9 @@ function renderSingleUnitCardB(u, roster, team, pairingRole = "solo") {
           </details>
         `;
       }).join("")}
+      </div>
+    </details>
+    <div class="bg-[#e6e3da] border border-zinc-400 rounded-md p-2 mt-1.5">
       ${facKey === "space_marines" ? `
         <div class="pt-0.5">
           <div class="flex items-center justify-between gap-2 text-[10px] mb-1">

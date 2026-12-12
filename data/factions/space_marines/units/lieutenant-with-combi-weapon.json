@@ -30,17 +30,25 @@
   ],
   "abilities": [
     {
-      "ko": "단독 요원 / 침투조 / 은폐",
-      "desc": "12\" 밖 사격 불가, 선배치, 항상 엄폐.",
-      "enDesc": "Lone Operative, Infiltrators, Stealth."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "고통을 잊는 자 5+ (Feel No Pain 5+), 침투병 (Infiltrators), 단독 작전병 (Lone Operative), 은신 (Stealth)",
+      "enDesc": "Feel No Pain 5+, Infiltrators, Lone Operative, Stealth"
     },
     {
-      "ko": "우선 목표물 (Priority Objective)",
-      "desc": "지정 목표물 위 적 공격 시 타격 굴림 1 재굴림.",
-      "enDesc": "Re-roll Wound rolls of 1 vs enemies on selected objective."
+      "ko": "우선 표적 식별 (Priority Target Identified)",
+      "desc": "전투당 1회, 아군 지휘 페이즈에 시야에 보이는 지형(Terrain feature) 1개를 식별 상태로 지정합니다. 해당 지형과 관련된 아군 유닛의 공격/전투 효율을 강화합니다.",
+      "enDesc": "Once per battle, per unit: In your Command phase, you can use this ability. If you do, select one visible terrain feature to be identified."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_priority_target",
+      "ko": "우선 표적 식별 (Priority Target Identified)",
+      "resetType": "battle",
+      "desc": "전투당 1회, 아군 지휘 페이즈에 시야 내 지형 1개 식별 지정.",
+      "enDesc": "Once per battle in Command phase, select one visible terrain feature."
+    }
+  ],
   "weapons": [
     {
       "name": "콤비-웨폰",

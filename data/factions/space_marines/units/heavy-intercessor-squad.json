@@ -30,9 +30,9 @@
   ],
   "abilities": [
     {
-      "ko": "완고한 결의 (Unyielding in the Face of the Foe)",
-      "desc": "목표물 범위 내에 있을 때 받는 공격의 피해량이 1이면 방호 굴림 +1.",
-      "enDesc": "While within range of an objective marker, +1 to Saving throws vs Damage 1 attacks."
+      "ko": "적 앞에서도 굴하지 않는 (Unyielding in the Face of the Foe)",
+      "desc": "이 유닛이 목표물을 점령하고 있는 동안 세이브(Sv) 굴림에 +1 보너스를 얻습니다.",
+      "enDesc": "While this unit is controlling an objective, this unit has +1 to save rolls."
     }
   ],
   "activatedAbilities": [],

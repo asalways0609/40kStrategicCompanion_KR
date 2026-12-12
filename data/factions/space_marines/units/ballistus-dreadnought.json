@@ -30,9 +30,14 @@
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3)",
+      "enDesc": "Damaged 4, Deadly Demise D3"
+    },
+    {
       "ko": "발리스투스 타격 (Ballistus Strike)",
-      "desc": "절반 전력 초과인 적 공격 시 명중 굴림 재굴림.",
-      "enDesc": "Re-roll Hit rolls vs targets not Below Half-Strength."
+      "desc": "이 유닛이 24\" 이내의 적 유닛을 대상으로 하는 원거리 공격은 [지속 명중 1 (SUSTAINED HITS 1)]을 얻습니다.",
+      "enDesc": "This unit's ranged attacks that target an enemy unit within 24\" of this unit have [SUSTAINED HITS 1]."
     }
   ],
   "activatedAbilities": [],

@@ -31,17 +31,30 @@
   ],
   "abilities": [
     {
-      "ko": "지휘관 (Leader)",
-      "desc": "터미네이터 스쿼드 등에 합류 가능.",
-      "enDesc": "Can lead Terminator units."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "딥 스트라이크 (Deep Strike), 고통을 잊는 자 5+ (Feel No Pain 5+), 지휘관 (Leader)",
+      "enDesc": "Deep Strike, Feel No Pain 5+, Leader"
     },
     {
-      "ko": "냉혹한 계산 (Cold Calculation)",
-      "desc": "지휘 유닛의 사격/백병전 타격 효율을 강화합니다.",
-      "enDesc": "Improves unit targeting and combat efficiency."
+      "ko": "냉혹하고 계산적인 (Cold and Calculating)",
+      "desc": "아군 사격 페이즈 또는 백병전 페이즈에 이 유닛이 공격 대상으로 선택될 때 다음 중 하나를 선택합니다: ① [치명적 명중: MONSTER/VEHICLE], ② [지속 명중 1: 비-MONSTER/VEHICLE], ③ 이 유닛에 전술 교리(Tactical Doctrine)가 활성화되어 있다면 ①과 ②를 모두 적용합니다.",
+      "enDesc": "In your Shooting phase or the Fight phase when this unit is selected to attack, you can select one of the following: [LETHAL HITS: MONSTER/VEHICLE]; or [SUSTAINED HITS 1: non-MONSTER/VEHICLE]; or if the Tactical Doctrine is active for this unit, [LETHAL HITS: MONSTER/VEHICLE] and [SUSTAINED HITS 1: non-MONSTER/VEHICLE]."
+    },
+    {
+      "ko": "세레브렉스 로직 엔진 (Cerebrex Logic Engine)",
+      "desc": "전투 대형 선언(Declare Battle Formations) 단계에서 아군 ADEPTUS ASTARTES INFANTRY 유닛 1개를 선택하면, 해당 유닛은 정찰병 6\"(Scouts 6\")를 얻습니다.",
+      "enDesc": "In the Declare Battle Formations step, you can select one friendly ADEPTUS ASTARTES INFANTRY unit. That unit has Scouts 6\"."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_cold_calculating",
+      "ko": "냉혹하고 계산적인 (Cold and Calculating)",
+      "resetType": "round",
+      "desc": "사격/백병전 선택 시 선언: [치명타: MONSTER/VEHICLE] 또는 [지속 명중 1: 비-MONSTER/VEHICLE] (전술 교리 활성 시 둘 다 적용).",
+      "enDesc": "Select [LETHAL HITS: MONSTER/VEHICLE] or [SUSTAINED HITS 1: non-MONSTER/VEHICLE] (or both with Tactical Doctrine)."
+    }
+  ],
   "weapons": [
     {
       "name": "스톰 볼터",
@@ -66,7 +79,7 @@
       "AP": "-2",
       "D": "3",
       "abilities": [
-        "치명적 명중"
+        "CLEAVE 1"
       ]
     }
   ]

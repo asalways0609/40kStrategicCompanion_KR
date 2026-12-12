@@ -30,14 +30,14 @@
   ],
   "abilities": [
     {
-      "ko": "정찰 8\" (Scouts 8\")",
-      "desc": "첫 턴 시작 전 적 8\" 밖으로 최대 8\" 일반 이동.",
-      "enDesc": "Scouts 8\" pre-battle move."
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3), 정찰병 8\" (Scouts 8\")",
+      "enDesc": "Damaged 4, Deadly Demise D3, Scouts 8\""
     },
     {
-      "ko": "전투 지원 (Combat Support)",
-      "desc": "적 사격에 6\" 내 PHOBOS 유닛이 맞으면 반격 사격.",
-      "enDesc": "When friendly PHOBOS within 6\" is shot, shoot back."
+      "ko": "전진 강습 워슈트 (Forward Assault Warsuit)",
+      "desc": "1배틀 라운드 시작 시 적 유닛 1개를 표적(Mark)으로 지정합니다. 표적을 공격할 때 상처 굴림 1을 리롤하며, 표적이 파괴될 때마다 새로운 적 유닛 1개를 표적으로 지정합니다.",
+      "enDesc": "At the start of the first battle round you can select one enemy unit to be this unit's mark: This unit's attacks that target this unit's mark can re-roll wound rolls of 1. Each time this unit's mark is destroyed, select one enemy unit to be this unit's mark."
     }
   ],
   "activatedAbilities": [],

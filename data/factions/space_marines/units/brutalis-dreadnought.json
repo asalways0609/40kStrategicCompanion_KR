@@ -30,12 +30,25 @@
   ],
   "abilities": [
     {
+      "ko": "코어 어빌리티 (Core)",
+      "desc": "손상 4 (Damaged 4), 치명적 최후 D3 (Deadly Demise D3)",
+      "enDesc": "Damaged 4, Deadly Demise D3"
+    },
+    {
       "ko": "브루탈리스 돌진 (Brutalis Charge)",
-      "desc": "돌격 종료 시 D6 2-3: D3 치명상, 4-5: 3 치명상, 6: D3+3 치명상.",
-      "enDesc": "On Charge, inflict mortal wounds on 2+."
+      "desc": "페이즈당 1회, 이번 페이즈에 다른 사용 여부와 무관하게 이 유닛에 분쇄 충격(Crushing Impact) 스트라타젬을 사용할 수 있으며, 비용이 -1 CP 감소합니다.",
+      "enDesc": "Once per phase, per unit: You can target this unit with the Crushing Impact stratagem, regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
     }
   ],
-  "activatedAbilities": [],
+  "activatedAbilities": [
+    {
+      "id": "ab_brutalis_charge",
+      "ko": "브루탈리스 돌진 (Brutalis Charge)",
+      "resetType": "round",
+      "desc": "페이즈당 1회, 중복 사용 제한 무시하고 분쇄 충격(Crushing Impact) 스트라타젬 -1 CP 사용.",
+      "enDesc": "Target with Crushing Impact stratagem at -1 CP regardless of other uses."
+    }
+  ],
   "weapons": [
     {
       "name": "트윈 멀티-멜타",
